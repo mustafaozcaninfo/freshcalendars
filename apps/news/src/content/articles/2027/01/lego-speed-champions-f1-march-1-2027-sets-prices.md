@@ -43,6 +43,15 @@ hero:
   alt: "LEGO F1 sets: March 1, $29.99: a calendar page reading Monday 1, March 2027 Eight sets, $29.99 each"
   title: "LEGO Speed Champions F1, 2027"
   caption: "Eight Speed Champions F1 cars listed on the LEGO US shop."
+downloads:
+  - group: "LEGO Speed Champions F1 Sets printables"
+    title: "LEGO Speed Champions F1 Sets, March 1, 2027"
+    description: "One-page checklist of eight LEGO Speed Champions F1 sets listed for March 1, 2027, with the $29.99 price and tick boxes."
+    preview: ../../../../assets/news/lego-speed-champions-f1-2027/lego-speed-champions-f1-sets-march-2027-checklist.png
+    alt: "Printable LEGO Speed Champions F1 checklist with eight sets dated March 1, 2027"
+    pdf: "/news/downloads/lego-speed-champions-f1-2027/lego-speed-champions-f1-sets-march-2027-checklist.pdf"
+    png: "/news/downloads/lego-speed-champions-f1-2027/lego-speed-champions-f1-sets-march-2027-checklist.png"
+    pages: 1
 summary:
   - "The LEGO US shop lists eight Speed Champions F1 Race Car sets for release on Monday, March 1, 2027."
   - "Each of the eight is priced at $29.99."

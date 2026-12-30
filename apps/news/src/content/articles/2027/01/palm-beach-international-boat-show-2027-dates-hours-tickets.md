@@ -53,6 +53,15 @@ hero:
   alt: "Palm Beach Boat Show: March 17-21: a list card with Wed., March 17 12 p.m. to 7 p.m., Thu. to Sat. 10 a.m. to 7 p.m., Sun., March 21 10 a.m. to 5 p.m."
   title: "Palm Beach Boat Show, March 2027"
   caption: "Thursday to Saturday run 10 a.m. to 7 p.m. along Flagler Drive."
+downloads:
+  - group: "Palm Beach Boat Show 2027 Daily Hours printables"
+    title: "Palm Beach Boat Show 2027 Daily Hours"
+    description: "One-page sheet of the Palm Beach International Boat Show 2027 daily hours, March 17 to 21, with the hours open each day."
+    preview: ../../../../assets/news/palm-beach-boat-show-2027/palm-beach-boat-show-2027-daily-hours.png
+    alt: "Printable table of Palm Beach Boat Show 2027 daily hours for March 17-21"
+    pdf: "/news/downloads/palm-beach-boat-show-2027/palm-beach-boat-show-2027-daily-hours.pdf"
+    png: "/news/downloads/palm-beach-boat-show-2027/palm-beach-boat-show-2027-daily-hours.png"
+    pages: 1
 summary:
   - "The Palm Beach International Boat Show takes place March 17-21, 2027, along Flagler Drive in Downtown West Palm Beach."
   - "Wednesday runs 12 p.m. to 7 p.m., Thursday through Saturday 10 a.m. to 7 p.m., and Sunday 10 a.m. to 5 p.m."

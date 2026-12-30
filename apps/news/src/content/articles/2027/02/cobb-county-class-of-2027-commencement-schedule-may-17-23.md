@@ -11,6 +11,15 @@ hero:
   alt: "Cobb graduations May 17-23: a timeline card with May 17 Cobb Horizon and COLA, May 23 Kennesaw Mountain"
   title: "Cobb graduations 2027"
   caption: "Class of 2027 ceremonies at Kennesaw State's Convocation Center"
+downloads:
+  - group: "Cobb County Class of 2027 Commencement Schedule printables"
+    title: "Cobb County Class of 2027 Commencement Schedule"
+    description: "Cobb County Class of 2027 commencement dates and broadcast schedule times by school, May 17 to May 23, 2027."
+    preview: ../../../../assets/news/cobb-county-commencement-2027/cobb-county-commencement-schedule-2027.png
+    alt: "Cobb County graduation schedule 2027 printable with each ceremony's date, start time and school"
+    pdf: "/news/downloads/cobb-county-commencement-2027/cobb-county-commencement-schedule-2027.pdf"
+    png: "/news/downloads/cobb-county-commencement-2027/cobb-county-commencement-schedule-2027.png"
+    pages: 1
 summary:
   - "Cobb County School District commencements for the Class of 2027 begin Monday, May 17, and continue through the evening of Sunday, May 23, 2027."
   - "All district-hosted ceremonies take place at the Kennesaw State University Convocation Center."

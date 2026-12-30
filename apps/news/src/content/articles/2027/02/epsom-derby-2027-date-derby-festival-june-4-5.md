@@ -11,6 +11,23 @@ hero:
   alt: "Epsom Derby: Saturday, June 5: a timeline card with June 4 The Oaks, Ladies Day, June 5 The Derby"
   title: "Epsom Derby Festival 2027"
   caption: "The Oaks is run the day before, on Friday, June 4, 2027."
+downloads:
+  - group: "Epsom Derby 2027 Date and Oaks Day printables"
+    title: "Epsom Derby 2027 Date and Oaks Day"
+    description: "A free one-page sheet with the Epsom Derby Festival 2027 days: the Oaks on June 4 and the Derby on June 5."
+    preview: ../../../../assets/news/epsom-derby-2027/epsom-derby-2027-dates.png
+    alt: "Printable Epsom Derby 2027 sheet listing the Oaks on June 4 and the Derby on June 5"
+    pdf: "/news/downloads/epsom-derby-2027/epsom-derby-2027-dates.pdf"
+    png: "/news/downloads/epsom-derby-2027/epsom-derby-2027-dates.png"
+    pages: 1
+  - group: "Epsom Derby 2027 Date and Oaks Day printables"
+    title: "Epsom Derby 2027 Date and Oaks Day (A4)"
+    description: "A free one-page sheet with the Epsom Derby Festival 2027 days: the Oaks on June 4 and the Derby on June 5. A4 paper."
+    preview: ../../../../assets/news/epsom-derby-2027/epsom-derby-2027-dates-a4.png
+    alt: "Printable Epsom Derby 2027 sheet listing the Oaks on June 4 and the Derby on June 5, A4"
+    pdf: "/news/downloads/epsom-derby-2027/epsom-derby-2027-dates-a4.pdf"
+    png: "/news/downloads/epsom-derby-2027/epsom-derby-2027-dates-a4.png"
+    pages: 1
 summary:
   - "Derby Day at Epsom Downs Racecourse is Saturday, June 5, 2027, according to The Jockey Club."
   - "The Oaks, a fillies-only Classic, is run on Friday, June 4, 2027, which The Jockey Club calls Ladies Day."

@@ -11,6 +11,15 @@ hero:
   alt: "Zach Bryan 2027: from April 28: a timeline card with April 28 Minneapolis, July 16 Las Vegas, Dec. 2 Melbourne"
   title: "Zach Bryan tour 2027"
   caption: "28 stadium dates in the U.S., Canada and Australia."
+downloads:
+  - group: "Zach Bryan 2027 Stadium Tour Dates printables"
+    title: "Zach Bryan 2027 Stadium Tour Dates"
+    description: "Zach Bryan's 2027 stadium dates and venues from the official site, April 28 to Dec. 19, with a column to mark your show."
+    preview: ../../../../assets/news/zach-bryan-tour-2027/zach-bryan-2027-stadium-tour-dates.png
+    alt: "Printable list of Zach Bryan 2027 stadium tour dates from April 28 in Minneapolis to December in Brisbane"
+    pdf: "/news/downloads/zach-bryan-tour-2027/zach-bryan-2027-stadium-tour-dates.pdf"
+    png: "/news/downloads/zach-bryan-tour-2027/zach-bryan-2027-stadium-tour-dates.png"
+    pages: 2
 summary:
   - "Zach Bryan's official site lists stadium dates from Wednesday, April 28, 2027 in Minneapolis to Sunday, Dec. 19 in Brisbane."
   - "The list holds 28 stadium dates at 19 stadiums in the U.S., Canada and Australia."

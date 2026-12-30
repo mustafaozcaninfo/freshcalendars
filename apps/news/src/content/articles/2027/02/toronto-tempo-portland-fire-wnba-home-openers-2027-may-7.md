@@ -11,6 +11,15 @@ hero:
   alt: "Home openers: May 7, 2027: tiles reading Toronto, ET 7:30 p.m., Portland, ET 10:00 p.m., League 15 teams"
   title: "WNBA 2027 home openers"
   caption: "Toronto Tempo and Portland Fire both play at home that Friday."
+downloads:
+  - group: "Tempo and Fire Home Openers printables"
+    title: "Tempo and Fire Home Openers, May 7, 2027"
+    description: "Printable May 7, 2027 home openers for the Toronto Tempo and Portland Fire, with ET, CT, MT and PT times and a pick column."
+    preview: ../../../../assets/news/wnba-home-openers-2027/toronto-tempo-portland-fire-home-openers-2027.png
+    alt: "Printable table of the Toronto Tempo and Portland Fire home openers on May 7, 2027, in four time zones with a pick column"
+    pdf: "/news/downloads/wnba-home-openers-2027/toronto-tempo-portland-fire-home-openers-2027.pdf"
+    png: "/news/downloads/wnba-home-openers-2027/toronto-tempo-portland-fire-home-openers-2027.png"
+    pages: 1
 summary:
   - "The Toronto Tempo host the Washington Mystics at 7:30 p.m. ET on Friday, May 7, 2027, according to the WNBA's Dec. 14 schedule release."
   - "The Phoenix Mercury visit the Portland Fire at 10:00 p.m. ET the same night, which is 7:00 p.m. PT."

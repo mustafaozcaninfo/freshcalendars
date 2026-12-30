@@ -11,6 +11,15 @@ hero:
   alt: "Louis Riel Day is Feb. 15: a list card with Feb. 15 Louis Riel Day, March 26 Good Friday, May 24 Victoria Day, Sept. 30 Orange Shirt Day"
   title: "Manitoba holidays 2027"
   caption: "Manitoba lists nine general holidays for 2027."
+downloads:
+  - group: "Manitoba General Holidays 2027 Calendar printables"
+    title: "Manitoba General Holidays 2027 Calendar"
+    description: "A 2027 year calendar with Manitoba's nine general holidays marked and listed, from New Year's Day to Christmas Day."
+    preview: ../../../../assets/news/manitoba-general-holidays-2027/manitoba-general-holidays-2027.png
+    alt: "Printable 2027 calendar with the Manitoba general holidays marked, including Louis Riel Day on Feb. 15"
+    pdf: "/news/downloads/manitoba-general-holidays-2027/manitoba-general-holidays-2027.pdf"
+    png: "/news/downloads/manitoba-general-holidays-2027/manitoba-general-holidays-2027.png"
+    pages: 1
 summary:
   - "Manitoba's Employment Standards factsheet lists nine general holidays for 2027, starting with New Year's Day on Jan. 1."
   - "Louis Riel Day is Monday, Feb. 15, and Good Friday is Friday, March 26."

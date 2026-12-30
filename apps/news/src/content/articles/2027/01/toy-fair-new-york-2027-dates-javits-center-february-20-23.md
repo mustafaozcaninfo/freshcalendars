@@ -66,6 +66,15 @@ hero:
   alt: "Toy Fair 2027: Feb. 20-23: a ring around 4 show days, Feb. 20-23, 2027"
   title: "Toy Fair New York, February 2027"
   caption: "Javits Center show with registration in advance, not at the door."
+downloads:
+  - group: "Toy Fair New York 2027 Visit Planner printables"
+    title: "Toy Fair New York 2027 Visit Planner"
+    description: "One-page planner for Toy Fair New York 2027 with tick boxes for registration, badge pickup and each of the four show days, plus write-in lines."
+    preview: ../../../../assets/news/toy-fair-new-york-2027/toy-fair-new-york-2027-visit-planner.png
+    alt: "Printable Toy Fair New York 2027 visit planner with registration steps and show days from Feb. 20 to Feb. 23"
+    pdf: "/news/downloads/toy-fair-new-york-2027/toy-fair-new-york-2027-visit-planner.pdf"
+    png: "/news/downloads/toy-fair-new-york-2027/toy-fair-new-york-2027-visit-planner.png"
+    pages: 1
 summary:
   - "Toy Fair New York 2027 runs Saturday, Feb. 20, through Tuesday, Feb. 23, at the Javits Center."
   - "Attendees register in advance, since there is no on-site registration."

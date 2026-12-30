@@ -38,6 +38,15 @@ hero:
   alt: "Tony Awards: June 13 on CBS: a calendar page reading Sunday 13, June 2027 CBS"
   title: "80th Annual Tony Awards"
   caption: "The 80th Annual Tony Awards falls on a Sunday in 2027"
+downloads:
+  - group: "Tony Awards 2027 Watch Sheet printables"
+    title: "Tony Awards 2027 Watch Sheet: June 13 on CBS"
+    description: "One-page watch sheet for the 80th Annual Tony Awards on Sunday, June 13, 2027, with CBS, Paramount+ and a line for your pick."
+    preview: ../../../../assets/news/tony-awards-2027/tony-awards-2027-watch-sheet.png
+    alt: "Printable Tony Awards 2027 watch sheet for Sunday, June 13, on CBS"
+    pdf: "/news/downloads/tony-awards-2027/tony-awards-2027-watch-sheet.pdf"
+    png: "/news/downloads/tony-awards-2027/tony-awards-2027-watch-sheet.png"
+    pages: 1
 summary:
   - "The 80th Annual Tony Awards are set for Sunday, June 13, 2027."
   - "CBS carries the ceremony, and Tony Awards Productions has extended its deal with the network through 2032."

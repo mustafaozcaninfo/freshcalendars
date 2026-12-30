@@ -56,6 +56,15 @@ hero:
   alt: "Dollywood Opens March 11, 2027: a timeline card with March 10 Passholder preview, March 11 Public opening, May 7 Flower & Food Festival"
   title: "Dollywood 2027 season"
   caption: "Season passholders get a preview day on Wednesday, March 10."
+downloads:
+  - group: "Dollywood 2027 Opening and Spring Festival Dates printables"
+    title: "Dollywood 2027 Opening and Spring Festival Dates"
+    description: "Dollywood 2027 dates: pass sale, passholder preview March 10, public opening March 11 and two spring festivals, with space for notes."
+    preview: ../../../../assets/news/dollywood-2027-season/dollywood-2027-opening-festival-dates.png
+    alt: "Printable Dollywood 2027 sheet listing the March 11 opening, passholder preview and spring festival dates"
+    pdf: "/news/downloads/dollywood-2027-season/dollywood-2027-opening-festival-dates.pdf"
+    png: "/news/downloads/dollywood-2027-season/dollywood-2027-opening-festival-dates.png"
+    pages: 1
 summary:
   - "Dollywood opens to the public on Thursday, March 11, 2027, and season passholders get a preview day on Wednesday, March 10."
   - "General public sales of 2027 passes were set to begin Monday, Nov. 2, 2026. The opening-date reports give no dollar price."

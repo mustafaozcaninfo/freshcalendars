@@ -11,6 +11,15 @@ hero:
   alt: "2027 stamps start Jan. 14: a list card with Jan. 14 Pat Summitt, Jan. 23 Willie Mays, Jan. 25 Year of the Goat, Feb. 1 Three stamps, March 19 Colorful Blooms"
   title: "USPS stamps 2027"
   caption: "Eight releases in the first batch, through March 19"
+downloads:
+  - group: "USPS 2027 Stamp First-Day-of-Issue Dates printables"
+    title: "USPS 2027 Stamp First-Day-of-Issue Dates"
+    description: "A one-page list of the first 2027 USPS stamp releases with date, stamp name, city and ZIP code, from Jan. 14 to March 19."
+    preview: ../../../../assets/news/usps-stamps-2027/usps-stamp-release-dates-2027.png
+    alt: "Printable table of USPS 2027 stamp first-day-of-issue dates, cities and ZIP codes"
+    pdf: "/news/downloads/usps-stamps-2027/usps-stamp-release-dates-2027.pdf"
+    png: "/news/downloads/usps-stamps-2027/usps-stamp-release-dates-2027.png"
+    pages: 1
 summary:
   - "The first batch of 2027 stamps has eight releases on six dates, from Thursday, Jan. 14 to Friday, March 19."
   - "Pat Summitt comes first, in Knoxville, TN, and Colorful Blooms is last, in St. Louis, MO."

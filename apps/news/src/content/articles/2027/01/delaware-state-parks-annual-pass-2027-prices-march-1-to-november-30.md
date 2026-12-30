@@ -53,6 +53,15 @@ hero:
   alt: "Annual pass: $50 for residents: tiles reading Delaware residents $50, Non-residents $100, State parks 17, Fee season March 1 to Nov. 30"
   title: "Delaware State Parks 2027"
   caption: "Delaware State Parks fee season runs March 1 to Nov. 30, 2027."
+downloads:
+  - group: "Delaware State Parks Annual Pass 2027 Dates printables"
+    title: "Delaware State Parks Annual Pass 2027 Dates"
+    description: "One-page sheet of Delaware State Parks 2027 annual pass dates: sale start Dec. 1, 2026, and the fee season from March 1 to Nov. 30, 2027."
+    preview: ../../../../assets/news/delaware-state-parks-pass-2027/delaware-state-parks-annual-pass-2027-dates.png
+    alt: "Printable Delaware State Parks annual pass 2027 dates with the $50 and $100 prices and the fee season"
+    pdf: "/news/downloads/delaware-state-parks-pass-2027/delaware-state-parks-annual-pass-2027-dates.pdf"
+    png: "/news/downloads/delaware-state-parks-pass-2027/delaware-state-parks-annual-pass-2027-dates.png"
+    pages: 1
 summary:
   - "The 2027 Delaware State Parks annual pass costs $50 for Delaware residents and $100 for non-residents."
   - "It covers unlimited visits to 17 state parks during the park fee season, March 1 to Nov. 30."

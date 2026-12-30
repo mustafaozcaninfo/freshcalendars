@@ -11,6 +11,15 @@ hero:
   alt: "PSSA 2027: April 26 to May 14: a timeline card with April 26-30 English Language Arts, May 3-7 Math, science, make-ups, May 10-14 Optional math, science"
   title: "Pennsylvania PSSA 2027"
   caption: "English Language Arts testing opens Monday, April 26"
+downloads:
+  - group: "Pennsylvania PSSA 2027 Test Dates printables"
+    title: "Pennsylvania PSSA 2027 Test Dates"
+    description: "Pennsylvania PSSA 2027 testing windows for Grades 3-8, with the May 14 end of the make-up window, on one printable page."
+    preview: ../../../../assets/news/pennsylvania-pssa-2027/pennsylvania-pssa-2027-test-dates.png
+    alt: "Printable table of Pennsylvania PSSA 2027 test dates for Grades 3-8 in April and May"
+    pdf: "/news/downloads/pennsylvania-pssa-2027/pennsylvania-pssa-2027-test-dates.pdf"
+    png: "/news/downloads/pennsylvania-pssa-2027/pennsylvania-pssa-2027-test-dates.png"
+    pages: 1
 summary:
   - "Pennsylvania's Grades 3-8 take the PSSA English Language Arts tests April 26-30, 2027."
   - "Mathematics, science and make-ups run May 3-7, 2027."

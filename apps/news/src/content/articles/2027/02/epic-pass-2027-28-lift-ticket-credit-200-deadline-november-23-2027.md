@@ -55,6 +55,15 @@ hero:
   alt: "Up to $200 toward an Epic Pass: a calendar page reading Tuesday 23, November 2027 11:59 p.m. Mountain"
   title: "Epic Pass credit, 2027-28"
   caption: "Buy an eligible 2027-28 pass by Tuesday, Nov. 23, 2027."
+downloads:
+  - group: "Epic Pass Lift Ticket Credit Checklist 2027-28 printables"
+    title: "Epic Pass Lift Ticket Credit Checklist 2027-28"
+    description: "One-page checklist for the Epic Pass lift ticket credit of up to $200, with the Nov. 23, 2027 deadline and the rules on which tickets count."
+    preview: ../../../../assets/news/epic-pass-2027-28/epic-pass-lift-ticket-credit-checklist-2027-28.png
+    alt: "Printable Epic Pass 2027-28 lift ticket credit checklist with tick boxes and the Nov. 23, 2027 deadline"
+    pdf: "/news/downloads/epic-pass-2027-28/epic-pass-lift-ticket-credit-checklist-2027-28.pdf"
+    png: "/news/downloads/epic-pass-2027-28/epic-pass-lift-ticket-credit-checklist-2027-28.png"
+    pages: 1
 summary:
   - "A lift ticket bought and scanned in 2026/27 at a Vail Resorts owned and operated North American resort may earn up to $200 toward a 2027-28 Season Pass."
   - "An eligible pass must be bought by 11:59 p.m. Mountain Time on Tuesday, Nov. 23, 2027, which is 1:59 a.m. Eastern on Wednesday, Nov. 24."

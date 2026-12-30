@@ -45,6 +45,15 @@ hero:
   alt: "Memphis BBQ contest: May 12-15: a timeline card with Feb. 12 Team applications, March 5 Junior Barbecue, March 19 Open Fire, May 12-15 Contest"
   title: "Memphis in May 2027"
   caption: "Liberty Park hosts it. Team applications close Feb. 12."
+downloads:
+  - group: "Memphis in May 2027 Barbecue Contest Deadlines printables"
+    title: "Memphis in May 2027 Barbecue Contest Deadlines"
+    description: "One-page list of the Memphis in May 2027 barbecue application deadlines: team, Junior Barbecue and Open Fire, with days before the contest."
+    preview: ../../../../assets/news/memphis-in-may-2027/memphis-in-may-2027-barbecue-contest-deadlines.png
+    alt: "Printable Memphis in May 2027 barbecue contest deadline sheet with Feb. 12, March 5 and March 19 application dates"
+    pdf: "/news/downloads/memphis-in-may-2027/memphis-in-may-2027-barbecue-contest-deadlines.pdf"
+    png: "/news/downloads/memphis-in-may-2027/memphis-in-may-2027-barbecue-contest-deadlines.png"
+    pages: 1
 summary:
   - "The World Championship Barbecue Cooking Contest runs Wednesday, May 12, through Saturday, May 15, 2027, at Liberty Park in Memphis, Tennessee."
   - "Contest team applications are due Friday, Feb. 12, 2027."

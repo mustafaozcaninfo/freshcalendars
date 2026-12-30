@@ -11,6 +11,15 @@ hero:
   alt: "RBC Heritage 2027: April 12-18: a list card with $100/day Grounds Ticket, $400/week Grounds Package, $25/day Practice Round Ticket, $250/day Heritage Lawn Club"
   title: "RBC Heritage, April 12-18, 2027"
   caption: "Starting ticket prices, from practice rounds to patron passes."
+downloads:
+  - group: "RBC Heritage 2027 Ticket Prices printables"
+    title: "RBC Heritage 2027 Ticket Prices, April 12-18"
+    description: "A one-page RBC Heritage 2027 price sheet for April 12-18 with the starting price of eight ticket packages, priced by day or by week."
+    preview: ../../../../assets/news/rbc-heritage-2027/rbc-heritage-2027-ticket-prices.png
+    alt: "RBC Heritage 2027 ticket price sheet listing eight ticket packages and their starting prices"
+    pdf: "/news/downloads/rbc-heritage-2027/rbc-heritage-2027-ticket-prices.pdf"
+    png: "/news/downloads/rbc-heritage-2027/rbc-heritage-2027-ticket-prices.png"
+    pages: 1
 summary:
   - "The RBC Heritage is set for Monday, April 12 to Sunday, April 18, 2027, and the tournament's site says tickets are on sale."
   - "Grounds tickets start at $100 per day, and the weekly Grounds Package starts at $400."

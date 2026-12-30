@@ -36,6 +36,15 @@ hero:
   alt: "Austin to Anchorage nonstop: a calendar page reading Saturday 12, June 2027 Weekly to Aug. 7"
   title: "Austin to Anchorage, 2027"
   caption: "Alaska Airlines' Saturday service starts June 12, 2027"
+downloads:
+  - group: "Austin to Anchorage Nonstop Season Dates 2027 printables"
+    title: "Austin to Anchorage Nonstop Season Dates 2027"
+    description: "One-page date sheet for Alaska Airlines' Austin to Anchorage nonstop, June 12 to Aug. 7, 2027, with local departure and arrival times."
+    preview: ../../../../assets/news/austin-anchorage-nonstop-2027/austin-anchorage-nonstop-season-2027.png
+    alt: "Printable table of the 2027 Austin to Anchorage nonstop season, June 12 to Aug. 7"
+    pdf: "/news/downloads/austin-anchorage-nonstop-2027/austin-anchorage-nonstop-season-2027.pdf"
+    png: "/news/downloads/austin-anchorage-nonstop-2027/austin-anchorage-nonstop-season-2027.png"
+    pages: 1
 summary:
   - "Alaska Airlines' Austin to Anchorage nonstop begins Saturday, June 12, 2027, and runs once a week through Aug. 7."
   - "The season covers 9 Saturdays on a Boeing 737."

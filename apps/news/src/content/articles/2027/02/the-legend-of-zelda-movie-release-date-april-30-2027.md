@@ -37,6 +37,15 @@ hero:
   alt: "Zelda movie: April 30, 2027: a calendar page reading Friday 30, April 2027 In theaters worldwide"
   title: "The Legend of Zelda movie"
   caption: "Nintendo plans a worldwide theater release through Sony Pictures."
+downloads:
+  - group: "The Legend of Zelda Movie Release Date 2027 printables"
+    title: "The Legend of Zelda Movie Release Date 2027"
+    description: "One-page tracker for The Legend of Zelda movie, in theaters April 30, 2027, with boxes for preorder and got it. Free to print."
+    preview: ../../../../assets/news/zelda-movie-2027/legend-of-zelda-movie-release-tracker-2027.png
+    alt: "Printable release tracker showing The Legend of Zelda movie in theaters on April 30, 2027"
+    pdf: "/news/downloads/zelda-movie-2027/legend-of-zelda-movie-release-tracker-2027.pdf"
+    png: "/news/downloads/zelda-movie-2027/legend-of-zelda-movie-release-tracker-2027.png"
+    pages: 1
 summary:
   - "Nintendo plans to release \"The Legend of Zelda\" in theaters worldwide on Friday, April 30, 2027."
   - "Wes Ball directs, Nintendo and Arad Productions Inc. produce, and Sony Pictures Entertainment Inc. distributes."

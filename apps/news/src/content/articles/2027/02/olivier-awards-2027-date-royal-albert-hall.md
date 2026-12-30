@@ -11,6 +11,15 @@ hero:
   alt: "Olivier Awards: April 11: a calendar page reading Sunday 11, April 2027 Royal Albert Hall"
   title: "Olivier Awards 2027"
   caption: "Nick Mohammed returns as host at the Royal Albert Hall"
+downloads:
+  - group: "Olivier Awards 2027 printables"
+    title: "Olivier Awards 2027: Ceremony Date and Venue"
+    description: "Olivier Awards 2027 ceremony on Sunday, April 11, at the Royal Albert Hall, with host Nick Mohammed and a column for your pick."
+    preview: ../../../../assets/news/olivier-awards-2027/olivier-awards-2027-date.png
+    alt: "Printable Olivier Awards 2027 sheet with the April 11 ceremony date at the Royal Albert Hall"
+    pdf: "/news/downloads/olivier-awards-2027/olivier-awards-2027-date.pdf"
+    png: "/news/downloads/olivier-awards-2027/olivier-awards-2027-date.png"
+    pages: 1
 summary:
   - "The Olivier Awards 2027 with Cunard ceremony is set for Sunday, April 11, 2027, at the Royal Albert Hall."
   - "Nick Mohammed returns as host, the Society of London Theatre announced on Nov. 18, 2026."

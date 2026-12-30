@@ -42,6 +42,15 @@ hero:
   alt: "Enshrinement: Aug. 7, 2027: a timeline card with Aug. 5 Hall of Fame Game, Aug. 7 Enshrinement, Aug. 8 Concert for Legends"
   title: "Canton, Ohio: Aug. 5-8, 2027"
   caption: "Three dated events in the Aug. 5-8 weekend in Canton, Ohio"
+downloads:
+  - group: "Hall of Fame Enshrinement 2027 Schedule printables"
+    title: "Hall of Fame Enshrinement 2027 Schedule: Aug. 5-8"
+    description: "One-page Hall of Fame Enshrinement 2027 schedule with the Aug. 5 game, Aug. 7 enshrinement, Aug. 8 concert and a planning column."
+    preview: ../../../../assets/news/hall-of-fame-enshrinement-2027/hall-of-fame-enshrinement-2027-schedule-sheet.png
+    alt: "Printable Pro Football Hall of Fame enshrinement 2027 schedule for Aug. 5-8 with time zones"
+    pdf: "/news/downloads/hall-of-fame-enshrinement-2027/hall-of-fame-enshrinement-2027-schedule-sheet.pdf"
+    png: "/news/downloads/hall-of-fame-enshrinement-2027/hall-of-fame-enshrinement-2027-schedule-sheet.png"
+    pages: 1
 summary:
   - "The Class of 2027 will be enshrined Saturday, Aug. 7, 2027."
   - "The Pro Football Hall of Fame Game is at 8 p.m. Thursday, Aug. 5."

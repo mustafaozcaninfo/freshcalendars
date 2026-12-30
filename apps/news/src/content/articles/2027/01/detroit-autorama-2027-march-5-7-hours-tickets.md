@@ -54,6 +54,15 @@ hero:
   alt: "Detroit Autorama: March 5-7, 2027: a list card with $35 Adult at the gate, Friday 12 p.m. to 10 p.m., Saturday 9 a.m. to 10 p.m., Sunday 10 a.m. to 6 p.m."
   title: "Detroit Autorama, March 2027"
   caption: "Three days at Huntington Place, with adult gate admission at $35."
+downloads:
+  - group: "Detroit Autorama 2027 Visit Planner printables"
+    title: "Detroit Autorama 2027 Visit Planner"
+    description: "One-page planner for the 2027 Detroit Autorama with the hours for all three days, listed ticket prices, tick boxes and write-in lines."
+    preview: ../../../../assets/news/detroit-autorama-2027/detroit-autorama-2027-visit-planner.png
+    alt: "Printable Detroit Autorama 2027 visit planner with show hours for March 5, 6 and 7 and ticket prices"
+    pdf: "/news/downloads/detroit-autorama-2027/detroit-autorama-2027-visit-planner.pdf"
+    png: "/news/downloads/detroit-autorama-2027/detroit-autorama-2027-visit-planner.png"
+    pages: 1
 summary:
   - "The 74th Detroit Autorama is set for Friday, March 5, through Sunday, March 7, 2027, at Huntington Place."
   - "Hours are 12 p.m. to 10 p.m. Friday, 9 a.m. to 10 p.m. Saturday and 10 a.m. to 6 p.m. Sunday."

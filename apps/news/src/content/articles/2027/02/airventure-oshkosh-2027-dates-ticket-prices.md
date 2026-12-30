@@ -31,9 +31,7 @@ assets:
       facts:
         - { text: "Show dates: July 26 to Aug. 1, 2027.", src: 1, quote: "July 26 - August 1, 2027" }
         - { text: "Daily adult member: $58 and $48. Nonmember: $86 and $76.", src: 1, quote: ["$58 $48", "$86 $76"] }
-        - { text: "Daily youth, 18 and under: free.", src: 1, quote: "FREE" }
         - { text: "Sunday only adult: $26 member, $32 nonmember.", src: 1, quote: ["$26", "$32"] }
-        - { text: "Advance daily parking: $21.", src: 1, quote: "$21" }
       unconfirmed:
         - { label: "Price labels", why: "EAA's page lists two amounts together with no label" }
 hero:
@@ -41,6 +39,15 @@ hero:
   alt: "AirVenture: July 26-Aug. 1: a calendar page reading Monday 26, July 2027 Runs through Aug. 1"
   title: "AirVenture Oshkosh 2027"
   caption: "Daily youth admission, ages 18 and under, is free."
+downloads:
+  - group: "AirVenture Oshkosh 2027 Ticket Budget Sheet printables"
+    title: "AirVenture Oshkosh 2027 Ticket Budget Sheet"
+    description: "One-page AirVenture Oshkosh 2027 ticket budget sheet with blank rows, plus the July 26 to Aug. 1 dates and daily ticket prices from EAA."
+    preview: ../../../../assets/news/airventure-oshkosh-2027/airventure-oshkosh-2027-ticket-budget-sheet.png
+    alt: "Printable AirVenture Oshkosh 2027 ticket budget sheet with blank rows and daily ticket prices"
+    pdf: "/news/downloads/airventure-oshkosh-2027/airventure-oshkosh-2027-ticket-budget-sheet.pdf"
+    png: "/news/downloads/airventure-oshkosh-2027/airventure-oshkosh-2027-ticket-budget-sheet.png"
+    pages: 1
 summary:
   - "EAA AirVenture Oshkosh 2027 runs seven days, from Monday, July 26, to Sunday, Aug. 1."
   - "Daily adult tickets are listed as $58 and $48 for EAA members and $86 and $76 for nonmembers, with no label on the two amounts."
@@ -115,4 +122,4 @@ Planning other summer events? Compare the [2027 state fair dates](/news/state-fa
 
 ## AirVenture 2027 ticket budget printable
 
-The sheet gives a family or a group one place to add up costs before buying. It has a "Ticket budget" table with the columns "Ticket", "Who", "Price each", "Days" and "Total", with blank rows. A "Good to know" box repeats the show dates, daily adult prices, free youth entry, Sunday tickets and advance parking, and "Price labels" are marked as not confirmed.
+The sheet gives a family or a group one place to add up costs before buying. It has a "Ticket budget" table with the columns "Ticket", "Who", "Price each", "Days" and "Total", with blank rows. A "Good to know" box repeats the show dates, daily adult prices and Sunday tickets, and "Price labels" are marked as not confirmed.

@@ -11,6 +11,23 @@ hero:
   alt: "Ireland school holidays 2027-28: a timeline card with 25 Oct. 2027 October mid-term, 22 Dec. 2027 Last day of term, 21 Feb. 2028 Post-primary break"
   title: "Ireland school holidays 2027-28"
   caption: "October mid-term runs 25 to 29 October 2027 for all schools"
+downloads:
+  - group: "Ireland School Holidays 2027-28 printables"
+    title: "Ireland School Holidays 2027-28: Term Break Dates"
+    description: "One-page sheet of Ireland's 2027-28 school break dates for primary and post-primary schools, with room for school-specific days."
+    preview: ../../../../assets/news/school-calendars/ireland-school-holidays-2027-28.png
+    alt: "Printable Ireland school holidays 2027-28 sheet with mid-term, Christmas and Easter dates"
+    pdf: "/news/downloads/school-calendars/ireland-school-holidays-2027-28.pdf"
+    png: "/news/downloads/school-calendars/ireland-school-holidays-2027-28.png"
+    pages: 1
+  - group: "Ireland School Holidays 2027-28 printables"
+    title: "Ireland School Holidays 2027-28: Term Break Dates (A4)"
+    description: "One-page sheet of Ireland's 2027-28 school break dates for primary and post-primary schools, with room for school-specific days. A4 paper."
+    preview: ../../../../assets/news/school-calendars/ireland-school-holidays-2027-28-a4.png
+    alt: "Printable Ireland school holidays 2027-28 sheet with mid-term, Christmas and Easter dates, A4"
+    pdf: "/news/downloads/school-calendars/ireland-school-holidays-2027-28-a4.pdf"
+    png: "/news/downloads/school-calendars/ireland-school-holidays-2027-28-a4.png"
+    pages: 1
 summary:
   - "All schools close for October mid-term from Monday 25 October 2027 to Friday 29 October 2027 inclusive."
   - "The Christmas term ends on Wednesday 22 December 2027, and schools reopen on Thursday 6 January 2028."

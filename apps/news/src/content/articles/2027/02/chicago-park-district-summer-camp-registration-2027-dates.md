@@ -11,6 +11,15 @@ hero:
   alt: "Camp sign-up starts April 19: a timeline card with April 12 Programs posted, April 19-20 Online registration, April 24 or 26 In-person registration"
   title: "Chicago summer camp 2027"
   caption: "Online April 19-20. In person April 24 or 26, varying by park."
+downloads:
+  - group: "Chicago Park District Summer Camp Planner 2027 printables"
+    title: "Chicago Park District Summer Camp Planner 2027"
+    description: "One-page 2027 planner with Chicago Park District registration dates, day camp dates, a checklist and write-in lines."
+    preview: ../../../../assets/news/chicago-park-district-summer-2027/chicago-park-district-summer-camp-planner-2027.png
+    alt: "Printable Chicago Park District summer camp planner 2027 with registration dates, checklist and write-in lines"
+    pdf: "/news/downloads/chicago-park-district-summer-2027/chicago-park-district-summer-camp-planner-2027.pdf"
+    png: "/news/downloads/chicago-park-district-summer-2027/chicago-park-district-summer-camp-planner-2027.png"
+    pages: 1
 summary:
   - "Chicago Park District online registration for summer 2027 is Monday, April 19 and Tuesday, April 20, 2027."
   - "In-person registration is Saturday, April 24 or Monday, April 26, and the day varies by park."

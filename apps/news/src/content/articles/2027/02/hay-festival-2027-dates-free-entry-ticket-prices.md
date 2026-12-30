@@ -11,6 +11,23 @@ hero:
   alt: "Hay Festival: May 27-June 6: a timeline card with March 8 Full programme due, May 27 Festival opens, June 6 Final day"
   title: "Hay Festival 2027, Wales"
   caption: "Free site entry. Events are ticketed or run as free drop-ins."
+downloads:
+  - group: "Hay Festival 2027 Dates printables"
+    title: "Hay Festival 2027 Dates, Tickets and Booking Fees"
+    description: "A one-page Hay Festival 2027 sheet with the festival dates, programme release, site entry, booking fee and earlybird ticket prices."
+    preview: ../../../../assets/news/hay-festival-2027/hay-festival-2027-dates-fees.png
+    alt: "Hay Festival 2027 table listing the May 27 to June 6 dates, programme release, free site entry, booking fee and ticket prices"
+    pdf: "/news/downloads/hay-festival-2027/hay-festival-2027-dates-fees.pdf"
+    png: "/news/downloads/hay-festival-2027/hay-festival-2027-dates-fees.png"
+    pages: 1
+  - group: "Hay Festival 2027 Dates printables"
+    title: "Hay Festival 2027 Dates, Tickets and Booking Fees (A4)"
+    description: "A one-page Hay Festival 2027 sheet with the festival dates, programme release, site entry, booking fee and earlybird ticket prices. A4 paper."
+    preview: ../../../../assets/news/hay-festival-2027/hay-festival-2027-dates-fees-a4.png
+    alt: "Hay Festival 2027 table listing the May 27 to June 6 dates, programme release, free site entry, booking fee and ticket prices, A4"
+    pdf: "/news/downloads/hay-festival-2027/hay-festival-2027-dates-fees-a4.pdf"
+    png: "/news/downloads/hay-festival-2027/hay-festival-2027-dates-fees-a4.png"
+    pages: 1
 summary:
   - "Hay Festival 2027 runs from Thursday, May 27 to Sunday, June 6 in Hay-on-Wye, Wales, according to the organiser."
   - "Festival sites are free to enter; programmed events are ticketed individually or run as free, drop-in sessions."

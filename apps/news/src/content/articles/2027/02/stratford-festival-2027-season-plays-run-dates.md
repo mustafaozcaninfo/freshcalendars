@@ -80,6 +80,23 @@ hero:
   alt: "Stratford 2027: 13 plays: a timeline card with April 28 Season opens, June 20 Hamlet run starts, Nov. 28 Season closes"
   title: "Stratford Festival, 2027 season"
   caption: "The season runs April 28 to Nov. 28, with Hamlet from June 20."
+downloads:
+  - group: "Stratford Festival 2027 Season Dates printables"
+    title: "Stratford Festival 2027 Season Dates: 13 Plays"
+    description: "One-page Stratford Festival 2027 list of 13 plays with run dates and opening dates, sorted by first day of each run."
+    preview: ../../../../assets/news/stratford-festival-2027/stratford-festival-2027-season-dates.png
+    alt: "Printable Stratford Festival 2027 table of 13 plays with their run dates and opening dates"
+    pdf: "/news/downloads/stratford-festival-2027/stratford-festival-2027-season-dates.pdf"
+    png: "/news/downloads/stratford-festival-2027/stratford-festival-2027-season-dates.png"
+    pages: 1
+  - group: "Stratford Festival 2027 Season Dates printables"
+    title: "Stratford Festival 2027 Season Dates: 13 Plays (A4)"
+    description: "One-page Stratford Festival 2027 list of 13 plays with run dates and opening dates, sorted by first day of each run. A4 paper."
+    preview: ../../../../assets/news/stratford-festival-2027/stratford-festival-2027-season-dates-a4.png
+    alt: "Printable Stratford Festival 2027 table of 13 plays with their run dates and opening dates, A4"
+    pdf: "/news/downloads/stratford-festival-2027/stratford-festival-2027-season-dates-a4.pdf"
+    png: "/news/downloads/stratford-festival-2027/stratford-festival-2027-season-dates-a4.png"
+    pages: 1
 summary:
   - "The Stratford Festival's 2027 season runs from Wednesday, April 28, to Sunday, Nov. 28, 2027, according to Stage-door and Intermission Magazine."
   - "The playbill has 13 productions, including Hamlet, Mary Poppins, Chicago and Anne of Green Gables, in the festival's 75th season."

@@ -11,6 +11,15 @@ hero:
   alt: "Grandma's Marathon June 19: a list card with 7:45 a.m. Citizens, 7:35 a.m. Wheelchair & Adaptive, 7:40 a.m. Men's Elite & Semi-Elite, 8:10 a.m. Corral C"
   title: "Grandma's Marathon 2027"
   caption: "Citizens start at 7:45 a.m. CT on a course north of Duluth."
+downloads:
+  - group: "Grandma's Marathon 2027 Start Times printables"
+    title: "Grandma's Marathon 2027 Start Times"
+    description: "Grandma's Marathon 2027 start and corral times in Central and Eastern Time for Saturday, June 19."
+    preview: ../../../../assets/news/grandmas-marathon-2027/grandmas-marathon-2027-start-times.png
+    alt: "Printable Grandma's Marathon 2027 start times table in Central and Eastern Time"
+    pdf: "/news/downloads/grandmas-marathon-2027/grandmas-marathon-2027-start-times.pdf"
+    png: "/news/downloads/grandmas-marathon-2027/grandmas-marathon-2027-start-times.png"
+    pages: 1
 summary:
   - "Grandma's Marathon 2027 is Saturday, June 19, on a course that starts north of Duluth, Minnesota, near Two Harbors."
   - "Citizens start at 7:45 a.m. CT, with corral times of 7:45, 8:00 and 8:10 a.m."

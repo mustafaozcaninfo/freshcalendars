@@ -11,6 +11,15 @@ hero:
   alt: "249 working days in Canada, 2027: tiles reading Working days 249, Weekdays 261, Holidays taken out 12, May working days 20"
   title: "Working days · Canada 2027"
   caption: "261 weekdays minus 12 holidays on the CRA list."
+downloads:
+  - group: "Canada Working Days Calendar 2027 printables"
+    title: "Canada Working Days Calendar 2027"
+    description: "A 2027 year calendar with 12 Canada Revenue Agency holidays marked and week numbers on one page."
+    preview: ../../../../assets/news/canada-working-days-2027/canada-working-days-calendar-2027.png
+    alt: "Canada working days calendar 2027 with 12 weekday holidays marked on twelve months"
+    pdf: "/news/downloads/canada-working-days-2027/canada-working-days-calendar-2027.pdf"
+    png: "/news/downloads/canada-working-days-2027/canada-working-days-calendar-2027.png"
+    pages: 1
 summary:
   - "Canada has 249 working days in 2027: 261 weekdays minus 12 holidays on the Canada Revenue Agency list, by our count."
   - "January, February, May, September and October have 20 working days each, the lowest monthly figure. April and June have 22."

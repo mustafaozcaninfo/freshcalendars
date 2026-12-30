@@ -11,6 +11,15 @@ hero:
   alt: "Fail 2 of 3 years, lose loans: tiles reading Failed years 2 of 3, Rule effective July 1, 2027, At stake Direct Loans"
   title: "Student loan earnings test"
   caption: "The federal earnings test rule is effective July 1, 2027"
+downloads:
+  - group: "Student Loan Earnings Test 2027 printables"
+    title: "Student Loan Earnings Test 2027: How It Works"
+    description: "A one-page sheet showing how the federal earnings test works, from the effective date to the end of Direct Loan participation, in the rule's own words."
+    preview: ../../../../assets/news/student-loan-earnings-test-2027/student-loan-earnings-test-2027-how-it-works.png
+    alt: "Printable table of the student loan earnings test steps, with the July 1, 2027 effective date and Direct Loan consequence"
+    pdf: "/news/downloads/student-loan-earnings-test-2027/student-loan-earnings-test-2027-how-it-works.pdf"
+    png: "/news/downloads/student-loan-earnings-test-2027/student-loan-earnings-test-2027-how-it-works.png"
+    pages: 1
 summary:
   - "The U.S. Department of Education final rule, published in the Federal Register on July 1, 2026, is effective Thursday, July 1, 2027, with stated exceptions."
   - "Programs failing the earnings premium measure in two out of three consecutive years will lose Direct Loan eligibility."

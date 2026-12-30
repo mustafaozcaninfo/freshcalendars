@@ -40,6 +40,15 @@ hero:
   alt: "God of War Laufey: May 20: a list card with $69.99 Standard Edition, $79.99 Digital Deluxe Edition, $149.99 Collector Box"
   title: "God of War Laufey, May 2027"
   caption: "Three official U.S. prices for the PS5 game and Collector Box"
+downloads:
+  - group: "God of War Laufey Release Date Tracker printables"
+    title: "God of War Laufey Release Date Tracker, 2027"
+    description: "God of War Laufey dates to tick off: the PS5 game and the Collector Box on May 20, 2027, with boxes for preorder and got it."
+    preview: ../../../../assets/news/god-of-war-laufey-2027/god-of-war-laufey-release-date-2027.png
+    alt: "Printable God of War Laufey release tracker with the May 20 PS5 date and Collector Box"
+    pdf: "/news/downloads/god-of-war-laufey-2027/god-of-war-laufey-release-date-2027.pdf"
+    png: "/news/downloads/god-of-war-laufey-2027/god-of-war-laufey-release-date-2027.png"
+    pages: 1
 summary:
   - "God of War Laufey launches on PlayStation 5 on Thursday, May 20, 2027."
   - "The U.S. store page lists the Standard Edition at $69.99 and the Digital Deluxe Edition at $79.99."

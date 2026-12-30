@@ -12,6 +12,15 @@ hero:
   alt: "First day is Aug. 5, 2027: a timeline card with Aug. 5 First day, Oct. 11-15 Fall break, Dec. 20-31 Winter break, May 25, 2028 Last day"
   title: "Tucson Unified 2027-28"
   caption: "Tucson Unified students finish May 25, 2028."
+downloads:
+  - group: "Tucson Unified Calendar 2027-28 printables"
+    title: "Tucson Unified Calendar 2027-28: Start, Breaks, Last Day"
+    description: "Tucson Unified 2027-28 first day, breaks and last day on one printable page."
+    preview: ../../../../assets/news/tucson-unified-2027-28/tucson-unified-calendar-2027-28-dates.png
+    alt: "Tucson Unified 2027-28 printable table of the first day, breaks and last day of school"
+    pdf: "/news/downloads/tucson-unified-2027-28/tucson-unified-calendar-2027-28-dates.pdf"
+    png: "/news/downloads/tucson-unified-2027-28/tucson-unified-calendar-2027-28-dates.png"
+    pages: 1
 summary:
   - "Tucson Unified School District students start 2027-28 on Thursday, Aug. 5, 2027, and finish on Thursday, May 25, 2028."
   - "The district calendar counts 176 school days: 84 in the first semester and 92 in the second."

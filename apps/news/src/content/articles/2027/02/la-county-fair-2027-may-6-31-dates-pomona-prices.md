@@ -51,6 +51,15 @@ hero:
   alt: "LA County Fair: May 6 to 31: tiles reading 6-Pack weekdays $99, 6-Pack any open day $130, Days in the run 26"
   title: "LA County Fair 2027"
   caption: "Thursday, May 6, through Monday, May 31, 2027, in Pomona."
+downloads:
+  - group: "LA County Fair 2027 printables"
+    title: "LA County Fair 2027: Pick Your Days, May 6 to 31"
+    description: "All 26 dates of the May 6 to 31, 2027 LA County Fair grouped by weekday, with tick boxes and the two 6-Pack prices."
+    preview: ../../../../assets/news/la-county-fair-2027/la-county-fair-2027-visit-planner.png
+    alt: "Printable LA County Fair 2027 planner with tick boxes for May 6 to 31 by weekday and 6-Pack prices"
+    pdf: "/news/downloads/la-county-fair-2027/la-county-fair-2027-visit-planner.pdf"
+    png: "/news/downloads/la-county-fair-2027/la-county-fair-2027-visit-planner.png"
+    pages: 1
 summary:
   - "The 2027 LA County Fair runs from Thursday, May 6, through Monday, May 31."
   - "The run covers 26 days counting both ends, 8 of them Saturdays or Sundays."

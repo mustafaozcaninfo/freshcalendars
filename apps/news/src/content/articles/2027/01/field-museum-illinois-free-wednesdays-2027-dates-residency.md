@@ -47,6 +47,15 @@ hero:
   alt: "Field Museum free Wednesdays: tiles reading Window ends April 28, 2027, First 2027 listing Wed., Jan. 13, Jan. 13 hours, CST 9 a.m. to 5 p.m."
   title: "Field Museum free Wednesdays 2027"
   caption: "Illinois residents; the museum's window runs to April 28, 2027"
+downloads:
+  - group: "Field Museum Free Wednesdays 2027 printables"
+    title: "Field Museum Free Wednesdays 2027: Illinois ID Checklist"
+    description: "One-page checklist of the proof of Illinois residency the Field Museum accepts for free Wednesdays in 2027."
+    preview: ../../../../assets/news/field-museum-free-wednesdays-2027/field-museum-free-wednesdays-2027-id-checklist.png
+    alt: "Printable checklist of Illinois residency documents for Field Museum free Wednesdays 2027"
+    pdf: "/news/downloads/field-museum-free-wednesdays-2027/field-museum-free-wednesdays-2027-id-checklist.pdf"
+    png: "/news/downloads/field-museum-free-wednesdays-2027/field-museum-free-wednesdays-2027-id-checklist.png"
+    pages: 1
 summary:
   - "The Field Museum's Illinois Free Wednesdays page shows a window of Dec. 30, 2026 to April 28, 2027."
   - "The first 2027 listing on the page was Wednesday, Jan. 13, from 9 a.m. to 5 p.m. Central Standard Time."

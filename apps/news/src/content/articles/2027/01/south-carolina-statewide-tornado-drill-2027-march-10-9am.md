@@ -11,6 +11,15 @@ hero:
   alt: "SC Tornado Drill: March 10: a calendar page reading Wednesday 10, March 2027 Drill at 9 a.m."
   title: "South Carolina, 2027"
   caption: "Statewide drill on Wednesday, March 10, 2027, at 9 a.m."
+downloads:
+  - group: "South Carolina Tornado Drill Checklist 2027 printables"
+    title: "South Carolina Tornado Drill Checklist 2027"
+    description: "One-page checklist for South Carolina's statewide tornado drill on March 10, 2027, at 9 a.m., with lines for drill notes."
+    preview: ../../../../assets/news/south-carolina-tornado-drill-2027/south-carolina-tornado-drill-checklist-2027.png
+    alt: "Printable South Carolina statewide tornado drill checklist for March 10, 2027"
+    pdf: "/news/downloads/south-carolina-tornado-drill-2027/south-carolina-tornado-drill-checklist-2027.pdf"
+    png: "/news/downloads/south-carolina-tornado-drill-2027/south-carolina-tornado-drill-checklist-2027.png"
+    pages: 1
 summary:
   - "South Carolina's statewide tornado drill is set for Wednesday, March 10, 2027, at 9 a.m."
   - "The National Weather Service will use the Required Weekly Test (RWT) code on NOAA tone-alert weather radios."

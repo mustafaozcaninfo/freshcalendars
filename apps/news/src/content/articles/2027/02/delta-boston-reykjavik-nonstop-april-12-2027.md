@@ -36,6 +36,15 @@ hero:
   alt: "Delta flies to Reykjavik: a calendar page reading Monday 12, April 2027 Daily to Oct. 30"
   title: "Delta Boston to Iceland, 2027"
   caption: "Daily nonstop from Boston starts Monday, April 12, 2027"
+downloads:
+  - group: "Delta Boston to Reykjavik Season Dates 2027 printables"
+    title: "Delta Boston to Reykjavik Season Dates 2027"
+    description: "One-page date sheet for Delta's daily Boston to Reykjavik nonstop: it begins April 12, 2027, and operates through Oct. 30."
+    preview: ../../../../assets/news/delta-boston-reykjavik-2027/delta-boston-reykjavik-season-dates-2027.png
+    alt: "Printable table of the 2027 Delta Boston to Reykjavik season, April 12 to Oct. 30"
+    pdf: "/news/downloads/delta-boston-reykjavik-2027/delta-boston-reykjavik-season-dates-2027.pdf"
+    png: "/news/downloads/delta-boston-reykjavik-2027/delta-boston-reykjavik-season-dates-2027.png"
+    pages: 1
 summary:
   - "Delta's daily nonstop between Boston and Reykjavik begins Monday, April 12, 2027."
   - "Flights operate through Saturday, Oct. 30, 2027, a window of 202 days counting both ends."

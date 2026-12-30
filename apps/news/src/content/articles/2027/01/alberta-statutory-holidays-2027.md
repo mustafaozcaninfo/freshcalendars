@@ -11,6 +11,15 @@ hero:
   alt: "Alberta stat holidays 2027: 9: a list card with Feb. 15 Alberta Family Day, March 26 Good Friday, May 24 Victoria Day, Sept. 6 Labour Day"
   title: "Alberta stat holidays 2027"
   caption: "Alberta Family Day is Monday, Feb. 15, 2027."
+downloads:
+  - group: "Alberta Statutory Holidays 2027 Calendar printables"
+    title: "Alberta Statutory Holidays 2027 Calendar"
+    description: "One-page 2027 calendar with Alberta's nine general holidays marked and listed, from New Year's Day to Christmas Day."
+    preview: ../../../../assets/news/alberta-statutory-holidays-2027/alberta-statutory-holidays-2027-calendar.png
+    alt: "2027 year calendar with the nine Alberta general holidays marked"
+    pdf: "/news/downloads/alberta-statutory-holidays-2027/alberta-statutory-holidays-2027-calendar.pdf"
+    png: "/news/downloads/alberta-statutory-holidays-2027/alberta-statutory-holidays-2027-calendar.png"
+    pages: 1
 summary:
   - "Alberta has nine general holidays in 2027, from New Year's Day on Friday, Jan. 1 to Christmas Day on Saturday, Dec. 25."
   - "Alberta Family Day is Monday, Feb. 15, one day earlier in the month than its Feb. 16 date in 2026."

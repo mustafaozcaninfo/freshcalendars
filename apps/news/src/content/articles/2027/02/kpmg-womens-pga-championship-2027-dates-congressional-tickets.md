@@ -11,6 +11,15 @@ hero:
   alt: "Women's PGA: June 24-27, 2027: a list card with June 24 Thursday, June 25 Friday, June 26 Saturday, June 27 Sunday"
   title: "Women's PGA Championship 2027"
   caption: "Four days at Congressional Country Club in Bethesda, Maryland."
+downloads:
+  - group: "KPMG Women's PGA Championship 2027 printables"
+    title: "KPMG Women's PGA Championship 2027: Ticket Types"
+    description: "A one-page list of the five ticket types for the 2027 KPMG Women's PGA Championship, with sale status and a notes column."
+    preview: ../../../../assets/news/kpmg-womens-pga-2027/kpmg-womens-pga-championship-2027-ticket-types.png
+    alt: "Table of five ticket types for the KPMG Women's PGA Championship, June 24 to 27, 2027, with sale status"
+    pdf: "/news/downloads/kpmg-womens-pga-2027/kpmg-womens-pga-championship-2027-ticket-types.pdf"
+    png: "/news/downloads/kpmg-womens-pga-2027/kpmg-womens-pga-championship-2027-ticket-types.png"
+    pages: 1
 summary:
   - "The 2027 Klynveld Peat Marwick Goerdeler (KPMG) Women's Professional Golfers' Association (PGA) Championship is scheduled for Thursday, June 24 to Sunday, June 27, 2027."
   - "The venue is Congressional Country Club in Bethesda, Maryland."

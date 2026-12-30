@@ -11,6 +11,15 @@ hero:
   alt: "Laver Cup: Sept. 24-26: a timeline card with Sept. 23 Open Practice Day, Sept. 24 1 p.m. and 7 p.m., Sept. 25 1 p.m. and 7 p.m., Sept. 26 12 p.m."
   title: "Laver Cup · Los Angeles"
   caption: "Five sessions at Intuit Dome in Los Angeles"
+downloads:
+  - group: "Laver Cup 2027 Session Times printables"
+    title: "Laver Cup 2027 Session Times"
+    description: "One-page Laver Cup 2027 schedule with the Open Practice Day, all five session start times in local time and the ticket package names."
+    preview: ../../../../assets/news/laver-cup-2027/laver-cup-2027-session-times.png
+    alt: "Printable Laver Cup 2027 schedule with practice day and five session start times at Intuit Dome"
+    pdf: "/news/downloads/laver-cup-2027/laver-cup-2027-session-times.pdf"
+    png: "/news/downloads/laver-cup-2027/laver-cup-2027-session-times.png"
+    pages: 1
 summary:
   - "The tenth Laver Cup is set for Friday, Sept. 24, through Sunday, Sept. 26, 2027, at Intuit Dome in Los Angeles."
   - "Five sessions: 1 p.m. and 7 p.m. on Friday and Saturday, and 12 p.m. on Sunday, local time."

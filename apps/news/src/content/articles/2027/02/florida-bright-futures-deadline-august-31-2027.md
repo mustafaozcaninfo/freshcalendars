@@ -11,6 +11,15 @@ hero:
   alt: "Bright Futures: Aug. 31, 2027: a timeline card with Oct. 1, 2026 FFAA opens to seniors, April 1, 2027 Four other programs, Aug. 31, 2027 Bright Futures"
   title: "Florida Bright Futures 2027"
   caption: "Four other programs on the same Florida form are due April 1."
+downloads:
+  - group: "Bright Futures Application Deadline 2027 printables"
+    title: "Bright Futures Application Deadline 2027"
+    description: "A one-page sheet with the Florida Financial Aid Application opening date and the April 1 and Aug. 31, 2027 program deadlines."
+    preview: ../../../../assets/news/florida-bright-futures-2027/florida-bright-futures-deadline-2027.png
+    alt: "Printable Bright Futures application deadline 2027 sheet with the Oct. 1, April 1 and Aug. 31 dates"
+    pdf: "/news/downloads/florida-bright-futures-2027/florida-bright-futures-deadline-2027.pdf"
+    png: "/news/downloads/florida-bright-futures-2027/florida-bright-futures-deadline-2027.png"
+    pages: 1
 summary:
   - "The Florida Bright Futures Scholarship application deadline is Tuesday, Aug. 31, 2027, under the state's 2027-2028 reference guide."
   - "Four other state programs on the same application are due Thursday, April 1, 2027."

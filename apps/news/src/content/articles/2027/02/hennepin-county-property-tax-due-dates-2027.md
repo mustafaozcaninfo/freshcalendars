@@ -11,6 +11,15 @@ hero:
   alt: "Hennepin tax: May 17 and Oct. 15: a timeline card with April 15 Enroll, first half, May 17 First half due, Sept. 15 Enroll, second half, Oct. 15 Second half due"
   title: "Hennepin County property tax"
   caption: "May 15, 2027 is a Saturday, so the first date moves to Monday."
+downloads:
+  - group: "Hennepin County Property Tax Due Dates 2027 printables"
+    title: "Hennepin County Property Tax Due Dates 2027"
+    description: "One-page Hennepin County property tax sheet for 2027 with both due dates and the direct payment enrollment deadlines."
+    preview: ../../../../assets/news/hennepin-county-property-tax-2027/hennepin-county-property-tax-due-dates-2027.png
+    alt: "Printable Hennepin County property tax due date sheet for 2027 with April, May, September and October dates"
+    pdf: "/news/downloads/hennepin-county-property-tax-2027/hennepin-county-property-tax-due-dates-2027.pdf"
+    png: "/news/downloads/hennepin-county-property-tax-2027/hennepin-county-property-tax-due-dates-2027.png"
+    pages: 1
 summary:
   - "Hennepin County's standing schedule makes property taxes due on May 15 and October 15."
   - "May 15, 2027 is a Saturday, so the county's weekend rule moves that due date to Monday, May 17."

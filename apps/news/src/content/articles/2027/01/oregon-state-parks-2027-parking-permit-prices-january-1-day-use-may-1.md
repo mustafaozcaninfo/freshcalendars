@@ -42,6 +42,15 @@ hero:
   alt: "Digital permit stays $60: tiles reading Residents $60, Non-residents $75, Hang tags $10 more, From May 1 About 5% more"
   title: "Oregon State Parks 2027"
   caption: "Oregon residents pay $60 in 2027. Non-residents pay $75."
+downloads:
+  - group: "Oregon State Parks 2027 Parking Permit and Fee Dates printables"
+    title: "Oregon State Parks 2027 Parking Permit and Fee Dates"
+    description: "One-page Oregon State Parks 2027 sheet with the Jan. 1 parking permit change, digital permit prices and the May 1 rate increases."
+    preview: ../../../../assets/news/oregon-state-parks-2027-fees/oregon-state-parks-2027-fee-dates-printable.png
+    alt: "Printable Oregon State Parks 2027 parking permit prices and fee change dates for Jan. 1 and May 1"
+    pdf: "/news/downloads/oregon-state-parks-2027-fees/oregon-state-parks-2027-fee-dates-printable.pdf"
+    png: "/news/downloads/oregon-state-parks-2027-fees/oregon-state-parks-2027-fee-dates-printable.png"
+    pages: 1
 summary:
   - "Digital 12-month parking permits stay at $60 for Oregon residents and $75 for non-residents in 2027."
   - "From Friday, Jan. 1, 2027, physical 12-month hang tags are sold only online and cost $10 more."

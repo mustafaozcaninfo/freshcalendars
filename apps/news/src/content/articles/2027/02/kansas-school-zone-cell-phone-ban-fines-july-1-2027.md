@@ -11,6 +11,15 @@ hero:
   alt: "Kansas zone phone fines: July 1: a timeline card with July 1, 2026 Law in effect, July 1, 2027 $60 fines start"
   title: "Kansas zone phone ban"
   caption: "Warnings give way to $60 fines on Thursday, July 1, 2027."
+downloads:
+  - group: "Kansas Zone Phone Ban Dates printables"
+    title: "Kansas Zone Phone Ban Dates, 2026 to 2027"
+    description: "One-page timeline of the Kansas school and road construction zone phone ban, from the warning period to the $60 fines on July 1, 2027."
+    preview: ../../../../assets/news/kansas-zone-phone-ban-2027/kansas-school-construction-zone-phone-ban-2027.png
+    alt: "Printable timeline of the Kansas school zone cell phone ban with $60 fines from July 1, 2027"
+    pdf: "/news/downloads/kansas-zone-phone-ban-2027/kansas-school-construction-zone-phone-ban-2027.pdf"
+    png: "/news/downloads/kansas-zone-phone-ban-2027/kansas-school-construction-zone-phone-ban-2027.png"
+    pages: 1
 summary:
   - "Kansas law enforcement officers issue warnings, not fines, for violations until July 1, 2027, the Kansas State Department of Education (KSDE) said."
   - "After the warning period, violators are subject to $60 fines. July 1, 2027, is a Thursday."

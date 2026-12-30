@@ -11,6 +11,15 @@ hero:
   alt: "Silver Star returns March 2: a timeline card with March 1 Capitol Limited east, March 2 Silver Star both ways, March 3 Capitol Limited west"
   title: "Amtrak service returns, 2027"
   caption: "Capitol Limited dates, March 1 and 3, come from Railfan"
+downloads:
+  - group: "Amtrak Silver Star and Capitol Limited Return Dates 2027 printables"
+    title: "Amtrak Silver Star and Capitol Limited Return Dates 2027"
+    description: "A one-page list of the first 2027 departures for Amtrak's Silver Star and Capitol Limited, with the newsroom behind each date."
+    preview: ../../../../assets/news/amtrak-return-2027/amtrak-silver-star-capitol-limited-return-dates-2027.png
+    alt: "Printable list of Amtrak Silver Star and Capitol Limited first departures in March 2027"
+    pdf: "/news/downloads/amtrak-return-2027/amtrak-silver-star-capitol-limited-return-dates-2027.pdf"
+    png: "/news/downloads/amtrak-return-2027/amtrak-silver-star-capitol-limited-return-dates-2027.png"
+    pages: 1
 summary:
   - "Silver Star trains 91 and 92 depart Miami and New York on Tuesday, March 2, 2027, Railfan & Railroad Magazine and Time Out USA reported."
   - "Railfan reported that eastbound Capitol Limited Train 30 leaves Chicago Monday, March 1, and westbound Train 29 leaves Washington, D.C., Wednesday, March 3."

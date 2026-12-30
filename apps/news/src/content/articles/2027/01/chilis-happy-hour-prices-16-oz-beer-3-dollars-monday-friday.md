@@ -21,31 +21,6 @@ assets:
       - ["$5", "House Red & White Wine"]
       - ["$6", "Margarita of the Month"]
       - ["$7", "Tequila Classic Marg"]
-  printable:
-    kit: fact-table
-    slug: chilis-happy-hour-prices-2026-pdf
-    group: chilis-happy-hour-prices
-    title: "Chili's Happy Hour Drink Prices, 2026"
-    subtitle: "Fresno, Calif., location: Monday to Friday, 3 to 6 PM"
-    year: 2026
-    note: "Source: Chili's cocktails and bar drinks page and Fresno location page, read Dec. 30, 2026. Participating locations only. Must be 21 or older to purchase alcohol."
-    description: "Drink price card for Chili's happy hour: the $3 to $7 tiers listed for the Fresno location, with the participating-location and age 21 rules."
-    alt: "Printable Chili's happy hour drink price card with tiers from $3 to $7"
-    data:
-      columns:
-        - { key: price, label: "Price" }
-        - { key: drinks, label: "Drinks" }
-      rows:
-        - { cells: { price: "$3", drinks: "Bud Light 16 oz, Miller Lite 16 oz, Coors Light 16 oz" }, src: 1, quote: "Get a 16 oz Bud Light®, Coors Light® or Miller Lite® for only $3 and the Tequila Classic Marg for just $7." }
-        - { cells: { price: "$4", drinks: "Bud Light 22 oz, Miller Lite 22 oz, Coors Light 22 oz" }, src: 2, quote: "$4" }
-        - { cells: { price: "$4", drinks: "Modelo 16 oz, Michelob Ultra 16 oz" }, src: 2, quote: "$4" }
-        - { cells: { price: "$5", drinks: "Modelo 22 oz, House Red & White Wine, Michelob Ultra 22 oz" }, src: 2, quote: "$5" }
-        - { cells: { price: "$6", drinks: "Margarita of the Month" }, src: 2, quote: "$6" }
-        - { cells: { price: "$7", drinks: "Tequila Classic Marg" }, src: 1, quote: "Get a 16 oz Bud Light®, Coors Light® or Miller Lite® for only $3 and the Tequila Classic Marg for just $7." }
-      unconfirmed:
-        - { label: "Other locations' hours", why: "The Chili's drinks page lists no days or hours" }
-        - { label: "Food happy hour menu", why: "No official one was found" }
-        - { label: "2027 prices", why: "Chili's pages do not say whether these prices stay the same" }
 hero:
   src: ../../../../assets/news/chilis-happy-hour-prices-16-oz-beer-3-dollars-monday-friday/chilis-happy-hour-prices-16-oz-beer-3-dollars-monday-friday.jpg
   alt: "Chili's happy hour: $3 beer: a list card with $3 Bud Light 16 oz, $4 Bud Light 22 oz, $5 House Red & White Wine, $6 Margarita of the Month"
@@ -128,5 +103,3 @@ Chili's drinks page gives no days or hours at all. The 3 to 6 PM window therefor
 Three points are open. Other locations' hours are not confirmed, because happy hour is offered at participating restaurants only. Food happy hour menu: we found no official one. As for 2027 prices, neither Chili's page says whether the figures read on Dec. 30, 2026, stay the same.
 
 For dates around a visit, there is a [January 2027 printable calendar](/january-calendars.html) and a [February 2027 printable calendar](/february-calendars.html). The chain's holiday schedule is covered in [Chili's Christmas Day 2026 hours](/news/chilis-christmas-day-2026-open-hours/), and its bonus offer in the [Chili's gift card deal](/news/chilis-gift-card-deal-2026-10-bonus-card-through-december-31/).
-
-The printable drink card has two columns, "Price" and "Drinks".

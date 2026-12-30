@@ -11,6 +11,15 @@ hero:
   alt: "Polls open 7am to 10pm: tiles reading Polling day May 6, 2027, Polls open 7am, Polls close 10pm"
   title: "Northern Ireland votes, May 6"
   caption: "Northern Ireland votes on Thursday, May 6, 2027."
+downloads:
+  - group: "Northern Ireland Assembly Election 2027 Polling Day printables"
+    title: "Northern Ireland Assembly Election 2027 Polling Day"
+    description: "One-page PDF of polling day for the Northern Ireland Assembly and council elections on May 6, 2027: opening, closing and the queue rule."
+    preview: ../../../../assets/news/northern-ireland-election-2027/northern-ireland-assembly-election-2027-polling-day-sheet.png
+    alt: "Printable Northern Ireland Assembly election 2027 polling day table with the May 6 date, 7am to 10pm hours and queue rule"
+    pdf: "/news/downloads/northern-ireland-election-2027/northern-ireland-assembly-election-2027-polling-day-sheet.pdf"
+    png: "/news/downloads/northern-ireland-election-2027/northern-ireland-assembly-election-2027-polling-day-sheet.png"
+    pages: 1
 summary:
   - "The Electoral Office for Northern Ireland schedules the Assembly and local council elections together on Thursday, May 6, 2027."
   - "A polling station opens on election day from 7am to 10pm, a 15-hour window."

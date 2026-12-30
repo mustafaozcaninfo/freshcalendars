@@ -50,6 +50,15 @@ hero:
   alt: "Maryland burn ban: June 1: a timeline card with May 31 Last day before ban, June 1 Ban begins, Aug. 31 Last day of ban, Sept. 1 Ban period over"
   title: "Maryland open burning 2027"
   caption: "11 counties and Baltimore City, June 1 to Aug. 31, 2027"
+downloads:
+  - group: "Maryland Open Burning Ban 2027 County Checklist printables"
+    title: "Maryland Open Burning Ban 2027 County Checklist"
+    description: "Maryland open burning ban 2027 checklist: the 11 counties and Baltimore City, with the June 1 to Aug. 31 rule and listed exceptions."
+    preview: ../../../../assets/news/maryland-burn-ban-2027/maryland-open-burning-ban-2027-county-checklist.png
+    alt: "Printable checklist of the 11 Maryland counties and Baltimore City under the 2027 open burning ban"
+    pdf: "/news/downloads/maryland-burn-ban-2027/maryland-open-burning-ban-2027-county-checklist.pdf"
+    png: "/news/downloads/maryland-burn-ban-2027/maryland-open-burning-ban-2027-county-checklist.png"
+    pages: 1
 summary:
   - "Maryland's regulation bans open burning from June 1 through August 31 each year in 11 counties and Baltimore City."
   - "In 2027 the ban runs from Tuesday, June 1, through Tuesday, Aug. 31, which is 92 days."

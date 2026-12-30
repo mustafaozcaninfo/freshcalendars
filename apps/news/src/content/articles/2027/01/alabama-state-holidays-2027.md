@@ -11,6 +11,15 @@ hero:
   alt: "Alabama holidays: 15 dates: tiles reading Mardi Gras Feb. 9, Juneteenth June 18, Christmas Dec. 24, 2027 dates 15"
   title: "Alabama state holidays 2027"
   caption: "Mardi Gras is observed in Baldwin and Mobile counties only."
+downloads:
+  - group: "Alabama State Holidays 2027 printables"
+    title: "Alabama State Holidays 2027"
+    description: "Printable list of the 15 Alabama state holiday dates for 2027, with weekdays and the county-only Mardi Gras holiday marked."
+    preview: ../../../../assets/news/alabama-state-holidays-2027/alabama-state-holidays-2027.png
+    alt: "Printable Alabama state holidays 2027 list with 15 dates and holiday names"
+    pdf: "/news/downloads/alabama-state-holidays-2027/alabama-state-holidays-2027.pdf"
+    png: "/news/downloads/alabama-state-holidays-2027/alabama-state-holidays-2027.png"
+    pages: 1
 summary:
   - "The Alabama State Personnel Department list has 15 holiday dates for 2027, from Friday, Jan. 1 to Friday, Dec. 31."
   - "Mardi Gras, Tuesday, Feb. 9, is observed only in Baldwin and Mobile Counties."

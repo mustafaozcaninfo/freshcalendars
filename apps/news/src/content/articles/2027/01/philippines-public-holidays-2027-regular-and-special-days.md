@@ -11,6 +11,15 @@ hero:
   alt: "10 regular holidays in 2027: a list card with March 25-26 Maundy to Good Friday, April 9 Araw ng Kagitingan, Aug. 30 National Heroes Day"
   title: "Philippines holidays 2027"
   caption: "Philippines dates reported from Proclamation No. 1427"
+downloads:
+  - group: "Philippines Regular Holidays 2027 Calendar printables"
+    title: "Philippines Regular Holidays 2027 Calendar"
+    description: "A one-page 2027 year calendar with the Philippines' 10 regular holidays marked and listed by date, with week numbers."
+    preview: ../../../../assets/news/philippines-holidays-2027/philippines-regular-holidays-2027-calendar.png
+    alt: "Printable Philippines holidays 2027 calendar with 12 months and the 10 regular holidays marked"
+    pdf: "/news/downloads/philippines-holidays-2027/philippines-regular-holidays-2027-calendar.pdf"
+    png: "/news/downloads/philippines-holidays-2027/philippines-regular-holidays-2027-calendar.png"
+    pages: 1
 summary:
   - "The Philippine Star and the news site gmanetwork.com list the same 10 regular holidays for 2027 and cite Proclamation No. 1427."
   - "Seven of the regular holidays fall Monday to Friday. May 1, June 12 and Dec. 25 are Saturdays."

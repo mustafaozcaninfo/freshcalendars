@@ -11,6 +11,15 @@ hero:
   alt: "FC Cincinnati: Feb. 27: a calendar page reading Saturday 27, February 2027 Kickoff 3 p.m. ET"
   title: "FC Cincinnati 2027"
   caption: "Home opener vs New York City FC on Saturday at 3 p.m. ET."
+downloads:
+  - group: "FC Cincinnati 2027 Home Dates printables"
+    title: "FC Cincinnati 2027 Home Dates"
+    description: "FC Cincinnati 2027 home dates from the Feb. 27 opener to the April 24 Columbus Crew match, with kickoff times where given."
+    preview: ../../../../assets/news/fc-cincinnati-2027/fc-cincinnati-2027-home-dates.png
+    alt: "Printable FC Cincinnati 2027 home dates from the Feb. 27 opener to April 24"
+    pdf: "/news/downloads/fc-cincinnati-2027/fc-cincinnati-2027-home-dates.pdf"
+    png: "/news/downloads/fc-cincinnati-2027/fc-cincinnati-2027-home-dates.png"
+    pages: 1
 summary:
   - "FC Cincinnati's 2027 home opener is Saturday, Feb. 27, against New York City FC, with a 3 p.m. ET kickoff."
   - "Home dates against Orlando City SC on March 6 and Nashville SC on March 20 follow."

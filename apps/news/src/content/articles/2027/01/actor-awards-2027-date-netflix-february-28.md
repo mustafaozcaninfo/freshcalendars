@@ -11,6 +11,15 @@ hero:
   alt: "Actor Awards 2027: Feb. 28: a calendar page reading Sunday 28, February 2027 Netflix, 8 p.m. ET"
   title: "Netflix, February 2027"
   caption: "Keke Palmer hosts the ceremony, streaming live on Netflix."
+downloads:
+  - group: "Actor Awards 2027 Watch Guide printables"
+    title: "Actor Awards 2027 Watch Guide"
+    description: "One-page watch guide for the Actor Awards on Netflix on Sunday, Feb. 28, 2027, with four U.S. start times and room for your pick."
+    preview: ../../../../assets/news/actor-awards-2027/actor-awards-2027-watch-guide.png
+    alt: "Printable Actor Awards 2027 watch guide with the Feb. 28 Netflix start time in four U.S. time zones"
+    pdf: "/news/downloads/actor-awards-2027/actor-awards-2027-watch-guide.pdf"
+    png: "/news/downloads/actor-awards-2027/actor-awards-2027-watch-guide.png"
+    pages: 1
 summary:
   - "The 33rd Annual Actor Awards, presented by the Screen Actors Guild-American Federation of Television and Radio Artists (SAG-AFTRA), are on Sunday, Feb. 28, 2027."
   - "The ceremony streams live on Netflix at 8 p.m. ET, which is 5 p.m. PT."

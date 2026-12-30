@@ -11,6 +11,23 @@ hero:
   alt: "Henley Regatta: June 29 to July 4: a calendar page reading Tuesday 29, June 2027 To Sunday, July 4"
   title: "Henley Royal Regatta 2027"
   caption: "Tuesday to Sunday. Each day is booked on its own."
+downloads:
+  - group: "Henley Royal Regatta 2027 Enclosures printables"
+    title: "Henley Royal Regatta 2027 Enclosures, June 29 to July 4"
+    description: "A one-page Henley Royal Regatta 2027 guide to the five enclosure and table options, how each is booked and what is not yet confirmed."
+    preview: ../../../../assets/news/henley-royal-regatta-2027/henley-royal-regatta-2027-enclosure-guide.png
+    alt: "Henley Royal Regatta 2027 enclosure table with five ticket options and how each is booked"
+    pdf: "/news/downloads/henley-royal-regatta-2027/henley-royal-regatta-2027-enclosure-guide.pdf"
+    png: "/news/downloads/henley-royal-regatta-2027/henley-royal-regatta-2027-enclosure-guide.png"
+    pages: 1
+  - group: "Henley Royal Regatta 2027 Enclosures printables"
+    title: "Henley Royal Regatta 2027 Enclosures, June 29 to July 4 (A4)"
+    description: "A one-page Henley Royal Regatta 2027 guide to the five enclosure and table options, how each is booked and what is not yet confirmed. A4 paper."
+    preview: ../../../../assets/news/henley-royal-regatta-2027/henley-royal-regatta-2027-enclosure-guide-a4.png
+    alt: "Henley Royal Regatta 2027 enclosure table with five ticket options and how each is booked, A4"
+    pdf: "/news/downloads/henley-royal-regatta-2027/henley-royal-regatta-2027-enclosure-guide-a4.pdf"
+    png: "/news/downloads/henley-royal-regatta-2027/henley-royal-regatta-2027-enclosure-guide-a4.png"
+    pages: 1
 summary:
   - "Henley Royal Regatta 2027 takes place from Tuesday, June 29 to Sunday, July 4, according to the organiser."
   - "The organiser lists the Riverside, Pavilions and Boaters enclosures, Private Pavilions and Reserved Picnic Tables."

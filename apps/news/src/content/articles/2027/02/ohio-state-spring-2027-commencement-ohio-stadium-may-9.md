@@ -12,6 +12,15 @@ hero:
   alt: "Ohio State: Sunday, May 9: a calendar page reading Sunday 9, May 2027 Starts at 12 p.m."
   title: "Ohio State, spring 2027"
   caption: "Spring 2027 commencement is at 12 p.m. in Ohio Stadium"
+downloads:
+  - group: "Ohio State Spring 2027 Commencement printables"
+    title: "Ohio State Spring 2027 Commencement"
+    description: "Ohio State spring 2027 commencement date, start time, venue and street address on one printable page."
+    preview: ../../../../assets/news/ohio-state-spring-2027-commencement/ohio-state-spring-2027-commencement.png
+    alt: "Ohio State spring 2027 commencement printable table with the date, start time, Ohio Stadium and its address"
+    pdf: "/news/downloads/ohio-state-spring-2027-commencement/ohio-state-spring-2027-commencement.pdf"
+    png: "/news/downloads/ohio-state-spring-2027-commencement/ohio-state-spring-2027-commencement.png"
+    pages: 1
 summary:
   - "Ohio State University spring 2027 commencement is Sunday, May 9 at 12 p.m., per the university's Commencement office."
   - "The venue is Ohio Stadium, 411 Woody Hayes Drive, Columbus."

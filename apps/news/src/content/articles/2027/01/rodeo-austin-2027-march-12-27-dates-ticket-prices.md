@@ -11,6 +11,15 @@ hero:
   alt: "Rodeo Austin: March 12-27: a list card with $30-$65 ProRodeo and concert, $5-$10 Fairgrounds, $25-$45 Carnival wristbands, $20 Parking"
   title: "Rodeo Austin 2027"
   caption: "General prices from the official Rodeo Austin tickets page."
+downloads:
+  - group: "Rodeo Austin 2027 Budget Planner printables"
+    title: "Rodeo Austin 2027 Budget Planner, March 12-27"
+    description: "Budget sheet for Rodeo Austin 2027, March 12-27, with general ticket, wristband, parking and ride prices and blank cost rows."
+    preview: ../../../../assets/news/rodeo-austin-2027/rodeo-austin-2027-budget-planner.png
+    alt: "Printable Rodeo Austin 2027 budget planner with blank cost rows and general ticket, parking and ride prices"
+    pdf: "/news/downloads/rodeo-austin-2027/rodeo-austin-2027-budget-planner.pdf"
+    png: "/news/downloads/rodeo-austin-2027/rodeo-austin-2027-budget-planner.png"
+    pages: 1
 summary:
   - "Rodeo Austin 2027 takes place March 12-27, 2027, a 16-day run from a Friday to a Saturday."
   - "The official tickets page says ProRodeo and concert tickets generally range from $30-$65 and Fairgrounds tickets from $5-$10."

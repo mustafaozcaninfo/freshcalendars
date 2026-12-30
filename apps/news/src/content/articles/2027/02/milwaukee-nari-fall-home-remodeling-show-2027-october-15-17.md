@@ -46,6 +46,15 @@ hero:
   alt: "Fall Home Show: Oct. 15-17: a list card with 12 to 8 p.m. Friday, Oct. 15, 10 a.m. to 7 p.m. Saturday, Oct. 16, 10 a.m. to 5 p.m. Sunday, Oct. 17"
   title: "Milwaukee NARI Fall Show, 2027"
   caption: "Three days of show hours at State Fair Park in West Allis."
+downloads:
+  - group: "Milwaukee NARI Fall Home Show 2027 Hours printables"
+    title: "Milwaukee NARI Fall Home Show 2027 Hours"
+    description: "One-page sheet with the Friday, Saturday and Sunday hours of the 2027 Milwaukee NARI Fall Home & Remodeling Show and the venue address."
+    preview: ../../../../assets/news/milwaukee-nari-fall-home-show-2027/milwaukee-nari-fall-home-show-2027-hours.png
+    alt: "Printable table of Milwaukee NARI Fall Home Show 2027 hours for Oct. 15-17"
+    pdf: "/news/downloads/milwaukee-nari-fall-home-show-2027/milwaukee-nari-fall-home-show-2027-hours.pdf"
+    png: "/news/downloads/milwaukee-nari-fall-home-show-2027/milwaukee-nari-fall-home-show-2027-hours.png"
+    pages: 1
 summary:
   - "The Milwaukee NARI Fall Home & Remodeling Show runs Friday, Oct. 15, through Sunday, Oct. 17, 2027."
   - "Hours are 12 p.m. to 8 p.m. Friday, 10 a.m. to 7 p.m. Saturday and 10 a.m. to 5 p.m. Sunday."

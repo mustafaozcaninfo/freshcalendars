@@ -11,6 +11,15 @@ hero:
   alt: "Nvidia GTC 2027: March 15-18: a timeline card with March 14 Full-day workshops, March 15 Keynote, March 18 Final day"
   title: "Nvidia GTC 2027, San Jose"
   caption: "Workshops are March 14 and the keynote is March 15 in San Jose."
+downloads:
+  - group: "Nvidia GTC 2027 Watch Guide printables"
+    title: "Nvidia GTC 2027 Watch Guide"
+    description: "One-page guide to Nvidia GTC 2027 in San Jose with the workshop day, the keynote day and lines for your pass and session notes."
+    preview: ../../../../assets/news/nvidia-gtc-2027/nvidia-gtc-2027-watch-guide.png
+    alt: "Printable Nvidia GTC 2027 watch guide with the March 14 workshop day and March 15 keynote day"
+    pdf: "/news/downloads/nvidia-gtc-2027/nvidia-gtc-2027-watch-guide.pdf"
+    png: "/news/downloads/nvidia-gtc-2027/nvidia-gtc-2027-watch-guide.png"
+    pages: 1
 summary:
   - "Nvidia GTC 2027 is set for Monday, March 15, through Thursday, March 18, in San Jose, California, per Nvidia's event page."
   - "Full-day workshops are Sunday, March 14, and the keynote is Monday, March 15. No keynote start time is listed."

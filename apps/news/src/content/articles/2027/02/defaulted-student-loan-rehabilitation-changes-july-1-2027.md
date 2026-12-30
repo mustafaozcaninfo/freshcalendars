@@ -11,6 +11,15 @@ hero:
   alt: "Loan rehab changes July 1, 2027: tiles reading Starts July 1, 2027, Rehabilitations Up to two, Minimum a month $10"
   title: "Student loan default, 2027"
   caption: "Defaulted federal student loans: up to two rehabilitations"
+downloads:
+  - group: "Student Loan Rehabilitation Rules From July 1 printables"
+    title: "Student Loan Rehabilitation Rules From July 1, 2027"
+    description: "One-page table of the July 1, 2027 rehabilitation rules for defaulted federal student loans, including the two-time limit and the $10 minimum payment."
+    preview: ../../../../assets/news/student-loan-rehabilitation-2027/student-loan-rehabilitation-rules-july-1-2027.png
+    alt: "Printable table of defaulted student loan rehabilitation changes starting July 1, 2027"
+    pdf: "/news/downloads/student-loan-rehabilitation-2027/student-loan-rehabilitation-rules-july-1-2027.pdf"
+    png: "/news/downloads/student-loan-rehabilitation-2027/student-loan-rehabilitation-rules-july-1-2027.png"
+    pages: 1
 summary:
   - "Rehabilitation changes in the U.S. Department of Education's final regulations begin Thursday, July 1, 2027."
   - "From that date, borrowers can rehabilitate a defaulted federal student loan up to two times."

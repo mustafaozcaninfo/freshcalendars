@@ -42,12 +42,29 @@ assets:
           quote: "21 - 23 May"
         - cells: { day: "Sunday, May 23", track: "Race", know: "19:00 listed, no time zone shown" }
           src: 2
-          quote: "19:00"
+          quote: "Race | 23May | 19:00"
 hero:
   src: ../../../../assets/news/canadian-grand-prix-2027-montreal-dates-race-time/canadian-grand-prix-2027-montreal-dates-race-time.jpg
   alt: "Montreal GP: race May 23: a timeline card with May 20 City site's first day, May 21 F1 dates begin, May 23 Race day"
   title: "Canadian Grand Prix 2027"
   caption: "Formula 1 lists May 21 to 23, 2027, at Circuit Gilles-Villeneuve."
+downloads:
+  - group: "Canadian Grand Prix 2027 Weekend printables"
+    title: "Canadian Grand Prix 2027 Weekend, May 21-23"
+    description: "A free Canadian Grand Prix 2027 sheet with the Montreal race weekend day by day, from the May 20 city listing to the race on Sunday, May 23."
+    preview: ../../../../assets/news/canadian-grand-prix-2027/canadian-grand-prix-2027-weekend.png
+    alt: "Canadian Grand Prix 2027 printable listing the Montreal race weekend day by day"
+    pdf: "/news/downloads/canadian-grand-prix-2027/canadian-grand-prix-2027-weekend.pdf"
+    png: "/news/downloads/canadian-grand-prix-2027/canadian-grand-prix-2027-weekend.png"
+    pages: 1
+  - group: "Canadian Grand Prix 2027 Weekend printables"
+    title: "Canadian Grand Prix 2027 Weekend, May 21-23 (A4)"
+    description: "A free Canadian Grand Prix 2027 sheet with the Montreal race weekend day by day, from the May 20 city listing to the race on Sunday, May 23. A4 paper."
+    preview: ../../../../assets/news/canadian-grand-prix-2027/canadian-grand-prix-2027-weekend-a4.png
+    alt: "Canadian Grand Prix 2027 printable listing the Montreal race weekend day by day, A4"
+    pdf: "/news/downloads/canadian-grand-prix-2027/canadian-grand-prix-2027-weekend-a4.pdf"
+    png: "/news/downloads/canadian-grand-prix-2027/canadian-grand-prix-2027-weekend-a4.png"
+    pages: 1
 summary:
   - "Formula 1 (F1) lists the Canadian Grand Prix for May 21 to 23, 2027, as Round 7 of its calendar."
   - "The race is on Sunday, May 23, at Circuit Gilles-Villeneuve in Montreal."

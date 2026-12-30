@@ -12,6 +12,15 @@ hero:
   alt: "8 bank holidays in 2028: a list card with Jan. 3 New Year substitute, April 14 Good Friday, April 17 Easter Monday, Aug. 28 Summer bank holiday"
   title: "England and Wales, 2028"
   caption: "England and Wales start on Monday, Jan. 3 with a substitute day."
+downloads:
+  - group: "UK Bank Holidays 2028 printables"
+    title: "UK Bank Holidays 2028: England and Wales"
+    description: "All 12 months of 2028 on one page with the eight England and Wales bank holidays marked and listed by date."
+    preview: ../../../../assets/news/uk-bank-holidays-2028/uk-bank-holidays-2028-england-wales-year-planner.png
+    alt: "Printable 2028 year calendar with the eight England and Wales bank holidays numbered and listed"
+    pdf: "/news/downloads/uk-bank-holidays-2028/uk-bank-holidays-2028-england-wales-year-planner.pdf"
+    png: "/news/downloads/uk-bank-holidays-2028/uk-bank-holidays-2028-england-wales-year-planner.png"
+    pages: 1
 summary:
   - "GOV.UK lists eight bank holidays for England and Wales in 2028, from Monday, Jan. 3 to Tuesday, Dec. 26."
   - "Good Friday is April 14 and Easter Monday April 17, 2028."

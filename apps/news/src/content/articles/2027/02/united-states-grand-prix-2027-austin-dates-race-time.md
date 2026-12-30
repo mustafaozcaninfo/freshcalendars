@@ -65,6 +65,15 @@ hero:
   alt: "US GP: race October 24: a calendar page reading Sunday 24, October 2027 Race listed 20:00"
   title: "United States Grand Prix 2027"
   caption: "Austin race weekend runs October 22 to 24, 2027."
+downloads:
+  - group: "United States Grand Prix 2027 Session Times printables"
+    title: "United States Grand Prix 2027 Session Times, Austin"
+    description: "A free United States Grand Prix 2027 sheet with the five listed Austin session times, from Practice 1 on October 22 to the race on October 24."
+    preview: ../../../../assets/news/united-states-grand-prix-2027/united-states-grand-prix-2027-session-times.png
+    alt: "United States Grand Prix 2027 printable table of Austin session dates and times, October 22 to 24"
+    pdf: "/news/downloads/united-states-grand-prix-2027/united-states-grand-prix-2027-session-times.pdf"
+    png: "/news/downloads/united-states-grand-prix-2027/united-states-grand-prix-2027-session-times.png"
+    pages: 1
 summary:
   - "The United States Grand Prix 2027 race is on Sunday, October 24, listed at 20:00 by Formula 1."
   - "The weekend at the Circuit of The Americas in Austin, Texas, runs Friday, October 22 to Sunday, October 24."

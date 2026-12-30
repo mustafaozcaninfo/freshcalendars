@@ -46,21 +46,30 @@ assets:
           quote: "Saturdays, 8:30 am – 2 pm, starting April 2027"
         - cells: { market: "Shemanski Park", day: "Wednesday", hours: "10 a.m. to 2 p.m.", season: "May to October 2027", corner: "SW Park & Main" }
           src: 1
-          quote: ["10 am – 2 pm", "May - October 2027"]
+          quote: "10 am – 2 pm | May - October 2027"
         - cells: { market: "Kenton", day: "Wednesday", hours: "3 to 7 p.m.", season: "June to September 2027", corner: "N Denver & McClellan" }
           src: 1
-          quote: ["Wednesdays, 3 – 7 pm", "June - September 2027"]
+          quote: "Wednesdays, 3 – 7 pm | June - September 2027"
         - cells: { market: "King", day: "Sunday", hours: "10 a.m. to 2 p.m.", season: "May to November 2027", corner: "NE Wygant & 7th" }
           src: 1
-          quote: ["Sundays, 10 am – 2 pm", "May – November 2027"]
+          quote: "Sundays, 10 am – 2 pm | May – November 2027"
         - cells: { market: "Lents International", day: "Sunday", hours: "10 a.m. to 3 p.m.", season: "June to November 2027", corner: "SE 92nd & Reedway" }
           src: 1
-          quote: ["Sundays, 10 am – 3 pm", "June – November 2027"]
+          quote: "Sundays, 10 am – 3 pm | June – November 2027"
 hero:
   src: ../../../../assets/news/portland-farmers-market-2027-season-dates-hours/portland-farmers-market-2027-season-dates-hours.jpg
   alt: "5 Portland farmers markets, 2027: a list card with PSU Sat., Jan. to Dec., King Sun., May to Nov., Lents Sun., June to Nov., Shemanski Park Wed., May to Oct."
   title: "Portland Farmers Market, 2027"
   caption: "PSU runs all year; four others open in May or June."
+downloads:
+  - group: "Portland Farmers Market Days and Hours printables"
+    title: "Portland Farmers Market Days and Hours, 2027"
+    description: "Portland Farmers Market 2027 days, hours, months and corners for the PSU, Shemanski Park, Kenton, King and Lents International markets."
+    preview: ../../../../assets/news/portland-farmers-market-2027/portland-farmers-market-days-hours-2027.png
+    alt: "Printable Portland Farmers Market 2027 table with the days, hours, months and corners of five markets"
+    pdf: "/news/downloads/portland-farmers-market-2027/portland-farmers-market-days-hours-2027.pdf"
+    png: "/news/downloads/portland-farmers-market-2027/portland-farmers-market-days-hours-2027.png"
+    pages: 1
 summary:
   - "The PSU market runs Saturdays from January through December 2027, at SW Park & Montgomery."
   - "PSU hours are 9 a.m. to 2 p.m. through Saturday, March 27, 2027, and 8:30 a.m. to 2 p.m. starting April."

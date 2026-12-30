@@ -11,6 +11,15 @@ hero:
   alt: "Alabama commencement: May 7-9: a timeline card with May 7 1:30 and 6:00 p.m., May 8 8:30, 12:30 and 4:30, May 9 Law, 2:00 p.m."
   title: "Alabama spring 2027"
   caption: "Six ceremony start times across Friday, Saturday and Sunday."
+downloads:
+  - group: "Alabama Spring 2027 Commencement Times printables"
+    title: "Alabama Spring 2027 Commencement Times"
+    description: "University of Alabama spring 2027 commencement start times by college for May 7, 8 and 9 on one printable page."
+    preview: ../../../../assets/news/alabama-spring-2027-commencement/alabama-spring-2027-commencement-times.png
+    alt: "Alabama spring 2027 commencement printable with ceremony days, start times and colleges"
+    pdf: "/news/downloads/alabama-spring-2027-commencement/alabama-spring-2027-commencement-times.pdf"
+    png: "/news/downloads/alabama-spring-2027-commencement/alabama-spring-2027-commencement-times.png"
+    pages: 1
 summary:
   - "University of Alabama spring 2027 ceremonies are set for Friday, May 7, Saturday, May 8, and Sunday, May 9."
   - "Friday has 1:30 p.m. and 6:00 p.m. start times, and Saturday has 8:30 a.m., 12:30 p.m. and 4:30 p.m. ceremonies."

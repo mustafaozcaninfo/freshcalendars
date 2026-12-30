@@ -11,6 +11,15 @@ hero:
   alt: "Aggies open Aug. 28, 2027: a list card with Aug. 28 Texas State, Sept. 25 Georgia, Nov. 20 LSU, Nov. 26 at Texas"
   title: "Aggies football 2027"
   caption: "12 games: 7 at home and 5 away"
+downloads:
+  - group: "Texas A&M Football Schedule 2027 printables"
+    title: "Texas A&M Football Schedule 2027"
+    description: "Free printable 2027 Texas A&M football schedule with all 12 game dates, opponents, sites and a score box."
+    preview: ../../../../assets/news/college-football-2027/texas-am-football-schedule-2027.png
+    alt: "Printable Texas A&M football schedule 2027 with 12 game dates, opponents, stadiums and a score column"
+    pdf: "/news/downloads/college-football-2027/texas-am-football-schedule-2027.pdf"
+    png: "/news/downloads/college-football-2027/texas-am-football-schedule-2027.png"
+    pages: 1
 summary:
   - "Texas A&M opens Saturday, Aug. 28, 2027, against Texas State at Kyle Field in College Station."
   - "The 2027 list has 12 games, 7 at home and 5 away."

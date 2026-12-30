@@ -11,6 +11,15 @@ hero:
   alt: "Spring window May 17 to 28: a timeline card with Dec. 7 to 18 Winter Wave 1, Jan. 4 to 15 Winter Wave 2, May 17 to 28 Spring window, July 26 to 30 Summer window"
   title: "Pennsylvania Keystones 2027"
   caption: "Pennsylvania's Keystone Exams windows for the 2026-27 cycle."
+downloads:
+  - group: "Keystone Exams 2027 Dates printables"
+    title: "Keystone Exams 2027 Dates: Pennsylvania Windows"
+    description: "A one-page PDF of Pennsylvania's Keystone Exams windows for 2026-27: two winter waves, spring and summer."
+    preview: ../../../../assets/news/pennsylvania-keystone-exams-2027/pennsylvania-keystone-exams-2027-windows.png
+    alt: "Keystone Exams 2027 dates printable listing Pennsylvania's four testing windows"
+    pdf: "/news/downloads/pennsylvania-keystone-exams-2027/pennsylvania-keystone-exams-2027-windows.pdf"
+    png: "/news/downloads/pennsylvania-keystone-exams-2027/pennsylvania-keystone-exams-2027-windows.png"
+    pages: 1
 summary:
   - "The spring Keystone Exams window is May 17 to 28, 2027, according to the Pennsylvania Department of Education."
   - "The 2026-27 cycle also has Winter Wave 1 (Dec. 7 to 18, 2026), Winter Wave 2 (Jan. 4 to 15, 2027) and a summer window (July 26 to 30, 2027)."

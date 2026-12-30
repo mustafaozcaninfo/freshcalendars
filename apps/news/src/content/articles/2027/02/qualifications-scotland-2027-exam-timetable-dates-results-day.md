@@ -11,6 +11,15 @@ hero:
   alt: "Exams start 26 April 2027: a timeline card with 26 April Exams start, 3 June Exams finish, 10 August Results day"
   title: "Scotland exams 2027"
   caption: "National 5, Higher and Advanced Higher dates in Scotland"
+downloads:
+  - group: "Scotland Exam Timetable 2027 printables"
+    title: "Scotland Exam Timetable 2027: Key Dates"
+    description: "One-page list of Scotland's 2027 exam start and finish dates, the moved Mathematics and Dance exams, and results day."
+    preview: ../../../../assets/news/school-calendars/scotland-exam-timetable-2027-key-dates.png
+    alt: "Printable Scotland exam timetable 2027 with key dates and results day"
+    pdf: "/news/downloads/school-calendars/scotland-exam-timetable-2027-key-dates.pdf"
+    png: "/news/downloads/school-calendars/scotland-exam-timetable-2027-key-dates.png"
+    pages: 1
 summary:
   - "Scotland's 2027 exams start on Monday 26 April and finish on Thursday 3 June."
   - "Results day is Tuesday 10 August 2027."

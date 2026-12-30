@@ -55,6 +55,15 @@ hero:
   alt: "IRA for 2026: due April 15, 2027: a calendar page reading Thursday 15, April 2027 Last day for 2026"
   title: "IRA contributions, tax year 2026"
   caption: "A tax filing extension does not move the IRA contribution date."
+downloads:
+  - group: "IRA Contribution Deadline for Tax Year 2026 printables"
+    title: "IRA Contribution Deadline for Tax Year 2026"
+    description: "One-page IRA sheet for tax year 2026: the April 15, 2027 deadline, the $7,500 limit, the $1,100 catch-up and which year a deposit counts for."
+    preview: ../../../../assets/news/ira-2026/ira-contribution-deadline-tax-year-2026.png
+    alt: "Printable table of the IRA contribution deadline for tax year 2026, April 15, 2027, with limits and year labels"
+    pdf: "/news/downloads/ira-2026/ira-contribution-deadline-tax-year-2026.pdf"
+    png: "/news/downloads/ira-2026/ira-contribution-deadline-tax-year-2026.png"
+    pages: 1
 summary:
   - "The last day to put money into an IRA for 2026 is Thursday, April 15, 2027, computed from the rule in IRS Publication 590-A."
   - "The annual limit remains $7,500, and the catch-up for age 50 and over remains $1,100, for $8,600 in total."

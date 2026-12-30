@@ -11,6 +11,15 @@ hero:
   alt: "Tigers open Mar. 25: a calendar page reading Thursday 25, March 2027 First pitch 1:10 p.m. ET"
   title: "Detroit Tigers, 2027 opener"
   caption: "White Sox at Comerica Park, first pitch 1:10 p.m. ET"
+downloads:
+  - group: "Detroit Tigers 2027 First Homestand Schedule printables"
+    title: "Detroit Tigers 2027 First Homestand Schedule"
+    description: "The six games of the Detroit Tigers' first 2027 homestand with start times in ET, CT, MT and PT."
+    preview: ../../../../assets/news/tigers-2027/tigers-2027-first-homestand-schedule.png
+    alt: "Printable Detroit Tigers 2027 first homestand schedule listing six games at Comerica Park with start times"
+    pdf: "/news/downloads/tigers-2027/tigers-2027-first-homestand-schedule.pdf"
+    png: "/news/downloads/tigers-2027/tigers-2027-first-homestand-schedule.png"
+    pages: 1
 summary:
   - "The Detroit Tigers open at home Thursday, Mar. 25, 2027, against the Chicago White Sox at 1:10 p.m. ET at Comerica Park, per the MLB schedule feed."
   - "The first homestand has six games from Mar. 25 to Mar. 31: three against the White Sox and three against the Cleveland Guardians."
@@ -49,24 +58,31 @@ assets:
       - ["Thursday", "25"]
       - ["March 2027", "First pitch 1:10 p.m. ET"]
   printable:
-    kit: watch-guide
+    kit: fact-table
     slug: tigers-2027-first-homestand-schedule
     group: tigers-2027
     title: "Detroit Tigers 2027 First Homestand Schedule"
     subtitle: "Six games at Comerica Park, Mar. 25 to Mar. 31"
-    note: "Source: MLB schedule feed for the Detroit Tigers, 2027 regular season (statsapi.mlb.com)."
-    description: "The six games of the Detroit Tigers' first 2027 homestand with start times in ET, CT, MT and PT and a box for your pick."
+    note: "Source: MLB schedule feed for the Detroit Tigers, 2027 regular season (statsapi.mlb.com). CT, MT and PT times are computed by Fresh Calendars."
+    description: "The six games of the Detroit Tigers' first 2027 homestand with start times in ET, CT, MT and PT."
     alt: "Printable Detroit Tigers 2027 first homestand schedule listing six games at Comerica Park with start times"
+    landscape: true
     data:
-      pick: "My pick"
-      layout: table
-      events:
-        - { start: "2027-03-25T17:10:00Z", title: "White Sox at Tigers", detail: "Home opener", airing: live, src: 1, quote: '"gameDate":"2027-03-25T17:10:00Z"' }
-        - { start: "2027-03-27T17:10:00Z", title: "White Sox at Tigers", detail: "Comerica Park", airing: live, src: 1, quote: '"gameDate":"2027-03-27T17:10:00Z"' }
-        - { start: "2027-03-28T17:40:00Z", title: "White Sox at Tigers", detail: "Comerica Park", airing: live, src: 1, quote: '"gameDate":"2027-03-28T17:40:00Z"' }
-        - { start: "2027-03-29T17:10:00Z", title: "Guardians at Tigers", detail: "Comerica Park", airing: live, src: 1, quote: '"gameDate":"2027-03-29T17:10:00Z"' }
-        - { start: "2027-03-30T17:10:00Z", title: "Guardians at Tigers", detail: "Comerica Park", airing: live, src: 1, quote: '"gameDate":"2027-03-30T17:10:00Z"' }
-        - { start: "2027-03-31T17:10:00Z", title: "Guardians at Tigers", detail: "Comerica Park", airing: live, src: 1, quote: '"gameDate":"2027-03-31T17:10:00Z"' }
+      columns:
+        - { key: date, label: "Date" }
+        - { key: game, label: "Game" }
+        - { key: et, label: "ET", align: right }
+        - { key: ct, label: "CT", align: right }
+        - { key: mt, label: "MT", align: right }
+        - { key: pt, label: "PT", align: right }
+      highlight: et
+      rows:
+        - { cells: { date: "Thu., Mar. 25", game: "White Sox at Tigers (home opener)", et: "1:10 p.m.", ct: "12:10 p.m.", mt: "11:10 a.m.", pt: "10:10 a.m." }, src: 1, quote: "\"officialDate\":\"2027-03-25\", \"gameDate\":\"2027-03-25T17:10:00Z\"" }
+        - { cells: { date: "Sat., Mar. 27", game: "White Sox at Tigers", et: "1:10 p.m.", ct: "12:10 p.m.", mt: "11:10 a.m.", pt: "10:10 a.m." }, src: 1, quote: "\"officialDate\":\"2027-03-27\"" }
+        - { cells: { date: "Sun., Mar. 28", game: "White Sox at Tigers", et: "1:40 p.m.", ct: "12:40 p.m.", mt: "11:40 a.m.", pt: "10:40 a.m." }, src: 1, quote: "\"officialDate\":\"2027-03-28\"" }
+        - { cells: { date: "Mon., Mar. 29", game: "Guardians at Tigers", et: "1:10 p.m.", ct: "12:10 p.m.", mt: "11:10 a.m.", pt: "10:10 a.m." }, src: 1, quote: "\"officialDate\":\"2027-03-29\"" }
+        - { cells: { date: "Tue., Mar. 30", game: "Guardians at Tigers", et: "1:10 p.m.", ct: "12:10 p.m.", mt: "11:10 a.m.", pt: "10:10 a.m." }, src: 1, quote: "\"officialDate\":\"2027-03-30\"" }
+        - { cells: { date: "Wed., Mar. 31", game: "Guardians at Tigers", et: "1:10 p.m.", ct: "12:10 p.m.", mt: "11:10 a.m.", pt: "10:10 a.m." }, src: 1, quote: "\"officialDate\":\"2027-03-31\"" }
 draft: false
 ---
 
@@ -103,8 +119,8 @@ For the league-wide dates, including Spring Training and the All-Star Game, see 
 
 ## Printable Tigers homestand schedule and calendar
 
-The free PDF, "Detroit Tigers 2027 First Homestand Schedule," puts the six games on one sheet with a space for your own pick. Circle Mar. 25 on the [March 2027 printable calendar](/march-calendars.html), or copy the week into a [printable weekly calendar](/printable-weekly-calendar.html).
+The free PDF, "Detroit Tigers 2027 First Homestand Schedule," puts the six games on one sheet. Circle Mar. 25 on the [March 2027 printable calendar](/march-calendars.html), or copy the week into a [printable weekly calendar](/printable-weekly-calendar.html).
 
 Gate times, ticket prices and promotional dates are not part of the schedule feed, so none are listed here. TV channels are not included either.
 
-The printable has the columns "Date (ET)", "ET", "CT", "MT", "PT", "Event" and "My pick".
+The printable has the columns "Date", "Game", "ET", "CT", "MT" and "PT".

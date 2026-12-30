@@ -11,6 +11,15 @@ hero:
   alt: "BAH rises 2.3% in 2027: a bar chart comparing 2026 4.2%, 2027 2.3%"
   title: "BAH rates 2027"
   caption: "Average increase from Jan. 1, 2027. The 2026 average was 4.2%."
+downloads:
+  - group: "BAH Rates 2027 printables"
+    title: "BAH Rates 2027: Average Increase and Charleston Figures"
+    description: "One-page sheet of the 2.3% average BAH increase for 2027, the 4.2% figure for 2026 and two Charleston monthly rates."
+    preview: ../../../../assets/news/bah-rates-2027/bah-rates-2027-average-increase-charleston.png
+    alt: "Printable table of BAH rates 2027 with the average increase and two Charleston monthly rates"
+    pdf: "/news/downloads/bah-rates-2027/bah-rates-2027-average-increase-charleston.pdf"
+    png: "/news/downloads/bah-rates-2027/bah-rates-2027-average-increase-charleston.png"
+    pages: 1
 summary:
   - "BAH rates rise by an average of 2.3% on Jan. 1, 2027, Military Times and Stars and Stripes reported on Dec. 10, 2026."
   - "The 2027 average is smaller than the 4.2% increase for 2026, a gap of 1.9 percentage points."

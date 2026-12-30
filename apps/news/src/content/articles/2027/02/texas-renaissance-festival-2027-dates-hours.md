@@ -50,6 +50,15 @@ hero:
   alt: "Weekends, Oct. 9 to Nov. 28: a timeline card with Oct. 9 Season opens, Nov. 26 Thanksgiving Friday, Nov. 28 Last day"
   title: "Texas Renaissance Festival 2027"
   caption: "Saturday and Sunday hours are 9 a.m. to 8 p.m."
+downloads:
+  - group: "Texas Renaissance Festival 2027 Weekend Dates and Hours printables"
+    title: "Texas Renaissance Festival 2027 Weekend Dates and Hours"
+    description: "One-page list of the Texas Renaissance Festival 2027 weekends, Thanksgiving Friday and Saturday and Sunday hours."
+    preview: ../../../../assets/news/texas-renaissance-festival-2027/texas-renaissance-festival-2027-weekend-dates.png
+    alt: "Printable Texas Renaissance Festival 2027 dates and hours table with eight weekends and Thanksgiving Friday"
+    pdf: "/news/downloads/texas-renaissance-festival-2027/texas-renaissance-festival-2027-weekend-dates.pdf"
+    png: "/news/downloads/texas-renaissance-festival-2027/texas-renaissance-festival-2027-weekend-dates.png"
+    pages: 1
 summary:
   - "The 2027 Texas Renaissance Festival runs on weekends from Saturday, Oct. 9, through Sunday, Nov. 28, plus Thanksgiving Friday, Nov. 26."
   - "Saturday and Sunday hours are 9 a.m. to 8 p.m., with no entry after 7 p.m."

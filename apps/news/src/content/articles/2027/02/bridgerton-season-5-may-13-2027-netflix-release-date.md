@@ -39,6 +39,15 @@ hero:
   alt: "Bridgerton returns May 13, 2027: a calendar page reading Thursday 13, May 2027 All eight episodes"
   title: "Bridgerton, season 5"
   caption: "All eight episodes of season 5 debut on Netflix."
+downloads:
+  - group: "Bridgerton Season 5 Watch Sheet 2027 printables"
+    title: "Bridgerton Season 5 Watch Sheet 2027"
+    description: "One-page watch sheet for Bridgerton season 5 on Netflix, May 13, 2027, with a line to tick for each of the eight episodes."
+    preview: ../../../../assets/news/bridgerton-season-5-2027/bridgerton-season-5-2027-watch-sheet.png
+    alt: "Printable Bridgerton season 5 watch sheet for May 13, 2027, on Netflix, with eight episode lines"
+    pdf: "/news/downloads/bridgerton-season-5-2027/bridgerton-season-5-2027-watch-sheet.pdf"
+    png: "/news/downloads/bridgerton-season-5-2027/bridgerton-season-5-2027-watch-sheet.png"
+    pages: 1
 summary:
   - "Netflix Tudum dates Bridgerton season 5 for Thursday, May 13, 2027."
   - "All eight episodes debut on that date."

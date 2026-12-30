@@ -11,6 +11,15 @@ hero:
   alt: "Montana homestead: March 1: a timeline card with May 4, 2026 Applications opened, March 1, 2027 Application deadline"
   title: "Montana homestead, 2027"
   caption: "Apply by March 1, 2027, to get the reduced rate for 2027."
+downloads:
+  - group: "Montana Homestead Deadline 2027 printables"
+    title: "Montana Homestead Deadline 2027: March 1"
+    description: "One-page Montana homestead dates: applications opened May 4, 2026, and the 2027 application is due by March 1, 2027."
+    preview: ../../../../assets/news/montana-homestead-2027/montana-homestead-reduced-rate-dates-2027.png
+    alt: "Printable Montana homestead 2027 sheet with the May 4, 2026 opening date and the March 1, 2027 deadline"
+    pdf: "/news/downloads/montana-homestead-2027/montana-homestead-reduced-rate-dates-2027.pdf"
+    png: "/news/downloads/montana-homestead-2027/montana-homestead-reduced-rate-dates-2027.png"
+    pages: 1
 summary:
   - "Monday, March 1, 2027 is the date to submit the 2027 application and receive the reduced rate for 2027."
   - "Applications for the 2027 tax year opened on Monday, May 4, 2026."

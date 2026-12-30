@@ -47,6 +47,15 @@ hero:
   alt: "Concert airs May 30 on PBS: tiles reading Date Sun., May 30, 2027, Time 8 to 9:30 p.m. ET, Stream YouTube and pbs.org"
   title: "National Memorial Day Concert"
   caption: "Live from the West Lawn of the U.S. Capitol, 8 to 9:30 p.m. ET."
+downloads:
+  - group: "National Memorial Day Concert 2027 Watch Sheet printables"
+    title: "National Memorial Day Concert 2027 Watch Sheet, May 30"
+    description: "One-page watch sheet for the National Memorial Day Concert on May 30, 2027: start times in four zones, PBS, streaming and lines to fill in."
+    preview: ../../../../assets/news/national-memorial-day-concert-2027/national-memorial-day-concert-2027-watch-sheet.png
+    alt: "Printable National Memorial Day Concert 2027 watch sheet with May 30 start times and PBS listing"
+    pdf: "/news/downloads/national-memorial-day-concert-2027/national-memorial-day-concert-2027-watch-sheet.pdf"
+    png: "/news/downloads/national-memorial-day-concert-2027/national-memorial-day-concert-2027-watch-sheet.png"
+    pages: 1
 summary:
   - "The National Memorial Day Concert airs live on Sunday, May 30, 2027, from 8 to 9:30 p.m. ET, according to Capital Concerts."
   - "The broadcast comes from the West Lawn of the U.S. Capitol and is carried by public television stations nationwide."

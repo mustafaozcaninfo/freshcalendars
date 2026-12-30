@@ -37,6 +37,15 @@ hero:
   alt: "Kirby and the World Beyond: a calendar page reading Thursday 4, March 2027 Switch 2"
   title: "Kirby on Switch 2, March 2027"
   caption: "Nintendo Store lists a March 4, 2027 release"
+downloads:
+  - group: "Kirby and the World Beyond Release Date printables"
+    title: "Kirby and the World Beyond Release Date, 2027"
+    description: "Kirby and the World Beyond on Switch 2: the March 4, 2027 release date with boxes to tick for a preorder and for your copy."
+    preview: ../../../../assets/news/kirby-and-the-world-beyond-2027/kirby-and-the-world-beyond-release-date-2027.png
+    alt: "Printable release tracker for Kirby and the World Beyond on Switch 2, March 4, 2027"
+    pdf: "/news/downloads/kirby-and-the-world-beyond-2027/kirby-and-the-world-beyond-release-date-2027.pdf"
+    png: "/news/downloads/kirby-and-the-world-beyond-2027/kirby-and-the-world-beyond-release-date-2027.png"
+    pages: 1
 summary:
   - "Nintendo's store lists Kirby and the World Beyond for Thursday, March 4, 2027, on Switch 2."
   - "The listing shows a digital edition and a 9.7 GB download, which may not be final during preorder."

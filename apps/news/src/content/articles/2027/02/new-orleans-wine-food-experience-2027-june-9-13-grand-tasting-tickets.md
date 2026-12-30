@@ -11,6 +11,15 @@ hero:
   alt: "New Orleans Wine: June 9-13: a timeline card with June 9 NOWFE Week opens, June 12 Tasting, 3 to 6 p.m., June 13 NOWFE Week ends"
   title: "New Orleans food and wine"
   caption: "The Grand Tasting is Saturday, June 12, from 3 to 6 p.m."
+downloads:
+  - group: "New Orleans Wine & Food Experience 2027 Dates printables"
+    title: "New Orleans Wine & Food Experience 2027 Dates"
+    description: "Date sheet for NOWFE Week 2027 with the Grand Tasting day, hours, venue and pre-sale price."
+    preview: ../../../../assets/news/new-orleans-wine-food-experience-2027/new-orleans-wine-food-experience-2027-dates.png
+    alt: "Printable New Orleans Wine & Food Experience 2027 date sheet with June 9 to 13 dates and the June 12 Grand Tasting"
+    pdf: "/news/downloads/new-orleans-wine-food-experience-2027/new-orleans-wine-food-experience-2027-dates.pdf"
+    png: "/news/downloads/new-orleans-wine-food-experience-2027/new-orleans-wine-food-experience-2027-dates.png"
+    pages: 1
 summary:
   - "NOWFE Week runs Wednesday, June 9, through Sunday, June 13, 2027, according to nowfe.com."
   - "The Grand Tasting is Saturday, June 12, from 3 to 6 p.m. Central Time, listed as General Admission."

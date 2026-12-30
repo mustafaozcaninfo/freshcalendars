@@ -46,6 +46,15 @@ hero:
   alt: "Brit Awards: Feb. 27: a calendar page reading Saturday 27, February 2027 ITV1 and ITVX"
   title: "Brit Awards 2027"
   caption: "Manchester's Co-op Live hosts, with ITV1 and ITVX carrying the show."
+downloads:
+  - group: "Brit Awards 2027 Watch Guide printables"
+    title: "Brit Awards 2027 Watch Guide"
+    description: "One-page watch guide for the Brit Awards 2027 on Feb. 27, 2027, at Co-op Live in Manchester, on ITV1 and ITVX."
+    preview: ../../../../assets/news/brit-awards-2027/brit-awards-2027-watch-guide.png
+    alt: "Printable watch guide for the Brit Awards 2027 on Saturday, Feb. 27"
+    pdf: "/news/downloads/brit-awards-2027/brit-awards-2027-watch-guide.pdf"
+    png: "/news/downloads/brit-awards-2027/brit-awards-2027-watch-guide.png"
+    pages: 1
 summary:
   - "The Brit Awards 2027 take place on Saturday, Feb. 27, 2027, Radio X and Yahoo News UK reported."
   - "The ceremony returns to Co-op Live in Manchester."

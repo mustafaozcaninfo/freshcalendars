@@ -38,6 +38,15 @@ hero:
   alt: "Final season arrives March 5: a calendar page reading Friday 5, March 2027 10 episodes"
   title: "Alpha Males on Netflix"
   caption: "Alpha Males ends with 10 episodes on Netflix."
+downloads:
+  - group: "Alpha Males Final Season Episode Log 2027 printables"
+    title: "Alpha Males Final Season Episode Log 2027"
+    description: "One-page log for the Alpha Males final season: the March 5, 2027 premiere date and a line for each of the 10 episodes."
+    preview: ../../../../assets/news/alpha-males-2027/alpha-males-final-season-episode-log-2027.png
+    alt: "Printable episode log for the Alpha Males final season with the March 5 premiere date and 10 episode lines"
+    pdf: "/news/downloads/alpha-males-2027/alpha-males-final-season-episode-log-2027.pdf"
+    png: "/news/downloads/alpha-males-2027/alpha-males-final-season-episode-log-2027.png"
+    pages: 1
 summary:
   - "Alpha Males returns for its final season on Friday, March 5, 2027, with a global premiere on Netflix."
   - "The final season has 10 episodes, according to the Netflix newsroom."

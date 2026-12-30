@@ -11,6 +11,23 @@ hero:
   alt: "The Hundred Final: Aug. 29, 2027: a timeline card with Aug. 3 Competition starts, Aug. 27 First semi-final, Aug. 28 Second semi-final, Aug. 29 Final"
   title: "The Hundred 2027"
   caption: "The competition starts Aug. 3, with semi-finals Aug. 27 and 28."
+downloads:
+  - group: "The Hundred 2027 Dates and Final printables"
+    title: "The Hundred 2027 Dates and Final"
+    description: "A free one-page sheet with The Hundred 2027 start date on Aug. 3, both semi-final days and the Aug. 29 final."
+    preview: ../../../../assets/news/the-hundred-2027/the-hundred-2027-dates.png
+    alt: "Printable The Hundred 2027 date sheet listing the start, two semi-finals and the final"
+    pdf: "/news/downloads/the-hundred-2027/the-hundred-2027-dates.pdf"
+    png: "/news/downloads/the-hundred-2027/the-hundred-2027-dates.png"
+    pages: 1
+  - group: "The Hundred 2027 Dates and Final printables"
+    title: "The Hundred 2027 Dates and Final (A4)"
+    description: "A free one-page sheet with The Hundred 2027 start date on Aug. 3, both semi-final days and the Aug. 29 final. A4 paper."
+    preview: ../../../../assets/news/the-hundred-2027/the-hundred-2027-dates-a4.png
+    alt: "Printable The Hundred 2027 date sheet listing the start, two semi-finals and the final, A4"
+    pdf: "/news/downloads/the-hundred-2027/the-hundred-2027-dates-a4.pdf"
+    png: "/news/downloads/the-hundred-2027/the-hundred-2027-dates-a4.png"
+    pages: 1
 summary:
   - "The Hundred runs from Tuesday, Aug. 3, to Sunday, Aug. 29, 2027, according to the England and Wales Cricket Board."
   - "The semi-finals are on Friday, Aug. 27, and Saturday, Aug. 28, ahead of the final on Sunday, Aug. 29."

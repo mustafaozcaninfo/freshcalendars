@@ -11,6 +11,15 @@ hero:
   alt: "Fiesta: April 15-25, 2027: a timeline card with April 15 Fiesta Fiesta kickoff, April 25 Final day of Fiesta"
   title: "Fiesta San Antonio 2027"
   caption: "Free Fiesta Fiesta kickoff at Travis Park on April 15"
+downloads:
+  - group: "Fiesta San Antonio 2027 April Calendar printables"
+    title: "Fiesta San Antonio 2027 April Calendar"
+    description: "One-page April 2027 calendar with the Fiesta Fiesta kickoff on April 15 and the final day of Fiesta San Antonio on April 25."
+    preview: ../../../../assets/news/fiesta-san-antonio-2027/fiesta-san-antonio-2027-april-calendar.png
+    alt: "Printable April 2027 calendar marking Fiesta San Antonio's kickoff on April 15 and final day on April 25"
+    pdf: "/news/downloads/fiesta-san-antonio-2027/fiesta-san-antonio-2027-april-calendar.pdf"
+    png: "/news/downloads/fiesta-san-antonio-2027/fiesta-san-antonio-2027-april-calendar.png"
+    pages: 1
 summary:
   - "Fiesta San Antonio 2027 is set for April 15 to 25, according to the Fiesta San Antonio Commission."
   - "Fiesta Fiesta, the official kickoff, is Thursday, April 15, from 4 to 10 p.m. at Travis Park."

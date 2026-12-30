@@ -11,6 +11,15 @@ hero:
   alt: "Texas homestead: file by April 30: a timeline card with April 30 File exemption, May 15 Protest, most owners"
   title: "Texas homestead, April 30, 2027"
   caption: "Most exemption applications are due Friday, April 30, 2027."
+downloads:
+  - group: "Texas Homestead Exemption Deadline 2027 printables"
+    title: "Texas Homestead Exemption Deadline 2027"
+    description: "One-page 2027 Texas homestead exemption sheet with the April 30 filing deadline and the May 15 or 30-day property tax protest rule."
+    preview: ../../../../assets/news/texas-homestead-2027/texas-homestead-exemption-dates-2027.png
+    alt: "Printable Texas homestead exemption 2027 sheet with the April 30 filing date and May 15 protest date"
+    pdf: "/news/downloads/texas-homestead-2027/texas-homestead-exemption-dates-2027.pdf"
+    png: "/news/downloads/texas-homestead-2027/texas-homestead-exemption-dates-2027.png"
+    pages: 1
 summary:
   - "Friday, April 30, 2027 is the last day to file most exemption applications under the Texas Comptroller's annual rule."
   - "Most appraisal review board protests are due May 15, or 30 days after the appraisal notice is delivered, whichever is later."

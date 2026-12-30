@@ -11,6 +11,23 @@ hero:
   alt: "Dublin Festival: March 13 to 17: a timeline card with March 13 Festival opens, March 17 Parade at midday"
   title: "Dublin, March 13 to 17, 2027"
   caption: "The parade starts at midday on Wednesday, March 17, 2027."
+downloads:
+  - group: "St Patrick's Festival Dublin 2027 Planner printables"
+    title: "St Patrick's Festival Dublin 2027 Planner"
+    description: "A one-page planner for St Patrick's Festival Dublin, March 13 to 17, 2027, with parade day marked and write-in lines for each day."
+    preview: ../../../../assets/news/st-patricks-festival-dublin-2027/st-patricks-festival-dublin-2027-five-day-planner.png
+    alt: "Printable St Patrick's Festival Dublin 2027 planner with five days and the March 17 parade"
+    pdf: "/news/downloads/st-patricks-festival-dublin-2027/st-patricks-festival-dublin-2027-five-day-planner.pdf"
+    png: "/news/downloads/st-patricks-festival-dublin-2027/st-patricks-festival-dublin-2027-five-day-planner.png"
+    pages: 1
+  - group: "St Patrick's Festival Dublin 2027 Planner printables"
+    title: "St Patrick's Festival Dublin 2027 Planner (A4)"
+    description: "A one-page planner for St Patrick's Festival Dublin, March 13 to 17, 2027, with parade day marked and write-in lines for each day. A4 paper."
+    preview: ../../../../assets/news/st-patricks-festival-dublin-2027/st-patricks-festival-dublin-2027-five-day-planner-a4.png
+    alt: "Printable St Patrick's Festival Dublin 2027 planner with five days and the March 17 parade, A4"
+    pdf: "/news/downloads/st-patricks-festival-dublin-2027/st-patricks-festival-dublin-2027-five-day-planner-a4.pdf"
+    png: "/news/downloads/st-patricks-festival-dublin-2027/st-patricks-festival-dublin-2027-five-day-planner-a4.png"
+    pages: 1
 summary:
   - "St Patrick's Festival takes place in Dublin from Saturday, March 13 to Wednesday, March 17, 2027, according to the festival."
   - "The parade starts at midday on Wednesday, March 17, from Granby Row in the north of the city."

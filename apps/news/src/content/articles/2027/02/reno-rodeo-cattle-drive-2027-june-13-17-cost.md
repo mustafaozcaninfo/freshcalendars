@@ -11,6 +11,15 @@ hero:
   alt: "Cattle drive June 13-17, 2027: tiles reading Cost $3,400 per person, Starts Sunday, June 13, Ends Thursday, June 17"
   title: "Reno Rodeo Cattle Drive 2027"
   caption: "$3,400 per person, and the event page listed the drive as full"
+downloads:
+  - group: "Reno Rodeo Cattle Drive 2027 Dates printables"
+    title: "Reno Rodeo Cattle Drive 2027 Dates, June 13-17"
+    description: "A one-page date sheet for the 2027 Reno Rodeo Cattle Drive, June 13-17, with the listed cost and boxes to tick."
+    preview: ../../../../assets/news/reno-rodeo-2027/reno-rodeo-cattle-drive-dates-2027.png
+    alt: "Printable date sheet for the Reno Rodeo Cattle Drive 2027, June 13 to June 17"
+    pdf: "/news/downloads/reno-rodeo-2027/reno-rodeo-cattle-drive-dates-2027.pdf"
+    png: "/news/downloads/reno-rodeo-2027/reno-rodeo-cattle-drive-dates-2027.png"
+    pages: 1
 summary:
   - "The 2027 Reno Rodeo Cattle Drive starts Sunday, June 13, and ends Thursday, June 17, 2027."
   - "The Reno Rodeo lists the cost at $3,400 per person."

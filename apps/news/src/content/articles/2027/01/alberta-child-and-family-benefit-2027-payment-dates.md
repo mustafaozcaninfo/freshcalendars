@@ -12,6 +12,23 @@ hero:
   alt: "Alberta ACFB: Feb. 26 first: a timeline card with Feb. 26 Friday, May 27 Thursday, Aug. 27 Friday, Nov. 26 Friday"
   title: "Alberta benefit dates, 2027"
   caption: "Four payment dates for Alberta families in 2027."
+downloads:
+  - group: "Alberta Child and Family Benefit Payment Dates 2027 printables"
+    title: "Alberta Child and Family Benefit Payment Dates 2027"
+    description: "One page with the four 2027 Alberta Child and Family Benefit payment dates and the per-child amounts for July 2026 to June 2027."
+    preview: ../../../../assets/news/alberta-child-and-family-benefit-2027/alberta-child-and-family-benefit-payment-dates-2027.png
+    alt: "Printable table of 2027 Alberta Child and Family Benefit payment dates with weekdays and per-child amounts"
+    pdf: "/news/downloads/alberta-child-and-family-benefit-2027/alberta-child-and-family-benefit-payment-dates-2027.pdf"
+    png: "/news/downloads/alberta-child-and-family-benefit-2027/alberta-child-and-family-benefit-payment-dates-2027.png"
+    pages: 1
+  - group: "Alberta Child and Family Benefit Payment Dates 2027 printables"
+    title: "Alberta Child and Family Benefit Payment Dates 2027 (A4)"
+    description: "One page with the four 2027 Alberta Child and Family Benefit payment dates and the per-child amounts for July 2026 to June 2027. A4 paper."
+    preview: ../../../../assets/news/alberta-child-and-family-benefit-2027/alberta-child-and-family-benefit-payment-dates-2027-a4.png
+    alt: "Printable table of 2027 Alberta Child and Family Benefit payment dates with weekdays and per-child amounts, A4"
+    pdf: "/news/downloads/alberta-child-and-family-benefit-2027/alberta-child-and-family-benefit-payment-dates-2027-a4.pdf"
+    png: "/news/downloads/alberta-child-and-family-benefit-2027/alberta-child-and-family-benefit-payment-dates-2027-a4.png"
+    pages: 1
 summary:
   - "Canada's benefits payment calendar lists four 2027 Alberta Child and Family Benefit dates: Feb. 26, May 27, Aug. 27 and Nov. 26."
   - "For July 2026 to June 2027, the base amount for a first child is up to $1,529 a year, or $127.41 a month."

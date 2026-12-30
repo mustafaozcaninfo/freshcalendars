@@ -53,6 +53,15 @@ hero:
   alt: "Brimfield 2027: opens May 11: a timeline card with May 11 Tuesday to Sunday, July 13 Tuesday to Sunday, Sept. 7 Tuesday to Sunday"
   title: "Brimfield Antique Week 2027"
   caption: "Three shows, each Tuesday to Sunday: May, July and September."
+downloads:
+  - group: "Brimfield Antique Flea Market 2027 Dates printables"
+    title: "Brimfield Antique Flea Market 2027 Dates"
+    description: "Brimfield Antique Flea Market 2027 dates for May, July and September, with gate and parking costs and lines for your own notes."
+    preview: ../../../../assets/news/brimfield-antique-week-2027/brimfield-antique-flea-market-dates-2027.png
+    alt: "Printable Brimfield Antique Flea Market 2027 dates sheet with opening and closing days, parking costs and notes lines"
+    pdf: "/news/downloads/brimfield-antique-week-2027/brimfield-antique-flea-market-dates-2027.pdf"
+    png: "/news/downloads/brimfield-antique-week-2027/brimfield-antique-flea-market-dates-2027.png"
+    pages: 1
 summary:
   - "The 2027 Brimfield shows run May 11 to 16, July 13 to 18 and Sept. 7 to 12, according to the organizer, Brimfield Antique Week."
   - "All three run from a Tuesday through a Sunday, six days each."

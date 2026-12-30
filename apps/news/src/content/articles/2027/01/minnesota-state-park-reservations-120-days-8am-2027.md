@@ -45,6 +45,15 @@ hero:
   alt: "Book Parks 120 Days Ahead: a timeline card with March 6, 2027 Book July 4 arrival, May 9, 2027 Book Sept. 6 arrival"
   title: "Minnesota state park camping"
   caption: "Reservations on the first day start no earlier than 8 a.m. Central."
+downloads:
+  - group: "Minnesota State Park Camping Log printables"
+    title: "Minnesota State Park Camping Log, 2027"
+    description: "A one-page camping log for Minnesota state parks in 2027, with the 120-day booking rule, two holiday booking days, fees and blank trip rows."
+    preview: ../../../../assets/news/minnesota-state-parks-2027/minnesota-state-park-booking-log-2027.png
+    alt: "Printable 2027 Minnesota state park camping log with booking dates, reservation fees and blank rows"
+    pdf: "/news/downloads/minnesota-state-parks-2027/minnesota-state-park-booking-log-2027.pdf"
+    png: "/news/downloads/minnesota-state-parks-2027/minnesota-state-park-booking-log-2027.png"
+    pages: 1
 summary:
   - "Minnesota state park camping and lodging can be reserved up to 120 days before the arrival date."
   - "On the first day of a booking window, reservations cannot be made before 8 a.m. Central Standard Time."

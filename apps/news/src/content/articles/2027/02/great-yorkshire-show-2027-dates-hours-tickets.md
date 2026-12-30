@@ -11,6 +11,23 @@ hero:
   alt: "Yorkshire Show: July 13-16: tiles reading Show dates July 13-16, Daily hours 7.45am to 6pm, Venue Harrogate, Visitors in 2026 150,000"
   title: "Great Yorkshire Show 2027"
   caption: "Four days in Harrogate, 7.45am to 6pm each day."
+downloads:
+  - group: "Great Yorkshire Show 2027 printables"
+    title: "Great Yorkshire Show 2027: July 13-16"
+    description: "A one-page Great Yorkshire Show 2027 planner listing the four show days, July 13 to 16, with the opening hours for each day."
+    preview: ../../../../assets/news/great-yorkshire-show-2027/great-yorkshire-show-2027-four-day-planner.png
+    alt: "Great Yorkshire Show 2027 printable table listing July 13 to 16 with opening hours of 7.45am to 6pm"
+    pdf: "/news/downloads/great-yorkshire-show-2027/great-yorkshire-show-2027-four-day-planner.pdf"
+    png: "/news/downloads/great-yorkshire-show-2027/great-yorkshire-show-2027-four-day-planner.png"
+    pages: 1
+  - group: "Great Yorkshire Show 2027 printables"
+    title: "Great Yorkshire Show 2027: July 13-16 (A4)"
+    description: "A one-page Great Yorkshire Show 2027 planner listing the four show days, July 13 to 16, with the opening hours for each day. A4 paper."
+    preview: ../../../../assets/news/great-yorkshire-show-2027/great-yorkshire-show-2027-four-day-planner-a4.png
+    alt: "Great Yorkshire Show 2027 printable table listing July 13 to 16 with opening hours of 7.45am to 6pm, A4"
+    pdf: "/news/downloads/great-yorkshire-show-2027/great-yorkshire-show-2027-four-day-planner-a4.pdf"
+    png: "/news/downloads/great-yorkshire-show-2027/great-yorkshire-show-2027-four-day-planner-a4.png"
+    pages: 1
 summary:
   - "The Great Yorkshire Show runs from Tuesday, July 13 to Friday, July 16, 2027, the organiser says."
   - "Opening hours are 7.45am to 6pm on each of the four days."

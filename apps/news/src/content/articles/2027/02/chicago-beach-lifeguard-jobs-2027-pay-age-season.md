@@ -11,6 +11,15 @@ hero:
   alt: "Chicago lifeguards: $21.25 an hour: a list card with $21.25 Seasonal Lifeguard, $18.52 Shallow Water Attendant, $200 Stipend through Sept. 6"
   title: "Chicago lifeguard jobs 2027"
   caption: "Summer 2027 applicants must be 16 by Thursday, July 1."
+downloads:
+  - group: "Chicago Park District Lifeguard Dates 2027 printables"
+    title: "Chicago Park District Lifeguard Dates 2027"
+    description: "Chicago Park District lifeguard dates for 2027: the age 16 cutoff on July 1 and the Sept. 6 work date for the $200 stipend."
+    preview: ../../../../assets/news/chicago-lifeguard-jobs-2027/chicago-lifeguard-dates-2027.png
+    alt: "Printable Chicago Park District lifeguard dates 2027 sheet with the July 1 age cutoff and Sept. 6 stipend date"
+    pdf: "/news/downloads/chicago-lifeguard-jobs-2027/chicago-lifeguard-dates-2027.pdf"
+    png: "/news/downloads/chicago-lifeguard-jobs-2027/chicago-lifeguard-dates-2027.png"
+    pages: 1
 summary:
   - "Summer 2027 lifeguard applicants must be 16 years old by Thursday, July 1, 2027."
   - "The 2027 hourly rate is $21.25 for Seasonal Lifeguard and $18.52 for Shallow Water Attendant."
