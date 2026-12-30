@@ -77,7 +77,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [is-walmart-open-christmas-day-2026-christmas-eve-hours, whats-open-new-years-eve-new-years-day-2027, is-walmart-open-thanksgiving-2026-black-friday-6-am]
+related: [whats-open-new-years-eve-new-years-day-2027, walmart-canada-new-years-day-2027-hours, is-walmart-open-christmas-day-2026-christmas-eve-hours]
 downloads:
   - group: "Walmart New Year's Hours 2027 printables"
     title: "Walmart New Year's Hours 2027: Dec. 31 and Jan. 1"
