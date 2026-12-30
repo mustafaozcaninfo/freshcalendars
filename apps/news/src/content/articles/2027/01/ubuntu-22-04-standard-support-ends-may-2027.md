@@ -13,7 +13,8 @@ assets:
   date: "2027-05-01"
   card: { top: "Ubuntu 22.04 LTS", big: "May 2027", bottom: "Standard maintenance ends" }
   art:
-    kind: timeline
+    palette: 11
+    kind: tiles
     title: "Ubuntu 22.04 standard: May 2027"
     dek: "Canonical's maintenance dates for the 22.04 release"
     items:
@@ -23,7 +24,7 @@ assets:
       - ["May 2037", "Legacy add-on ends"]
 hero:
   src: ../../../../assets/news/ubuntu-22-04-standard-support-ends-may-2027/ubuntu-22-04-standard-support-ends-may-2027.jpg
-  alt: "Ubuntu 22.04 standard: May 2027: a timeline card with April 2022 22.04 released, May 2027 Standard ends, May 2032 Expanded ends, May 2037 Legacy add-on ends"
+  alt: "Ubuntu 22.04 standard: May 2027: tiles reading April 2022 22.04 released, May 2027 Standard ends, May 2032 Expanded ends, May 2037 Legacy add-on ends"
   title: "Ubuntu support dates, 2027"
   caption: "Canonical's maintenance dates for the 22.04 release"
 summary:

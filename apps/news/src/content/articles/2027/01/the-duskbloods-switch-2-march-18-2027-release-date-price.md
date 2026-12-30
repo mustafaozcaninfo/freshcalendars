@@ -12,7 +12,8 @@ assets:
   date: "2027-03-18"
   card: { top: "The Duskbloods release", big: "March 18", bottom: "Only on Nintendo Switch 2" }
   art:
-    kind: tearoff
+    palette: 3
+    kind: tiles
     title: "The Duskbloods: March 18"
     dek: "FromSoftware's game is coming only to Nintendo Switch 2"
     items:
@@ -47,7 +48,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/the-duskbloods-switch-2-march-18-2027-release-date-price/the-duskbloods-switch-2-march-18-2027-release-date-price.jpg
-  alt: "The Duskbloods: March 18: a calendar page reading Thursday 18, March 2027 Nintendo Switch 2"
+  alt: "The Duskbloods: March 18: tiles reading Thursday 18, March 2027 Nintendo Switch 2"
   title: "The Duskbloods, March 2027"
   caption: "FromSoftware's game is coming only to Nintendo Switch 2"
 summary:

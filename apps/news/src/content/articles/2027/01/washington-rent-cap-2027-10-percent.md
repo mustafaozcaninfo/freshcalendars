@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/washington-rent-cap-2027-10-percent/washington-rent-cap-2027-10-percent.jpg
-  alt: "Washington rent cap 2027: 10%: a bar chart comparing 2026 9.683%, 2027 10%"
+  alt: "Washington rent cap 2027: 10%: a timeline card with 2026 9.683%, 2027 10%"
   title: "Washington rent cap, 2027"
   caption: "The maximum annual rent increase, compared with 2026."
 summary:
@@ -50,7 +50,8 @@ assets:
   date: "2027-01-01"
   card: { top: "Maximum rent increase", big: "10%", bottom: "Jan. 1 to Dec. 31, 2027" }
   art:
-    kind: bars
+    palette: 18
+    kind: timeline
     title: "Washington rent cap 2027: 10%"
     dek: "The maximum annual rent increase, compared with 2026."
     items:

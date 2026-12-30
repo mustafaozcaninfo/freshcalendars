@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/victoria-school-term-dates-2027/victoria-school-term-dates-2027.jpg
-  alt: "Victoria Term 1: Jan. 28, 2027: a timeline card with Jan. 28 Students start, April 12 Term 2 starts, July 12 Term 3 starts, Oct. 4 Term 4 starts"
+  alt: "Victoria Term 1: Jan. 28, 2027: tiles reading Jan. 28 Students start, April 12 Term 2 starts, July 12 Term 3 starts, Oct. 4 Term 4 starts"
   title: "Victoria school terms 2027"
   caption: "Four terms for government schools, ending Dec. 17"
 summary:
@@ -50,7 +50,8 @@ assets:
   date: "2027-01-28"
   card: { top: "Students start", big: "Thu., Jan. 28", bottom: "Victoria government schools" }
   art:
-    kind: timeline
+    palette: 15
+    kind: tiles
     title: "Victoria Term 1: Jan. 28, 2027"
     dek: "Four terms for government schools, ending Dec. 17"
     items:

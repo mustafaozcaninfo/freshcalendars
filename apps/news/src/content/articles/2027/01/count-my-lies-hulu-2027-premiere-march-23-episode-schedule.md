@@ -12,7 +12,8 @@ assets:
   date: "2027-03-23"
   card: { top: "Count My Lies premieres", big: "Tue., March 23", bottom: "Three episodes on Hulu" }
   art:
-    kind: timeline
+    palette: 7
+    kind: tiles
     title: "Count My Lies: March 23, 2027"
     dek: "Three episodes on premiere day; the finale is set for April 27."
     items:
@@ -50,7 +51,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/count-my-lies-hulu-2027-premiere-march-23-episode-schedule/count-my-lies-hulu-2027-premiere-march-23-episode-schedule.jpg
-  alt: "Count My Lies: March 23, 2027: a timeline card with March 23 Three episodes, April 27 Series finale"
+  alt: "Count My Lies: March 23, 2027: tiles reading March 23 Three episodes, April 27 Series finale"
   title: "Count My Lies, March 23, 2027"
   caption: "Three episodes on premiere day; the finale is set for April 27."
 summary:

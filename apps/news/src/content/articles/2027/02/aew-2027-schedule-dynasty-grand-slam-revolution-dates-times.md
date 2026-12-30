@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/aew-2027-schedule-dynasty-grand-slam-revolution-dates-times/aew-2027-schedule-dynasty-grand-slam-revolution-dates-times.jpg
-  alt: "AEW Revolution: April 10, 2027: a timeline card with Feb. 7 Dynasty, Liverpool, Feb. 10 Grand Slam: London, April 10 Revolution, Los Angeles"
+  alt: "AEW Revolution: April 10, 2027: a list card with Feb. 7 Dynasty, Liverpool, Feb. 10 Grand Slam: London, April 10 Revolution, Los Angeles"
   title: "AEW 2027 dates and start times"
   caption: "4 p.m. PT at SoFi Stadium. Dynasty comes first, on Feb. 7."
 summary:
@@ -51,7 +51,8 @@ assets:
   date: "2027-04-10"
   card: { top: "AEW Revolution, SoFi Stadium", big: "Sat., April 10", bottom: "4 p.m. PT, 7 p.m. ET" }
   art:
-    kind: timeline
+    palette: 15
+    kind: list
     title: "AEW Revolution: April 10, 2027"
     dek: "4 p.m. PT at SoFi Stadium. Dynasty comes first, on Feb. 7."
     items:

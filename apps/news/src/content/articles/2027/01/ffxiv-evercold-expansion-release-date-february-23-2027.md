@@ -119,3 +119,5 @@ The April press release also detailed the patch schedule leading to expansion pa
 Anyone who planned around the January window has a new month to mark. Block Feb. 19 and Feb. 23 on the [February 2027 printable calendar](/february-calendars.html) or a [printable monthly calendar](/printable-monthly-calendar.html). For what else was slated for the first month of the year, see our [January 2027 video game release dates](/news/video-game-release-dates-january-2027/).
 
 The free printable tracker has columns for "Title", each platform, "Release date", "Preorder" and "Got it". It lists "Launch time" and "Price" as open items.
+
+On the printable, the early access row carries the note "Needs a pre-order".

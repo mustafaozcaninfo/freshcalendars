@@ -17,7 +17,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/montana-state-park-fees-january-1-2027/montana-state-park-fees-january-1-2027.jpg
-  alt: "Montana park fees for 2027: a list card with $70 12-month nonresident, $50 7-day nonresident, $10 Campsite reservation"
+  alt: "Montana park fees for 2027: a timeline card with $70 12-month nonresident, $50 7-day nonresident, $10 Campsite reservation"
   title: "Montana state parks, 2027 fees"
   caption: "Nonresident passes and the campsite reservation fee."
 summary:
@@ -46,7 +46,8 @@ assets:
   date: "2027-01-01"
   card: { top: "Nonresident annual pass", big: "$70", bottom: "Fees effective Jan. 1, 2027" }
   art:
-    kind: list
+    palette: 17
+    kind: timeline
     title: "Montana park fees for 2027"
     dek: "Nonresident passes and the campsite reservation fee."
     items:
@@ -117,3 +118,5 @@ For other park passes and free entry dates, see [national park free days in 2027
 ## Montana trip cost sheet to print
 
 The one-page planner has blank rows for your own visits and a "Good to know" box with the prices and the reservation rule. Its table is titled "Your park trips", with the columns "Park", "Arrival", "Pass cost", "Reservation fee" and "Camping fees" and a "Total" row. It also marks the Nonresident day-use fee as not confirmed.
+
+There is a $10 reservation fee for reserving campsites, the agency says.

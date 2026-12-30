@@ -13,13 +13,14 @@ assets:
   date: "2027-08-05"
   card: { top: "Def Con 35 opens", big: "Aug. 5", bottom: "Thursday to Sunday in Las Vegas" }
   art:
-    kind: tearoff
+    palette: 4
+    kind: tiles
     title: "Def Con 2027: Aug. 5-8"
     dek: "Four days at the Las Vegas Convention Center"
     items: [["Thursday", "5"], ["August 2027", "Ends Sunday, Aug. 8"]]
 hero:
   src: ../../../../assets/news/def-con-2027-dates-las-vegas-convention-center/def-con-2027-dates-las-vegas-convention-center.jpg
-  alt: "Def Con 2027: Aug. 5-8: a calendar page reading Thursday 5, August 2027 Ends Sunday, Aug. 8"
+  alt: "Def Con 2027: Aug. 5-8: tiles reading Thursday 5, August 2027 Ends Sunday, Aug. 8"
   title: "Def Con 35, Las Vegas"
   caption: "Four days at the Las Vegas Convention Center"
 summary:

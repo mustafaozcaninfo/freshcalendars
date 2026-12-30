@@ -25,7 +25,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/cardiff-school-term-dates-2026-27-2027-28/cardiff-school-term-dates-2026-27-2027-28.jpg
-  alt: "Cardiff half term: 8-12 February: a list card with 8 to 12 Feb. 2027 Spring half term, 31 May to 4 June Summer half term 2027, 20 July 2027 Summer term ends"
+  alt: "Cardiff half term: 8-12 February: a timeline card with 8 to 12 Feb. 2027 Spring half term, 31 May to 4 June Summer half term 2027, 20 July 2027 Summer term ends"
   title: "Cardiff school term dates"
   caption: "Cardiff school half terms and term dates in 2027."
 summary:
@@ -64,7 +64,8 @@ assets:
   date: "2027-02-08"
   card: { top: "Cardiff spring half term", big: "8 to 12 Feb.", bottom: "2027 school dates" }
   art:
-    kind: list
+    palette: 5
+    kind: timeline
     title: "Cardiff half term: 8-12 February"
     dek: "Cardiff school half terms and term dates in 2027."
     items:

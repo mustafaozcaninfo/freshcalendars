@@ -6,11 +6,6 @@ publishedAt: "2027-02-03T17:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["Chicago Park District summer camp registration 2027", "Chicago Park District summer 2027", "Chicago Park District day camp 2027", "Chicago summer camp registration dates"]
-hero:
-  src: ../../../../assets/news/chicago-park-district-summer-camp-registration-2027-dates/chicago-park-district-summer-camp-registration-2027-dates.jpg
-  alt: "Camp sign-up starts April 19: a timeline card with April 12 Programs posted, April 19-20 Online registration, April 24 or 26 In-person registration"
-  title: "Chicago summer camp 2027"
-  caption: "Online April 19-20. In person April 24 or 26, varying by park."
 downloads:
   - group: "Chicago Park District Summer Camp Planner 2027 printables"
     title: "Chicago Park District Summer Camp Planner 2027"
@@ -20,6 +15,11 @@ downloads:
     pdf: "/news/downloads/chicago-park-district-summer-2027/chicago-park-district-summer-camp-planner-2027.pdf"
     png: "/news/downloads/chicago-park-district-summer-2027/chicago-park-district-summer-camp-planner-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/chicago-park-district-summer-camp-registration-2027-dates/chicago-park-district-summer-camp-registration-2027-dates.jpg
+  alt: "Camp sign-up starts April 19: a list card with April 12 Programs posted, April 19-20 Online registration, April 24 or 26 In-person registration"
+  title: "Chicago summer camp 2027"
+  caption: "Online April 19-20. In person April 24 or 26, varying by park."
 summary:
   - "Chicago Park District online registration for summer 2027 is Monday, April 19 and Tuesday, April 20, 2027."
   - "In-person registration is Saturday, April 24 or Monday, April 26, and the day varies by park."
@@ -51,7 +51,8 @@ assets:
   date: "2027-04-19"
   card: { top: "Online registration", big: "April 19-20", bottom: "Chicago Park District" }
   art:
-    kind: timeline
+    palette: 1
+    kind: list
     title: "Camp sign-up starts April 19"
     dek: "Online April 19-20. In person April 24 or 26, varying by park."
     items:

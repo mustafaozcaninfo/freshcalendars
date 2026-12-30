@@ -8,7 +8,7 @@ category: sky-events
 keywords: ["full moon may 2027 time", "full moon may 2027", "may 2027 full moon"]
 hero:
   src: ../../../../assets/news/full-moon-may-2027-time-by-time-zone/full-moon-may-2027-time-by-time-zone.jpg
-  alt: "May full moon: 6:59 a.m. ET: a list card with 6:59 a.m. EDT Eastern, 5:59 a.m. CDT Central, 4:59 a.m. MDT Mountain, 3:59 a.m. PDT Pacific, 12:59 a.m. HST Hawaii"
+  alt: "May full moon: 6:59 a.m. ET: a timeline card with 6:59 a.m. EDT Eastern, 5:59 a.m. CDT Central, 4:59 a.m. MDT Mountain, 3:59 a.m. PDT Pacific"
   title: "May full moon, 2027"
   caption: "Thursday, May 20, from Eastern clocks to Hawaii."
 summary:
@@ -47,7 +47,8 @@ assets:
   date: "2027-05-20"
   card: { top: "Full moon, Thu., May 20", big: "6:59 a.m.", bottom: "Eastern Daylight Time" }
   art:
-    kind: list
+    palette: 11
+    kind: timeline
     title: "May full moon: 6:59 a.m. ET"
     dek: "Thursday, May 20, from Eastern clocks to Hawaii."
     items:

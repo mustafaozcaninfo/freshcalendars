@@ -12,7 +12,8 @@ assets:
   date: "2027-03-31"
   card: { top: "The Morning Show", big: "March 31, 2027", bottom: "Final season on Apple TV" }
   art:
-    kind: timeline
+    palette: 18
+    kind: list
     title: "Final season starts March 31, 2027"
     dek: "10 episodes on Apple TV, weekly through May 26."
     items: [["March 31", "Episodes 1 and 2"], ["April 7", "Episode 3"], ["May 26", "Episode 10"]]
@@ -44,7 +45,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/the-morning-show-season-5-final-season-premiere-march-31-2027/the-morning-show-season-5-final-season-premiere-march-31-2027.jpg
-  alt: "Final season starts March 31, 2027: a timeline card with March 31 Episodes 1 and 2, April 7 Episode 3, May 26 Episode 10"
+  alt: "Final season starts March 31, 2027: a list card with March 31 Episodes 1 and 2, April 7 Episode 3, May 26 Episode 10"
   title: "The Morning Show, season 5"
   caption: "10 episodes on Apple TV, weekly through May 26."
 summary:

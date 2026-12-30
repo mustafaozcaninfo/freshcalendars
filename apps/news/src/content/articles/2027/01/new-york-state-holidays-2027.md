@@ -12,7 +12,8 @@ assets:
   date: "2027-06-19"
   card: { top: "Saturday pass day", big: "June 19", bottom: "And Dec. 25, Christmas Day" }
   art:
-    kind: list
+    palette: 0
+    kind: timeline
     title: "NY pass days: June 19, Dec. 25"
     dek: "Two 2027 state holidays fall on Saturday for New York employees."
     items: [["June 19", "Juneteenth, Saturday"], ["Dec. 25", "Christmas, Saturday"], ["July 5", "Independence Day"], ["Nov. 2", "Election Day"]]
@@ -54,7 +55,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/new-york-state-holidays-2027/new-york-state-holidays-2027.jpg
-  alt: "NY pass days: June 19, Dec. 25: a list card with June 19 Juneteenth, Saturday, Dec. 25 Christmas, Saturday, July 5 Independence Day, Nov. 2 Election Day"
+  alt: "NY pass days: June 19, Dec. 25: a timeline card with June 19 Juneteenth, Saturday, Dec. 25 Christmas, Saturday, July 5 Independence Day, Nov. 2 Election Day"
   title: "New York State holidays 2027"
   caption: "Two 2027 state holidays fall on Saturday for New York employees."
 summary:

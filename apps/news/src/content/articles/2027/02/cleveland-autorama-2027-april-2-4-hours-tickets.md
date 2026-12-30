@@ -1,6 +1,6 @@
 ---
 title: "Cleveland Autorama 2027: April 2-4 Hours and Ticket Prices"
-description: "Cleveland Autorama 2027 runs April 2-4 at the I-X Center. See hours by day, the $28 gate ticket and $23 discount price, and print a free visit planner."
+description: "Cleveland Autorama 2027 runs April 2-4 at the International Exposition Center (I-X). Hours by day, the $28 gate ticket, the $23 discount and a planner."
 type: news
 publishedAt: "2027-02-01T11:10:00-05:00"
 authors: [jessica-hartwell]
@@ -88,7 +88,7 @@ related: [chicago-auto-show-2027-dates-hours-mccormick-place-tickets, philadelph
 draft: false
 ---
 
-**Cleveland Autorama 2027 runs Friday, April 2, through Sunday, April 4, at the I-X Center, and adult admission at the gate is listed at $28, according to the organizer, Autorama.** This is the 61st edition. It lasts three days. Children 6-12 are listed at $15, and children 5 and under get in free.
+**Cleveland Autorama 2027 runs Friday, April 2, through Sunday, April 4, at the International Exposition Center (I-X), known as the I-X Center, and adult admission at the gate is listed at $28, according to the organizer, Autorama.** This is the 61st edition. It lasts three days. Children 6-12 are listed at $15, and children 5 and under get in free.
 
 ## Cleveland Autorama 2027 hours by day
 
