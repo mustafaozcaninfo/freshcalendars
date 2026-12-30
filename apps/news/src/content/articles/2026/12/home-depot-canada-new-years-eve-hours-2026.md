@@ -115,7 +115,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [whats-open-new-years-day-2027-canada-by-province, costco-canada-holiday-hours-2026-boxing-day-december-26, ikea-canada-holiday-hours-2026]
+related: [whats-open-new-years-day-2027-canada-by-province, staples-canada-new-years-day-2027-hours, walmart-canada-new-years-day-2027-hours]
 downloads:
   - group: "Home Depot Canada New Year's Eve Hours 2026 printables"
     title: "Home Depot Canada New Year's Eve Hours 2026"
