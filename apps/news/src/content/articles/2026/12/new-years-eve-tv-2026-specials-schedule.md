@@ -3,7 +3,7 @@ title: "New Year's Eve TV 2026: 14 Specials, Times and Channels"
 description: "New Year's Eve TV 2026 on Thu., Dec. 31: CNN starts at 7 a.m. ET, Fox News at 5 p.m., and ABC, NBC and CBS at 8. 14 specials and a printable."
 type: news
 publishedAt: "2026-12-13T10:38:00-05:00"
-updatedAt: "2026-12-28T11:23:58-05:00"
+updatedAt: "2026-12-29T23:50:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years eve tv specials 2026", "new year's eve tv schedule 2026", "what channel is new year's eve on", "new year's eve countdown shows 2026"]
@@ -127,6 +127,14 @@ sources:
   - title: "Primetime for the week of December 27th"
     url: "https://www.foxflash.com/"
     publisher: "FOX (FOXFLASH)"
+  - title: "How CNN, Fox News MS NOW, and NewsNation Will Ring in 2027"
+    url: "https://barrettmedia.com/2026/12/23/cnn-fox-news-msnow-newsnation-2027/"
+    publisher: "Barrett Media"
+    date: "2026-12-23"
+  - title: "Tim McGraw, Matchbox Twenty among CNN's 2026 'New Year's Eve Live' performers"
+    url: "https://themusicuniverse.com/tim-mcgraw-matchbox-twenty-among-2026-new-years-eve-live-performers/"
+    publisher: "The Music Universe"
+    date: "2026-12-14"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -158,7 +166,7 @@ draft: false
 | Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027 | ABC | 8 p.m.-4 a.m. | 7 p.m. CT; ABC lists Eastern/Pacific times for the block | Disney+ (simulcast); Hulu next day | Ryan Seacrest; Rita Ora (New York), Druski (Chicago), Julianne Hough and Rob Gronkowski (Las Vegas) |
 | NBC100: The Countdown | NBC | 8-10 p.m. | 8-10 p.m. PT | None named by NBC | Savannah Guthrie and Craig Melvin |
 | New Year's Eve Live: Nashville's Big Bash | CBS | 8-10 p.m. and 10:30 p.m.-1:05 a.m. | Same clock times in PT | Paramount+ (Premium) live and next day | Little Big Town; Carly Pearce and Haley Baylee (Times Square); performers include Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley, Darius Rucker, Ella Langley, Hardy and Jordan Davis |
-| CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen | CNN | 8 p.m.; end not announced | Not listed | CNN.com/AllAccess and CNN apps (subscription) | Anderson Cooper and Andy Cohen (New York City); performers include Ashe (Times Square), Ricky Martin, Tim McGraw and Matchbox Twenty |
+| CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen | CNN | 8 p.m.; Austin coverage takes over at 12:30 a.m. | Not listed | CNN.com/AllAccess and CNN apps (subscription) | Anderson Cooper and Andy Cohen (New York City); performers include Ashe (Times Square), Ricky Martin, Tim McGraw and Matchbox Twenty |
 | Coast-to-Coast Countdown 2027 ([stations below](#where-to-watch-coast-to-coast-countdown-2027-on-local-stations)) | Local stations (Nexstar and partners) | 10 p.m.-3:30 a.m. | 7 p.m.-12:30 a.m. PT, live | Participating stations' digital and streaming platforms | Michael Yo and Nikki Novak (Las Vegas), Mario Lopez (Los Angeles), JD Roberto and Jessica Vosk (New York) |
 | A Toast to 2026! | NBC | 10:30 p.m.-12:30 a.m. | 10:30 p.m.-12:30 a.m. PT | None named by NBC | Hoda Kotb and Jenna Bush Hager |
 | Five one-hour specials ([schedule below](#what-time-are-the-fox-news-new-years-eve-specials)) | Fox News | 5, 7, 8, 9 and 11 p.m. | Not listed | FOX One (live) | Jimmy Failla, Kat Timpf, Tyrus, Trace Gallagher and others |
@@ -196,7 +204,7 @@ Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:
 
 CNN's Dec. 23, 2026 release puts "CNN's New Year's Eve Live: Around the World" first, from 7 a.m. to 12:30 p.m. ET (8 p.m. to 1:30 a.m. in Hong Kong), with Kristie Lu Stout and Victor Blackwell anchoring live from Victoria Harbor. It has performances by Stray Kids and i-dle and correspondents in Sydney, Bangkok, Tokyo, Seoul and Harbin.
 
-The same release says "CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen begins at 8:00 PM ET," with the two co-hosting for the tenth consecutive year. No end time is given. Guests include Colman Domingo, Khloé Kardashian, Drew Carey, Cheri Oteri, Amy Sedaris, Kristen Kish, Patti LaBelle and Benson Boone. Ashe performs live from Times Square, Ricky Martin from Hard Rock Live at Seminole Hard Rock Hotel & Casino in Hollywood, Florida, and Tim McGraw from the Colosseum at Caesars Palace in Las Vegas, and Matchbox Twenty, celebrating their 30th anniversary, are also in the lineup.
+The same release says "CNN's New Year's Eve Live with Anderson Cooper and Andy Cohen begins at 8:00 PM ET," with the two co-hosting for the tenth consecutive year. The release gives no end time, but [Barrett Media](https://barrettmedia.com/2026/12/23/cnn-fox-news-msnow-newsnation-2027/) and [The Music Universe](https://themusicuniverse.com/tim-mcgraw-matchbox-twenty-among-2026-new-years-eve-live-performers/) both report that Sara Sidner and Cari Champion take over at 12:30 a.m. ET from Austin, Texas. The Music Universe says they count down to midnight in the Central time zone, which is 1 a.m. ET, from Auditorium Shores. Guests include Colman Domingo, Khloé Kardashian, Drew Carey, Cheri Oteri, Amy Sedaris, Kristen Kish, Patti LaBelle and Benson Boone. Ashe performs live from Times Square, Ricky Martin from Hard Rock Live at Seminole Hard Rock Hotel & Casino in Hollywood, Florida, and Tim McGraw from the Colosseum at Caesars Palace in Las Vegas, and Matchbox Twenty, celebrating their 30th anniversary, are also in the lineup.
 
 CNN's New Year's Eve programming streams exclusively on CNN's new streaming subscription platform, available to subscribers at CNN.com/AllAccess and on CNN's mobile app and connected TV apps. Pay TV subscribers can access the stream by logging in with their pay TV credentials.
 

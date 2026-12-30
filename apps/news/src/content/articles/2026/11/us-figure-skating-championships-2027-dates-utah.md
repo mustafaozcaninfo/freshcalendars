@@ -3,7 +3,7 @@ title: "U.S. Figure Skating Championships 2027: Jan. 7-10 Schedule in Utah"
 description: "U.S. Figure Skating Championships 2027: Jan. 7-10 in Utah, eight session times, Alysa Liu's Jan. 9 special performance, TV and tickets."
 type: news
 publishedAt: "2026-11-04T18:20:00-05:00"
-updatedAt: "2026-12-28T11:23:00-05:00"
+updatedAt: "2026-12-29T23:45:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us figure skating championships 2027", "us nationals figure skating 2027", "figure skating championships 2027 tickets", "us figure skating championships 2027 tv"]
@@ -99,7 +99,7 @@ sources:
   - title: "2027 Prevagen U.S. Figure Skating Championships"
     url: "https://usfigureskating.org/feature/2027USChamps"
     publisher: "U.S. Figure Skating"
-    date: "2026-12-28"
+    date: "2026-12-29"
   - title: "U.S. Figure Skating to Host Fan Fest Presented by Utah Sports Commission"
     url: "https://usfigureskating.org/news/2026/12/22/press-releases-us-figure-skating-to-host-fan-fest-presented-by-utah-sports-commission.aspx"
     publisher: "U.S. Figure Skating"
@@ -128,7 +128,7 @@ U.S. Figure Skating's own watch schedule lists the event in "Salt Lake City, Uta
 
 ## What we know and what is not yet announced
 
-| Question | Answer as of Dec. 28, 2026 | Source |
+| Question | Answer as of Dec. 29, 2026 | Source |
 |---|---|---|
 | Dates | Tue., Jan. 5 to Sun., Jan. 10, 2027 on the watch schedule; competition Jan. 7-10 | U.S. Figure Skating |
 | Venue | Maverik Center, West Valley City (the watch schedule says Salt Lake City, Utah) | NBC Sports, U.S. Figure Skating |
@@ -164,7 +164,7 @@ Utah is in the Mountain Time (MT) zone, which is 2 hours behind Eastern Time (ET
 
 ## How to watch the 2027 U.S. Figure Skating Championships
 
-NBC Sports' release of Sept. 17, 2026 says "On Jan. 4-10, NBC Sports presents live coverage of the 2027 Prevagen U.S. Figure Skating Championships," and its table lists NBC, Peacock and NBCSN. The event page says the championships will be livestreamed on Peacock and can be accessed there for 72 hours after the event ends. Which sessions air on which channel is not yet announced. For comparison, the 2026 championships were televised on USA and NBC, per U.S. Figure Skating; USA Network is not on NBC's 2027 list.
+NBC Sports' release of Sept. 17, 2026 says "On Jan. 4-10, NBC Sports presents live coverage of the 2027 Prevagen U.S. Figure Skating Championships," and its table lists NBC, Peacock and NBCSN. The event page says the championships will be livestreamed on Peacock and can be accessed there for 48 hours after the event ends. Which sessions air on which channel is not yet announced. For comparison, the 2026 championships were televised on USA and NBC, per U.S. Figure Skating; USA Network is not on NBC's 2027 list.
 
 ## 2027 U.S. Figure Skating Championships tickets
 
@@ -177,7 +177,7 @@ U.S. Figure Skating put all-session tickets on sale at 12 p.m. ET on Thursday, M
 | P2 | $600 |
 | P3 | $300 |
 
-The event page says single-session, all-session and weekend tickets for championship-level competition are on sale. Single-session tickets went on sale Oct. 1, 2026, for the eight sessions above plus the Jan. 6 official practices. Prices vary by session and are on U.S. Figure Skating's ticket page, which we did not copy here. For junior through juvenile events, the Oct. 1 release said tickets would go on sale in late November and the event page says "in the fall of 2026". No on-sale notice had turned up as of Dec. 28.
+The event page says single-session, all-session and weekend tickets for championship-level competition are on sale. Single-session tickets went on sale Oct. 1, 2026, for the eight sessions above plus the Jan. 6 official practices. Prices vary by session and are on U.S. Figure Skating's ticket page, which we did not copy here. For junior through juvenile events, the Oct. 1 release said tickets would go on sale in late November and the event page says "in the fall of 2026". No on-sale notice had turned up as of Dec. 29.
 
 ## Fan Fest at the Gallivan Center, Jan. 9-10
 
