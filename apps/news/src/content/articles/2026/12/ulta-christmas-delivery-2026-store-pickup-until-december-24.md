@@ -89,7 +89,7 @@ internalLinks:
     label: "When is Christmas?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-ulta-open-christmas-day-2026-christmas-eve-hours, holiday-return-policies-2026-return-deadlines-by-store, kendra-scott-christmas-delivery-2026-next-day-order-by-december-22]
+related: [is-ulta-open-christmas-day-2026-christmas-eve-hours, holiday-return-policies-2026-return-deadlines-by-store, ulta-love-your-skin-event-2027-dates-50-percent-off-through-january-16]
 draft: false
 downloads:
   - group: "Ulta Christmas 2026 Order Deadlines printables"

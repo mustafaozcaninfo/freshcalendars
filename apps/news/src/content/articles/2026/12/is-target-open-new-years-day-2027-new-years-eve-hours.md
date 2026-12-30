@@ -133,7 +133,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [is-target-open-christmas-day-2026-christmas-eve-hours, whats-open-new-years-eve-new-years-day-2027, target-holiday-return-policy-2026-january-24]
+related: [target-after-christmas-clearance-2026-50-percent-off-wellness-deals-january-9, whats-open-new-years-eve-new-years-day-2027, target-holiday-return-policy-2026-january-24]
 downloads:
   - group: "Target New Year's Hours 2027 and Return Deadlines printables"
     title: "Target New Year's Hours 2027 and Return Deadlines"

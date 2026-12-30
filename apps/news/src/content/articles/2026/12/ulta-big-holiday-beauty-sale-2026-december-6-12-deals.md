@@ -148,7 +148,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [is-ulta-open-christmas-day-2026-christmas-eve-hours, ulta-black-friday-2026-store-hours-thanksgiving-cyber-monday, costco-holiday-savings-event-2026-december-5-24]
+related: [is-ulta-open-christmas-day-2026-christmas-eve-hours, ulta-black-friday-2026-store-hours-thanksgiving-cyber-monday, ulta-love-your-skin-event-2027-dates-50-percent-off-through-january-16]
 draft: false
 ---
 
