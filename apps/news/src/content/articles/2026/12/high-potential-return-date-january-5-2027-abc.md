@@ -79,7 +79,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [midseason-tv-premiere-dates-2027-every-network-show, the-rookie-north-premiere-january-6-10pm-et-abc, the-pitt-season-3-premiere-january-7-9pm-et-hbo-max]
+related: [midseason-tv-premiere-dates-2027-every-network-show, the-rookie-north-premiere-january-6-10pm-et-abc, surviving-a-scandal-abc-premiere-january-5-2027-episode-guide]
 downloads:
   - group: "High Potential Season 3 Watch Schedule 2027 printables"
     title: "High Potential Season 3 Watch Schedule 2027"

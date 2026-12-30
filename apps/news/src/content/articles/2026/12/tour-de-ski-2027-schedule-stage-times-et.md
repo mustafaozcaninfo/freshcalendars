@@ -75,7 +75,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [x-games-league-2027-winter-schedule-aspen-calgary-ruka-dates, world-juniors-2027-schedule-canada-usa-game-times-printable, united-cup-2027-dates-schedule-time-zones]
+related: [four-hills-tournament-2026-27-schedule-start-times-et, world-juniors-2027-schedule-canada-usa-game-times-printable, united-cup-2027-dates-schedule-time-zones]
 assets:
   overlay: true
   kicker: "Tour de Ski, Jan. 1-10, 2027"
