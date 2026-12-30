@@ -188,7 +188,7 @@ draft: false
 | Tue., Jan. 12 | 8 p.m. | [Naval Criminal Investigative Service (NCIS)](/news/ncis-return-date-january-12-2027-cbs/) | CBS | Returning |
 | Tue., Jan. 12 | 9 p.m. | NCIS: New York | CBS | Returning |
 | Tue., Jan. 12 | 10 p.m. | NCIS: Origins | CBS | Returning |
-| Wed., Jan. 13 | 8:31 p.m. | Abbott Elementary | ABC | Returning |
+| Wed., Jan. 13 | 8:31 p.m. | [Abbott Elementary](/news/abbott-elementary-return-date-january-13-2027-abc/) | ABC | Returning |
 | Thu., Jan. 14 | 8 p.m. | Georgie & Mandy's First Marriage | CBS | Returning |
 | Fri., Jan. 15 | 10 p.m. | Boston Blue | CBS | Returning |
 | Thu., Jan. 21 | 10 p.m. | Matlock | CBS | Returning |
