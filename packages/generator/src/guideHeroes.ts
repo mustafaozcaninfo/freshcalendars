@@ -197,7 +197,15 @@ const storyArt = (a: StoryArt, pal: [string, string, string, string], r: () => n
       + (chip ? `<rect x="745" y="485" width="320" height="56" rx="14" fill="${strong}"/>${txt(905, 522, chip, fit(chip, 290, 26), "#fff")}` : `<rect x="800" y="510" width="210" height="6" rx="3" fill="${accent}"/>`)) };
   }
   if (a.kind === "tiles") {
-    const n = Math.min(items.length, 4), cols = n === 4 ? 2 : n, rows = n === 4 ? 2 : 1, w = (470 - (cols - 1) * 14) / cols, h = rows === 2 ? 200 : 300, y0 = rows === 2 ? 125 : 185;
+    const n = Math.min(items.length, 4), long = Math.max(...items.slice(0, n).map(([, v]) => v.length)) > (n === 2 ? 9 : 6);
+    if (long) { // long values read better as stacked rows than as narrow columns
+      const h = n === 2 ? 170 : n === 3 ? 126 : 96, y0 = 337 - (n * h + (n - 1) * 12) / 2;
+      return { alt: list("Tiles reading"), svg: g(card(650, y0 - 24, 510, n * h + (n - 1) * 12 + 48) + items.slice(0, n).map(([l, v], i) => {
+        const y = y0 + i * (h + 12), on = i === 0;
+        return `<rect x="670" y="${y}" width="470" height="${h}" rx="18" fill="${on ? strong : soft}"/>${txt(692, y + 34, l, fit(l, 420, 22, 0.56), on ? "#fff" : MUTE, 700, "start", "Manrope")}${txt(692, y + h - 24, v, fit(v, 430, Math.min(56, h - 62)), on ? "#fff" : INK, 800, "start")}`;
+      }).join("")) };
+    }
+    const cols = n === 4 ? 2 : n, rows = n === 4 ? 2 : 1, w = (470 - (cols - 1) * 14) / cols, h = rows === 2 ? 200 : 300, y0 = rows === 2 ? 125 : 185;
     return { alt: list("Tiles reading"), svg: g(card(650, y0 - 30, 510, rows * h + (rows - 1) * 14 + 60) + items.slice(0, n).map(([l, v], i) => {
       const x = 670 + (i % cols) * (w + 14), y = y0 + Math.floor(i / cols) * (h + 14), on = i === 0;
       return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="${on ? strong : soft}"/>${txt(x + w / 2, y + 48, l, fit(l, w - 24, 24, 0.56), on ? "#fff" : MUTE, 700, "middle", "Manrope")}${txt(x + w / 2, y + h / 2 + 44, v, fit(v, w - 24, 84), on ? "#fff" : INK)}`;
@@ -209,10 +217,10 @@ const storyArt = (a: StoryArt, pal: [string, string, string, string], r: () => n
       `<circle cx="742" cy="${175 + i * gap}" r="20" fill="${i === n - 1 ? INK : strong}"/>${txt(785, 180 + i * gap, d, fit(d, 330, 38), INK, 800, "start")}${txt(785, 214 + i * gap, l, fit(l, 330, 22, 0.54), MUTE, 700, "start", "Manrope")}`).join("")) };
   }
   if (a.kind === "list") {
-    const n = Math.min(items.length, 5), step = 420 / n;
+    const n = Math.min(items.length, 5), step = 420 / n, cw = Math.max(...items.slice(0, n).map(([c]) => c.length)) > 9 ? 215 : 150; // wider chip for date ranges
     return { alt: list("A list card with"), svg: g(card(655, 105, 500, 470) + items.slice(0, n).map(([c, l], i) => {
       const y = 130 + i * step, hh = step - 14;
-      return `${i === 0 ? `<rect x="671" y="${y - 6}" width="468" height="${hh + 12}" rx="16" fill="${accent}"/>` : ""}<rect x="689" y="${y + 6}" width="150" height="${hh - 12}" rx="14" fill="${strong}"/>${txt(764, y + hh / 2 + 9, c, fit(c, 132, 26), "#fff")}${txt(858, y + hh / 2 + 8, l, fit(l, 265, 24, 0.54), INK, 700, "start", "Manrope")}`;
+      return `${i === 0 ? `<rect x="671" y="${y - 6}" width="468" height="${hh + 12}" rx="16" fill="${accent}"/>` : ""}<rect x="689" y="${y + 6}" width="${cw}" height="${hh - 12}" rx="14" fill="${strong}"/>${txt(689 + cw / 2, y + hh / 2 + 9, c, fit(c, cw - 18, 26), "#fff")}${txt(708 + cw, y + hh / 2 + 8, l, fit(l, 415 - cw, 24, 0.54), INK, 700, "start", "Manrope")}`;
     }).join("")) };
   }
   if (a.kind === "bars") {
