@@ -27,7 +27,7 @@ assets:
         - { key: when, label: "Dates or hours" }
         - { key: detail, label: "Details" }
       rows:
-        - cells: { what: "Christmas items online", when: "Seen Dec. 30; no end date shown", detail: "80% off at hobbylobby.com" }
+        - cells: { what: "Christmas items online", when: "Dec. 30, 2026; no end date shown", detail: "80% off at hobbylobby.com" }
           src: 4
           quote: "80% Off Christmas"
         - cells: { what: "Weekly ad in stores", when: "Mon., Dec. 28, 2026-Sat., Jan. 2, 2027", detail: "Last day in stores is Jan. 2" }
