@@ -71,4 +71,6 @@ No start times are given here. No pass prices or session titles either. When rea
 
 ## Planning the week of March 1 in San Francisco
 
+San Francisco keeps Pacific Time. From March 1 to 4, 2027, that is three hours behind Eastern Time and eight hours behind London, because the US clock change comes later, on Sunday, March 14. As an example of the gap, 7 p.m. in San Francisco is 10 p.m. in New York and 3 a.m. the next day in London. The example hour is ours.
+
 A [March 2027 printable calendar](/march-calendars.html) shows where the four days fall in the month, and a [weekly calendar sheet](/printable-weekly-calendar.html) has room to write in your own meetings next to the three named events. Other gaming and tech dates on the way include [the Las Vegas keynote schedule for January 2027](/news/ces-2027-dates-keynotes-las-vegas/), [the January PlayStation Plus games date](/news/playstation-plus-january-2027-games-announcement-date/) and [the Forza Horizon 6 PlayStation launch](/news/forza-horizon-6-ps5-launch-january-26-2027/).

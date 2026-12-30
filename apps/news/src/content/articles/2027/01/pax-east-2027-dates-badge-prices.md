@@ -1,6 +1,6 @@
 ---
 title: "PAX East 2027 Dates: April 22-25, Four-Day Badge $224.99"
-description: "PAX East 2027 runs Thursday, April 22 to Sunday, April 25. See the badge price for each day from the Nov. 11 sale, with a free printable PDF planner."
+description: "Penny Arcade Expo (PAX) East 2027 runs Thursday, April 22 to Sunday, April 25. See each day's badge price from the Nov. 11 sale and a free PDF planner."
 type: news
 publishedAt: "2027-01-12T15:10:00-05:00"
 authors: [jessica-hartwell]

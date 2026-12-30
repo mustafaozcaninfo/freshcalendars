@@ -49,6 +49,7 @@ assets:
   date: "2027-01-18"
   card: { top: "Winter Restaurant Week", big: "Jan. 18-24", bottom: "Dinner menus $40, $55 and $65" }
   art:
+    palette: 3
     kind: list
     title: "DC menus, Jan. 18-24"
     dek: "Lunch or brunch and dinner prices per person for winter 2027."

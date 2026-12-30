@@ -127,3 +127,5 @@ These are Session C dates. They do not stand for the other sessions.
 Move-in dates are not on the registrar's calendar page, which links to housing.asu.edu. A [printable school-year calendar](/printable-school-calendar.html) has room to write a move-in day beside the class dates.
 
 For other campuses, see the list of [spring semester 2027 start dates at colleges](/news/spring-semester-2027-start-dates-colleges/), or the earlier [fall 2026 finals week and winter break dates](/news/college-finals-week-fall-2026-winter-break-dates-universities/).
+
+On the printable, each date sits in a row with a "What happens" column beside it.

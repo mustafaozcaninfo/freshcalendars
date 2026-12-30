@@ -120,3 +120,5 @@ Summer adds a cost. Real property delinquent taxes incur an additional collectio
 Payments made by mail, credit card or over the phone go to the current taxes first, the Tax Office says. Statements and receipts are on the [Harris County Tax Office statement page](https://www.hctax.net/Property/ViewStatementReceipts).
 
 Other states run on their own dates. South Carolina has [its Jan. 15, 2027 due date and penalty steps](/news/south-carolina-property-tax-due-january-15-2027-penalty-dates/), and Los Angeles County set [Dec. 10 for its first installment](/news/la-county-property-tax-due-dates-2026-27-december-10/).
+
+The printable gives each date a "What happens" column and an "Amount" column.

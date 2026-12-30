@@ -118,3 +118,5 @@ Other agencies and courts write their own versions of the rule, compared in our 
 ## NYC property tax dates on a 2027 calendar
 
 Put Jan. 4 and Jan. 15 on the [January 2027 calendar](/january-calendars.html), April 1 and April 15 on the [April 2027 calendar](/april-calendars.html), and July 1 and July 15 on the [July 2027 calendar](/july-calendars.html). The free printable PDF sets the quarterly and semi-annual dates side by side.
+
+The printable has one column for each group, "$250,000 or less (quarterly)" and "Over $250,000 (semi-annual)", and marks Oct. 15 as "Last quarterly grace date of 2027".

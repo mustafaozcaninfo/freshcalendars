@@ -131,3 +131,5 @@ Money does not come back. The organizer states that all ticket payments are non-
 Timing matters too. According to the organizer, many events sell out within the first few days following ticket launch. The questions page does not give base ticket prices, so none are listed here.
 
 A [one-page date sheet](#downloads) holds the cutoff and the festival's first and last days. Planning another food date this winter? [NYC Restaurant Week's winter 2027 dates and prices](/news/nyc-restaurant-week-winter-2027-january-19-february-11-prices/) cover Jan. 19 through Feb. 11.
+
+The printable has two columns for each date, "What happens" and "Good to know".

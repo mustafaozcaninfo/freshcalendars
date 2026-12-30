@@ -7,6 +7,11 @@ authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa wrestling championships 2027", "ncaa wrestling championships 2027 dates", "ncaa wrestling 2027 st louis"]
 dateline: "St. Louis"
+hero:
+  src: ../../../../assets/news/ncaa-wrestling-championships-2027-march-18-20-enterprise-center-st-louis/ncaa-wrestling-championships-2027-march-18-20-enterprise-center-st-louis.jpg
+  alt: "NCAA wrestling: March 18-20: a calendar page reading Thursday 18, March 2027 Enterprise Center"
+  title: "NCAA wrestling, March 2027"
+  caption: "Division I championships at Enterprise Center in St. Louis."
 downloads:
   - group: "NCAA Wrestling Championships 2027 printables"
     title: "NCAA Wrestling Championships 2027: Three-Day Guide"
@@ -16,11 +21,6 @@ downloads:
     pdf: "/news/downloads/ncaa-wrestling-2027/ncaa-wrestling-championships-2027-schedule.pdf"
     png: "/news/downloads/ncaa-wrestling-2027/ncaa-wrestling-championships-2027-schedule.png"
     pages: 1
-hero:
-  src: ../../../../assets/news/ncaa-wrestling-championships-2027-march-18-20-enterprise-center-st-louis/ncaa-wrestling-championships-2027-march-18-20-enterprise-center-st-louis.jpg
-  alt: "NCAA wrestling: March 18-20: a calendar page reading Thursday 18, March 2027 Enterprise Center"
-  title: "NCAA wrestling, March 2027"
-  caption: "Division I championships at Enterprise Center in St. Louis."
 summary:
   - "The 2027 NCAA Division I Men's Wrestling Championships are March 18-20, 2027, Thursday through Saturday."
   - "The NCAA lists Enterprise Center in St. Louis, MO, as the venue."
@@ -79,7 +79,7 @@ assets:
         - { cells: { item: "Thursday", what: "Opening-round and consolation matches", who: "FloWrestling" }, src: 2 }
         - { cells: { item: "Friday", what: "Quarterfinals, semifinals and wrestle-backs", who: "FloWrestling" }, src: 2 }
         - { cells: { item: "Saturday", what: "Placement matches and national championship finals", who: "FloWrestling" }, src: 2 }
-        - { cells: { item: "Titles", what: "1 team champion and 10 individual national champions", who: "FloWrestling" }, src: 2 }
+        - { cells: { item: "Titles", what: "One team champion and 10 individual national champions", who: "FloWrestling" }, src: 2 }
       note: ["The day-by-day rounds come from FloWrestling. The NCAA has not confirmed them on its championship page."]
       unconfirmed:
         - { label: "Session times", why: "not listed by either source" }

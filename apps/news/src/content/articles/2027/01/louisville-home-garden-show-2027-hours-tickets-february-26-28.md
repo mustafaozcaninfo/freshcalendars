@@ -12,6 +12,7 @@ assets:
   date: "2027-02-26"
   card: { top: "The show opens", big: "Feb. 26", bottom: "Kentucky Exposition Center" }
   art:
+    palette: 16
     kind: list
     title: "Louisville Home Show: Feb. 26-28"
     dek: "Three days at the Kentucky Exposition Center, Friday to Sunday."

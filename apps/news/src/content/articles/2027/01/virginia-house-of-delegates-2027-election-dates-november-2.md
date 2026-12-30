@@ -98,7 +98,7 @@ The department's Upcoming Elections page lists Nov. 2 under "General and Special
 | Fri., Oct. 22, 2027 | Register to vote or update registration | 11 |
 | Tue., Nov. 2, 2027 | General election | 0 |
 
-Weekdays and day counts are computed from the department's dates.
+Weekdays and day counts are computed from the department's dates. The 140 days from the possible primary to the general election are exactly 20 weeks, so both dates fall on a Tuesday.
 
 The registration date falls on a Friday. The department's line for it reads "Register to Vote/Update Registration," so it covers new voters and people changing an existing record.
 

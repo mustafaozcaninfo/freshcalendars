@@ -56,7 +56,7 @@ summary:
 faq:
   - q: "Is Until Dawn 2 coming to PC or PS4?"
     a: "PlayStation's game page lists PS5 as the platform. We have not confirmed any PC or PS4 version from an official source."
-  - q: "What time does Until Dawn 2 unlock?"
+  - q: "What time does Until Dawn 2 go live?"
     a: "A launch hour is not confirmed. The official wording we read gives the date, January 28th 2027, without a clock time."
   - q: "What are the UK and Europe prices?"
     a: "They are not listed here because we have not checked them on a regional PlayStation store. The $49.99 and $59.99 figures are US prices."

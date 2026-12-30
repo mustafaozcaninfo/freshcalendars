@@ -12,6 +12,7 @@ assets:
   date: "2027-04-19"
   card: { top: "Show Me Green holiday", big: "April 19-25", bottom: "Monday to Sunday, 2027" }
   art:
+    palette: 9
     kind: list
     title: "Missouri tax holiday: April 19-25"
     dek: "Energy Star appliances, up to $1,500 each, skip state and local tax."
@@ -142,3 +143,5 @@ The calendar dates stay put under the statute. Weekdays move. If the law stays a
 The 2027 week opens on a Monday. It closes on a Sunday.
 
 Shopping later in the year raises a different question. Our [Black Friday and Cyber Monday 2026 sales tax holiday explainer](/news/black-friday-cyber-monday-2026-sales-tax-holiday/) covers late November 2026.
+
+The printable sheet has a row for each rule, starting with "Eligible goods".

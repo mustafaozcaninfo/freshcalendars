@@ -130,3 +130,5 @@ A full parade-by-parade list for 2027 was missing from at least one place in Dec
 ## Planning around Mardi Gras weekends
 
 The [January 2027 calendar](/january-calendars.html) holds the opening Friday, and the [February 2027 calendar](/february-calendars.html) holds the second weekend and the finale. A free printable has the two timed parades and a blank line for each of the seven parade days: Jan. 29, 30 and 31, then Feb. 5, 6, 7 and 9.
+
+The printable has a notes line for each of these days: Fri., Jan. 29, Sat., Jan. 30, Sun., Jan. 31, Fri., Feb. 5, Sat., Feb. 6, Sun., Feb. 7 and Tue., Feb. 9.

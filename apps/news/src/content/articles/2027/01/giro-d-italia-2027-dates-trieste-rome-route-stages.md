@@ -12,6 +12,7 @@ assets:
   date: "2027-05-08"
   card: { top: "Giro d'Italia 2027", big: "May 8-30", bottom: "Trieste to Rome" }
   art:
+    palette: 12
     kind: timeline
     title: "Giro d'Italia: May 8-30"
     dek: "From Trieste to Rome over 23 days in May 2027."

@@ -121,3 +121,5 @@ From the Sept. 3, 2026 announcement to launch day is 154 days. These counts to T
 Circle the day on a [February 2027 printable calendar](/february-calendars.html), or block out launch week on a [printable weekly calendar](/printable-weekly-calendar.html). The free release sheet holds both dates.
 
 For other titles on the way, see our [2027 video game release calendar](/news/video-game-release-dates-2027-calendar/). PlayStation owners can also read about the [Forza Horizon 6 launch on PS5](/news/forza-horizon-6-ps5-launch-january-26-2027/).
+
+On the printable tracker, the Feb. 5 row carries the note "Includes Asia, Australia and New Zealand".
