@@ -1,16 +1,6 @@
 {
   "experiments": [
     {
-      "slug": "boulder-valley-school-district-calendar-2026-27",
-      "changedAt": "2026-12-13",
-      "what": "title: \"BVSD Calendar 2026-27: Off Nov. 23-27, Spring Break March 15-19\" → \"BVSD Calendar 2026-27: Printable PDF, Spring Break March 15-19\"; description and lede lead with winter break Dec. 21-Jan. 4 and the printable PDF link"
-    },
-    {
-      "slug": "boston-public-schools-calendar-2026-27-breaks",
-      "changedAt": "2026-12-13",
-      "what": "title unchanged; description names the printable PDF, lede leads with winter recess Dec. 24-Jan. 1 and ends with the PDF link, stale Thanksgiving sentence out"
-    },
-    {
       "slug": "morrisons-christmas-opening-hours-2026-boxing-day",
       "changedAt": "2026-12-14",
       "what": "title kept; description to the brief's \"not yet announced\" text (2026 hours not posted by Morrisons), first sentence dated Dec. 14"
