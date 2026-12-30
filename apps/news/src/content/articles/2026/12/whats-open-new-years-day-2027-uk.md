@@ -143,7 +143,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [new-years-day-tv-2027-uk-bbc-one-bbc-two-times, what-changes-january-2027-uk, whats-open-new-years-day-2027-canada-by-province]
+related: [new-years-day-tv-2027-uk-bbc-one-bbc-two-times, what-changes-january-2027-uk, b-and-q-new-year-opening-hours-2027]
 downloads:
   - group: "UK New Year's Day 2027 printables"
     title: "UK New Year's Day 2027: What Is Open on Jan. 1 and Jan. 4"
