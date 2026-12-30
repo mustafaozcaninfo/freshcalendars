@@ -170,10 +170,10 @@ draft: false
 | Tue., Jan. 5 | 8 p.m. | [Will Trent](/news/will-trent-season-5-premiere-january-5-2027-abc/) | ABC | Returning |
 | Tue., Jan. 5 | 9 p.m. | Doc | Fox | Returning |
 | Tue., Jan. 5 | 9 p.m. | [High Potential](/news/high-potential-return-date-january-5-2027-abc/) | ABC | Returning |
-| Tue., Jan. 5 | 10 p.m. | Surviving a Scandal | ABC | New |
+| Tue., Jan. 5 | 10 p.m. | [Surviving a Scandal](/news/surviving-a-scandal-abc-premiere-january-5-2027-episode-guide/) | ABC | New |
 | Wed., Jan. 6 | 8 p.m. | The Masked Singer | Fox | Returning |
 | Wed., Jan. 6 | 8 p.m. | [Shifting Gears](/news/shifting-gears-season-3-premiere-january-6-2027-abc/) | ABC | Returning |
-| Wed., Jan. 6 | 8 p.m. | The Price Is Right at Night | CBS | Returning |
+| Wed., Jan. 6 | 8 p.m. | [The Price Is Right at Night](/news/price-is-right-at-night-2027-january-6-cbs-drew-carey/) | CBS | Returning |
 | Wed., Jan. 6 | 9 p.m. | Baywatch | Fox | New (early airing Sun., Jan. 3) |
 | Wed., Jan. 6 | 9 p.m. | The Rookie | ABC | Returning |
 | Wed., Jan. 6 | 9 p.m. | Stacks of Cash | CBS | New |

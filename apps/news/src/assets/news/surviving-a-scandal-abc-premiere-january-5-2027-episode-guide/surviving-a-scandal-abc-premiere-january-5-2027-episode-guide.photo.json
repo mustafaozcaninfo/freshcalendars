@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:aea707ac-091a-49b5-8a9d-5ced86c7bf9f",
+  "source": "Openverse",
+  "provider": "rawpixel",
+  "title": "Free newspaper stand image",
+  "page": "https://www.rawpixel.com/image/5922233/photo-image-public-domain-free-information",
+  "file": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NjU4MDU2LWltYWdlLWt3dnhsMWVnLmpwZw.jpg",
+  "width": 4608,
+  "height": 3456,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "thumb": "https://api.openverse.org/v1/images/aea707ac-091a-49b5-8a9d-5ced86c7bf9f/thumb/",
+  "author": "Unknown author",
+  "ok": true,
+  "slug": "surviving-a-scandal-abc-premiere-january-5-2027-episode-guide",
+  "fetchedAt": "2026-12-30T21:53:11.168Z",
+  "original": "1024×768",
+  "output": "2400×1350",
+  "cropped": false,
+  "framed": true,
+  "credit": "Photo: Unknown author / rawpixel, edited",
+  "overlay": true
+}

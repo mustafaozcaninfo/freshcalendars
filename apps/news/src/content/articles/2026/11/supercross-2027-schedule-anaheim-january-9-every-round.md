@@ -212,7 +212,7 @@ Pro Motocross runs 11 rounds, per NBC Sports, which says the season holds "220 m
 | 27 | Sat., Aug. 21 | Mechanicsville, MD |
 | 28 | Sat., Aug. 28 | Crawfordsville, IN |
 
-The SMX World Championship ends with three Saturdays on the SuperMotocross site: Playoff 1 on Sept. 11, Playoff 2 on Sept. 18 and the World Championship Final on Sept. 25, all 2027. Each venue is listed as to be announced. For other 2027 motorsport lists, see the [IndyCar schedule](/news/indycar-schedule-2027-17-races-indy-500-may-30/), the [National Association for Stock Car Auto Racing (NASCAR) Cup schedule](/news/nascar-cup-schedule-2027-daytona-500-february-21-full-race-list/) and the [Formula 1 calendar](/news/f1-calendar-2027-race-dates-sprint-weekends-printable/). To place the whole season on one page, use the [2027 printable yearly calendar](/printable-yearly-calendar.html).
+The SMX World Championship ends with three Saturdays on the SuperMotocross site: Playoff 1 on Sept. 11, Playoff 2 on Sept. 18 and the World Championship Final on Sept. 25, all 2027. Each venue is listed as to be announced. For other 2027 motorsport lists, see the [IndyCar schedule](/news/indycar-schedule-2027-17-races-indy-500-may-30/), the [National Association for Stock Car Auto Racing (NASCAR) Cup schedule](/news/nascar-cup-schedule-2027-daytona-500-february-21-full-race-list/) and the [Formula 1 calendar](/news/f1-calendar-2027-race-dates-sprint-weekends-printable/). Bull riding has its own January-to-May list, the [Professional Bull Riders (PBR) 2027 schedule](/news/pbr-2027-schedule-unleash-the-beast-every-event-city/). To place the whole season on one page, use the [2027 printable yearly calendar](/printable-yearly-calendar.html).
 
 ## What is not yet announced for Supercross 2027?
 
