@@ -140,7 +140,7 @@ The Central, Mountain and Pacific times are converted from Eastern, with every z
 | Peach, Fri., Jan. 1 | 4 p.m. | 3 p.m. | 2 p.m. | 1 p.m. |
 | Rose, Fri., Jan. 1 | 8 p.m. | 7 p.m. | 6 p.m. | 5 p.m. |
 
-On Jan. 1 the games start at noon, 4 p.m. and 8 p.m. ET.
+Jan. 1 is a tripleheader. The games start at noon, 4 p.m. and 8 p.m. ET.
 
 ## CFP first-round scores from Dec. 18 and 19
 
@@ -153,7 +153,7 @@ BYU, Iowa, Texas and Miami advanced. NBC Sports reported that Miami's win over T
 | No. 12 Boise State at No. 5 Texas | Sat., Dec. 19, 3:30 p.m. | TNT, truTV, HBO Max | Texas 44, Boise State 18 | Wake Forest, Rose Bowl |
 | No. 10 Texas Tech at No. 7 Miami | Sat., Dec. 19, 7:30 p.m. | TNT, truTV, HBO Max | Miami 35, Texas Tech 33 (2OT) | Utah, Fiesta Bowl |
 
-The Miami game was at Hard Rock Stadium. The other three were on the higher seed's campus.
+The Miami game was at Hard Rock Stadium, and the other three were on the higher seed's campus.
 
 ## Fiesta and Cotton Bowl tickets
 
@@ -169,7 +169,7 @@ Parades and other broadcasts around the Jan. 1 games are in the [New Year's Day 
 | Sugar Bowl semifinal | Fri., Jan. 15, 7:30 p.m. | ABC, ESPN | Caesars Superdome, New Orleans |
 | National championship | Mon., Jan. 25, 7:30 p.m. | ABC, ESPN | Allegiant Stadium, Las Vegas |
 
-The Orange Bowl announced its date and time on June 1, 2026. NBC Sports places the Sugar Bowl at the Caesars Superdome, and ESPN Press Room lists the championship details. The sources reviewed on Dec. 30 do not say which quarterfinal winners meet in which semifinal.
+The Orange Bowl announced its date and time on June 1, 2026. NBC Sports places the Sugar Bowl at the Caesars Superdome, and ESPN Press Room lists the championship details. Which winners meet? The sources reviewed on Dec. 30 do not say which quarterfinals feed which semifinal.
 
 ## Free CFP quarterfinals 2026-27 schedule PDF
 
