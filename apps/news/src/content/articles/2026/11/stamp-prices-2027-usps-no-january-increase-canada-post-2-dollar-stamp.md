@@ -106,7 +106,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [christmas-card-list-printable-2026-mailing-deadlines, usps-holiday-shipping-deadlines-2026, canada-post-holiday-shipping-deadlines-2026-christmas]
+related: [shipping-rate-increases-2027-fedex-january-4-usps-january-17, usps-holiday-shipping-deadlines-2026, canada-post-holiday-shipping-deadlines-2026-christmas]
 draft: false
 downloads:
   - group: "Stamp Price Dates 2026-2027 printables"
