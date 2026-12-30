@@ -59,7 +59,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [college-basketball-2026-27-key-dates-season-start-march-madness-printable, march-madness-2027-printable-bracket, nba-all-star-2027-date-phoenix-rising-stars-schedule]
+related: [college-basketball-2026-27-key-dates-season-start-march-madness-printable, pwhl-schedule-2027-every-game-times-takeover-tour, nba-all-star-2027-date-phoenix-rising-stars-schedule]
 assets:
   overlay: true
   kicker: "Unrivaled 2027, Jan. 8 to March 5"

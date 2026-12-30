@@ -101,7 +101,7 @@ The break began before Thanksgiving, in November. ABC's show page lists the seas
 
 ## 9-1-1 return date 2027 and 9-1-1: Nashville
 
-9-1-1 opens the night at 8 p.m. ET with the midseason return of Season 10. ABC's press site [lists the Jan. 7 episode](https://www.detpress.com/abc/shows/9-1-1/episodes) as 1007, "Old Wounds." The one before it, 1006, "Et Tu?", carries an air date of Nov. 19, 2026.
+[9-1-1 opens the night at 8 p.m. ET](/news/9-1-1-return-date-january-7-2027-abc/) with the midseason return of Season 10. ABC's press site [lists the Jan. 7 episode](https://www.detpress.com/abc/shows/9-1-1/episodes) as 1007, "Old Wounds." The one before it, 1006, "Et Tu?", carries an air date of Nov. 19, 2026.
 
 9-1-1: Nashville follows at 9 p.m. ET, returning in its second season. Watching all three live means starting at 8 p.m. ET and staying for Grey's at 10.
 

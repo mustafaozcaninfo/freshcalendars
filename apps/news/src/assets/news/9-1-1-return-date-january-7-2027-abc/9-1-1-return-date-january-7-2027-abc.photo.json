@@ -1,0 +1,22 @@
+{
+  "ref": "openverse:bb473535-341f-4ff3-932d-dcb5741c2f7f",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "LAFD Engine 203",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=81316691",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/5/5f/LAFD_Engine_203.jpg",
+  "width": 5184,
+  "height": 3888,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/bb473535-341f-4ff3-932d-dcb5741c2f7f/thumb/",
+  "author": "Jason Lawrence",
+  "ok": true,
+  "slug": "9-1-1-return-date-january-7-2027-abc",
+  "fetchedAt": "2026-12-30T03:47:45.869Z",
+  "original": "5184×3888",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Jason Lawrence / wikimedia, cropped, edited",
+  "overlay": true
+}
