@@ -3,7 +3,7 @@ title: "World Juniors 2027 Schedule: Canada, USA Times, Dec. 26-Jan. 5"
 description: "Canada plays Czechia Dec. 31 at 6 p.m. ET at the World Juniors 2027. Scores through Dec. 29, USA game times and a free printable schedule."
 type: news
 publishedAt: "2026-10-31T19:44:00-04:00"
-updatedAt: "2026-12-29T21:27:27-05:00"
+updatedAt: "2026-12-29T23:12:06-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["world juniors 2027 schedule", "world junior hockey championship 2027 schedule", "canada world juniors schedule", "wjc 2027 edmonton red deer"]
@@ -128,7 +128,7 @@ assets:
       - ["Tue., Dec. 29, 2026", "1:00 p.m. ET (11:00 a.m. MT) Czechia 4, Switzerland 1, Edmonton"]
       - ["Tue., Dec. 29, 2026", "3:30 p.m. ET (1:30 p.m. MT) United States 2, Finland 1 (OT), Red Deer"]
       - ["Tue., Dec. 29, 2026", "6:00 p.m. ET (4:00 p.m. MT) Canada 7, Norway 1, Edmonton"]
-      - ["Tue., Dec. 29, 2026", "8:30 p.m. ET (6:30 p.m. MT) Sweden vs Germany, Red Deer"]
+      - ["Tue., Dec. 29, 2026", "8:30 p.m. ET (6:30 p.m. MT) Sweden 2, Germany 1, Red Deer"]
       - ["Wed., Dec. 30, 2026", "2:00 p.m. ET (noon MT) Norway vs Latvia, Edmonton"]
       - ["Wed., Dec. 30, 2026", "5:30 p.m. ET (3:30 p.m. MT) Germany vs Slovakia, Red Deer"]
       - ["Thu., Dec. 31, 2026", "1:00 p.m. ET (11:00 a.m. MT) Latvia vs Switzerland, Edmonton"]
@@ -171,7 +171,7 @@ Scores are final results through Dec. 29, winner first, as listed by NHL.com; OT
 | Tue., Dec. 29 | Switzerland vs Czechia | Czechia 4, Switzerland 1 | Edmonton | 1:00 p.m. | 11:00 a.m. | 10:00 a.m. | 2:00 p.m. |
 | Tue., Dec. 29 | Finland vs USA | United States 2, Finland 1 (OT) | Red Deer | 3:30 p.m. | 1:30 p.m. | 12:30 p.m. | 4:30 p.m. |
 | Tue., Dec. 29 | Norway vs Canada | Canada 7, Norway 1 | Edmonton | 6:00 p.m. | 4:00 p.m. | 3:00 p.m. | 7:00 p.m. |
-| Tue., Dec. 29 | Sweden vs Germany | To play | Red Deer | 8:30 p.m. | 6:30 p.m. | 5:30 p.m. | 9:30 p.m. |
+| Tue., Dec. 29 | Sweden vs Germany | Sweden 2, Germany 1 | Red Deer | 8:30 p.m. | 6:30 p.m. | 5:30 p.m. | 9:30 p.m. |
 | Wed., Dec. 30 | Norway vs Latvia | To play | Edmonton | 2:00 p.m. | noon | 11:00 a.m. | 3:00 p.m. |
 | Wed., Dec. 30 | Germany vs Slovakia | To play | Red Deer | 5:30 p.m. | 3:30 p.m. | 2:30 p.m. | 6:30 p.m. |
 | Thu., Dec. 31 | Latvia vs Switzerland | To play | Edmonton | 1:00 p.m. | 11:00 a.m. | 10:00 a.m. | 2:00 p.m. |
