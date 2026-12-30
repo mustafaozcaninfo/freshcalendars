@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-30T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-30T17:00 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 93% (62 of 67 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 91% (61 of 67 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -335,25 +335,24 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 67 that are 7 to 21 days old): 85 Submitted and indexed, 5 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 67 that are 7 to 21 days old): 84 Submitted and indexed, 6 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/waffle-answer-hints-today-december-9-2026-1783/ (Excluded by ‘noindex’ tag), 21 days old
-- not indexed: /news/nyt-strands-hints-answers-december-11-2026-1013/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/contexto-answer-hints-december-12-2026-1546/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-mini-crossword-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 18 days old
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-december-15-2026-813/ (Excluded by ‘noindex’ tag), 15 days old
+- not indexed: /news/wordle-hint-answer-today-december-11-2026-2001/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-letter-boxed-answer-hints-december-12-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/nyt-connections-hints-answers-december-13-2026-1281/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/blossom-word-game-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/nyt-crossword-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/waffle-answer-hints-today-december-13-2026-1787/ (Excluded by ‘noindex’ tag), 17 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 7,995 URLs submitted, last read 2026-12-29
+- /sitemap.xml: 0 errors, 0 warnings, 7,973 URLs submitted, last read 2026-12-30
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-28
-- /news/news-sitemap.xml: 0 errors, 0 warnings, 143 URLs submitted, last read 2026-12-29
-- /news/sitemap.xml: 0 errors, 0 warnings, 2,248 URLs submitted, last read 2026-12-30
+- /news/news-sitemap.xml: 0 errors, 0 warnings, 152 URLs submitted, last read 2026-12-30
+- /news/sitemap.xml: 0 errors, 0 warnings, 2,290 URLs submitted, last read 2026-12-30
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- boulder-valley-school-district-calendar-2026-27 (changed 2026-12-13): before 0 clicks, 527 impressions, CTR 0%, position 11; after 0 clicks, 560 impressions, CTR 0%, position 6.2
-- boston-public-schools-calendar-2026-27-breaks (changed 2026-12-13): before 1 clicks, 467 impressions, CTR 0.21%, position 18.2; after 0 clicks, 339 impressions, CTR 0%, position 16.4
 - morrisons-christmas-opening-hours-2026-boxing-day (changed 2026-12-14): before 16 clicks, 1,193 impressions, CTR 1.34%, position 10.4; after: not yet (13 of 15 days)
 - toby-carvery-christmas-menu-2026 (changed 2026-12-14): before 0 clicks, 336 impressions, CTR 0%, position 12.5; after: not yet (13 of 15 days)
 - social-security-cola-2027-scams-increase-chart (changed 2026-12-14): before 0 clicks, 8 impressions, CTR 0%, position 5.6; after: not yet (13 of 15 days)

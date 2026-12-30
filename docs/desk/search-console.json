@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:14:31.060Z",
+ "generatedAt": "2026-12-30T17:00:33.403Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "93% (62 of 67 sampled)",
+   "value": "91% (61 of 67 sampled)",
    "pass": true
   },
   {
@@ -2487,42 +2487,48 @@
  "indexed": {
   "checked": 67,
   "sampled": 90,
-  "indexed": 62,
+  "indexed": 61,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-9-2026-1783/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 21
-   },
-   {
-    "url": "https://freshcalendars.com/news/nyt-strands-hints-answers-december-11-2026-1013/",
+    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-11-2026-2001/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 20
    },
    {
-    "url": "https://freshcalendars.com/news/contexto-answer-hints-december-12-2026-1546/",
+    "url": "https://freshcalendars.com/news/nyt-letter-boxed-answer-hints-december-12-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-12-2026/",
+    "url": "https://freshcalendars.com/news/nyt-connections-hints-answers-december-13-2026-1281/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 18
    },
    {
-    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-15-2026-813/",
+    "url": "https://freshcalendars.com/news/blossom-word-game-answers-december-12-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
-    "age": 15
+    "age": 18
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-13-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 18
+   },
+   {
+    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-13-2026-1787/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 17
    }
   ],
   "states": {
-   "Submitted and indexed": 85,
-   "Excluded by ‘noindex’ tag": 5
+   "Submitted and indexed": 84,
+   "Excluded by ‘noindex’ tag": 6
   },
   "unknown": 0
  },
@@ -2531,8 +2537,8 @@
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-29T11:21:10.533Z",
-   "submitted": 7995
+   "lastDownloaded": "2026-12-30T14:34:06.734Z",
+   "submitted": 7973
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2545,54 +2551,18 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-29T14:05:05.151Z",
-   "submitted": 143
+   "lastDownloaded": "2026-12-30T16:57:33.025Z",
+   "submitted": 152
   },
   {
    "path": "https://freshcalendars.com/news/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-30T00:33:42.231Z",
-   "submitted": 2248
+   "submitted": 2290
   }
  ],
  "experiments": [
-  {
-   "slug": "boulder-valley-school-district-calendar-2026-27",
-   "changedAt": "2026-12-13",
-   "what": "title: \"BVSD Calendar 2026-27: Off Nov. 23-27, Spring Break March 15-19\" → \"BVSD Calendar 2026-27: Printable PDF, Spring Break March 15-19\"; description and lede lead with winter break Dec. 21-Jan. 4 and the printable PDF link",
-   "before": {
-    "clicks": 0,
-    "impressions": 527,
-    "ctr": 0,
-    "position": 11
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 560,
-    "ctr": 0,
-    "position": 6.2
-   },
-   "daysAfter": 14
-  },
-  {
-   "slug": "boston-public-schools-calendar-2026-27-breaks",
-   "changedAt": "2026-12-13",
-   "what": "title unchanged; description names the printable PDF, lede leads with winter recess Dec. 24-Jan. 1 and ends with the PDF link, stale Thanksgiving sentence out",
-   "before": {
-    "clicks": 1,
-    "impressions": 467,
-    "ctr": 0.21,
-    "position": 18.2
-   },
-   "after": {
-    "clicks": 0,
-    "impressions": 339,
-    "ctr": 0,
-    "position": 16.4
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "morrisons-christmas-opening-hours-2026-boxing-day",
    "changedAt": "2026-12-14",
