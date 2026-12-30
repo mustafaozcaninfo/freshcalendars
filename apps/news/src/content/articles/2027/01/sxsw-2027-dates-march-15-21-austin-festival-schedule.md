@@ -60,7 +60,7 @@ assets:
     group: sxsw-2027
     title: "SXSW 2027 Dates in Austin, by Festival"
     subtitle: "Opening day of each festival, with its full date range"
-    note: "Source: SXSW official website, sxsw.com, checked Dec. 30, 2026."
+    note: "Source: SXSW official website, sxsw.com."
     description: "Dates for SXSW 2027 in Austin: Innovation Conference, Music Festival & Conference and Comedy Festival, with space for your plans."
     alt: "Printable SXSW 2027 dates sheet listing each festival in Austin in March"
     data:
