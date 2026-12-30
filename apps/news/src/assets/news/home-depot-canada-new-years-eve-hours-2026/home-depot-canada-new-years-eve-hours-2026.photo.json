@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:1f7e4ecb-bf00-4ac4-b1b2-725554bed600",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Hardware aisle (6882762969)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=126385475",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/82/Hardware_aisle_%286882762969%29.jpg",
+  "width": 3648,
+  "height": 2736,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/1f7e4ecb-bf00-4ac4-b1b2-725554bed600/thumb/",
+  "author": "Jeff Keyzer from Seattle, WA, USA",
+  "authorUrl": "https://www.flickr.com/people/28042570@N08",
+  "ok": true,
+  "slug": "home-depot-canada-new-years-eve-hours-2026",
+  "fetchedAt": "2026-12-29T23:53:52.631Z",
+  "original": "3648×2736",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Jeff Keyzer from Seattle, WA, USA / wikimedia, cropped, edited",
+  "overlay": true
+}

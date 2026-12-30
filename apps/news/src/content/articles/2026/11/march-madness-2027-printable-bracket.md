@@ -60,7 +60,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [college-basketball-2026-27-key-dates-season-start-march-madness-printable, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi, super-bowl-lxi-squares-2027]
+related: [college-basketball-2026-27-key-dates-season-start-march-madness-printable, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi, unrivaled-2027-schedule-all-56-games-boston-january-8]
 downloads:
   - group: "March Madness 2027 printables"
     title: "March Madness 2027 Printable Bracket"

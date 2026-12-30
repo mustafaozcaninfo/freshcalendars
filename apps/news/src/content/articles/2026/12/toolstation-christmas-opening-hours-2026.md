@@ -93,7 +93,7 @@ internalLinks:
     label: "When is Boxing Day in the UK?"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [ikea-uk-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, john-lewis-christmas-opening-hours-2026]
+related: [ikea-uk-christmas-opening-hours-2026-boxing-day, uk-christmas-bank-holidays-2026-boxing-day-substitute-december-28, b-and-q-new-year-opening-hours-2027]
 downloads:
   - group: "Toolstation Christmas Hours 2026-27 printables"
     title: "Toolstation Christmas Hours 2026-27: Store Hours by Day"

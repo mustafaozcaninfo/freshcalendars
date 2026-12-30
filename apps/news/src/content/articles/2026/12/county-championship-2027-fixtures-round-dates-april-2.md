@@ -49,7 +49,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/september-calendars.html"
     label: "September 2027 printable calendar"
-related: [england-cricket-fixtures-2027-ashes-dates, super-league-2027-round-1-fixtures-kick-off-times-tv]
+related: [england-cricket-fixtures-2027-ashes-dates, super-league-2027-round-1-fixtures-kick-off-times-tv, sa20-2027-schedule-all-34-matches-sast-uk-et-times]
 assets:
   overlay: true
   kicker: "County cricket 2027, from April 2"

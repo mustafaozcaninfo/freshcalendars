@@ -1,8 +1,9 @@
 ---
 title: "Grocery Stores Open New Year's Day 2027: 16 Chains Checked"
-description: "Grocery stores open New Year's Day 2027 include Walmart and Target. Dec. 31 closings and Jan. 1 status for 16 chains, with sources and a free printable."
+description: "Grocery stores open New Year's Day 2027: Walmart, Target, Publix and Safeway. Closed: Costco, Sam's Club, and the Aldi and Trader Joe's stores we checked."
 type: news
 publishedAt: "2026-12-29T15:00:00-05:00"
+updatedAt: "2026-12-29T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["grocery stores open new year's day 2027", "is the grocery store open on new year's day", "grocery stores open new year's eve 2026", "what grocery stores are closed on new year's day"]
@@ -18,7 +19,7 @@ assets:
     group: grocery-new-years-2027
     title: "Grocery Stores New Year's Hours 2027 by Chain"
     subtitle: "Thu., Dec. 31, 2026 and Fri., Jan. 1, 2027, with one-store entries named"
-    note: "Source: Walmart, Target, Publix, Whole Foods, Trader Joe's, Wegmans, Sprouts and Costco pages; FOX 35 Orlando and ClickOnDetroit (last year's Aldi and Meijer reports)."
+    note: "Source: Walmart, Target, Publix, Whole Foods, Safeway, Trader Joe's, Wegmans, Sprouts, Aldi, Costco and Sam's Club pages or releases; ClickOnDetroit (last year's Meijer report)."
     description: "One-page New Year's grocery hours card: Dec. 31 closing times and Jan. 1, 2027 status for 16 chains, with lines for your own store."
     alt: "Printable table of grocery stores open on New Year's Day 2027 with Dec. 31 closing times and Jan. 1 status by chain"
     data:
@@ -31,42 +32,47 @@ assets:
         - cells: { chain: "Walmart", eve: "Regular hours", day: "Regular hours" }
           src: 1
           quote: "Friday, January 1, 2027 \u2013 New Year's Day: Stores open and close at their regular hours."
-        - cells: { chain: "Target", eve: "All stores open", day: "Hours vary by location" }
+        - cells: { chain: "Target", eve: "All open; 5 checked close 9 p.m.", day: "Hours vary; 5 checked close 8-11 p.m." }
           src: 2
-          quote: "All stores open ... Store hours vary by location"
+          quote: "All stores open ... Store hours vary by location ... Thursday, December 31 7am open • 9pm close. Friday, January 1 7am open • 8pm close ... 11pm close."
         - cells: { chain: "Publix", eve: "Closes 9 p.m.", day: "Adjusted hours" }
           src: 3
           quote: "All stores will close at 9 p.m. on New Year's Eve and will have adjusted hours on New Year's Day."
         - cells: { chain: "Whole Foods, 9 stores", eve: "8 close 9 p.m.; 1 at 3 p.m.", day: "9 a.m. to 8 p.m." }
           src: 4
           quote: "\"startTime\":\"2026-12-31T12:00:00Z\",\"endTime\":\"2026-12-31T20:00:00Z\" ... \"startTime\":\"2026-12-31T12:00:00Z\",\"endTime\":\"2027-01-01T02:00:00Z\" ... \"startTime\":\"2027-01-01T14:00:00Z\",\"endTime\":\"2027-01-02T01:00:00Z\""
-        - cells: { chain: "Trader Joe's, D.C. store 653", eve: "9 a.m. to 5 p.m.", day: "Closed" }
-          src: 13
-          quote: "Thursday, 2026-12-31: 9:00 AM - 5:00 PM ... Friday, 2027-01-01: Closed."
+        - cells: { chain: "Safeway, 14 stores", eve: "13 listed: close 10 p.m.-1 a.m. or 24 hours", day: "All open; hours differ; 8 pharmacies closed" }
+          src: 16
+          quote: "Store hours: Dec. 31 6 a.m.-10 p.m.; Jan. 1 6 a.m.-10 p.m. ... Open 24 hours ... 5 a.m.-2 a.m. ... Pharmacy hours: Jan. 1 Closed."
         - cells: { chain: "Wegmans, Brooklyn store", eve: "Closes 8 p.m.", day: "Reopens 7 a.m." }
-          src: 14
+          src: 13
           quote: "Our stores will close Thursday, December 31 at 8pm. We will reopen on Friday, January 1 at 7:00am."
         - cells: { chain: "Sprouts", eve: "7 a.m. to 8 p.m.", day: "7 a.m. to 10 p.m." }
-          src: 15
+          src: 14
           quote: "New Year's Eve: 7am–8pm ... New Year's Day: 7am–10pm (Regular store hours)"
-        - cells: { chain: "Costco, San Antonio 689", eve: "10 a.m. to 6 p.m.", day: "Closed" }
-          src: 16
-          quote: "New Year's Eve 10:00am-6:00pm ... New Year's Day Closed"
-        - cells: { chain: "Aldi (last year)", eve: "Closed early", day: "Closed" }
-          src: 18
-          quote: "Aldi closes early on New Year's Eve and is closed on New Year's Day. ... New Year's Day: Closed"
-        - cells: { chain: "Meijer (last year)", eve: "Not yet announced", day: "Open" }
+        - cells: { chain: "Trader Joe's, 13 stores", eve: "Open until 5 p.m.", day: "Closed" }
+          src: 17
+          quote: "Thursday, 2026-12-31: 9:00 AM - 5:00 PM ... Friday, 2027-01-01: Closed."
+        - cells: { chain: "Aldi, 3 stores", eve: "All 3 close 7 p.m.", day: "Closed" }
+          src: 19
+          quote: "Thu 12/31/2026 8:30am - 7:00pm Special Opening Hours Fri 01/01/2027 closed Special Opening Hours"
+        - cells: { chain: "Costco", eve: "10 a.m. to 6 p.m. (San Antonio 689)", day: "Closed (U.S. warehouses)" }
           src: 22
+          quote: "New Year's Day, Easter Sunday, Memorial Day, Independence Day, Labor Day, Thanksgiving Day and Christmas Day."
+        - cells: { chain: "Sam's Club (Oct. 2025 policy)", eve: "Open until 8 p.m.", day: "Closed" }
+          src: 23
+          quote: "Clubs will remain open until 8 p.m. on Memorial Day, July 4, Labor Day, and New Year's Eve. ... we will remain closed on New Year's Day"
+        - cells: { chain: "Meijer (last year)", eve: "Not confirmed", day: "Open" }
+          src: 24
           quote: "Stores open on New Year's Day"
       note: "Write your store's hours. Dec. 31: ______ Jan. 1: ______"
       unconfirmed:
-        - { label: "Kroger, Sam's Club, BJ's, H-E-B and ShopRite", why: "No 2026-27 New Year's hours read on Dec. 29" }
-        - { label: "Safeway", why: "Holiday hours are listed on each store's page" }
+        - { label: "Kroger, BJ's, H-E-B and ShopRite", why: "No 2026-27 New Year's hours confirmed on Dec. 29" }
 hero:
   src: ../../../../assets/news/grocery-stores-open-new-years-day-2027-by-chain/grocery-stores-open-new-years-day-2027-by-chain.webp
   alt: "Produce section of a Publix supermarket, a file photo for grocery stores open New Year's Day 2027"
   caption: "Produce section of a Publix supermarket; file photo illustrating grocery shopping on New Year's Day."
-  credit: "Photo: Nielsoncaetanosalmeron / Wikimedia Commons, edited"
+  credit: "Photo: Nielsoncaetanosalmeron / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY 4.0"
     url: "https://creativecommons.org/licenses/by/4.0"
@@ -82,15 +88,15 @@ downloads:
     png: "/news/downloads/grocery-new-years-2027/grocery-stores-new-years-hours-2027.png"
     pages: 1
 summary:
-  - "Walmart lists regular hours and Target lists open stores, with hours by location, for Friday, Jan. 1, 2027."
-  - "Nine Whole Foods store pages read Dec. 29 list 9 a.m. to 8 p.m. on Jan. 1."
-  - "A Washington Trader Joe's page and a San Antonio Costco warehouse page list New Year's Day as closed."
-  - "Kroger, Sam's Club, BJ's, H-E-B and ShopRite have no 2026-27 New Year's hours in this list."
+  - "Walmart, Target, Publix, Whole Foods, Safeway, Sprouts and the Brooklyn Wegmans list opening on Friday, Jan. 1, 2027, some for checked stores only."
+  - "Costco's U.S. warehouses are closed Jan. 1, and Sam's Club's holiday policy from October 2025 keeps its clubs closed."
+  - "All 13 Trader Joe's and all three Aldi store pages we checked list New Year's Day as closed."
+  - "Kroger, BJ's, H-E-B, ShopRite and Meijer have no confirmed 2026-27 New Year's hours here."
 faq:
   - q: "Is the grocery store open on New Year's Day?"
     a: "It depends on the chain and sometimes on the store. Check your own store's page for Jan. 1, especially if the chain's entry above comes from one location or from last year."
   - q: "Can I still shop on the evening of Dec. 31?"
-    a: "At Publix and eight of the nine Whole Foods stores we read, until 9 p.m. Sprouts and the Brooklyn Wegmans list 8 p.m."
+    a: "At Publix, eight of nine Whole Foods stores and five Target stores we checked, until 9 p.m. Closing times at Safeway stores with Dec. 31 hours run from 10 p.m. to 1 a.m., and one is open 24 hours."
   - q: "Will grocery stores be back to normal on Jan. 2, 2027?"
     a: "Jan. 2 is a Saturday, not a holiday. The nine Whole Foods pages show their usual hours that day; no other chain's Jan. 2 hours are given here."
 sources:
@@ -141,10 +147,6 @@ sources:
     url: "https://www.wholefoodsmarket.com/stores/pasadena"
     publisher: "Whole Foods Market"
     date: "2026-12-29"
-  - title: "Washington - 25th St (653) | Trader Joe's"
-    url: "https://locations.traderjoes.com/dc/washington/653/"
-    publisher: "Trader Joe's"
-    date: "2026-12-29"
   - title: "Brooklyn | Wegmans store page"
     url: "https://www.wegmans.com/stores/brooklyn-ny"
     publisher: "Wegmans"
@@ -158,22 +160,33 @@ sources:
     url: "https://local.safeway.com/"
     publisher: "Safeway"
     date: "2026-12-29"
-  - title: "Grocery store hours: What's open on New Year's Eve, New Year's Day?"
-    url: "https://www.fox35orlando.com/news/grocery-store-hours-new-years-eve-2026"
-    publisher: "FOX 35 Orlando"
-    date: "2025-12-30"
-  - title: "What's open and closed on New Year's Day 2026"
-    url: "https://abc7ny.com/post/whats-open-closed-new-years-eve-day-2026/18319051/"
-    publisher: "CNN via ABC7 New York"
-    date: "2025-12-30"
-  - title: "What's open and closed on New Year's Eve and New Year's Day 2026"
-    url: "https://abc7.com/post/whats-open-closed-new-years-eve-day-2026/18319051/"
-    publisher: "CNN via ABC7 Los Angeles"
-    date: "2025-12-30"
-  - title: "Everything to Know About Trader Joe's New Year's Hours"
-    url: "https://www.aol.com/articles/everything-know-trader-joes-years-062500311.html"
-    publisher: "Parade via AOL"
-    date: "2025-12-31"
+  - title: "72nd & Broadway (542)"
+    url: "https://locations.traderjoes.com/ny/new-york/542/"
+    publisher: "Trader Joe's"
+    date: "2026-12-29"
+  - title: "South Burlington (527)"
+    url: "https://locations.traderjoes.com/vt/south-burlington/527/"
+    publisher: "Trader Joe's"
+    date: "2026-12-29"
+  - title: "ALDI in South Plainfield"
+    url: "https://www.aldi.us/store/aldi/pages/locator/l/nj/south-plainfield/907-oak-tree-ave/f388"
+    publisher: "Aldi"
+    date: "2026-12-29"
+  - title: "ALDI in Rensselaer"
+    url: "https://www.aldi.us/store/aldi/pages/locator/l/ny/rensselaer/500-n-greenbush-rd/fe83"
+    publisher: "Aldi"
+    date: "2026-12-29"
+  - title: "ALDI in Tampa"
+    url: "https://www.aldi.us/store/aldi/pages/locator/l/fl/tampa/2100-w-swann-ave/fn41"
+    publisher: "Aldi"
+    date: "2026-12-29"
+  - title: "Holiday closures"
+    url: "https://customerservice.costco.com/app/answers/answer_view/a_id/701/"
+    publisher: "Costco Wholesale"
+  - title: "Sam's Club Says 'Yes AND' to Easier Holidays With Expanded Access and the Best Membership Deal of the Season"
+    url: "https://corporate.walmart.com/about/samsclub/news/2025/10/13/sams-club-says-yes-and-to-easier-holidays-with-expanded-access-and-the-best-membership-deal-of-the-season"
+    publisher: "Sam's Club"
+    date: "2025-10-13"
   - title: "What's open, closed on New Year's Day in Michigan? Here's a list"
     url: "https://www.clickondetroit.com/news/local/2025/12/31/whats-open-closed-on-new-years-day-in-michigan-heres-a-list"
     publisher: "ClickOnDetroit (WDIV)"
@@ -185,9 +198,6 @@ sources:
   - title: "Kroger Holiday Hours"
     url: "https://www.kroger.com/f/holiday-hours"
     publisher: "Kroger"
-  - title: "Sam's Club Hours"
-    url: "https://help.samsclub.com/app/answers/detail/a_id/171"
-    publisher: "Sam's Club"
   - title: "BJ's Wholesale Club Newsroom"
     url: "https://newsroom.bjs.com/"
     publisher: "BJ's Wholesale Club"
@@ -197,6 +207,26 @@ sources:
   - title: "ShopRite"
     url: "https://www.shoprite.com/"
     publisher: "ShopRite"
+  - title: "Target Minneapolis, Nicollet Mall store page, 900 Nicollet Mall, Minneapolis, MN 55403"
+    url: "https://www.target.com/sl/-/1375"
+    publisher: "Target"
+    date: "2026-12-29"
+  - title: "Target Minneapolis NE store page, 1650 New Brighton Blvd, Minneapolis, MN 55413"
+    url: "https://www.target.com/sl/-/1095"
+    publisher: "Target"
+    date: "2026-12-29"
+  - title: "Target Manhattan, Herald Square store page, 112 W 34th St, New York, NY 10120"
+    url: "https://www.target.com/sl/-/3277"
+    publisher: "Target"
+    date: "2026-12-29"
+  - title: "Target Chicago, State Street store page, 1 S State St, Chicago, IL 60603"
+    url: "https://www.target.com/sl/-/2799"
+    publisher: "Target"
+    date: "2026-12-29"
+  - title: "Target Central Islip, N.Y. store page, 160 N Research Pl, Central Islip, NY 11722"
+    url: "https://www.target.com/sl/-/2102"
+    publisher: "Target"
+    date: "2026-12-29"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -210,63 +240,60 @@ related: [whats-open-new-years-eve-new-years-day-2027, is-walmart-open-new-years
 draft: false
 ---
 
-**Walmart and Target stores are open on New Year's Day, Friday, Jan. 1, 2027, according to both companies' 2026 holiday pages, and Publix says its stores will have adjusted hours.** Hours can differ by store. Trader Joe's and Costco each have a store page showing a closure that day.
+**On New Year's Day, Friday, Jan. 1, 2027, Walmart, Target, Publix, Whole Foods, Safeway, Sprouts and the Brooklyn Wegmans list opening, while Costco, Sam's Club and the Trader Joe's and Aldi stores we checked are closed.** Costco's closure covers all U.S. warehouses; Sam's Club's comes from a company policy from October 2025. Hours can differ by store.
 
 ## Grocery store hours on New Year's Eve and New Year's Day by chain
 
 | Chain | Thu., Dec. 31, 2026 | Fri., Jan. 1, 2027 | Source |
 |---|---|---|---|
 | [Walmart](https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours) ([our story](/news/is-walmart-open-new-years-day-2027-new-years-eve-hours/)) | Regular hours | Regular hours | Walmart holiday page, 2026 |
-| [Target](https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information) ([our story](/news/is-target-open-new-years-day-2027-new-years-eve-hours/)) | All stores open | Open; hours vary by location | Target fact sheet, 2026 |
+| [Target](https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information) ([our story](/news/is-target-open-new-years-day-2027-new-years-eve-hours/)) | All stores open; 5 checked close 9 p.m. | Hours vary; 5 checked close 8 to 11 p.m. | Target fact sheet and five store pages |
 | [Publix](https://www.publix.com/status) ([our story](/news/is-publix-open-new-years-day-2027-new-years-eve-hours/)) | Closes 9 p.m. | Adjusted hours | Publix Store Status, 2026 |
 | [Whole Foods](https://www.wholefoodsmarket.com/stores/bryantpark) ([our story](/news/is-whole-foods-open-new-years-day-2027-new-years-eve-hours/)) | 8 of 9 stores close 9 p.m.; Bryant Park 3 p.m. | 9 a.m. to 8 p.m. at all 9 | Nine store pages, read Dec. 29 |
-| [Trader Joe's](https://locations.traderjoes.com/dc/washington/653/) ([our story](/news/is-trader-joes-open-new-years-day-2027-new-years-eve-hours/)) | 9 a.m. to 5 p.m. at store 653 | Closed at store 653 | Washington, D.C., store page |
+| [Safeway](https://local.safeway.com/) ([our story](/news/is-safeway-open-new-years-day-2027-new-years-eve-hours/)) | 13 stores close 10 p.m. to 1 a.m. or run 24 hours | 14 stores open; hours differ | 14 store pages, read Dec. 29 |
 | [Wegmans](https://www.wegmans.com/stores/brooklyn-ny) | Closes 8 p.m. (Brooklyn) | Reopens 7 a.m. (Brooklyn) | Brooklyn store page |
 | [Sprouts Farmers Market](https://www.sprouts.com/faqs/what-are-sprouts-holiday-hours/) | 7 a.m. to 8 p.m. | 7 a.m. to 10 p.m. (regular) | Holiday-hours page, no year printed |
-| [Costco](https://www.costco.com/warehouse-locations/warehouse-689.html) ([closures](/news/costco-holiday-hours-closures-2026-2027/)) | 10 a.m. to 6 p.m. (San Antonio) | Closed (San Antonio) | Warehouse 689 page, no year printed |
-| [Safeway](https://local.safeway.com/) ([our story](/news/is-safeway-open-new-years-day-2027-new-years-eve-hours/)) | Listed on each store page | Listed on each store page | Safeway store pages |
-| [Aldi](https://www.fox35orlando.com/news/grocery-store-hours-new-years-eve-2026) ([our story](/news/is-aldi-open-new-years-day-2027-new-years-eve-hours/)) | 2026-27 not posted; closed early in 2025 | Not posted; closed Jan. 1, 2026 | FOX 35 and CNN, last year |
-| [Meijer](https://www.clickondetroit.com/news/local/2025/12/31/whats-open-closed-on-new-years-day-in-michigan-heres-a-list) ([our story](/news/is-meijer-open-new-years-day-2027-new-years-eve-hours/)) | Not yet announced | Not posted; open Jan. 1, 2026 | ClickOnDetroit and Parade, last year |
-| [Kroger](https://www.kroger.com/f/holiday-hours) | Not yet announced | Not yet announced | No 2026-27 hours read |
-| [Sam's Club](https://help.samsclub.com/app/answers/detail/a_id/171) | Not yet announced | Not yet announced | No 2026-27 hours read |
-| [BJ's Wholesale Club](https://newsroom.bjs.com/) | Not yet announced | Not yet announced | No 2026-27 hours read |
-| [H-E-B](https://www.heb.com/) | Not yet announced | Not yet announced | No 2026-27 hours read |
-| [ShopRite](https://www.shoprite.com/) | Not yet announced | Not yet announced | No 2026-27 hours read |
+| [Trader Joe's](https://locations.traderjoes.com/ny/new-york/542/) ([our story](/news/is-trader-joes-open-new-years-day-2027-new-years-eve-hours/)) | Open until 5 p.m. | Closed | 13 store pages checked |
+| [Aldi](https://www.aldi.us/store/aldi/pages/locator/l/ny/rensselaer/500-n-greenbush-rd/fe83) ([our story](/news/is-aldi-open-new-years-day-2027-new-years-eve-hours/)) | All 3 close 7 p.m. | Closed | 3 store pages checked |
+| [Costco](https://customerservice.costco.com/app/answers/answer_view/a_id/701/) ([closures](/news/costco-holiday-hours-closures-2026-2027/)) | 10 a.m. to 6 p.m. (San Antonio 689) | Closed (U.S. warehouses) | Customer service and warehouse pages |
+| [Sam's Club](https://corporate.walmart.com/about/samsclub/news/2025/10/13/sams-club-says-yes-and-to-easier-holidays-with-expanded-access-and-the-best-membership-deal-of-the-season) | Open until 8 p.m. | Closed | Company release, Oct. 13, 2025 |
+| [Meijer](https://www.clickondetroit.com/news/local/2025/12/31/whats-open-closed-on-new-years-day-in-michigan-heres-a-list) ([our story](/news/is-meijer-open-new-years-day-2027-new-years-eve-hours/)) | Not confirmed | Not confirmed; open Jan. 1, 2026 | ClickOnDetroit and Parade, last year |
+| [Kroger](https://www.kroger.com/f/holiday-hours) | Not confirmed | Not confirmed | Page could not be opened |
+| [BJ's Wholesale Club](https://newsroom.bjs.com/) | Not confirmed | Not confirmed | Page could not be opened |
+| [H-E-B](https://www.heb.com/) | Not confirmed | Not confirmed | No 2026-27 hours found |
+| [ShopRite](https://www.shoprite.com/) | Not confirmed | Not confirmed | Page could not be opened |
 
-Times are local. A row that names one store or city describes only that location. Aldi and Meijer values dated last year are newsroom reports, and neither is a 2027 schedule.
+Times are local. An entry for named or checked stores describes only those locations.
 
 ## Which grocery stores are open on New Year's Day 2027?
 
-Walmart's page says stores "open and close at their regular hours" on Jan. 1. Target's fact sheet, updated Dec. 10, 2026, says store hours vary by location. [Publix's Store Status page](https://www.publix.com/status), last updated Nov. 22, 2026, reads: "All stores will close at 9 p.m. on New Year's Eve and will have adjusted hours on New Year's Day."
+Walmart's page says stores "open and close at their regular hours" on Jan. 1. Target's fact sheet, updated Dec. 10, 2026, says store hours vary by location; five Target store pages in three states close between 8 and 11 p.m. that day. [Publix's Store Status page](https://www.publix.com/status), last updated Nov. 22, 2026, reads: "All stores will close at 9 p.m. on New Year's Eve and will have adjusted hours on New Year's Day."
 
 Whole Foods Market lists 9 a.m. to 8 p.m. for Jan. 1 at the nine store pages we read on Dec. 29: [Bryant Park](https://www.wholefoodsmarket.com/stores/bryantpark), [Columbus Circle](https://www.wholefoodsmarket.com/stores/columbuscircle), [Union Square](https://www.wholefoodsmarket.com/stores/unionsquare), [Raleigh](https://www.wholefoodsmarket.com/stores/raleigh), [Atlanta Midtown](https://www.wholefoodsmarket.com/stores/midtownatlanta), [South Beach](https://www.wholefoodsmarket.com/stores/southbeach), [South Loop](https://www.wholefoodsmarket.com/stores/southloop), [Lamar (Austin)](https://www.wholefoodsmarket.com/stores/lamar), [Pasadena](https://www.wholefoodsmarket.com/stores/pasadena). All nine show their usual hours again on Saturday, Jan. 2. Other Whole Foods locations may differ.
 
+All 14 Safeway store pages we read list the store open on Jan. 1, but the pharmacy is closed at 8 of them. Stores with set hours open at 5 or 6 a.m. and close between 10 p.m. and 2 a.m.; the Honolulu store is open 24 hours.
+
 Sprouts' holiday-hours Frequently Asked Questions (FAQ) page lists 7 a.m. to 10 p.m. for New Year's Day and calls those its regular store hours. The page prints no year. Wegmans' [Brooklyn store page](https://www.wegmans.com/stores/brooklyn-ny) says: "We will reopen on Friday, January 1 at 7:00am." It too names no year, though the weekdays match 2026-27.
 
-## Grocery stores closed on New Year's Day
+## Trader Joe's, Aldi, Costco and Sam's Club closures on New Year's Day
 
-The [Trader Joe's Washington, D.C., store 653 page](https://locations.traderjoes.com/dc/washington/653/) lists "Friday, 2027-01-01: Closed." That matches last year's chain-wide pattern: [CNN, carried by ABC7 Los Angeles](https://abc7.com/post/whats-open-closed-new-years-eve-day-2026/18319051/), and [Parade, carried by America Online (AOL)](https://www.aol.com/articles/everything-know-trader-joes-years-062500311.html), reported Trader Joe's closed on Jan. 1, 2026.
-
-Costco's San Antonio warehouse 689 page lists New Year's Day as closed. The entry has no year, and it speaks for that warehouse.
-
-Aldi has not posted Jan. 1, 2027 hours. [FOX 35 Orlando](https://www.fox35orlando.com/news/grocery-store-hours-new-years-eve-2026) and [CNN via ABC7 New York](https://abc7ny.com/post/whats-open-closed-new-years-eve-day-2026/18319051/) reported it closed on Jan. 1, 2026.
-
-Meijer points the other way. [ClickOnDetroit](https://www.clickondetroit.com/news/local/2025/12/31/whats-open-closed-on-new-years-day-in-michigan-heres-a-list) and [Parade](https://www.aol.com/articles/meijer-open-years-day-141000262.html) reported it open on Jan. 1, 2026. Its 2027 status is not yet announced.
+- **Trader Joe's:** all 13 store pages we checked, from [New York](https://locations.traderjoes.com/ny/new-york/542/) to Seattle, list Jan. 1 closed.
+- **Aldi:** store pages in [South Plainfield, N.J.](https://www.aldi.us/store/aldi/pages/locator/l/nj/south-plainfield/907-oak-tree-ave/f388), [Rensselaer, N.Y.](https://www.aldi.us/store/aldi/pages/locator/l/ny/rensselaer/500-n-greenbush-rd/fe83), and [Tampa, Fla.](https://www.aldi.us/store/aldi/pages/locator/l/fl/tampa/2100-w-swann-ave/fn41), show closed. On Dec. 31 the New Jersey store lists 8:30 a.m. to 7 p.m., and the New York and Tampa stores 9 a.m. to 7 p.m. This is our sample, not a chain-wide schedule.
+- **Costco:** its [customer service page](https://customerservice.costco.com/app/answers/answer_view/a_id/701/) lists New Year's Day among the days all U.S. warehouses are closed.
+- **Sam's Club:** a company release of Oct. 13, 2025, says "we will remain closed on New Year's Day." It names no year, and the 2026-27 hours page could not be read.
 
 ## New Year's Eve 2026 grocery store closing times
 
-Among the 2026-27 entries with a clock time, the Bryant Park Whole Foods in New York closes first, at 3 p.m. on Thursday, Dec. 31. The Trader Joe's store in Washington follows at 5 p.m. (it opens at 9 a.m.), then Costco's San Antonio warehouse at 6 p.m. after a 10 a.m. opening.
+Among entries with a clock time for Thursday, Dec. 31, the Bryant Park Whole Foods in New York closes first, at 3 p.m. Trader Joe's stores we checked follow at 5 p.m., Costco's San Antonio warehouse 689 at 6 p.m. and the three Aldi stores at 7 p.m.
 
-Sprouts lists 7 a.m. to 8 p.m., and the Brooklyn Wegmans closes at 8 p.m. Publix and the other eight Whole Foods stores close at 9 p.m. Walmart lists regular hours for the day, and Target lists all stores as open without a clock time.
+Sam's Club gives 8 p.m., as do Sprouts, which opens at 7 a.m., and the Brooklyn Wegmans. Publix, the other eight Whole Foods stores and the five Target stores close at 9 p.m. Safeway closing times run from 10 p.m. to 1 a.m.; Honolulu is 24 hours, and the Portland page has no Dec. 31 entry.
 
-For last year, FOX 35 Orlando reported that Aldi stores stayed open until 7 p.m. on New Year's Eve, while CNN said only that the chain closed early.
+## Grocery chains with New Year's hours not confirmed
 
-## Safeway and the chains with no New Year's hours yet
-
-Safeway lists holiday hours on each store's page, so look up the one you use; [our Safeway New Year's story](/news/is-safeway-open-new-years-day-2027-new-years-eve-hours/) explains what to check. No 2026-27 New Year's hours are given here for Kroger, Sam's Club, BJ's Wholesale Club, H-E-B or ShopRite. We could not read an announcement from those five on Dec. 29, so treat both days as not yet announced and ask your store.
+No 2026-27 New Year's hours were found for Kroger, BJ's Wholesale Club, H-E-B, ShopRite or Meijer, and the Kroger, BJ's, ShopRite and Meijer pages could not be opened. Ask your store about both days. [ClickOnDetroit](https://www.clickondetroit.com/news/local/2025/12/31/whats-open-closed-on-new-years-day-in-michigan-heres-a-list) and [Parade](https://www.aol.com/articles/meijer-open-years-day-141000262.html) reported Meijer open on Jan. 1, 2026.
 
 For alcohol, see [liquor stores on Christmas and New Year's by state](/news/liquor-stores-open-christmas-new-years-2026-by-state/). Other retailers are in [what's open on New Year's Eve and New Year's Day 2027](/news/whats-open-new-years-eve-new-years-day-2027/).
 
 ## Print a New Year's grocery hours card
 
-The free printable carries the Dec. 31 and Jan. 1 entries for ten chains, keeps the one-store notes and marks last year's reports. Write your own store's times on the lines. The date pages cover [New Year's Eve](/when-is/new-years-eve/) and [New Year's Day](/when-is/new-years-day/), and the [December 2026](/december-calendars.html) and [January 2027](/january-calendars.html) printable calendars have room to mark both days.
+The free printable carries the Dec. 31 and Jan. 1 entries for 12 chains, keeps the checked-store notes and marks last year's Meijer report. Write your own store's times on the lines. The date pages cover [New Year's Eve](/when-is/new-years-eve/) and [New Year's Day](/when-is/new-years-day/), and the [December 2026](/december-calendars.html) and [January 2027](/january-calendars.html) printable calendars have room to mark both days.

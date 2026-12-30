@@ -80,7 +80,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/april-calendars.html"
     label: "April 2027 printable calendar"
-related: [midseason-tv-premiere-dates-2027-every-network-show, harry-potter-hbo-series-episode-schedule-sundays-8pm-et]
+related: [midseason-tv-premiere-dates-2027-every-network-show, harry-potter-hbo-series-episode-schedule-sundays-8pm-et, the-wanted-man-apple-tv-premiere-january-6-2027]
 downloads:
   - group: "The Pitt Season 3 Episode Checklist 2027 printables"
     title: "The Pitt Season 3 Episode Checklist 2027"

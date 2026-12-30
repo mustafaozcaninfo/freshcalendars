@@ -178,8 +178,8 @@ draft: false
 | Wed., Jan. 6 | 9 p.m. | The Rookie | ABC | Returning |
 | Wed., Jan. 6 | 9 p.m. | Stacks of Cash | CBS | New |
 | Wed., Jan. 6 | 10 p.m. | The Rookie: North | ABC | New |
-| Thu., Jan. 7 | 8 p.m. | Extracted | Fox | Returning |
-| Thu., Jan. 7 | 8 p.m. | 9-1-1 | ABC | Returning |
+| Thu., Jan. 7 | 8 p.m. | [Extracted](/news/extracted-season-3-premiere-january-7-8pm-et-fox/) | Fox | Returning |
+| Thu., Jan. 7 | 8 p.m. | [9-1-1](/news/9-1-1-return-date-january-7-2027-abc/) | ABC | Returning |
 | Thu., Jan. 7 | 9 p.m. | 9-1-1: Nashville | ABC | Returning |
 | Thu., Jan. 7 | 9 p.m. | The Pitt | HBO Max | Returning |
 | Thu., Jan. 7 | 10 p.m. | [Grey's Anatomy](/news/greys-anatomy-return-date-january-7-2027-abc/) | ABC | Returning |

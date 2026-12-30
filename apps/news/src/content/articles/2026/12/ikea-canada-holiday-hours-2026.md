@@ -183,7 +183,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [ikea-uk-christmas-opening-hours-2026-boxing-day, whats-open-christmas-boxing-day-2026-canada-by-province, is-ikea-open-thanksgiving-2026-black-friday-christmas]
+related: [ikea-uk-christmas-opening-hours-2026-boxing-day, whats-open-christmas-boxing-day-2026-canada-by-province, home-depot-canada-new-years-eve-hours-2026]
 downloads:
   - group: "IKEA Canada Holiday Hours 2026-27 printables"
     title: "IKEA Canada Holiday Hours 2026-27: All 16 Stores"
