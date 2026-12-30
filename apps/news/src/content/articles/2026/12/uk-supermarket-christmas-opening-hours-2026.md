@@ -3,7 +3,7 @@ title: "Supermarket Christmas Opening Hours 2026: UK Chains Open Jan. 1"
 description: "Tesco, Sainsbury's and Morrisons open on Jan. 1, 2027; Aldi and M&S close. Dec. 31 and Jan. 1 hours for 10 UK chains, with a free printable."
 type: news
 publishedAt: "2026-12-18T06:39:00-05:00"
-updatedAt: "2026-12-28T19:33:00-05:00"
+updatedAt: "2026-12-30T03:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
@@ -19,7 +19,7 @@ assets:
     group: uk-supermarket-christmas-hours-2026
     title: "UK Supermarket Christmas Hours 2026-27: 10 Chains"
     subtitle: "Dec. 24 to Jan. 1: hours as reported; check your own store"
-    note: "Source: Surrey Extra (Dec. 22 and 27, 2026); PinkNews and Energy Radio (Dec. 28); The Manc (Dec. 23); Examiner Live (Dec. 22); HuffPost UK (Dec. 18); Heart (Dec. 23); Manchester Evening News (Dec. 25); The Independent (Dec. 14); Express (Nov. 15); Co-op (Dec. 15); Aldi UK (Sept. 2); Marks & Spencer store pages; GOV.UK."
+    note: "Source: Surrey Extra (Dec. 22 and 27, 2026); PinkNews and Energy Radio (Dec. 28); The Manc (Dec. 23); Examiner Live (Dec. 22); Brit Brief (Dec. 29); HuffPost UK (Dec. 18); Heart (Dec. 23); Manchester Evening News (Dec. 25); The Independent (Dec. 14); Express (Nov. 15); Co-op (Dec. 15); Aldi UK (Sept. 2); Marks & Spencer store pages; GOV.UK."
     description: "One-page UK supermarket Christmas hours 2026-27 sheet: 10 chains from Dec. 24 to Jan. 1, with hours as reported for New Year's Eve and New Year's Day."
     alt: "Printable table of UK supermarket Christmas and New Year opening hours 2026-27 for 10 chains from Dec. 24 to Jan. 1"
     landscape: true
@@ -59,15 +59,15 @@ assets:
         - cells: { chain: "M&S", dec24: "Closes 6 p.m.", dec25: "Closed", dec26: "Closed", dec31: "Closes 6 or 7 p.m.", jan1: "Closed" }
           src: "https://www.marksandspencer.com/stores/york-246"
           quote: "08:00 - 18:00 | Closed"
-        - cells: { chain: "Iceland", dec24: "Not confirmed", dec25: "Closed", dec26: "Selected stores open", dec31: "Most stores open", jan1: "Selected stores open" }
-          src: "https://www.examinerlive.co.uk/whats-on/shopping/christmas-opening-times-asda-waitrose-35089174"
-          quote: "Christmas Day: Closed. | Boxing Day: Select stores open | New Year's Eve: Most stores open – check local branch. | New Year's Day: Select stores open – check local branch."
+        - cells: { chain: "Iceland", dec24: "Not confirmed", dec25: "Closed", dec26: "Selected stores open", dec31: "8 a.m.-6 p.m. at most stores", jan1: "Selected stores open; Scotland closed (Brit Brief)" }
+          src: "https://britbrief.co.uk/business/retail/new-years-eve-supermarket-opening-hours-confirmed-for-major-chains.html"
+          quote: "the majority will be open from 8am to 6pm, and just 30 stores, excluding London, operating past 6pm. Stores in Scotland will remain closed on January 1."
       note:
         - "Hours vary by store. Tesco's Dec. 24 opening is 7 a.m. in Heart's list."
         - "M&S closes at 7 p.m. on Dec. 31 at Guildford High Street; shops at petrol stations, railway stations and airports can differ on Jan. 1."
         - "Write your store's posted hours for Dec. 31 and Jan. 1 here."
       unconfirmed:
-        - { label: "Exact Iceland hours", why: "Not confirmed; check the store locator" }
+        - { label: "Iceland hours on Jan. 1", why: "Not confirmed; check the store locator" }
 hero:
   src: ../../../../assets/news/uk-supermarket-christmas-opening-hours-2026/uk-supermarket-christmas-opening-hours-2026.webp
   alt: "Fresh produce shelves in a supermarket, a file photo for supermarket Christmas opening hours 2026"
@@ -81,7 +81,7 @@ hero:
 summary:
   - "On New Year's Day, Fri., Jan. 1, 2027, Tesco, Sainsbury's, Asda, Morrisons, Co-op and most Waitrose shops are due to open; Aldi and M&S are closed."
   - "On New Year's Eve, Sainsbury's and Morrisons are listed at 7 a.m. to 7 p.m., Tesco from 6 a.m. to 7 p.m. and Aldi from 8 a.m. to 6 p.m."
-  - "Iceland is reported open at most stores on Dec. 31 and at selected stores on Jan. 1; exact hours are not confirmed."
+  - "Most Iceland stores are reported open 8 a.m. to 6 p.m. on Dec. 31, and selected stores on Jan. 1, for which hours are not confirmed."
   - "Energy Radio reports that normal hours should return at most supermarkets from Saturday, Jan. 2."
 faq:
   - q: "Are supermarkets open on New Year's Day 2027?"
@@ -169,6 +169,10 @@ sources:
     url: "https://www.examinerlive.co.uk/whats-on/shopping/christmas-opening-times-asda-waitrose-35089174"
     publisher: "Examiner Live"
     date: "2026-12-22"
+  - title: "New Year's Eve supermarket opening hours confirmed for Aldi, Lidl, Tesco and more"
+    url: "https://britbrief.co.uk/business/retail/new-years-eve-supermarket-opening-hours-confirmed-for-major-chains.html"
+    publisher: "Brit Brief"
+    date: "2026-12-29"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -212,13 +216,13 @@ draft: false
 | [Co-op](https://www.co-operative.coop/media/news-releases/co-op-confirms-store-opening-hours-for-the-festive-season-helping-keep-christmas-conveniently-on-track-close-to-home-for-customers) | Open as usual in the morning until 9 p.m. | 9 a.m.-8 p.m. |
 | [Aldi UK](https://www.aldipresscentre.co.uk/?p=19269) | 8 a.m.-6 p.m. | Closed; reopens Sat., Jan. 2 |
 | [Marks & Spencer (M&S)](https://www.marksandspencer.com/stores/york-246) | Closes 6 or 7 p.m. | Closed |
-| [Iceland](/news/iceland-christmas-opening-hours-2026-boxing-day/) | Most stores open | Selected stores open |
+| [Iceland](/news/iceland-christmas-opening-hours-2026-boxing-day/) | 8 a.m.-6 p.m. at most stores | Selected stores open |
 
 Hours vary by store. PinkNews, which drew on lists including Surrey Extra's, has the Tesco Extra in Yardley, Birmingham, at 10 a.m. to 5 p.m. on Jan. 1. Tesco Express shops are listed until 10 p.m. on Dec. 31 and 8 a.m. to 10 p.m. on Jan. 1. Energy Radio says Waitrose is expected to close at 6 p.m. on Dec. 31, and PinkNews gives that time for its Harborne, Birmingham, shop.
 
 M&S closes at 6 p.m. in Birmingham and West Bridgford, per PinkNews, and at 7 p.m. at Guildford High Street, per Surrey Extra. The Manc lists all M&S stores closed on Jan. 1 and Energy Radio says many will be; Surrey Extra notes that shops at petrol stations, railway stations and airports can have different hours.
 
-For Iceland, [Examiner Live](https://www.examinerlive.co.uk/whats-on/shopping/christmas-opening-times-asda-waitrose-35089174) reports most stores open on Dec. 31 and selected stores on Jan. 1, and [The Manc](https://themanc.com/shopping/full-list-of-christmas-opening-hours-at-all-uk-supermarkets-2026/) lists both days as open. Exact hours are not confirmed, so check the store locator.
+Most Iceland stores are open 8 a.m. to 6 p.m. on Dec. 31, according to [The Manc](https://themanc.com/shopping/full-list-of-christmas-opening-hours-at-all-uk-supermarkets-2026/) and [Brit Brief](https://britbrief.co.uk/business/retail/new-years-eve-supermarket-opening-hours-confirmed-for-major-chains.html), which says only 30 stores, excluding London, will trade past 6 p.m. [Examiner Live](https://www.examinerlive.co.uk/whats-on/shopping/christmas-opening-times-asda-waitrose-35089174) reports selected stores open on Jan. 1. Brit Brief reports that Iceland stores in Scotland will stay closed that day. Jan. 1 hours are not confirmed, so check the store locator.
 
 ## New Year's Day in Scotland
 
