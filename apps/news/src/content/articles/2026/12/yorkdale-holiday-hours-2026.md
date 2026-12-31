@@ -3,7 +3,7 @@ title: "Is Yorkdale Open New Year's Day 2027? No, Closed Jan. 1"
 description: "Yorkdale is closed on New Year's Day, Friday, Jan. 1, 2027, according to the mall. Store hours may vary, so check ahead. Christmas week hours are below."
 type: news
 publishedAt: "2026-12-06T19:25:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["is yorkdale open on new year's day", "yorkdale new year's day 2027", "yorkdale holiday hours 2026", "yorkdale boxing day hours", "yorkdale christmas eve hours"]

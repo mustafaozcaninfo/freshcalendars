@@ -3,7 +3,7 @@ title: "Is IKEA Canada Open New Year's Day 2027? Only Calgary, Edmonton"
 description: "IKEA Canada on Jan. 1, 2027: Calgary and Edmonton list 10 a.m. to 6 p.m., the other 14 stores list closed. Christmas-week hours for all 16 are below."
 type: news
 publishedAt: "2026-12-06T19:20:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["is ikea canada open new year's day", "ikea holiday hours 2026 canada", "is ikea open on boxing day 2026", "ikea christmas eve hours canada"]

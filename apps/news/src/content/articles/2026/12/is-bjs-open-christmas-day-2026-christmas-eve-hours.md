@@ -3,7 +3,7 @@ title: "Is BJ's Open on New Year's Day 2027? Yes, 9 a.m. to 7 p.m."
 description: "BJ's is open New Year's Day, Jan. 1, 2027, from 9 a.m. to 7 p.m., Today.com and IBTimes Australia reported. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-02T06:10:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is bj's open on new year's day 2027", "bj's new year's day hours 2027", "bj's new year's eve hours 2026", "is bj's open on christmas day 2026", "bj's wholesale club holiday hours 2026"]
@@ -138,3 +138,5 @@ Use the club's page in BJ's club locator on BJs.com and read the lines for Dec. 
 ## Print the BJ's holiday hours card
 
 The free printable sets the reported Christmas 2026 hours and last year's New Year's hours side by side, with a space to write what your club tells you for Dec. 31 and Jan. 1. Mark the dates on the [December 2026 printable calendar](/december-calendars.html).
+
+The printable sheet was drawn on Dec. 26, before the New Year hours above were reported, so its New Year lines still read as not announced.

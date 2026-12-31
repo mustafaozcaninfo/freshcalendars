@@ -3,7 +3,7 @@ title: "Is Costco Canada Open New Year's Day 2027? No, Closed Jan. 1"
 description: "Nine Costco Canada warehouse pages list a 5 p.m. close Dec. 31 and closed Jan. 1. Business Centres open 7 a.m. to 5 p.m., then close. Free printable."
 type: news
 publishedAt: "2026-12-02T06:10:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"

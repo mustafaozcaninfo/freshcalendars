@@ -1,11 +1,12 @@
 ---
-title: "Is Wendy's Open on Christmas Day 2026? Hours Vary by Location"
-description: "Many Wendy's open on Christmas and Christmas Eve, but hours vary by restaurant. Dec. 24-26 table, app delivery offer dates and a free printable."
+title: "Is Wendy's Open on New Year's Day 2027? Many Locations Are"
+description: "Many Wendy's are open on holidays, including New Year's Day, Jan. 1, 2027, per Today.com. Hours vary by store; Christmas-week details are below."
 type: news
 publishedAt: "2026-12-01T13:40:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is wendy's open on christmas day 2026", "wendy's christmas eve hours 2026", "wendy's holiday hours"]
+keywords: ["is wendy's open on new year's day 2027", "wendy's new year's day hours", "is wendy's open on christmas day 2026", "wendy's holiday hours"]
 assets:
   overlay: true
   kicker: "Wendy's, Christmas 2026"
@@ -21,11 +22,11 @@ assets:
     description: "One-page Wendy's Christmas 2026 checklist: the company's hours-vary statement, last year's reports, the app delivery offer dates and room for your hours."
     alt: "Printable Wendy's Christmas 2026 hours checklist with Christmas Day, the company's hours-vary statement and steps to check your restaurant"
     data:
-      holiday: { date: "2026-12-25", name: "Christmas Day", src: 8, quote: "Friday, December 25" }
+      holiday: { date: "2026-12-25", name: "Christmas Day", src: 10, quote: "Friday, December 25" }
       status:
-        - { name: "Christmas and Christmas Eve, company page", status: limited, detail: "Many locations open, hours vary", src: 1, quote: "Many Wendy's locations will be open to serve you on holidays, but restaurant hours may vary depending on location." }
-        - { name: "Holidays, 2025 report", status: limited, detail: "USA Today: hours vary by location", src: 2, quote: "Most Wendy's locations will be open on holidays, however hours vary by location" }
-        - { name: "Holidays, 2025 report", status: limited, detail: "KTVU: hours vary by location", src: 3, quote: "Wendy's will be open throughout the holidays, but hours vary by location." }
+        - { name: "Christmas and Christmas Eve, company page", status: limited, detail: "Many locations open, hours vary", src: 3, quote: "Many Wendy's locations will be open to serve you on holidays, but restaurant hours may vary depending on location." }
+        - { name: "Holidays, 2025 report", status: limited, detail: "USA Today: hours vary by location", src: 4, quote: "Most Wendy's locations will be open on holidays, however hours vary by location" }
+        - { name: "Holidays, 2025 report", status: limited, detail: "KTVU: hours vary by location", src: 5, quote: "Wendy's will be open throughout the holidays, but hours vary by location." }
       tasks:
         - { daysBefore: 7, task: "Dec. 18: look up your Wendy's in the location finder" }
         - { daysBefore: 1, task: "Dec. 24: confirm Christmas Day hours by phone or in the app" }
@@ -43,11 +44,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:A_Wendy%27s_fast-food_restaurant_in_Athens,_Georgia_01.jpg"
     author: "Harrison Keely"
 summary:
+  - "For New Year's Day, Friday, Jan. 1, 2027, Today.com and NBC Miami reported that many Wendy's are open on holidays, with hours varying by location."
   - "Wendy's says many locations are open on holidays, including Christmas and Christmas Eve, with hours that vary by restaurant; 2026 hours are not announced."
   - "In 2025, USA Today and a local television station (KTVU) both reported that Wendy's hours vary by location on the holidays."
-  - "Wendy's had 5,969 U.S. restaurants at Dec. 28, 2025, so the location finder is the way to check one."
   - "A Wendy's App delivery offer runs Nov. 29, 2026 to Jan. 3, 2027, and Frosty Key Tags sold from Nov. 16, 2026 to Jan. 31, 2027 benefit adoption."
 faq:
+  - q: "Is Wendy's open on New Year's Day 2027?"
+    a: "Today.com reported that many Wendy's restaurants are open on holidays, with hours that vary by location. The report gives no opening or closing time, so check your restaurant first."
   - q: "Is every Wendy's open on Christmas Day?"
     a: "Wendy's does not say so. Its holiday page says many locations will be open and that restaurant hours may vary, so a given restaurant can differ."
   - q: "Does the Wendy's delivery offer work on Christmas?"
@@ -55,6 +58,14 @@ faq:
   - q: "Where do Frosty Key Tag sales go?"
     a: "Wendy's says 90% of every Frosty Key Tag sold from Nov. 16, 2026 to Jan. 31, 2027 benefits the Dave Thomas Foundation for Adoption."
 sources:
+  - title: "61 Restaurants Open on New Year's Day Because You Probably Won't Feel Like Cooking"
+    url: "https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "61 restaurants open on New Year's Day because you probably won't feel like cooking"
+    url: "https://www.nbcmiami.com/news/national-international/restaurants-open-new-years-day/3905573/"
+    publisher: "NBC Miami"
+    date: "2026-12-30"
   - title: "Is Wendy's Open on The Holidays?"
     url: "https://www.wendys.com/blog/is-wendys-open-on-the-holidays"
     publisher: "Wendy's"
@@ -101,6 +112,17 @@ downloads:
     pages: 1
 draft: false
 ---
+
+**Many Wendy's restaurants are open on New Year's Day, Friday, Jan. 1, 2027: Today.com reported that "Many Wendy's restaurants are open on holidays, with hours varying by location."**
+
+## Wendy's New Year's Day 2027 hours
+
+| Date | Day | What news reports say |
+|---|---|---|
+| Dec. 31, 2026 | Thursday (New Year's Eve) | No separate New Year's Eve hours reported |
+| Jan. 1, 2027 | Friday (New Year's Day) | Many restaurants open on holidays, hours vary by location ([Today.com](https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260), [NBC Miami](https://www.nbcmiami.com/news/national-international/restaurants-open-new-years-day/3905573/)) |
+
+Hours can vary by store, so confirm yours with the Wendy's location finder before you go.
 
 **Wendy's has not posted Christmas 2026 hours as of Dec. 1, 2026, but its own holiday page says "Many Wendy's locations will be open to serve you on holidays, but restaurant hours may vary depending on location."** The page lists Christmas and Christmas Eve among those holidays, so Thursday, Dec. 24 and Friday, Dec. 25 are covered by the same wording.
 

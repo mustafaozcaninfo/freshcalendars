@@ -3,7 +3,7 @@ title: "Is Tesco Open New Year's Day 2027? Large Stores 9 a.m. to 6 p.m."
 description: "Large Tesco stores open 9 a.m. to 6 p.m. on Jan. 1, 2027, local reports say. Jan. 2 hours are not confirmed. Christmas-week hours are below."
 type: news
 publishedAt: "2026-11-30T12:40:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"

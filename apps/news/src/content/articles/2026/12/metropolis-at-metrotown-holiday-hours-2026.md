@@ -3,7 +3,7 @@ title: "Is Metropolis at Metrotown Open New Year's Day? 11 a.m. to 7 p.m."
 description: "Metrotown is open 11 a.m. to 7 p.m. on New Year's Day, Jan. 1, 2027, and 10 a.m. to 9 p.m. on Jan. 2. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-07T13:42:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["is metropolis at metrotown open new year's day", "metrotown new year's day hours", "metrotown holiday hours 2026", "metrotown boxing day hours 2026", "metropolis at metrotown christmas eve hours"]

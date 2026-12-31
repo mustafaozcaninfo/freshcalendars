@@ -1,6 +1,6 @@
 ---
 title: "Is Lowe's Open on New Year's Day 2027? Last Year 9 a.m. to 6 p.m."
-description: "Lowe's Jan. 1, 2027 hours: none announced as of Dec. 26. Last year: 9 a.m. to 6 p.m.; New Year's Eve 2025 close, 6 p.m. (CNN). Store check and card."
+description: "Lowe's Jan. 1, 2027 hours: none announced as of Dec. 26. Last year: 9 a.m. to 6 p.m.; New Year's Eve 2025 close, 6 p.m. Store check and card."
 type: news
 publishedAt: "2026-12-15T06:20:00-05:00"
 updatedAt: "2026-12-31T15:25:00-05:00"

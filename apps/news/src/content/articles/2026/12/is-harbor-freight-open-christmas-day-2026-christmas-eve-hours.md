@@ -3,7 +3,7 @@ title: "Is Harbor Freight Open on New Year's Day 2027? Yes, 8 a.m. to 5 p.m."
 description: "Harbor Freight is open New Year's Day, Jan. 1, 2027, 8 a.m. to 5 p.m. Jan. 2 hours are not posted. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-02T08:45:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is harbor freight open new year's day", "harbor freight new year's day hours 2027", "harbor freight new year's eve hours 2026", "is harbor freight open on christmas day 2026", "harbor freight holiday hours 2026"]

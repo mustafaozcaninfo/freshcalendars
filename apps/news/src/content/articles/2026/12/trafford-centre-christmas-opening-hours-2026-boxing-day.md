@@ -3,7 +3,7 @@ title: "Is Trafford Centre Open New Year's Day 2027? Yes, 12pm to 6pm"
 description: "Trafford Centre hours: New Year's Eve 9am-5pm, New Year's Day 12pm-6pm, Jan. 2 10am-9pm. Dec. 29 to Jan. 4 table and a free printable."
 type: news
 publishedAt: "2026-12-06T12:48:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["trafford centre christmas opening hours 2026", "trafford centre boxing day opening times", "trafford centre new year's day opening hours", "trafford centre late night shopping christmas 2026"]

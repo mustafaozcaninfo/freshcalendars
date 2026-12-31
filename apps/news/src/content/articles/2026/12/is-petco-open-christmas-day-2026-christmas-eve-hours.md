@@ -1,12 +1,12 @@
 ---
-title: "Is Petco Open on Christmas Day 2026? Closed Last Year, Eve to 7 p.m."
-description: "Petco closed on Christmas Day 2025 and most stores ran 9 a.m. to 7 p.m. on Christmas Eve. 2026 hours are not posted. Printable hours card."
+title: "Is Petco Open on New Year's Day 2027? Yes, 10 a.m. to 8 p.m."
+description: "Petco is open on New Year's Day, Jan. 1, 2027, from 10 a.m. to 8 p.m., Today.com reported. Hours vary by store; Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-03T06:00:00-05:00"
-updatedAt: "2026-12-03T06:00:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is petco open on christmas day 2026", "petco christmas eve hours 2026", "petco holiday hours 2026", "petco hours dec 26"]
+keywords: ["is petco open on new year's day 2027", "petco new year's day hours", "is petco open on christmas day 2026", "petco christmas eve hours 2026", "petco holiday hours 2026"]
 assets:
   overlay: true
   kicker: "Petco, Christmas 2026"
@@ -54,8 +54,10 @@ summary:
   - "Petco has not posted 2026 Christmas hours; Christmas Eve is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25."
   - "In 2025, a Petco spokesperson told NewsNation most stores would be open 9 a.m. to 7 p.m. on Christmas Eve."
   - "CBS News, ABC7 Los Angeles and NewsNation listed Petco as closed on Christmas Day 2025."
-  - "Hours vary by location, so the store locator or a call to the store settles it."
+  - "Today.com reported Petco is open 10 a.m. to 8 p.m. on New Year's Day, Jan. 1, 2027; hours can vary by store."
 faq:
+  - q: "Is Petco open on New Year's Day 2027?"
+    a: "Yes. Today.com reported that Petco will be open from 10 a.m. to 8 p.m. on Friday, Jan. 1, 2027. Hours can vary by store, so check the store locator."
   - q: "Is Petco open on Christmas Day 2026?"
     a: "Not announced for 2026. In 2025, CBS News, ABC7 Los Angeles and NewsNation listed Petco as closed on Christmas Day."
   - q: "What time does Petco close on Christmas Eve 2026?"
@@ -79,6 +81,10 @@ sources:
     url: "https://abc7.com/post/whats-open-christmas-day-2025-closed-heres-what-know-pharmacies-grocery-stores-more/18306944/"
     publisher: "ABC7 Los Angeles"
     date: "2025-12-23"
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -99,9 +105,19 @@ downloads:
 draft: false
 ---
 
-**Petco has not posted 2026 Christmas hours; last year it was closed on Christmas Day and most stores were open 9 a.m. to 7 p.m. on Christmas Eve, according to CBS News and NewsNation reports from December 2025.** Christmas Eve 2026 is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25.
+**Petco will be open from 10 a.m. to 8 p.m. on New Year's Day, Friday, Jan. 1, 2027, Today.com reported on Dec. 31, 2026; hours can vary by store.**
+
+## Petco New Year's Day 2027 hours
+
+| Date | Petco hours, as reported by Today.com |
+|---|---|
+| Fri., Jan. 1, 2027, New Year's Day | 10 a.m. to 8 p.m. |
+
+Confirm your store's hours with the store locator on petco.com before you go.
 
 ## Petco Christmas hours: 2026 status and 2025 reports
+
+Petco has not posted 2026 Christmas hours; last year it was closed on Christmas Day and most stores were open 9 a.m. to 7 p.m. on Christmas Eve, according to CBS News and NewsNation reports from December 2025. Christmas Eve 2026 is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25.
 
 The 2025 column is last year's reporting. It is not a promise for 2026, and both outlets said hours vary by location.
 

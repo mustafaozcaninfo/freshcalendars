@@ -3,7 +3,7 @@ title: "Is Toolstation Open New Year's Day 2027? No, Closed Jan. 1"
 description: "No, Toolstation lists stores as closed on Fri., Jan. 1, 2027, with standard opening on Sat., Jan. 2. Christmas-week store hours are below."
 type: news
 publishedAt: "2026-12-10T12:50:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["is toolstation open new year's day", "toolstation new year's day 2027 opening times", "toolstation christmas opening times 2026", "toolstation opening hours boxing day 2026", "toolstation christmas eve hours"]

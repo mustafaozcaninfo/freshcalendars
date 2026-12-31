@@ -1,12 +1,12 @@
 ---
-title: "Is Old Navy Open on Christmas Day 2026? Not Posted Dec. 5; 2025 Closed"
-description: "Old Navy had not posted 2026 Christmas hours by Dec. 5. Stores were closed Dec. 25, 2025; holiday returns run to Jan. 15, 2027. Table and card."
+title: "Is Old Navy Open on New Year's Day 2027? Yes, Hours Vary"
+description: "Old Navy stores are open Friday, Jan. 1, 2027, Today.com reports. Hours vary by store; Christmas-week details and the return date are below."
 type: news
 publishedAt: "2026-12-05T06:10:00-05:00"
-updatedAt: "2026-12-25T03:45:00-05:00"
+updatedAt: "2026-12-31T15:27:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is old navy open on christmas day 2026", "old navy christmas eve hours 2026", "old navy holiday return policy 2026", "is old navy open dec 26"]
+keywords: ["is old navy open on new year's day 2027", "is old navy open on christmas day 2026", "old navy christmas eve hours 2026", "old navy holiday return policy 2026", "is old navy open dec 26"]
 dateline: "New York"
 assets:
   overlay: true
@@ -54,11 +54,13 @@ hero:
     author: "G. Edward Johnson"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Lorax"
 summary:
+  - "Today.com reported on Dec. 31, 2026 that Old Navy stores are open on New Year's Day, Fri., Jan. 1, 2027, with hours that vary by location."
   - "Old Navy and Gap Inc. had posted no 2026 hours for Christmas Eve (Thu., Dec. 24), Christmas Day (Fri., Dec. 25) or Sat., Dec. 26 as of Dec. 5, 2026."
   - "ABC7 and CBS 8 listed Old Navy as closed on Christmas Day 2025."
-  - "Gap Inc.'s 2020 holiday guide said its stores close on Dec. 25 and are open on Dec. 24 with hours that vary by location."
   - "Gap's return policy page says purchases from Oct. 15 to Dec. 24 may be returned through Jan. 15 the following year, which reads as Fri., Jan. 15, 2027 for this season."
 faq:
+  - q: "Is Old Navy open on New Year's Day 2027?"
+    a: "Yes. Today.com reported on Dec. 31, 2026 that stores are open and hours vary by location. Check your store in the store locator before you go."
   - q: "Is Old Navy open on Christmas Day 2026?"
     a: "Not announced as of Dec. 5, 2026. ABC7 and CBS 8 listed Old Navy as closed on Christmas Day 2025."
   - q: "What time does Old Navy close on Christmas Eve 2026?"
@@ -68,6 +70,10 @@ faq:
   - q: "What is Old Navy's holiday return deadline?"
     a: "Gap's return policy page says purchases from Oct. 15 to Dec. 24 may be returned through Jan. 15 the following year. For this season that is Fri., Jan. 15, 2027."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "Gap Inc.'s Holiday Shopping Guide"
     url: "https://www.gapinc.com/en-us/articles/2020/10/gap-inc-s-holiday-shopping-guide"
     publisher: "Gap Inc."
@@ -107,7 +113,17 @@ downloads:
 draft: false
 ---
 
-**Old Navy and its parent, Gap Inc., had not posted 2026 hours for Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26 as of Dec. 5, 2026, and ABC7 and CBS 8 both listed Old Navy as closed on Christmas Day 2025.** Gap Inc.'s newsroom and oldnavy.gap.com showed no holiday hours notice that day.
+**Old Navy stores are open on New Year's Day, Friday, Jan. 1, 2027, and hours vary by location, Today.com reported on Dec. 31, 2026.**
+
+## Old Navy New Year's Day 2027 hours
+
+| Day | Old Navy stores |
+|---|---|
+| Fri., Jan. 1, 2027, New Year's Day | Open; hours vary by location (Today.com) |
+
+Confirm your store's opening and closing times with the store locator on oldnavy.gap.com before you go.
+
+Old Navy and its parent, Gap Inc., had not posted 2026 hours for Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26 as of Dec. 5, 2026, and ABC7 and CBS 8 both listed Old Navy as closed on Christmas Day 2025. Gap Inc.'s newsroom and oldnavy.gap.com showed no holiday hours notice that day.
 
 ## Old Navy Christmas dates, 2026 status and the 2025 record
 

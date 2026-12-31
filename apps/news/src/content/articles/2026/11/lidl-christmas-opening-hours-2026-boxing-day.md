@@ -3,7 +3,7 @@ title: "Is Lidl Open on New Year's Day 2027? Only Inside the M25"
 description: "Lidl on Jan. 1, 2027: only stores in England inside the M25 open, 10 a.m. to 6 p.m. No Jan. 2 hours posted. Christmas-week hours are below."
 type: news
 publishedAt: "2026-11-30T18:38:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"

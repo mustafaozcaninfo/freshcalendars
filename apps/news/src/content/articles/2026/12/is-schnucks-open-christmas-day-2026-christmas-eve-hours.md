@@ -3,7 +3,7 @@ title: "Is Schnucks Open on New Year's Day 2027? Yes, 9 a.m. to 10 p.m."
 description: "Schnucks lists Friday, Jan. 1, 2027 hours of 9 a.m. to 10 p.m. at its Webster Groves store. Jan. 2 is not posted. Christmas-week 2025 hours are below."
 type: news
 publishedAt: "2026-12-03T21:40:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is schnucks open new year's day", "is schnucks open on christmas day 2026", "schnucks christmas eve hours 2026", "schnucks new year's day hours", "schnucks holiday hours"]

@@ -3,7 +3,7 @@ title: "Is Tractor Supply Open New Year's Day 2027? Yes, 9 a.m. to 6 p.m."
 description: "Tractor Supply is open New Year's Day, Jan. 1, 2027, 9 a.m. to 6 p.m. Its schedule does not post Jan. 2 hours. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-02T08:45:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is tractor supply open new year's day", "tractor supply new year's day hours 2027", "is tractor supply open on christmas day 2026", "tractor supply christmas eve hours 2026", "tractor supply holiday hours 2026"]

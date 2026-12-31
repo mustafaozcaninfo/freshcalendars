@@ -3,7 +3,7 @@ title: "Is Co-op Open New Year's Day 2027? Yes, 9 a.m. to 8 p.m."
 description: "Co-op is closed Dec. 25 and open 9 a.m. to 7 p.m. on Boxing Day 2026, its Dec. 15 release says. Day-by-day table to Jan. 2 and a printable."
 type: news
 publishedAt: "2026-12-02T07:05:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"

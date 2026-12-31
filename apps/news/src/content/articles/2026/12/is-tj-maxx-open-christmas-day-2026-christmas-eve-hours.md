@@ -1,12 +1,12 @@
 ---
-title: "Is TJ Maxx Open on Christmas Day 2026? Not Yet Posted; 2025 Closed"
-description: "TJ Maxx, Marshalls and HomeGoods have not posted 2026 Christmas hours. Last year: Eve 7 a.m. to 6 p.m., closed Dec. 25. Table by brand and a printable."
+title: "Is TJ Maxx Open on New Year's Day 2027? Yes, Hours Vary"
+description: "Jan. 1, 2027: TJ Maxx, Marshalls and HomeGoods are open, Today.com reported. Hours vary by store; Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-02T08:41:00-05:00"
-updatedAt: "2026-12-02T08:41:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is tj maxx open on christmas day 2026", "tj maxx christmas eve hours 2026", "is marshalls open christmas day 2026", "homegoods christmas eve hours 2026"]
+keywords: ["is tj maxx open on new year's day 2027", "is marshalls open on new year's day 2027", "is homegoods open on new year's day 2027", "is tj maxx open on christmas day 2026", "tj maxx christmas eve hours 2026"]
 dateline: "New York"
 assets:
   overlay: true
@@ -50,11 +50,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:TJ_Maxx_Ypsilanti.JPG"
     author: "Dwight Burdette"
 summary:
-  - "The parent company (TJX) had not posted 2026 holiday hours for T.J. Maxx, Marshalls or HomeGoods as of Dec. 2, 2026, so Dec. 24, 25, 26 and 31 and Jan. 1, 2027 are not yet announced."
+  - "Today.com reported that TJ Maxx, Marshalls and HomeGoods are open 9:30 a.m. to 6 p.m. on New Year's Day, Jan. 1, 2027; hours vary by store."
+  - "The parent company (TJX) had not posted 2026 holiday hours for T.J. Maxx, Marshalls or HomeGoods as of Dec. 2, 2026."
   - "In 2025, CBS News and USA Today listed Christmas Eve hours of 7 a.m. to 6 p.m. for T.J. Maxx, Marshalls and HomeGoods."
   - "CBS News listed the three chains as closed on Christmas Day 2025."
-  - "At Oct. 31, 2026, the company ran 1,366 T.J. Maxx, 1,283 Marshalls and 985 HomeGoods stores in the United States."
 faq:
+  - q: "Is TJ Maxx open on New Year's Day 2027?"
+    a: "Yes. Today.com reported 9:30 a.m. to 6 p.m.; Reader's Digest gave 10 a.m. to 6 p.m. Hours can vary by store."
   - q: "Is TJ Maxx open on Christmas Day 2026?"
     a: "Not yet announced. CBS News listed T.J. Maxx as closed on Christmas Day 2025."
   - q: "What time does TJ Maxx close on Christmas Eve 2026?"
@@ -64,6 +66,14 @@ faq:
   - q: "What are HomeGoods Christmas Eve hours 2026?"
     a: "Not yet announced. HomeGoods was listed at 7 a.m. to 6 p.m. on Christmas Eve 2025."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.rd.com/article/stores-open-on-new-years-day/"
+    publisher: "Reader's Digest"
+    date: "2026-12-25"
   - title: "What's open on Christmas Eve 2025?"
     url: "https://www.cbsnews.com/news/open-christmas-eve-2025"
     publisher: "CBS News"
@@ -100,6 +110,17 @@ downloads:
 draft: false
 ---
 
+**TJ Maxx, Marshalls and HomeGoods are open on New Year's Day, Friday, Jan. 1, 2027, and Today.com reported hours of 9:30 a.m. to 6 p.m., though hours can vary by store.**
+
+## TJ Maxx New Year's Day 2027 hours
+
+| Day | TJ Maxx | Marshalls | HomeGoods |
+|---|---|---|---|
+| Thu., Dec. 31, 2026, New Year's Eve | 9:30 a.m. to 6 p.m. (Today.com) | 9:30 a.m. to 6 p.m. (Today.com) | 9:30 a.m. to 6 p.m. (Today.com) |
+| Fri., Jan. 1, 2027, New Year's Day | 9:30 a.m. to 6 p.m. (Today.com); 10 a.m. to 6 p.m. (Reader's Digest) | 9:30 a.m. to 6 p.m. (Today.com); 10 a.m. to 6 p.m. (Reader's Digest) | 9:30 a.m. to 6 p.m. (Today.com; Reader's Digest calls these common hours) |
+
+Confirm your store's hours with the store locator on tjmaxx.tjx.com before you go.
+
 **T.J. Maxx, Marshalls and HomeGoods have not announced 2026 hours for Christmas Eve (Thursday, Dec. 24) or Christmas Day (Friday, Dec. 25), and in 2025 CBS News listed all three as closed on Christmas Day after 7 a.m. to 6 p.m. hours on Christmas Eve.** The parent company (TJX) had posted no 2026 holiday hours as of Dec. 2, 2026. No newsroom had reported 2026 hours either.
 
 ## TJ Maxx, Marshalls, HomeGoods and Sierra Christmas hours, 2026 and 2025
@@ -111,8 +132,6 @@ The 2025 column is last year's pattern, not a 2026 schedule. Weekdays are comput
 | Thu., Dec. 24, 2026, Christmas Eve | Not yet announced | 7 a.m. to 6 p.m. on Wed., Dec. 24, 2025 (CBS News, USA Today) |
 | Fri., Dec. 25, 2026, Christmas Day | Not yet announced | Closed on Thu., Dec. 25, 2025 (CBS News lists T.J. Maxx, Marshalls and HomeGoods) |
 | Sat., Dec. 26, 2026 | Not yet announced | Not confirmed |
-| Thu., Dec. 31, 2026, New Year's Eve | Not yet announced | Not confirmed |
-| Fri., Jan. 1, 2027, New Year's Day | Not yet announced | Not confirmed |
 
 ## Is TJ Maxx open on Christmas Day 2026?
 
@@ -146,7 +165,7 @@ Use the store locator on tjmaxx.tjx.com, which shows the hours for one store onc
 
 ## TJ Maxx holiday details not yet announced
 
-- Hours for Dec. 24, 25, 26 and 31, 2026 and Jan. 1, 2027
+- Company-posted hours for Dec. 24, 25, 26 and 31, 2026 and Jan. 1, 2027
 - The 2026 holiday return window
 - Any online ship-by date for Christmas
 

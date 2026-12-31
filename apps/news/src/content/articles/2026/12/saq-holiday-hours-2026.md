@@ -3,7 +3,7 @@ title: "Is SAQ (Quebec) Open New Year's Day 2027? No, Closed Jan. 1"
 description: "Closed on Jan. 1, 2027: Société des alcools du Québec (SAQ) stores open from 1 p.m. on Saturday, Jan. 2. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-01T18:41:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Montreal"

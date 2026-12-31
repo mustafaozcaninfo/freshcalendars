@@ -3,7 +3,7 @@ title: "Is The Beer Store Open New Year's Day 2027? No, Closed Jan. 1"
 description: "The Beer Store is closed New Year's Day, Friday, Jan. 1, 2027. All retail stores close at 6 p.m. on Dec. 31. Last year's Christmas hours are below."
 type: news
 publishedAt: "2026-12-01T18:39:11-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"

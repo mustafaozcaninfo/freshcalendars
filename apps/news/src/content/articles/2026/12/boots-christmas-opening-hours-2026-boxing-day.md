@@ -3,7 +3,7 @@ title: "Is Boots Open on New Year's Day 2027? Selected Branches Only"
 description: "Selected Boots pharmacies open Fri., Jan. 1, 2027; no chain-wide hours are announced. A 24-branch list and Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-03T18:38:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["is boots open on new year's day", "boots new year's day opening hours", "boots christmas opening times 2026", "boots boxing day opening hours", "is boots open on christmas day"]

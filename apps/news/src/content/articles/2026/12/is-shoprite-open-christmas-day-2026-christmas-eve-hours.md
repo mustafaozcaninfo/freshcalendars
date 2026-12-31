@@ -1,12 +1,12 @@
 ---
-title: "Is ShopRite Open on Christmas Day 2026? Most Closed in 2025"
-description: "ShopRite has not posted Dec. 24-26, 2026 hours. In 2025 most stores were closed Dec. 25. A day-by-day table, sources by date and a card for your store."
+title: "ShopRite New Year's Day 2027 Hours: They Vary by Store"
+description: "Jan. 1, 2027: ShopRite hours vary by location, Today.com reported. Confirm your own store's time before you go. Christmas-week details are below."
 type: news
 publishedAt: "2026-12-01T15:25:00-05:00"
-updatedAt: "2026-12-01T15:25:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is shoprite open on christmas day 2026", "shoprite christmas eve hours 2026", "what time does shoprite close on christmas eve", "shoprite hours dec 26"]
+keywords: ["is shoprite open on new year's day 2027", "shoprite new year's day hours", "is shoprite open on christmas day 2026", "shoprite christmas eve hours 2026", "what time does shoprite close on christmas eve"]
 assets:
   overlay: true
   kicker: "ShopRite, Christmas 2026"
@@ -52,11 +52,13 @@ hero:
     author: "Tyler A. McNeil"
     authorUrl: "https://commons.wikimedia.org/wiki/User:CapitalRegion"
 summary:
+  - "For Friday, Jan. 1, 2027, Today.com reported that ShopRite hours vary by location."
   - "ShopRite has not announced its 2026 Christmas hours: its website blocked automated checks on Dec. 1, 2026, and no 2026 report exists."
-  - "In 2025, The Philadelphia Inquirer and Fox 5 Atlanta listed ShopRite as closed on Christmas Day."
-  - "TODAY reported in 2025 that a majority of ShopRite stores would be closed but select locations might open with reduced hours."
+  - "In 2025, The Philadelphia Inquirer and Fox 5 Atlanta listed ShopRite as closed on Christmas Day, while TODAY said select locations might open with reduced hours."
   - "ShopRite stores are independently owned and operated, and no 2025 report gave a chain-wide Christmas Eve time."
 faq:
+  - q: "Is ShopRite open on New Year's Day 2027?"
+    a: "It depends on your store. Today.com's Dec. 31, 2026 roundup gives no chain-wide time for ShopRite and says: \"Hours vary by location.\" Call ahead or look up your store on shoprite.com."
   - q: "Is ShopRite open on Christmas Day 2026?"
     a: "ShopRite has not announced it. In 2025 the Inquirer and Fox 5 Atlanta listed it as closed and TODAY said a majority would be closed, so closure is last year's pattern, not a 2026 confirmation."
   - q: "What time does ShopRite close on Christmas Eve?"
@@ -83,6 +85,10 @@ sources:
   - title: "ShopRite"
     url: "https://www.shoprite.com/"
     publisher: "ShopRite"
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -103,7 +109,18 @@ downloads:
 draft: false
 ---
 
-**ShopRite has not announced its Christmas 2026 hours; in 2025, newsrooms reported most ShopRite stores closed on Christmas Day, with the NBC morning show Today (TODAY) noting select locations might open, and Christmas Eve hours were set store by store.** Treat that as last year's picture, not a 2026 promise.
+**ShopRite hours on New Year's Day, Friday, Jan. 1, 2027, vary by location, Today.com reported on Dec. 31, 2026.**
+
+For Christmas, ShopRite had not announced 2026 hours as of Dec. 1, 2026; in 2025, newsrooms reported most ShopRite stores closed on Christmas Day, with the NBC morning show Today (TODAY) noting select locations might open, and Christmas Eve hours were set store by store. Treat that as last year's picture, not a 2026 promise.
+
+## ShopRite New Year's Day 2027 hours
+
+| Date | ShopRite hours |
+|---|---|
+| Thu., Dec. 31, 2026, New Year's Eve | Check your store |
+| Fri., Jan. 1, 2027, New Year's Day | Vary by location (Today.com) |
+
+Confirm your store's hours with the store locator on [shoprite.com](https://www.shoprite.com/) before you go.
 
 ## ShopRite Christmas hours by day, 2026 and 2025
 

@@ -3,7 +3,7 @@ title: "Is Westquay Southampton Open New Year's Day 2027? Closed"
 description: "Westquay North is open 9am-6pm on Dec. 31 and closed Jan. 1, 2027. Apple, LEGO and Marks & Spencer hours for both days, plus a printable."
 type: news
 publishedAt: "2026-12-07T18:43:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["westquay christmas opening hours 2026", "westquay boxing day opening times", "westquay new years day open", "westquay late night shopping"]

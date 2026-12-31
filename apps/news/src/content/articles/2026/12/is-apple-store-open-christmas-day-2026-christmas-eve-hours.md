@@ -1,12 +1,12 @@
 ---
-title: "Is the Apple Store Open on Christmas Day 2026? Closed, Eve to 6 p.m."
-description: "Apple Stores are closed Fri., Dec. 25, 2026; most closed at 6 p.m. Dec. 24, per Apple's store pages. Hours for 13 stores, Dec. 31 too, and a printable."
+title: "Is the Apple Store Open on New Year's Day 2027? Hours Vary"
+description: "Apple Store hours on Jan. 1, 2027 vary by location, Today.com reported. Check your store before going; Christmas-week and Dec. 31 hours are below."
 type: news
 publishedAt: "2026-12-22T08:39:00-05:00"
-updatedAt: "2026-12-25T03:26:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is apple store open on christmas day 2026", "apple store christmas eve hours 2026", "apple store hours december 26 2026", "apple store holiday hours 2026"]
+keywords: ["is apple store open on new year's day 2027", "apple store new year's day hours 2027", "apple store new year's eve hours 2026", "is apple store open on christmas day 2026", "apple store holiday hours 2026"]
 assets:
   overlay: true
   kicker: "Apple Store, Christmas 2026"
@@ -81,18 +81,22 @@ hero:
     author: "Sikander"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Sikander"
 summary:
+  - "Apple Store hours on Friday, Jan. 1, 2027 vary by location, Today.com reported on Dec. 31, 2026."
   - "Apple's pages for 13 stores show each one closed on Friday, Dec. 25, 2026."
   - "On Thursday, Dec. 24, 10 of those 13 closed at 6 p.m.; the others closed at 4 p.m., 5 p.m. and 7 p.m. local time."
   - "All 13 show open hours again on Saturday, Dec. 26."
-  - "Apple's Fifth Avenue page in New York reads Always Open and lists no holiday hours."
 faq:
   - q: "Can I still get an Apple order delivered by Christmas Eve?"
     a: "Apple's Delivery and Pickup page says to order by Dec. 22 for free delivery of in-stock items by Dec. 24."
   - q: "When can I return an Apple gift?"
     a: "Apple says products received between Nov. 6 and Dec. 25, 2026 can be returned until Jan. 8, 2027."
-  - q: "Are Apple Store hours for New Year's posted?"
-    a: "Partly. On Dec. 25, 2026, all 13 store pages listed special hours for Thursday, Dec. 31: 10 a.m. to 6 p.m. at 10 stores, 10 a.m. to 7 p.m. at Aventura and Scottsdale Fashion Square, and 10 a.m. to 5 p.m. at Syracuse (Destiny USA). No page showed Jan. 1, 2027."
+  - q: "Is Apple Store open on New Year's Day 2027?"
+    a: "It depends on the store. Today.com's Dec. 31, 2026 note on Apple reads \"Hours vary by location,\" with no single opening or closing time. Look up your own store on apple.com/retail or in the Apple Store app before you go."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "The Grove - Apple Store - Apple"
     url: "https://www.apple.com/retail/thegrove/"
     publisher: "Apple"
@@ -180,9 +184,20 @@ downloads:
 draft: false
 ---
 
-**Apple Stores are closed on Christmas Day, Friday, Dec. 25, 2026, and most close at 6 p.m. on Christmas Eve, per Apple's own store pages.** Of 13 stores with posted holiday hours, 10 closed at 6 p.m. on Thursday, Dec. 24. Look up your own store before you drive: times differ.
+**Apple Store hours on New Year's Day, Friday, Jan. 1, 2027, vary by location, [Today.com reported](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) on Dec. 31, 2026, so check your own store before you go.**
+
+## Apple Store New Year's Day 2027 hours
+
+| Day | Apple Store hours |
+|---|---|
+| Thursday, Dec. 31, 2026 | 10 a.m. to 5, 6 or 7 p.m. local time at 13 stores, per Apple's store pages read Dec. 25 |
+| Friday, Jan. 1, 2027 | Vary by location, per Today.com |
+
+Confirm your store's hours with the store locator at [apple.com/retail](https://www.apple.com/retail/) or in the Apple Store app.
 
 ## Apple Store hours Dec. 23 to 27, 2026, by store
+
+Apple Stores are closed on Christmas Day, Friday, Dec. 25, 2026, and most close at 6 p.m. on Christmas Eve, per Apple's own store pages. Of 13 stores with posted holiday hours, 10 closed at 6 p.m. on Thursday, Dec. 24. Look up your own store before you drive: times differ.
 
 Times are local, read from Apple's store pages on Dec. 22, 2026 (Dec. 31 hours below were read on Dec. 25). Apple marks special-hours rows with an asterisk and the note "Special store hours." Each name opens that store's page.
 

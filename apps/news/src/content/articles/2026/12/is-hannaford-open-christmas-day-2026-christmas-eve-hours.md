@@ -3,7 +3,7 @@ title: "Is Hannaford Open New Year's Day 2027? Yes, Hours Vary by Store"
 description: "Yes, Hannaford is open Friday, Jan. 1, 2027, with hours varying by store, NBC's Today and the Democrat and Chronicle report. Christmas hours are below."
 type: news
 publishedAt: "2026-12-03T14:50:00-05:00"
-updatedAt: "2026-12-31T15:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is hannaford open on new year's day", "is hannaford open on christmas day 2026", "hannaford christmas eve hours 2026", "hannaford new year's eve hours 2026", "hannaford holiday hours"]
