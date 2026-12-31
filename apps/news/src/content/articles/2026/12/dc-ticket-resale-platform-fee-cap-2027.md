@@ -56,7 +56,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [california-vehicle-registration-fee-january-1-2027, dc-restaurant-week-winter-2027-january-18-24-prices, rush-sphere-residency-2027-dates-tickets]
+related: [california-vehicle-registration-fee-january-1-2027, rush-sphere-residency-2027-dates-tickets]
 draft: false
 assets:
   overlay: false
@@ -156,6 +156,6 @@ Judge Carl J. Nichols wrote a 35-page opinion. He found that the challengers had
 
 Whether anyone appealed is not confirmed. A court order issued before Jan. 1 could still pause the law, and the reports cited here show none. The Boston Report wrote on Dec. 30 that the cap starts Friday, Jan. 1, 2027.
 
-For other dates, see the [January 2027 calendar](/january-calendars.html) or a [printable yearly calendar](/printable-yearly-calendar.html). Planning a night out in the District? Check the [D.C. Winter Restaurant Week dates](/news/dc-restaurant-week-winter-2027-january-18-24-prices/).
+For other dates, see the [January 2027 calendar](/january-calendars.html) or a [printable yearly calendar](/printable-yearly-calendar.html).
 
 The printable has a checklist titled "Resale listing checks", with the groups "Event" and "Price", and a table titled "My tickets" with the columns "Event", "Initial total price", "Resale price" and "Platform fee".
