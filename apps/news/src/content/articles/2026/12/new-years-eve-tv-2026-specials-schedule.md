@@ -3,7 +3,7 @@ title: "New Year's Eve TV 2026: 14 Specials, Times and Channels"
 description: "New Year's Eve TV 2026 on Thu., Dec. 31: CNN starts at 7 a.m. ET, Fox News at 5 p.m., and ABC, NBC and CBS at 8. 14 specials and a printable."
 type: news
 publishedAt: "2026-12-13T10:38:00-05:00"
-updatedAt: "2026-12-30T17:25:56-05:00"
+updatedAt: "2026-12-31T13:28:29-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years eve tv specials 2026", "new year's eve tv schedule 2026", "what channel is new year's eve on", "new year's eve countdown shows 2026"]
@@ -135,6 +135,9 @@ sources:
     url: "https://themusicuniverse.com/tim-mcgraw-matchbox-twenty-among-2026-new-years-eve-live-performers/"
     publisher: "The Music Universe"
     date: "2026-12-14"
+  - title: "Here Is How the News Networks Will Ring in 2027"
+    url: "https://www.adweek.com/tvnewser/here-is-how-the-news-networks-will-ring-in-2027/"
+    publisher: "Adweek TVNewser"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -170,7 +173,7 @@ draft: false
 | Coast-to-Coast Countdown 2027 ([stations below](#where-to-watch-coast-to-coast-countdown-2027-on-local-stations)) | Local stations (Nexstar and partners) | 10 p.m.-3:30 a.m. | 7 p.m.-12:30 a.m. PT, live | Participating stations' digital and streaming platforms | Michael Yo and Nikki Novak (Las Vegas), Mario Lopez (Los Angeles), JD Roberto and Jessica Vosk (New York) |
 | A Toast to 2026! | NBC | 10:30 p.m.-12:30 a.m. | 10:30 p.m.-12:30 a.m. PT | None named by NBC | Hoda Kotb and Jenna Bush Hager |
 | Five one-hour specials ([schedule below](#what-time-are-the-fox-news-new-years-eve-specials)) | Fox News | 5, 7, 8, 9 and 11 p.m. | Not listed | FOX One (live) | Jimmy Failla, Kat Timpf, Tyrus, Trace Gallagher and others |
-| Bienvenido 2027 | Telemundo | 8 p.m.-1:30 a.m. | 7 p.m. CT | Telemundo app; YouTube (@TelemundoEntretenimiento) | Lourdes Stephen, Chef Yisus and Chiky Bombom (Times Square); also Queens, Mexico City, Puerto Rico and Miami |
+| Bienvenido 2027 | Telemundo | 8 p.m.-1:30 a.m. | 7 p.m. CT | Telemundo app; YouTube (@TelemundoEntretenimiento) | Lourdes Stephen, Chef Yisus and Chiky Bombom (Times Square); also Queens, Miami, Mexico City, San Juan and Dallas/Fort Worth |
 
 Times are as the networks list them: ABC "8/7c," NBC "both ET/PT," CBS "ET/PT," Telemundo "8pm/7c," CNN "7:00 AM ET" and "8:00 PM ET," Fox News "5 PM/ET," Univision "7P/6C" and Nexstar "10 p.m. ET." NBC and CBS show the same clock time for Eastern and Pacific, so the West Coast hour matches the East. ABC, NBC and CBS do not say whether the Pacific feed is live or on tape, so check your local station. Nexstar's show is live, one feed: 10 p.m. ET is 7 p.m. PT. Dec. 31, 2026 is a Thursday.
 
@@ -184,7 +187,9 @@ Times are as the networks list them: ABC "8/7c," NBC "both ET/PT," CBS "ET/PT," 
 | 9 p.m. | A New Year with Kat & Tyrus | Kat Timpf and Tyrus |
 | 11 p.m. | All-American New Year's Bash | Jimmy Failla |
 
-Each special runs one hour, per Fox News Media's Dec. 21, 2026 release. Kevin Corke anchors the channel's live Times Square ball drop coverage, with Nate Foy reporting from Times Square. Fox News can be live streamed on FOX One. The FOX broadcast network is a separate channel with regular shows that night: its primetime lineup lists two Hell's Kitchen episodes on Dec. 31, at 8 p.m. ET/PT and 9 p.m., and no countdown special. PBS has not yet announced one; its official pages showed no Dec. 31 special as of Dec. 28, 2026.
+Each special runs one hour, per Fox News Media's Dec. 21, 2026 release. Kevin Corke anchors the channel's live Times Square ball drop coverage, with Nate Foy reporting from Times Square. Fox News can be live streamed on FOX One. The FOX broadcast network is a separate channel with regular shows that night: its primetime lineup lists two Hell's Kitchen episodes on Dec. 31, at 8 p.m. ET/PT and 9 p.m., and no countdown special. PBS has not yet announced one; no PBS Dec. 31 special had been found as of Dec. 31, 2026.
+
+NewsNation repeats its year-end review, "2026 Year in Review" with Elizabeth Vargas, at 6 p.m. ET on Dec. 31, according to [Barrett Media](https://barrettmedia.com/2026/12/23/cnn-fox-news-msnow-newsnation-2027/) and [Adweek TVNewser](https://www.adweek.com/tvnewser/here-is-how-the-news-networks-will-ring-in-2027/).
 
 ## When does Dick Clark's New Year's Rockin' Eve start on ABC?
 
@@ -192,7 +197,14 @@ ABC says the show runs "Beginning at 8/7c on ABC and Disney+," and its Oct. 27 s
 
 ## Where to watch Univision's ¡Feliz 2027! on Dec. 31
 
-Univision says "¡Feliz 2027!" airs Thursday, Dec. 31, from 7 p.m. ET (6 p.m. CT), listed as 7P/6C, on Univision, Galavisión, Univision Puerto Rico and ViX. No end time has been announced. Alejandra Espinoza and Raúl de Molina host from Times Square with Karina Banda, Roberto Hernández and Tony Dandrades. Other locations are Bayfront Park in Miami (Rafa Araneda, Amara "La Negra" and Jackie Guerrida), Disneyland (Chiquibaby and Jorge Bernal) and San Germán, Puerto Rico (Adamari López and Charytín Goyco).
+Univision says "¡Feliz 2027!" airs Thursday, Dec. 31, from 7 p.m. ET (6 p.m. CT), listed as 7P/6C, on Univision, Galavisión, Univision Puerto Rico and ViX. No end time has been announced.
+
+| Univision location | Hosts | Performers |
+|---|---|---|
+| Times Square | Alejandra Espinoza, Raúl de Molina, Karina Banda, Roberto Hernández, Tony Dandrades and influencer Marko; special guest Bis La Medium | Guaynaa and Chino y Nacho |
+| Miami (Bayfront Park) | Rafa Araneda, Amara "La Negra" and Jackie Guerrida | Afrojack, Oscar D'León, Sean Paul and Wilfrido Vargas |
+| Disneyland | Chiquibaby and Jorge Bernal | Chiquis, Flex and Camila Fernández |
+| San Germán, Puerto Rico | Adamari López, Alaïa Costa-López and Charytín Goyco | Olga Tañón, Baby Rasta y Gringo and Plenéalo |
 
 ## What is on NBC, CBS, CNN and Telemundo on Dec. 31?
 
@@ -200,7 +212,18 @@ NBCUniversal's Nov. 18 lineup lists two NBC shows, with "Times listed are both E
 
 CBS's "New Year's Eve Live: Nashville's Big Bash" airs "(8:00-10:00 PM, ET/PT; 10:30 PM-1:05 AM, ET/PT) on the CBS Television Network, and streaming live on Paramount+ (Premium) and next day," per CBS's Oct. 20, 2026 release, which names Hardy, Little Big Town and The Red Clay Strays as the first performers. The show's own Paramount Press Express page rounds the end to 1:00 a.m.; the release is the more specific of the two. CBS's Dec. 8 release names Little Big Town as host and lists Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley, Darius Rucker and Ella Langley among the performers. On Dec. 15, CBS added Carly Pearce and Haley Baylee as hosts live from Times Square, performances by Jordan Davis and Tucker Wetmore, and a Broadway segment with Kristin Chenoweth and stars of "Dolly: A True Original Musical." CBS's Dec. 28 release counts more than 30 performers and guests, including Brothers Osborne, Zach Top, Russell Dickerson, Warren Haynes, Dusty Slay and Nate Burleson. It lists countdowns to "the Times Square Ball Drop at midnight Eastern Time and Nashville's signature Music Note Drop at midnight Central Time," and an ad-free audio simulcast on SiriusXM's "The Highway" (Ch. 56) from 8 p.m. to 1:05 a.m. ET. The rest of CBS's December lineup is in the [CBS holiday specials 2026 schedule](/news/cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve/).
 
-Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:30am/12:30c," according to Telemundo 51, a Telemundo station, in a listing published Nov. 23, 2026. The listing names Olga Tañón, Ozuna and Gente de Zona among the performers. A Dec. 17 Telemundo 51 page adds a lead-in, "Al Rojo Vivo Edición Especial: Adiós 2026," at 7 p.m. ET (6 p.m. CT) with Jessica Carrillo and Lourdes Stephen, and names Lourdes Stephen, Chef Yisus and Chiky Bombom as the Times Square hosts. The same page says viewers can watch on Telemundo, in the Telemundo app (Google Play Store and Apple Store) and on the YouTube channel @TelemundoEntretenimiento.
+Telemundo's "Bienvenido 2027" starts "a partir de las 8pm/7c" and runs until "1:30am/12:30c," according to Telemundo 51, a Telemundo station, in a listing published Nov. 23, 2026. The listing names Olga Tañón, Ozuna and Gente de Zona among the performers. A Dec. 17 Telemundo 51 page adds a lead-in, "Al Rojo Vivo Edición Especial: Adiós 2026," at 7 p.m. ET (6 p.m. CT) with Jessica Carrillo and Lourdes Stephen, and names Lourdes Stephen, Chef Yisus and Chiky Bombom as the Times Square hosts. Its hosts by city:
+
+| City | Telemundo hosts |
+|---|---|
+| Times Square | Lourdes Stephen, Chef Yisus and Chiky Bombom |
+| Queens | Gabriel Coronel and Jessica Carrillo |
+| Miami | Lindsay Casinelli and Karla Monroig |
+| Mexico City | Andrea Meza, Clovis Nienow and Jimena Gállego |
+| San Juan | Aleyda Ortiz |
+| Dallas/Fort Worth | Ana Patricia Gámez |
+
+The same Dec. 17 page says viewers can watch on Telemundo, in the Telemundo app (Google Play Store and Apple Store) and on the YouTube channel @TelemundoEntretenimiento.
 
 CNN's Dec. 23, 2026 release puts "CNN's New Year's Eve Live: Around the World" first, from 7 a.m. to 12:30 p.m. ET (8 p.m. to 1:30 a.m. in Hong Kong), with Kristie Lu Stout and Victor Blackwell anchoring live from Victoria Harbor. It has performances by Stray Kids and i-dle and correspondents in Sydney, Bangkok, Tokyo, Seoul and Harbin.
 
