@@ -6,11 +6,6 @@ publishedAt: "2027-01-04T06:17:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["scholarship deadlines January 2027", "January 2027 scholarships", "Live Mas Scholarship deadline 2027", "Dell Scholars deadline 2027", "Jackie Robinson Foundation deadline 2027"]
-hero:
-  src: ../../../../assets/news/scholarship-deadlines-january-2027/scholarship-deadlines-january-2027.jpg
-  alt: "Scholarship Deadlines From Jan. 5: a timeline card with Jan. 5 Taco Bell Live Más, Jan. 12 Dell Scholars, Jan. 14 Jackie Robinson, Jan. 31 NOAA Hollings"
-  title: "Scholarship deadlines, Jan. 2027"
-  caption: "Taco Bell, Dell, Jackie Robinson and NOAA dates for 2027."
 downloads:
   - group: "Scholarship Deadlines January 2027 printables"
     title: "Scholarship Deadlines January 2027"
@@ -20,6 +15,11 @@ downloads:
     pdf: "/news/downloads/scholarship-deadlines-2027/scholarship-deadlines-january-2027.pdf"
     png: "/news/downloads/scholarship-deadlines-2027/scholarship-deadlines-january-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/scholarship-deadlines-january-2027/scholarship-deadlines-january-2027.jpg
+  alt: "Scholarship Deadlines From Jan. 5: a list card with Jan. 5 Taco Bell Live Más, Jan. 12 Dell Scholars, Jan. 14 Jackie Robinson, Jan. 31 NOAA Hollings"
+  title: "Scholarship deadlines, Jan. 2027"
+  caption: "Taco Bell, Dell, Jackie Robinson and NOAA dates for 2027."
 summary:
   - "The Taco Bell Foundation's Live Más Scholarship application closes Tuesday, Jan. 5, 2027, at 8 p.m. ET."
   - "Dell Scholars closes Tuesday, Jan. 12, and the Jackie Robinson Foundation application is due Thursday, Jan. 14, at 5 p.m. ET."
@@ -65,7 +65,7 @@ assets:
   date: "2027-01-05"
   card: { top: "First of five sponsor dates", big: "Tue., Jan. 5", bottom: "Live Más, 8 p.m. ET" }
   art:
-    kind: timeline
+    kind: list
     title: "Scholarship Deadlines From Jan. 5"
     dek: "Taco Bell, Dell, Jackie Robinson and NOAA dates for 2027."
     items:

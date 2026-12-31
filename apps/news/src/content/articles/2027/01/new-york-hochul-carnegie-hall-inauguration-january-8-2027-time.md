@@ -6,11 +6,6 @@ publishedAt: "2027-01-07T06:33:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["hochul inauguration carnegie hall", "hochul inauguration january 8 2027 time", "new york governor inauguration 2027"]
-hero:
-  src: ../../../../assets/news/new-york-hochul-carnegie-hall-inauguration-january-8-2027-time/new-york-hochul-carnegie-hall-inauguration-january-8-2027-time.jpg
-  alt: "Hochul oath: Jan. 8 at 2 p.m.: a timeline card with Jan. 1 Private Albany event, Jan. 8 Carnegie Hall, 2 p.m., Jan. 9 Brookfield Place, 8 p.m."
-  title: "Hochul inauguration, January 2027"
-  caption: "Carnegie Hall ceremony, then a ticketed party on Jan. 9."
 downloads:
   - group: "Hochul Inauguration Dates printables"
     title: "Hochul Inauguration Dates, January 2027"
@@ -20,6 +15,11 @@ downloads:
     pdf: "/news/downloads/hochul-inauguration-january-2027/hochul-inauguration-dates-january-2027.pdf"
     png: "/news/downloads/hochul-inauguration-january-2027/hochul-inauguration-dates-january-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/new-york-hochul-carnegie-hall-inauguration-january-8-2027-time/new-york-hochul-carnegie-hall-inauguration-january-8-2027-time.jpg
+  alt: "Hochul oath: Jan. 8 at 2 p.m.: tiles reading Jan. 1 Private Albany event, Jan. 8 Carnegie Hall, 2 p.m., Jan. 9 Brookfield Place, 8 p.m."
+  title: "Hochul inauguration, January 2027"
+  caption: "Carnegie Hall ceremony, then a ticketed party on Jan. 9."
 summary:
   - "City & State New York reported that Gov. Kathy Hochul will be sworn in at 2 p.m. on Friday, Jan. 8, 2027, at Carnegie Hall in New York City."
   - "The same report said free general admission tickets for the Carnegie Hall ceremony would be open to the public."
@@ -52,7 +52,7 @@ assets:
   date: "2027-01-08"
   card: { top: "Carnegie Hall oath", big: "Fri., Jan. 8", bottom: "2 p.m., New York City" }
   art:
-    kind: timeline
+    kind: tiles
     title: "Hochul oath: Jan. 8 at 2 p.m."
     dek: "Carnegie Hall ceremony, then a ticketed party on Jan. 9."
     items:

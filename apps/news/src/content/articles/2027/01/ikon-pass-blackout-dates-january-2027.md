@@ -12,7 +12,7 @@ assets:
   date: "2027-01-16"
   card: { top: "Ikon Base and Session blackout", big: "Jan. 16-17", bottom: "Saturday and Sunday, 2027" }
   art:
-    kind: timeline
+    kind: list
     title: "Ikon blackout: Jan. 16-17, 2027"
     dek: "Refund requests on eligible passes are due Jan. 15."
     items: [["Jan. 15", "Refund request due"], ["Jan. 16", "Base, Session blocked"], ["Jan. 17", "Base, Session blocked"]]
@@ -44,11 +44,6 @@ assets:
             "Who it covers": { text: "Ikon Base and Session; Ikon Pass at Bonus Mountains; Northeast Value Pass", src: 6 }
           src: 1
           quote: ["Jan. 16 – 17, 2027", "Restricted on 1/16/27–1/17/27."]
-hero:
-  src: ../../../../assets/news/ikon-pass-blackout-dates-january-2027/ikon-pass-blackout-dates-january-2027.jpg
-  alt: "Ikon blackout: Jan. 16-17, 2027: a timeline card with Jan. 15 Refund request due, Jan. 16 Base, Session blocked, Jan. 17 Base, Session blocked"
-  title: "Ski pass blackouts, Jan. 16-17"
-  caption: "Refund requests on eligible passes are due Jan. 15."
 downloads:
   - group: "Ikon and Epic Pass Blackout Dates printables"
     title: "Ikon and Epic Pass Blackout Dates, January 2027"
@@ -58,6 +53,11 @@ downloads:
     pdf: "/news/downloads/ski-pass-blackouts-2027/ikon-epic-blackout-dates-january-2027.pdf"
     png: "/news/downloads/ski-pass-blackouts-2027/ikon-epic-blackout-dates-january-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/ikon-pass-blackout-dates-january-2027/ikon-pass-blackout-dates-january-2027.jpg
+  alt: "Ikon blackout: Jan. 16-17, 2027: a list card with Jan. 15 Refund request due, Jan. 16 Base, Session blocked, Jan. 17 Base, Session blocked"
+  title: "Ski pass blackouts, Jan. 16-17"
+  caption: "Refund requests on eligible passes are due Jan. 15."
 summary:
   - "Ikon Base Pass and Ikon Session Pass list Saturday, Jan. 16 and Sunday, Jan. 17, 2027 as blackout dates."
   - "The full Ikon Pass has no blackouts except at Bonus Mountains, which are blocked that weekend."

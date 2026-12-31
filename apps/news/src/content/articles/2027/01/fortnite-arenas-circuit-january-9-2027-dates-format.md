@@ -12,7 +12,7 @@ assets:
   date: "2027-01-09"
   card: { top: "Arenas Circuit opens", big: "Jan. 9", bottom: "Saturday, solo event" }
   art:
-    kind: timeline
+    kind: list
     title: "Arenas Circuit opens Jan. 9"
     dek: "Solo Fortnite event for the top 400,000 of the Power Rankings."
     items:
@@ -39,11 +39,6 @@ assets:
         - { label: "Start times by region", why: "Not confirmed in the newsroom reports" }
         - { label: "Jan. 16 and Jan. 23 qualifiers", why: "Counted from consecutive Saturdays" }
         - { label: "Official broadcast channel", why: "No channel confirmed yet" }
-hero:
-  src: ../../../../assets/news/fortnite-arenas-circuit-january-9-2027-dates-format/fortnite-arenas-circuit-january-9-2027-dates-format.jpg
-  alt: "Arenas Circuit opens Jan. 9: a timeline card with Jan. 9 Circuit opens, Feb. 3 Europe's first final, March 2 Circuit 2 final"
-  title: "Fortnite competitive, 2027"
-  caption: "Solo Fortnite event for the top 400,000 of the Power Rankings."
 downloads:
   - group: "Fortnite Arenas Circuit 2027 Dates printables"
     title: "Fortnite Arenas Circuit 2027 Dates"
@@ -53,6 +48,11 @@ downloads:
     pdf: "/news/downloads/fortnite-2027/fortnite-arenas-circuit-dates-2027.pdf"
     png: "/news/downloads/fortnite-2027/fortnite-arenas-circuit-dates-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/fortnite-arenas-circuit-january-9-2027-dates-format/fortnite-arenas-circuit-january-9-2027-dates-format.jpg
+  alt: "Arenas Circuit opens Jan. 9: a list card with Jan. 9 Circuit opens, Feb. 3 Europe's first final, March 2 Circuit 2 final"
+  title: "Fortnite competitive, 2027"
+  caption: "Solo Fortnite event for the top 400,000 of the Power Rankings."
 summary:
   - "Voodoo Esports reports that the solo Fortnite Arenas Circuit opens Saturday, Jan. 9, 2027, and that the second circuit ends Tuesday, March 2."
   - "Entry is limited to the top 400,000 players on the Power Rankings, and GameRiv says the top eight from each region reach each circuit's final."

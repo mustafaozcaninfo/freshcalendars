@@ -12,7 +12,7 @@ assets:
   date: "2027-01-08"
   card: { top: "Billy Knight opens", big: "Fri., Jan. 8", bottom: "Only in theaters" }
   art:
-    kind: list
+    kind: tiles
     title: "Billy Knight opens Jan. 8"
     dek: "Al Pacino and Charlie Heaton star in the 90-minute film."
     items: [["Fri., Jan. 8", "Opens in theaters"], ["90 minutes", "Running time"], ["Al Pacino", "With Charlie Heaton"]]
@@ -43,7 +43,7 @@ downloads:
     pages: 1
 hero:
   src: ../../../../assets/news/billy-knight-movie-release-date-january-8-2027-al-pacino/billy-knight-movie-release-date-january-8-2027-al-pacino.jpg
-  alt: "Billy Knight opens Jan. 8: a list card with Fri., Jan. 8 Opens in theaters, 90 minutes Running time, Al Pacino With Charlie Heaton"
+  alt: "Billy Knight opens Jan. 8: tiles reading Fri., Jan. 8 Opens in theaters, 90 minutes Running time, Al Pacino With Charlie Heaton"
   title: "Billy Knight in theaters"
   caption: "Al Pacino and Charlie Heaton star in the 90-minute film."
 summary:

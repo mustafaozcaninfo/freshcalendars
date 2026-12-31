@@ -8,7 +8,7 @@ category: sky-events
 keywords: ["moon near venus january 2027", "moon and venus january 3 2027", "moon near antares january 4 2027", "crescent moon and venus before dawn"]
 hero:
   src: ../../../../assets/news/moon-venus-antares-january-2-4-2027-morning/moon-venus-antares-january-2-4-2027-morning.jpg
-  alt: "Moon passes Venus before dawn: a timeline card with Jan. 2 24% lit, south-southeast, Jan. 3 Venus about 9° away, Jan. 4 2.1° from Antares"
+  alt: "Moon passes Venus before dawn: tiles reading Jan. 2 24% lit, south-southeast, Jan. 3 Venus about 9° away, Jan. 4 2.1° from Antares"
   title: "Moon and Venus, Jan. 2-4, 2027"
   caption: "Three mornings of a thinning crescent, Jan. 2 to 4, 2027."
 summary:
@@ -57,7 +57,7 @@ assets:
   date: "2027-01-03"
   card: { top: "Moon and Venus before dawn", big: "Jan. 3", bottom: "About 9° apart" }
   art:
-    kind: timeline
+    kind: tiles
     title: "Moon passes Venus before dawn"
     dek: "Three mornings of a thinning crescent, Jan. 2 to 4, 2027."
     items:

@@ -6,11 +6,6 @@ publishedAt: "2027-01-08T06:13:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["hobart international 2027 dates", "adelaide international 2027 dates", "hobart international 2027 draw", "adelaide international 2027 draw"]
-hero:
-  src: ../../../../assets/news/hobart-and-adelaide-international-2027-dates-draw-tv/hobart-and-adelaide-international-2027-dates-draw-tv.jpg
-  alt: "Main draws start Jan. 11: a timeline card with Jan. 9 Free qualifying, Jan. 11 Main draws begin, Jan. 16 Last listed day"
-  title: "Hobart and Adelaide 2027"
-  caption: "Free qualifying Jan. 9 to 10, main draws Jan. 11 to 16."
 downloads:
   - group: "Hobart and Adelaide International 2027 Dates printables"
     title: "Hobart and Adelaide International 2027 Dates"
@@ -20,6 +15,11 @@ downloads:
     pdf: "/news/downloads/hobart-adelaide-international-2027/hobart-adelaide-international-2027-date-sheet.pdf"
     png: "/news/downloads/hobart-adelaide-international-2027/hobart-adelaide-international-2027-date-sheet.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/hobart-and-adelaide-international-2027-dates-draw-tv/hobart-and-adelaide-international-2027-dates-draw-tv.jpg
+  alt: "Main draws start Jan. 11: a list card with Jan. 9 Free qualifying, Jan. 11 Main draws begin, Jan. 16 Last listed day"
+  title: "Hobart and Adelaide 2027"
+  caption: "Free qualifying Jan. 9 to 10, main draws Jan. 11 to 16."
 summary:
   - "The Hobart and Adelaide International main draws are both dated Monday, Jan. 11, to Saturday, Jan. 16, 2027."
   - "Free qualifying is set for Saturday, Jan. 9, and Sunday, Jan. 10, in both cities."
@@ -63,7 +63,7 @@ assets:
   date: "2027-01-11"
   card: { top: "Main draws", big: "Jan. 11-16", bottom: "Hobart and Adelaide" }
   art:
-    kind: timeline
+    kind: list
     title: "Main draws start Jan. 11"
     dek: "Free qualifying Jan. 9 to 10, main draws Jan. 11 to 16."
     items:

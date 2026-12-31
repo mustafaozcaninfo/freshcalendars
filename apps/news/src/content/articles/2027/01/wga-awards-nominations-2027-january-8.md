@@ -6,11 +6,6 @@ publishedAt: "2027-01-07T06:45:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["WGA Awards 2027 nominations date", "WGA Awards 2027", "Writers Guild Awards 2027", "when is the WGA Awards 2027 ceremony"]
-hero:
-  src: ../../../../assets/news/wga-awards-nominations-2027-january-8/wga-awards-nominations-2027-january-8.jpg
-  alt: "WGA nominations: Jan. 8: a timeline card with Jan. 8 Nominations, Jan. 12 Final voting begins, Jan. 26 Voting deadline, Feb. 13 79th annual awards"
-  title: "Writers Guild Awards 2027"
-  caption: "The Writers Guild ceremony follows on Saturday, Feb. 13, 2027."
 downloads:
   - group: "WGA Awards 2027 Dates printables"
     title: "WGA Awards 2027 Dates"
@@ -20,6 +15,11 @@ downloads:
     pdf: "/news/downloads/wga-awards-2027/wga-awards-2027-dates-watch-guide.pdf"
     png: "/news/downloads/wga-awards-2027/wga-awards-2027-dates-watch-guide.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/wga-awards-nominations-2027-january-8/wga-awards-nominations-2027-january-8.jpg
+  alt: "WGA nominations: Jan. 8: tiles reading Jan. 8 Nominations, Jan. 12 Final voting begins, Jan. 26 Voting deadline, Feb. 13 79th annual awards"
+  title: "Writers Guild Awards 2027"
+  caption: "The Writers Guild ceremony follows on Saturday, Feb. 13, 2027."
 summary:
   - "Writers Guild Awards nominations for screenplay, television and other writing categories are announced Friday, Jan. 8, 2027."
   - "Final series and screenplay online voting runs from Tuesday, Jan. 12, to the Tuesday, Jan. 26, deadline."
@@ -57,7 +57,7 @@ assets:
   date: "2027-01-08"
   card: { top: "Writers Guild nominations", big: "Fri., Jan. 8", bottom: "Ceremony Sat., Feb. 13" }
   art:
-    kind: timeline
+    kind: tiles
     title: "WGA nominations: Jan. 8"
     dek: "The Writers Guild ceremony follows on Saturday, Feb. 13, 2027."
     items: [["Jan. 8", "Nominations"], ["Jan. 12", "Final voting begins"], ["Jan. 26", "Voting deadline"], ["Feb. 13", "79th annual awards"]]
