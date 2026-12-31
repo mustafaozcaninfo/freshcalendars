@@ -23,7 +23,7 @@ downloads:
 summary:
   - "The first Saturday of 2027 is Jan. 2, and a run of five consecutive first Saturdays that starts then ends May 1."
   - "The Shrine of Fatima quotes four acts: confession, Holy Communion, five decades of the Rosary and fifteen minutes of meditation, with the intention of making reparation."
-  - "Jan. 1, 2027 is a Friday, so the first Friday and the first Saturday of the year fall back to back."
+  - "Jan. 1, 2027 is a Friday, so the first Friday and the first Saturday of the year are on consecutive days."
 faq:
   - q: "If I start in February 2027, when does the fifth first Saturday fall?"
     a: "June 5. A run that starts on Feb. 6 continues through March 6, April 3 and May 1."
