@@ -1,0 +1,149 @@
+{
+ "publicationDate": "2026-12-31",
+ "constructors": [
+  "Christina Iverson"
+ ],
+ "width": 5,
+ "height": 5,
+ "cells": [
+  null,
+  "S",
+  "A",
+  "T",
+  null,
+  "S",
+  "C",
+  "R",
+  "U",
+  "B",
+  "P",
+  "A",
+  "T",
+  "T",
+  "I",
+  "A",
+  "B",
+  "O",
+  "U",
+  "T",
+  null,
+  "S",
+  "O",
+  "S",
+  null
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Earned a dog treat, perhaps",
+   "cells": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "4",
+   "text": "Wash vigorously",
+   "cells": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "___ Smith, only National Book Award winner in the Rock and Roll Hall of Fame",
+   "cells": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "7",
+   "text": "Approximately",
+   "cells": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "8",
+   "text": "Sailor's \"Help!\"",
+   "cells": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Picket line crossers",
+   "cells": [
+    1,
+    6,
+    11,
+    16,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "\"Star Wars\" booper and beeper, familiarly",
+   "cells": [
+    2,
+    7,
+    12,
+    17,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Poofy skirts in a dress-up box",
+   "cells": [
+    3,
+    8,
+    13,
+    18,
+    23
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Spot for a relaxing weekend",
+   "cells": [
+    5,
+    10,
+    15
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Tiny amount",
+   "cells": [
+    9,
+    14,
+    19
+   ]
+  }
+ ]
+}

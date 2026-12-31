@@ -1,0 +1,481 @@
+{
+ "title": "The Final Countdown",
+ "editor": "Ian Livengood",
+ "publicationDate": "2026-12-31",
+ "constructors": [
+  "Zhou Zhang and Kevin Curry"
+ ],
+ "width": 9,
+ "height": 10,
+ "cells": [
+  "T",
+  "H",
+  "R",
+  "E",
+  "E",
+  null,
+  "S",
+  "T",
+  "Y",
+  "R",
+  "E",
+  "E",
+  "K",
+  "S",
+  null,
+  "T",
+  "W",
+  "O",
+  "I",
+  "N",
+  "D",
+  "E",
+  "S",
+  "P",
+  "A",
+  "I",
+  "R",
+  "O",
+  "N",
+  "E",
+  null,
+  null,
+  "A",
+  "N",
+  "N",
+  "E",
+  "S",
+  "A",
+  "Y",
+  null,
+  "R",
+  "I",
+  "C",
+  "E",
+  null,
+  null,
+  null,
+  "E",
+  "R",
+  "O",
+  "D",
+  "E",
+  "S",
+  null,
+  null,
+  null,
+  null,
+  "I",
+  "C",
+  "U",
+  null,
+  null,
+  null,
+  "B",
+  "L",
+  "A",
+  "N",
+  "K",
+  "P",
+  "A",
+  "G",
+  "E",
+  "R",
+  "I",
+  "D",
+  "G",
+  "E",
+  null,
+  "N",
+  "I",
+  "L",
+  "B",
+  "L",
+  "A",
+  "S",
+  "T",
+  null,
+  "O",
+  "F",
+  "F"
+ ],
+ "clues": [
+  {
+   "direction": "Across",
+   "label": "1",
+   "text": "Beginning of a countdown ... ",
+   "cells": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "6",
+   "text": "Pen for a pig",
+   "cells": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "9",
+   "text": "Smells like a pen for a pig",
+   "cells": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "10",
+   "text": "... next step of the countdown ...",
+   "cells": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "11",
+   "text": "How you might sigh or cry",
+   "cells": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "13",
+   "text": "... next step of the countdown ...",
+   "cells": [
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "14",
+   "text": "Actress Hathaway",
+   "cells": [
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "15",
+   "text": "\"Huh? ___ that again\"",
+   "cells": [
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "16",
+   "text": "Crop grown on about 25% of China's arable land",
+   "cells": [
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "17",
+   "text": "Wears away",
+   "cells": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "19",
+   "text": "Hospital abbreviation that sounds like a hide-and-seek shout",
+   "cells": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "20",
+   "text": "Intimidating thing for someone facing writer's block",
+   "cells": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "26",
+   "text": "Feature of corduroy pants",
+   "cells": [
+    72,
+    73,
+    74,
+    75,
+    76
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "27",
+   "text": "Zilch",
+   "cells": [
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "28",
+   "text": "... with 29-Across, last step of the countdown",
+   "cells": [
+    81,
+    82,
+    83,
+    84,
+    85
+   ]
+  },
+  {
+   "direction": "Across",
+   "label": "29",
+   "text": "See 28-Across",
+   "cells": [
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "1",
+   "text": "Little pigs and blind mice, for two",
+   "cells": [
+    0,
+    9,
+    18,
+    27,
+    36
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "2",
+   "text": "Body dye commonly used in South Asia",
+   "cells": [
+    1,
+    10,
+    19,
+    28,
+    37
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "3",
+   "text": "Option for those hoping to get high and then pass out?",
+   "cells": [
+    2,
+    11,
+    20,
+    29,
+    38,
+    47
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "4",
+   "text": "Scrape (by)",
+   "cells": [
+    3,
+    12,
+    21
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "5",
+   "text": "Symbol on a Mariners hat or Kraken jersey",
+   "cells": [
+    4,
+    13,
+    22
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "6",
+   "text": "Position",
+   "cells": [
+    6,
+    15,
+    24,
+    33,
+    42,
+    51
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "7",
+   "text": "Strings used for ornate packaging",
+   "cells": [
+    7,
+    16,
+    25,
+    34,
+    43,
+    52
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "8",
+   "text": "Olden days, in the olden days",
+   "cells": [
+    8,
+    17,
+    26,
+    35
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "12",
+   "text": "Settled, like a bill",
+   "cells": [
+    23,
+    32,
+    41,
+    50,
+    59,
+    68
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "16",
+   "text": "Subject of this puzzle's countdown",
+   "cells": [
+    40,
+    49,
+    58,
+    67,
+    76,
+    85
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "18",
+   "text": "Jupiter, Saturn, Uranus and Neptune all have them",
+   "cells": [
+    48,
+    57,
+    66,
+    75,
+    84
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "20",
+   "text": "\"Hold on a second,\" in textspeak",
+   "cells": [
+    63,
+    72,
+    81
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "21",
+   "text": "Teeny-tiny",
+   "cells": [
+    64,
+    73,
+    82
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "22",
+   "text": "\"___ Twist, Scientist\" (popular children's book)",
+   "cells": [
+    65,
+    74,
+    83
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "23",
+   "text": "\"I'll take that as ___\"",
+   "cells": [
+    69,
+    78,
+    87
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "24",
+   "text": "File type with a much-debated pronunciation",
+   "cells": [
+    70,
+    79,
+    88
+   ]
+  },
+  {
+   "direction": "Down",
+   "label": "25",
+   "text": "North Pole denizen",
+   "cells": [
+    71,
+    80,
+    89
+   ]
+  }
+ ]
+}
