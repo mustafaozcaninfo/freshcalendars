@@ -3,7 +3,7 @@ title: "NHL Games Today, Jan. 28, 2027: 12 Games, TNT Doubleheader"
 description: "12 NHL games Thursday, Jan. 28, 2027, from 6:30 p.m. ET; two air on Turner Network Television (TNT). Four time zones, TV and a free PDF."
 type: news
 publishedAt: "2026-12-25T12:55:00-05:00"
-updatedAt: "2026-12-25T12:55:00-05:00"
+updatedAt: "2026-12-31T07:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nhl games today", "nhl games january 28 2027", "nhl schedule thursday january 28", "nhl on tnt tonight"]
@@ -19,7 +19,7 @@ assets:
     group: nhl-2026-27
     title: "NHL Thursday Jan. 28, 2027 Watch Sheet"
     subtitle: "All 12 games with Eastern, Central, Mountain and Pacific start times and TV"
-    note: "Source: NHL schedule feed for Jan. 28, 2027, read Dec. 25, 2026. Eastern, Central, Mountain and Pacific times are computed from the listed start. Prime Video is listed for one team's market. Listings can change."
+    note: "Source: NHL schedule feed for Jan. 28, 2027, read Dec. 31, 2026. Eastern, Central, Mountain and Pacific times are computed from the listed start. Prime Video is listed for one team's market. Listings can change."
     description: "Printable of all 12 NHL games on Thursday, Jan. 28, 2027, with Eastern, Central, Mountain and Pacific start times, TV listings and a My pick column."
     alt: "Printable watch sheet of the 12 NHL games on Thursday, Jan. 28, 2027, with start times in four U.S. time zones and TV"
     data:
@@ -32,14 +32,14 @@ assets:
         - { start: "2027-01-29T00:30Z", title: "Kings at Flyers", detail: "Xfinity Mobile Arena", channel: "SN+ (CA); ESPN+, Hulu, Disney+ (US)", airing: live, src: 1, quote: "LAK @ PHI startTimeUTC 2027-01-29 00:30:00Z" }
         - { start: "2027-01-29T01:00Z", title: "Avalanche at Blues", detail: "Enterprise Center", channel: "ABC32, BN+, ALT, STLNHL (US)", airing: live, src: 1, quote: "COL @ STL startTimeUTC 2027-01-29 01:00:00Z" }
         - { start: "2027-01-29T01:00Z", title: "Canucks at Stars", detail: "American Airlines Center", channel: "SNP (CA); KDFW 4, Prime Video (US)", airing: live, src: 1, quote: "VAN @ DAL startTimeUTC 2027-01-29 01:00:00Z" }
-        - { start: "2027-01-29T01:00Z", title: "Canadiens at Flames", detail: "Scotiabank Saddledome", channel: "SNW, TSN2, RDS (CA)", airing: live, src: 1, quote: "MTL @ CGY startTimeUTC 2027-01-29 01:00:00Z" }
+        - { start: "2027-01-29T01:00Z", title: "Canadiens at Flames", detail: "Scotiabank Saddledome, 7 p.m. in Calgary", channel: "SNW, TSN2, RDS (CA)", airing: live, src: 1, quote: "MTL @ CGY startTimeUTC 2027-01-29 01:00:00Z" }
         - { start: "2027-01-29T01:00Z", title: "Kraken at Wild", detail: "Grand Casino Arena", channel: "Wild+, Prime Video, MINNHL (US)", airing: live, src: 1, quote: "SEA @ MIN startTimeUTC 2027-01-29 01:00:00Z" }
-        - { start: "2027-01-29T02:00Z", title: "Devils at Oilers", detail: "Rogers Place", channel: "SN, SN1 (CA); TNT, truTV, HBO Max (US)", airing: live, src: 1, quote: "NJD @ EDM startTimeUTC 2027-01-29 02:00:00Z" }
+        - { start: "2027-01-29T02:00Z", title: "Devils at Oilers", detail: "Rogers Place, 8 p.m. in Edmonton", channel: "SN, SN1 (CA); TNT, truTV, HBO Max (US)", airing: live, src: 1, quote: "NJD @ EDM startTimeUTC 2027-01-29 02:00:00Z" }
         - { start: "2027-01-29T03:00Z", title: "Sabres at Golden Knights", detail: "T-Mobile Arena", channel: "MSG-B, SCRIPPS (US)", airing: live, src: 1, quote: "BUF @ VGK startTimeUTC 2027-01-29 03:00:00Z" }
         - { start: "2027-01-29T03:00Z", title: "Blackhawks at Ducks", detail: "Honda Center", channel: "SN+ (CA); ESPN+, Hulu, Disney+ (US)", airing: live, src: 1, quote: "CHI @ ANA startTimeUTC 2027-01-29 03:00:00Z" }
         - { start: "2027-01-29T03:00Z", title: "Predators at Sharks", detail: "SAP Center at San Jose", channel: "NBCSCA, SCRIPPS (US)", airing: live, src: 1, quote: "NSH @ SJS startTimeUTC 2027-01-29 03:00:00Z" }
       unconfirmed:
-        - { label: "TV listings", why: "NHL listings as of Dec. 25, 2026 and can change" }
+        - { label: "TV listings", why: "NHL listings as of Dec. 31, 2026 and can change" }
 hero:
   src: ../../../../assets/news/nhl-games-today-january-28-2027/nhl-games-today-january-28-2027.webp
   alt: "Lenovo Center in Raleigh seen across a parking lot as fans arrive, site of Islanders at Hurricanes in NHL games today, Jan. 28, 2027"
@@ -68,18 +68,22 @@ faq:
   - q: "Is Avalanche at Blues on ABC on Jan. 28?"
     a: "The feed lists ABC32 for the St. Louis home market only, next to BN+ and STLNHL, with ALT for Colorado. It is not a U.S. national listing."
   - q: "What time does Devils at Oilers start in Edmonton?"
-    a: "7 p.m. Mountain Time at Rogers Place. That is 6 p.m. Pacific and 8 p.m. Central."
+    a: "8 p.m. in Edmonton at Rogers Place, which is 9 p.m. ET and 6 p.m. Pacific."
   - q: "Which Jan. 28 games can Prime Video viewers get?"
     a: "The feed has Prime Video on Canucks at Stars for the Dallas market and on Kraken at Wild for the Seattle market. Neither is a national listing."
 sources:
   - title: "NHL schedule, Jan. 28, 2027 (NHL schedule feed)"
     url: "https://api-web.nhle.com/v1/schedule/2027-01-28"
     publisher: "NHL"
-    date: "2026-12-25"
-  - title: "NHL standings data as of Dec. 25, 2026"
-    url: "https://api-web.nhle.com/v1/standings/2026-12-25"
+    date: "2026-12-31"
+  - title: "NHL standings data as of Dec. 31, 2026"
+    url: "https://api-web.nhle.com/v1/standings/2026-12-31"
     publisher: "NHL"
-    date: "2026-12-25"
+    date: "2026-12-31"
+  - title: "Alberta's new time system (ABT)"
+    url: "https://www.alberta.ca/albertas-new-time-system"
+    publisher: "Government of Alberta"
+    date: "2026-12-31"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -93,7 +97,7 @@ draft: false
 
 ## Jan. 28 faceoff times in Eastern, Central, Mountain and Pacific
 
-The visiting club is named first. Central Time (CT), Mountain Time (MT) and Pacific Time (PT) are computed from the listed start. Listings were read on Dec. 25, 2026, and can change.
+The visiting club is named first. Central Time (CT), Mountain Time (MT) and Pacific Time (PT) are computed from the listed start. Listings were read on Dec. 31, 2026, and can change.
 
 Short channel names follow the NHL's codes: (NESN), (TSN5), (RDS2), (CBJHN), (CBJNHL), (TSN3), (SN), (SN1), (BN+), (ALT), (STLNHL), (KDFW) 4, (SNP), (SNW), (TSN2), (RDS), (MINNHL), (MSG-B), (SCRIPPS) and (NBCSCA).
 
@@ -112,6 +116,8 @@ Short channel names follow the NHL's codes: (NESN), (TSN5), (RDS2), (CBJHN), (CB
 | Blackhawks at Ducks | 10 p.m. | 9 p.m. | 8 p.m. | 7 p.m. | Honda Center | ESPN+, Hulu, Disney+ | None listed | SN+ (national) |
 | Predators at Sharks | 10 p.m. | 9 p.m. | 8 p.m. | 7 p.m. | SAP Center at San Jose | None | NBCSCA, SCRIPPS | None listed |
 
+The MT column is U.S. Mountain Time, as used in Utah. Edmonton and Calgary are an hour ahead of it, so Montreal at Calgary starts at 7 p.m. local and New Jersey at Edmonton at 8 p.m. local.
+
 ## Four U.S. national broadcasts, split by TNT and ESPN+
 
 TNT's pair starts with the 6:30 p.m. game at Lenovo Center and continues at 9 from Rogers Place. ESPN+, Hulu and Disney+ carry Los Angeles at Philadelphia at 7:30 p.m. ET and Chicago at Anaheim at 10.
@@ -124,20 +130,20 @@ The remaining eight games have only team-market or Canadian listings. Montreal a
 
 | Game | Away: points, games played | Home: points, games played |
 |---|---|---|
-| Islanders at Hurricanes | 43, 37 | 57, 36 |
-| Bruins at Senators | 39, 37 | 51, 38 |
-| Jets at Blue Jackets | 43, 39 | 37, 36 |
-| Kings at Flyers | 33, 35 | 37, 39 |
-| Avalanche at Blues | 49, 36 | 46, 39 |
-| Canucks at Stars | 18, 39 | 46, 36 |
-| Canadiens at Flames | 44, 38 | 32, 38 |
-| Kraken at Wild | 37, 36 | 55, 39 |
-| Devils at Oilers | 54, 38 | 58, 39 |
-| Sabres at Golden Knights | 43, 37 | 49, 38 |
-| Blackhawks at Ducks | 28, 36 | 39, 39 |
-| Predators at Sharks | 46, 37 | 41, 40 |
+| Islanders at Hurricanes | 45, 40 | 63, 39 |
+| Bruins at Senators | 43, 40 | 53, 40 |
+| Jets at Blue Jackets | 45, 41 | 40, 39 |
+| Kings at Flyers | 39, 38 | 37, 41 |
+| Avalanche at Blues | 51, 38 | 46, 41 |
+| Canucks at Stars | 20, 42 | 47, 38 |
+| Canadiens at Flames | 48, 41 | 36, 40 |
+| Kraken at Wild | 39, 38 | 57, 41 |
+| Devils at Oilers | 54, 41 | 62, 42 |
+| Sabres at Golden Knights | 46, 40 | 53, 41 |
+| Blackhawks at Ducks | 30, 38 | 41, 41 |
+| Predators at Sharks | 51, 40 | 45, 43 |
 
-These are the NHL's standings as of Dec. 25, 2026, more than a month before the games, so the figures will likely change. On that date Edmonton's 58 points and Carolina's 57 were the two highest totals among these 24 teams, and both have a TNT game.
+These are the NHL's standings as of Dec. 31, 2026, before that day's games and four weeks before Jan. 28, so the figures will likely change. Carolina's 63 points and Edmonton's 62 were the two highest totals among these 24 teams, and both have a TNT game.
 
 ## Free PDF of the 12 Thursday games
 

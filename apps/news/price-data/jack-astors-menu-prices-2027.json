@@ -1,0 +1,801 @@
+{
+ "chain": "Jack Astor's",
+ "currency": "CAD",
+ "note": "Food menu only, read in a browser from jackastors.com/menu with each restaurant selected. Calories are from the Toronto (Front St) dish pages (per serving x servings); not read for St. John's. Prices before tax. Two-size dishes keep the menu's two prices as text.",
+ "readings": [
+  {
+   "date": "2026-12-31",
+   "restaurant": "Toronto (Front St), store 937",
+   "source": "https://jackastors.com/menu/",
+   "items": [
+    {
+     "name": "Christmas Caprese Mozzarella",
+     "price": 20.97,
+     "kcal": 1073
+    },
+    {
+     "name": "OG Chicken Fried Chicken",
+     "price": 32.97,
+     "kcal": 2024
+    },
+    {
+     "name": "Gyoza & Shrimp Bowl",
+     "price": 28.97,
+     "kcal": 1120
+    },
+    {
+     "name": "NY Striploin with Lobster, Crab & Shrimp",
+     "price": 52.97,
+     "kcal": 1681
+    },
+    {
+     "name": "18oz Bone-In AAA Ribeye Steak",
+     "price": 69.97,
+     "kcal": 1347
+    },
+    {
+     "name": "Sticky Toffee Pudding",
+     "price": 14.98,
+     "kcal": 1066
+    },
+    {
+     "name": "Jack's Garlic Pan Bread",
+     "price": 10.98,
+     "kcal": 836
+    },
+    {
+     "name": "Jack's Cheese Garlic Pan Bread",
+     "price": 12.98,
+     "kcal": 1016
+    },
+    {
+     "name": "Fresh Guacamole",
+     "price": 16.5,
+     "kcal": 852
+    },
+    {
+     "name": "Birria Barbacoa Tacos (3)",
+     "price": 16.97,
+     "kcal": 893
+    },
+    {
+     "name": "Gyoza Dumplings",
+     "price": 16.97,
+     "kcal": 571
+    },
+    {
+     "name": "Thick-Cut Bruschetta",
+     "price": 18.68,
+     "kcal": 802
+    },
+    {
+     "name": "Asian Wonton Nachos",
+     "price": 16.97,
+     "kcal": 847
+    },
+    {
+     "name": "Asian Chicken Wonton Nachos",
+     "price": 19.97,
+     "kcal": 982
+    },
+    {
+     "name": "Lobster & Crab Dip",
+     "price": 23.97,
+     "kcal": 1058
+    },
+    {
+     "name": "Spinach & Artichoke Dip",
+     "price": 21.67,
+     "kcal": 2345
+    },
+    {
+     "name": "Calamari",
+     "price": 20.97,
+     "kcal": 1044
+    },
+    {
+     "name": "Chipotle Bean Queso",
+     "price": 18.92,
+     "kcal": 1336
+    },
+    {
+     "name": "Beef Barbacoa Queso",
+     "price": 19.99,
+     "kcal": 1340
+    },
+    {
+     "name": "Smoky Chorizo Queso",
+     "price": 19.99,
+     "kcal": 1345
+    },
+    {
+     "name": "Loaded Veggie Nachos",
+     "price": 27.94,
+     "kcal": null
+    },
+    {
+     "name": "Loaded Beef Nachos",
+     "price": 30.81,
+     "kcal": null
+    },
+    {
+     "name": "Loaded Chicken Tinga Nachos",
+     "price": 31.78,
+     "kcal": null
+    },
+    {
+     "name": "Double the Cheese",
+     "price": 5.0,
+     "kcal": null
+    },
+    {
+     "name": "Double the Beef",
+     "price": 5.0,
+     "kcal": null
+    },
+    {
+     "name": "Double the Chicken",
+     "price": 5.0,
+     "kcal": null
+    },
+    {
+     "name": "Classic Poutine",
+     "price": 15.91,
+     "kcal": 1728
+    },
+    {
+     "name": "Fully Loaded Poutine",
+     "price": 16.94,
+     "kcal": 1918
+    },
+    {
+     "name": "Naked & Afraid chicken fingers",
+     "price": 20.97,
+     "kcal": 812
+    },
+    {
+     "name": "Sauced & Tossed chicken fingers",
+     "price": 23.94,
+     "kcal": null
+    },
+    {
+     "name": "Wings, 1 lb",
+     "price": 19.94,
+     "kcal": 1226
+    },
+    {
+     "name": "Wings, 2 lb",
+     "price": 36.74,
+     "kcal": 2105
+    },
+    {
+     "name": "Original Boring (OB) Burger",
+     "price": 20.93,
+     "kcal": 899
+    },
+    {
+     "name": "Cheeseburger",
+     "price": 22.87,
+     "kcal": 1030
+    },
+    {
+     "name": "Bacon Cheeseburger",
+     "price": 24.87,
+     "kcal": 1104
+    },
+    {
+     "name": "Holy Smoke BBQ Burger",
+     "price": 25.75,
+     "kcal": 1337
+    },
+    {
+     "name": "Hold the Beef (black bean)",
+     "price": 24.25,
+     "kcal": 755
+    },
+    {
+     "name": "Mushroom Truffle Cheeseburger",
+     "price": 26.89,
+     "kcal": 1049
+    },
+    {
+     "name": "Chicken & Goat Cheese Wrap",
+     "price": 24.73,
+     "kcal": 733
+    },
+    {
+     "name": "Crispy Chicken Sandwich",
+     "price": 23.91,
+     "kcal": 1023
+    },
+    {
+     "name": "Chicken Club",
+     "price": 25.46,
+     "kcal": 875
+    },
+    {
+     "name": "Buffalo Blue Crispy Chicken Sandwich",
+     "price": 25.97,
+     "kcal": 900
+    },
+    {
+     "name": "Street Chicken Tacos (3)",
+     "price": 24.87,
+     "kcal": 747
+    },
+    {
+     "name": "Fish Tacos (3)",
+     "price": 24.87,
+     "kcal": 849
+    },
+    {
+     "name": "Buddha Salad",
+     "price": 21.81,
+     "kcal": 591
+    },
+    {
+     "name": "Epic Asiago Chicken Caesar",
+     "price": 24.91,
+     "kcal": 1322
+    },
+    {
+     "name": "Fiesta Salad",
+     "price": 21.64,
+     "kcal": 588
+    },
+    {
+     "name": "Farmer's Salad",
+     "price": 22.87,
+     "kcal": 691
+    },
+    {
+     "name": "Tuna Poké Salad",
+     "price": 28.88,
+     "kcal": 681
+    },
+    {
+     "name": "Steak and Blue Cheese Salad",
+     "price": 29.95,
+     "kcal": 1230
+    },
+    {
+     "name": "Chicken Pad Thai",
+     "price": 26.94,
+     "kcal": 1216
+    },
+    {
+     "name": "Mexican Chicken Bowl",
+     "price": 26.75,
+     "kcal": 1001
+    },
+    {
+     "name": "Miso Glazed Salmon Bowl",
+     "price": 31.99,
+     "kcal": 1173
+    },
+    {
+     "name": "Thai Coconut Curry Chicken Bowl",
+     "price": 28.75,
+     "kcal": 1403
+    },
+    {
+     "name": "Asiago Chicken Bow-ties",
+     "price": 25.97,
+     "kcal": 894
+    },
+    {
+     "name": "Chicken Parmigiana",
+     "price": 28.75,
+     "kcal": 1591
+    },
+    {
+     "name": "Cacio e Pepe Cheese Tortellini",
+     "price": 27.62,
+     "kcal": 1323
+    },
+    {
+     "name": "Crispy Buffalo Chicken Mac & Cheese",
+     "price": 26.71,
+     "kcal": 2008
+    },
+    {
+     "name": "Peri Peri Chicken",
+     "price": 32.95,
+     "kcal": 1935
+    },
+    {
+     "name": "Chipotle Sirloin, 6 oz",
+     "price": 32.91,
+     "kcal": 899
+    },
+    {
+     "name": "Cranberry Apple Cobbler",
+     "price": 13.49,
+     "kcal": 1898
+    },
+    {
+     "name": "Chocolate Malted Brownie",
+     "price": 12.5,
+     "kcal": 1382
+    },
+    {
+     "name": "My Cookie Ate Your Brownie",
+     "price": 7.98,
+     "kcal": 938
+    },
+    {
+     "name": "Vanilla Ice Cream Brownie Sliders",
+     "price": 12.98,
+     "kcal": 936
+    },
+    {
+     "name": "Brûlée Cheesecake",
+     "price": 11.99,
+     "kcal": 2701
+    },
+    {
+     "name": "Kids Chicken Fingers meal",
+     "price": 12.75,
+     "kcal": 610
+    },
+    {
+     "name": "Kids Burger meal",
+     "price": 12.75,
+     "kcal": 567
+    },
+    {
+     "name": "Kids Chicken Wings meal",
+     "price": 12.75,
+     "kcal": 625
+    },
+    {
+     "name": "Kids Cheese Pita Pit-za meal",
+     "price": 12.75,
+     "kcal": 399
+    },
+    {
+     "name": "Steak Frites, 6 oz sirloin",
+     "price": 26.91,
+     "kcal": null
+    },
+    {
+     "name": "Steak Frites, 10 oz NY striploin",
+     "price": 41.56,
+     "kcal": null
+    },
+    {
+     "name": "Classic, 6 oz sirloin",
+     "price": 28.91,
+     "kcal": null
+    },
+    {
+     "name": "Classic, 10 oz NY striploin",
+     "price": 44.56,
+     "kcal": null
+    },
+    {
+     "name": "The Memphis, 6 oz sirloin",
+     "price": 31.91,
+     "kcal": null
+    },
+    {
+     "name": "The Memphis, 10 oz NY striploin",
+     "price": 48.56,
+     "kcal": null
+    },
+    {
+     "name": "Truffle, 6 oz sirloin",
+     "price": 32.91,
+     "kcal": null
+    },
+    {
+     "name": "Truffle, 10 oz NY striploin",
+     "price": 49.56,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "restaurant": "St. John's, Newfoundland & Labrador, store 945",
+   "source": "https://jackastors.com/menu/",
+   "items": [
+    {
+     "name": "Christmas Caprese Mozzarella",
+     "price": 20.97,
+     "kcal": null
+    },
+    {
+     "name": "OG Chicken Fried Chicken",
+     "price": 32.97,
+     "kcal": null
+    },
+    {
+     "name": "Gyoza & Shrimp Bowl",
+     "price": 28.97,
+     "kcal": null
+    },
+    {
+     "name": "NY Striploin with Lobster, Crab & Shrimp",
+     "price": 52.97,
+     "kcal": null
+    },
+    {
+     "name": "Sticky Toffee Pudding",
+     "price": 14.98,
+     "kcal": null
+    },
+    {
+     "name": "Jack's Garlic Pan Bread",
+     "price": 10.98,
+     "kcal": null
+    },
+    {
+     "name": "Jack's Cheese Garlic Pan Bread",
+     "price": 12.98,
+     "kcal": null
+    },
+    {
+     "name": "Fresh Guacamole",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "name": "Birria Barbacoa Tacos (3)",
+     "price": 17.25,
+     "kcal": null
+    },
+    {
+     "name": "Gyoza Dumplings",
+     "price": 17.25,
+     "kcal": null
+    },
+    {
+     "name": "Thick-Cut Bruschetta",
+     "price": 18.98,
+     "kcal": null
+    },
+    {
+     "name": "Asian Chicken Wonton Nachos",
+     "price": 19.97,
+     "kcal": null
+    },
+    {
+     "name": "Lobster & Crab Dip",
+     "price": 23.97,
+     "kcal": null
+    },
+    {
+     "name": "Spinach & Artichoke Dip",
+     "price": 21.67,
+     "kcal": null
+    },
+    {
+     "name": "Calamari",
+     "price": 20.97,
+     "kcal": null
+    },
+    {
+     "name": "Chipotle Bean Queso",
+     "price": 18.92,
+     "kcal": null
+    },
+    {
+     "name": "Beef Barbacoa Queso",
+     "price": 19.99,
+     "kcal": null
+    },
+    {
+     "name": "Smoky Chorizo Queso",
+     "price": 19.99,
+     "kcal": null
+    },
+    {
+     "name": "Loaded Veggie Nachos",
+     "price": 27.94,
+     "kcal": null
+    },
+    {
+     "name": "Loaded Beef Nachos",
+     "price": 32.81,
+     "kcal": null
+    },
+    {
+     "name": "Loaded Chicken Tinga Nachos",
+     "price": 33.47,
+     "kcal": null
+    },
+    {
+     "name": "Double the Cheese",
+     "price": 5.0,
+     "kcal": null
+    },
+    {
+     "name": "Double the Beef",
+     "price": 5.0,
+     "kcal": null
+    },
+    {
+     "name": "Double the Chicken",
+     "price": 5.0,
+     "kcal": null
+    },
+    {
+     "name": "Classic Poutine",
+     "price": 15.97,
+     "kcal": null
+    },
+    {
+     "name": "Fully Loaded Poutine",
+     "price": 16.94,
+     "kcal": null
+    },
+    {
+     "name": "Jig Poutine",
+     "price": 18.25,
+     "kcal": null
+    },
+    {
+     "name": "Naked & Afraid chicken fingers",
+     "price": 21.46,
+     "kcal": null
+    },
+    {
+     "name": "Sauced & Tossed chicken fingers",
+     "price": 23.94,
+     "kcal": null
+    },
+    {
+     "name": "Wings, 1 lb",
+     "price": 19.94,
+     "kcal": null
+    },
+    {
+     "name": "Wings, 2 lb",
+     "price": 36.74,
+     "kcal": null
+    },
+    {
+     "name": "Original Boring (OB) Burger",
+     "price": 21.25,
+     "kcal": null
+    },
+    {
+     "name": "Cheeseburger",
+     "price": 22.87,
+     "kcal": null
+    },
+    {
+     "name": "Bacon Cheeseburger",
+     "price": 24.91,
+     "kcal": null
+    },
+    {
+     "name": "Holy Smoke BBQ Burger",
+     "price": 25.75,
+     "kcal": null
+    },
+    {
+     "name": "Hold the Beef (black bean)",
+     "price": 24.5,
+     "kcal": null
+    },
+    {
+     "name": "Mushroom Truffle Cheeseburger",
+     "price": 26.89,
+     "kcal": null
+    },
+    {
+     "name": "Chicken & Goat Cheese Wrap",
+     "price": 24.73,
+     "kcal": null
+    },
+    {
+     "name": "Crispy Chicken Sandwich",
+     "price": 23.92,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Club",
+     "price": 24.94,
+     "kcal": null
+    },
+    {
+     "name": "Buffalo Blue Crispy Chicken Sandwich",
+     "price": 25.97,
+     "kcal": null
+    },
+    {
+     "name": "Nashville Hot sandwich",
+     "price": 23.78,
+     "kcal": null
+    },
+    {
+     "name": "Big Daddy sandwich",
+     "price": 25.97,
+     "kcal": null
+    },
+    {
+     "name": "Street Chicken Tacos (3)",
+     "price": 23.98,
+     "kcal": null
+    },
+    {
+     "name": "Fish Tacos (3)",
+     "price": 23.98,
+     "kcal": null
+    },
+    {
+     "name": "Buddha Salad",
+     "price": 21.81,
+     "kcal": null
+    },
+    {
+     "name": "Epic Asiago Chicken Caesar",
+     "price": 24.91,
+     "kcal": null
+    },
+    {
+     "name": "Fiesta Salad",
+     "price": 21.64,
+     "kcal": null
+    },
+    {
+     "name": "Farmer's Salad",
+     "price": 22.87,
+     "kcal": null
+    },
+    {
+     "name": "Tuna Poké Salad",
+     "price": 28.88,
+     "kcal": null
+    },
+    {
+     "name": "Steak and Blue Cheese Salad",
+     "price": 29.95,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Pad Thai",
+     "price": 26.94,
+     "kcal": null
+    },
+    {
+     "name": "Mexican Chicken Bowl",
+     "price": 26.75,
+     "kcal": null
+    },
+    {
+     "name": "Miso Glazed Salmon Bowl",
+     "price": 31.99,
+     "kcal": null
+    },
+    {
+     "name": "Thai Coconut Curry Chicken Bowl",
+     "price": 28.75,
+     "kcal": null
+    },
+    {
+     "name": "Asiago Chicken Bow-ties",
+     "price": 25.91,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Parmigiana",
+     "price": 28.75,
+     "kcal": null
+    },
+    {
+     "name": "Cacio e Pepe Cheese Tortellini",
+     "price": 27.92,
+     "kcal": null
+    },
+    {
+     "name": "Crispy Buffalo Chicken Mac & Cheese",
+     "price": 26.71,
+     "kcal": null
+    },
+    {
+     "name": "Peri Peri Chicken",
+     "price": 33.25,
+     "kcal": null
+    },
+    {
+     "name": "Vodka Soda Fish N' Chips, small / large",
+     "price": "$23.99 / $26.47",
+     "kcal": null
+    },
+    {
+     "name": "Chipotle Sirloin, 6 oz",
+     "price": 32.91,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Apple Cobbler",
+     "price": 13.49,
+     "kcal": null
+    },
+    {
+     "name": "Chocolate Malted Brownie",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "My Cookie Ate Your Brownie",
+     "price": 7.98,
+     "kcal": null
+    },
+    {
+     "name": "Vanilla Ice Cream Brownie Sliders",
+     "price": 12.98,
+     "kcal": null
+    },
+    {
+     "name": "Brûlée Cheesecake",
+     "price": 11.99,
+     "kcal": null
+    },
+    {
+     "name": "Kids Chicken Fingers meal",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "name": "Kids Burger meal",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "name": "Kids Chicken Wings meal",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "name": "Kids Cheese Pita Pit-za meal",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "name": "Steak Frites, 6 oz sirloin",
+     "price": 27.91,
+     "kcal": null
+    },
+    {
+     "name": "Steak Frites, 10 oz NY striploin",
+     "price": 42.58,
+     "kcal": null
+    },
+    {
+     "name": "Classic, 6 oz sirloin",
+     "price": 29.91,
+     "kcal": null
+    },
+    {
+     "name": "Classic, 10 oz NY striploin",
+     "price": 45.56,
+     "kcal": null
+    },
+    {
+     "name": "The Memphis, 6 oz sirloin",
+     "price": 32.91,
+     "kcal": null
+    },
+    {
+     "name": "The Memphis, 10 oz NY striploin",
+     "price": 48.56,
+     "kcal": null
+    },
+    {
+     "name": "Truffle, 6 oz sirloin",
+     "price": 33.91,
+     "kcal": null
+    },
+    {
+     "name": "Truffle, 10 oz NY striploin",
+     "price": 49.56,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}

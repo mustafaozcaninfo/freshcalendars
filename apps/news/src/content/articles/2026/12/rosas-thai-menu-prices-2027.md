@@ -255,7 +255,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [dishoom-menu-prices-2027, franco-manca-menu-prices-2027, gbk-menu-prices-2027]
+related: [dishoom-menu-prices-2027, franco-manca-menu-prices-2027, jack-astors-menu-prices-2027]
 downloads:
   - group: "Rosa's Thai Menu Prices 2027 PDF printables"
     title: "Rosa's Thai Menu Prices 2027 PDF"
