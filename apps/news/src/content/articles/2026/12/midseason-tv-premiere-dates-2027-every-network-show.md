@@ -183,7 +183,7 @@ draft: false
 | Thu., Jan. 7 | 9 p.m. | 9-1-1: Nashville | ABC | Returning |
 | Thu., Jan. 7 | 9 p.m. | The Pitt | HBO Max | Returning |
 | Thu., Jan. 7 | 10 p.m. | [Grey's Anatomy](/news/greys-anatomy-return-date-january-7-2027-abc/) | ABC | Returning |
-| Fri., Jan. 8 | 8 p.m. | Sheriff Country | CBS | Returning |
+| Fri., Jan. 8 | 8 p.m. | [Sheriff Country](/news/sheriff-country-return-date-january-8-2027-cbs/) | CBS | Returning |
 | Fri., Jan. 8 | 9 p.m. | [Fire Country](/news/fire-country-return-date-january-8-2027-cbs/) | CBS | Returning |
 | Tue., Jan. 12 | 8 p.m. | [Naval Criminal Investigative Service (NCIS)](/news/ncis-return-date-january-12-2027-cbs/) | CBS | Returning |
 | Tue., Jan. 12 | 9 p.m. | NCIS: New York | CBS | Returning |

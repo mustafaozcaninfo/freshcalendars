@@ -65,7 +65,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [war-between-the-land-and-the-sea-disney-plus-january-6-2027, mark-rober-schooled-netflix-release-date-january-1-2027, midseason-tv-premiere-dates-2027-every-network-show]
+related: [war-between-the-land-and-the-sea-disney-plus-january-6-2027, mark-rober-schooled-netflix-release-date-january-1-2027, criminal-prime-video-release-date-january-13-2027]
 downloads:
   - group: "Fallout Shelter printables"
     title: "Fallout Shelter: The Experiment Episode Schedule 2027"
