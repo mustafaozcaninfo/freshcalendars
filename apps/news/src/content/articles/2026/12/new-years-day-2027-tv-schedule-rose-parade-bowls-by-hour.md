@@ -1,9 +1,9 @@
 ---
-title: "New Year's Day TV Schedule 2027: Rose Parade at 11 a.m. ET"
-description: "New Year's Day 2027 TV by hour in ET and PT: Rose Parade at 11 a.m. ET, Rose Bowl at 8 p.m. Channels, streams and a free printable viewing sheet PDF."
+title: "New Year's Day TV Schedule 2027: Rose Parade Postponed, Bowls On"
+description: "New Year's Day 2027 TV by hour in ET and PT: the Rose Parade is postponed and the Rose Bowl is at 8 p.m. ET. Channels and a free printable PDF."
 type: news
 publishedAt: "2026-12-28T04:48:00-05:00"
-updatedAt: "2026-12-31T11:27:00-05:00"
+updatedAt: "2026-12-31T14:50:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years day tv schedule 2027", "what's on tv new years day 2027", "rose parade 2027 time channel", "new year's day 2027 bowl games tv"]
@@ -11,26 +11,26 @@ assets:
   overlay: true
   kicker: "New Year's Day TV, Fri., Jan. 1, 2027"
   date: "2027-01-01"
-  card: { top: "Rose Parade on ABC and NBC", big: "11 a.m. ET", bottom: "Rose Bowl 8 p.m. ET on ESPN" }
+  card: { top: "Rose Bowl Game on ESPN", big: "8 p.m. ET", bottom: "Rose Parade postponed" }
   printable:
     kit: watch-guide
     slug: new-years-day-2027-tv-viewing-sheet
     group: new-years-day-2027-tv
     title: "New Year's Day 2027 TV Viewing Sheet"
     subtitle: "Fri., Jan. 1. H&I's Twilight Zone marathon, A Toast to Twilight, continues all day."
-    note: "Source: ESPN Press Room; NBCUniversal; NBC Sports; Associated Press via KUTV; Visit Philly; PBS; H&I. Mummers Parade TV is in the Philadelphia area."
-    description: "A one-page New Year's Day 2027 TV viewing sheet: Mummers Parade, Rose Parade, three CFP quarterfinals and the Vienna concert by hour, with a pick box."
-    alt: "Printable New Year's Day 2027 TV viewing sheet with parade, bowl game and concert times in ET, CT, MT and PT"
+    note: "Source: ESPN Press Room; CBS Los Angeles; FOX 11 Los Angeles; NBC Sports; Associated Press via KUTV; Visit Philly; PBS; H&I. Mummers Parade TV is in the Philadelphia area."
+    description: "A one-page New Year's Day 2027 TV viewing sheet: Mummers Parade, three CFP quarterfinals and the Vienna concert by hour, with a pick box."
+    alt: "Printable New Year's Day 2027 TV viewing sheet with Mummers Parade, bowl game and concert times in ET, CT, MT and PT"
     data:
       pick: "My pick"
       events:
         - { start: "2027-01-01T09:00-05:00", title: "Mummers Parade, Philadelphia", detail: "Philadelphia-area TV", channel: "MeTV2, WFMZ-TV 69", airing: live, src: 3, quote: "kicks off at 9 a.m. on Friday, January 1, 2027" }
-        - { start: "2027-01-01T11:00-05:00", title: "138th Rose Parade presented by Honda", detail: "NBC coverage runs to 1 p.m. ET", channel: "ABC, NBC", stream: "Peacock", airing: live, src: 1, quote: "live from Pasadena, California, on Friday, Jan. 1, 2027, at 11 a.m. ET/8 a.m. PT." }
         - { start: "2027-01-01T12:00-05:00", title: "Cotton Bowl, CFP quarterfinal", detail: "No. 3 Notre Dame vs. No. 11 Iowa", channel: "TNT, TBS, truTV", stream: "HBO Max", airing: live, src: 13, quote: "Fri, Jan 1 | Noon | CFP Quarterfinal at the Goodyear Cotton Bowl Classic: Iowa vs. Notre Dame | TNT, TBS, truTV & HBO Max" }
         - { start: "2027-01-01T16:00-05:00", title: "Peach Bowl, CFP quarterfinal", detail: "No. 1 Georgia vs. No. 8 BYU", channel: "ABC, ESPN", airing: live, src: 8, quote: "Fri., Jan. 1 | 4 p.m. | ABC/ESPN" }
         - { start: "2027-01-01T20:00-05:00", title: "113th Rose Bowl Game presented by Prudential", detail: "CFP quarterfinal: No. 4 Wake Forest vs. No. 5 Texas", channel: "ESPN", airing: live, src: 8, quote: "Fri., Jan. 1 | 8 p.m. | ESPN" }
         - { start: "2027-01-01T21:00-05:00", title: "From Vienna: The New Year's Celebration 2027", detail: "Local times may differ", channel: "PBS", airing: delayed, src: 6, quote: "premieres Friday, January 1 at 9/8c on PBS" }
       unconfirmed:
+        - { label: "138th Rose Parade", why: "Postponed Dec. 30; Saturday, Jan. 2 is the goal, not confirmed" }
         - { label: "Syfy New Year's marathon", why: "Syfy has not posted a schedule" }
 hero:
   src: ../../../../assets/news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour.webp
@@ -43,13 +43,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:EXTERIOR_OVERALL_GRANDSTAND_AND_FIELD_VIEW,_FACING_WEST._-_Rose_Bowl_Stadium,_1001_Rose_Bowl_Drive,_Pasadena,_Los_Angeles_County,_CA_HABS_CAL,19-PASA,14-14.tif"
     author: "Historic American Buildings Survey (HABS), Library of Congress"
 summary:
-  - "ABC shows the 138th Rose Parade live on Friday, Jan. 1, 2027, at 11 a.m. ET (8 a.m. PT); NBC and Peacock carry it from 11 a.m. to 1 p.m. ET."
+  - "The 138th Rose Parade is postponed and will not take place on Friday, Jan. 1, 2027, CBS Los Angeles and FOX 11 Los Angeles report; Saturday, Jan. 2 is the goal and is not confirmed."
   - "The College Football Playoff (CFP) quarterfinals on Jan. 1: No. 3 Notre Dame vs. No. 11 Iowa at noon on Turner Network Television (TNT), Turner Broadcasting System (TBS), truTV and HBO Max; No. 1 Georgia vs. No. 8 Brigham Young University (BYU) at 4 p.m. on ABC and ESPN; No. 4 Wake Forest vs. No. 5 Texas at 8 p.m. ET on ESPN in the Rose Bowl."
   - "PBS premieres the Vienna New Year's celebration at 9/8c, and H&I runs its Twilight Zone marathon all day."
   - "The NHL Winter Classic is not on New Year's Day: it is played Thursday, Dec. 31, in Salt Lake City."
 faq:
   - q: "Is the Rose Parade on Peacock?"
-    a: "Yes. NBCUniversal says NBC's coverage, hosted by Al Roker and Hoda Kotb, is simulcast on Peacock from 8 to 10 a.m. PT."
+    a: "NBCUniversal announced a Peacock simulcast on Dec. 23 for the Friday broadcast, before the parade was postponed. TV and streaming for a new date have not been announced."
   - q: "Is the Winter Classic on New Year's Day 2027?"
     a: "No. NHL.com says the Utah Mammoth and Colorado Avalanche play it on New Year's Eve at Rice-Eccles Stadium in Salt Lake City."
   - q: "Is there a Syfy marathon on New Year's Day 2027?"
@@ -111,6 +111,14 @@ sources:
     url: "https://collegefootballplayoff.com/sports/2026/12/31/QF-fiesta-recap"
     publisher: "College Football Playoff"
     date: "2026-12-31"
+  - title: "Rose Parade postponed 2027 New Year's Day Southern California storm"
+    url: "https://www.cbsnews.com/losangeles/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
+    publisher: "CBS Los Angeles"
+    date: "2026-12-30"
+  - title: "Rose Parade 2027 Pasadena update"
+    url: "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
+    publisher: "FOX 11 Los Angeles"
+    date: "2026-12-30"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -120,40 +128,40 @@ related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-ros
 downloads:
   - group: "New Year's Day 2027 TV Viewing Sheet printables"
     title: "New Year's Day 2027 TV Viewing Sheet"
-    description: "A one-page New Year's Day 2027 TV viewing sheet: Mummers Parade, Rose Parade, three CFP quarterfinals and the Vienna concert by hour, with a pick box."
+    description: "A one-page New Year's Day 2027 TV viewing sheet: Mummers Parade, three CFP quarterfinals and the Vienna concert by hour, with a pick box."
     preview: ../../../../assets/news/new-years-day-2027-tv/new-years-day-2027-tv-viewing-sheet.png
-    alt: "Printable New Year's Day 2027 TV viewing sheet with parade, bowl game and concert times in ET, CT, MT and PT"
+    alt: "Printable New Year's Day 2027 TV viewing sheet with Mummers Parade, bowl game and concert times in ET, CT, MT and PT"
     pdf: "/news/downloads/new-years-day-2027-tv/new-years-day-2027-tv-viewing-sheet.pdf"
     png: "/news/downloads/new-years-day-2027-tv/new-years-day-2027-tv-viewing-sheet.png"
     pages: 1
 draft: false
 ---
 
-**ABC airs the 138th Rose Parade live on Friday, Jan. 1, 2027, at 11 a.m. ET (8 a.m. PT), ESPN Press Room says, and ESPN has the Rose Bowl Game at 8 p.m. ET.** Here is New Year's Day TV by hour, with a free printable viewing sheet PDF further down.
+**The 138th Rose Parade will not air as planned on Friday, Jan. 1, 2027, after the Tournament of Roses postponed it, and ESPN still has the Rose Bowl Game at 8 p.m. ET (5 p.m. PT).** Here is New Year's Day TV by hour, with a free printable viewing sheet PDF further down.
 
 | ET | PT | What's on | Channel or stream |
 |---|---|---|---|
 | All day | All day | A Toast to Twilight, Twilight Zone marathon (starts Dec. 31 at 8 p.m. Eastern, 7 Central) | H&I |
 | 9 a.m. | 6 a.m. | Mummers Parade (Philadelphia-area TV) | MeTV2 (WDPN-TV), Channel 69 (WFMZ-TV) |
-| 11 a.m. | 8 a.m. | 138th Rose Parade | ABC; NBC and Peacock until 1 p.m. ET |
 | noon | 9 a.m. | Cotton Bowl, College Football Playoff (CFP) quarterfinal: No. 3 Notre Dame vs. No. 11 Iowa | Turner Network Television (TNT), Turner Broadcasting System (TBS), truTV, HBO Max |
 | 4 p.m. | 1 p.m. | Peach Bowl, CFP quarterfinal: No. 1 Georgia vs. No. 8 Brigham Young University (BYU) | ABC, ESPN |
 | 8 p.m. | 5 p.m. | Rose Bowl Game, CFP quarterfinal: No. 4 Wake Forest vs. No. 5 Texas | ESPN |
 | 9 p.m. (9/8c) | Local listings | From Vienna: The New Year's Celebration 2027 | PBS |
+| Postponed | Postponed | 138th Rose Parade, not on Friday | New TV plans not announced |
 
 Pacific times for the Cotton and Peach bowls are our conversion from Eastern.
 
-## What time is the Rose Parade on TV on New Year's Day 2027?
+## Is the Rose Parade on TV on New Year's Day 2027?
 
-The parade is on ABC "live from Pasadena, California, on Friday, Jan. 1, 2027, at 11 a.m. ET/8 a.m. PT," ESPN Press Room announced on Dec. 23, 2026. The same release says Dolly Parton "will be posthumously honored as this year's Grand Marshal." Kevin Negandhi and Hannah Storm host ABC's coverage, with John Naber reporting.
+No. The Tournament of Roses postponed the parade on Wednesday, Dec. 30, 2026, because of the storm, according to CBS Los Angeles and FOX 11 Los Angeles. Both carry its statement: "The 2027 Rose Parade will not take place on Friday, January 1." FOX 11 calls it the first weather-related postponement in the event's 138-year history.
 
-NBC's coverage runs from 8 to 10 a.m. PT, which is 11 a.m. to 1 p.m. ET, with a Peacock simulcast. Al Roker and Hoda Kotb host, according to NBCUniversal.
+The goal is Saturday, Jan. 2, 2027, but the statement says "we are not yet able to confirm the January 2 date," and FOX 11 reports that "An official start time has not been determined." TV for a new date has not been announced. The ABC plan in ESPN Press Room's release and the NBC and Peacock plan from NBCUniversal, both dated Dec. 23 and set for 11 a.m. ET on Friday, were made before the postponement.
 
-The Tournament of Roses lists 2027 broadcasters that include ABC, CNN, FOX, Great American Family, NBC, Telemundo and Univision. Its streaming partners are Christmas Plus, Fubo Sports Network, GFam+, Great American Pure Flix, Los Angeles Times, Pluto TV and Samsung TV Plus. For the route and viewing in person, see the [Rose Parade 2027 guide](/news/rose-parade-2027-date-start-time-by-time-zone-route-floatfest/).
+Check the [Rose Parade postponement status](/news/is-the-rose-parade-canceled-2027-rain-status/) for the new date. For the route, see the [Rose Parade 2027 guide](/news/rose-parade-2027-date-start-time-by-time-zone-route-floatfest/).
 
 ## Which bowl games are on New Year's Day 2027?
 
-Three CFP quarterfinals are on Jan. 1:
+Three CFP quarterfinals are on Jan. 1, and CBS Los Angeles and FOX 11 report that the Rose Bowl is still set for Friday:
 
 - **Cotton Bowl, noon ET, TNT, TBS, truTV and HBO Max.** No. 3 Notre Dame vs. No. 11 Iowa. Joe Tessitore, Jesse Palmer, Kris Budden and Quint Kessenich are the commentators.
 - **Peach Bowl, 4 p.m. ET, ABC and ESPN.** No. 1 Georgia vs. No. 8 BYU, with Chris Fowler, Kirk Herbstreit, Holly Rowe and Laura Rutledge. Also: Field Pass with The Pat McAfee Show on ESPN2, Skycast+ on ESPNU, Command Center on ESPNews.
@@ -177,4 +185,4 @@ British readers have a separate [UK New Year's Day TV guide](/news/new-years-day
 
 ## Free New Year's Day 2027 TV viewing sheet PDF
 
-The one-page New Year's Day 2027 TV Viewing Sheet lists the parades, the three quarterfinals and the Vienna premiere with a pick column. Keep it next to the [January 2027 printable calendar](/january-calendars.html); the date itself is covered on [when is New Year's Day](/when-is/new-years-day/).
+The one-page New Year's Day 2027 TV Viewing Sheet lists the Mummers Parade, the three quarterfinals and the Vienna premiere with a pick column, and notes the Rose Parade as postponed. Keep it next to the [January 2027 printable calendar](/january-calendars.html); the date itself is covered on [when is New Year's Day](/when-is/new-years-day/).
