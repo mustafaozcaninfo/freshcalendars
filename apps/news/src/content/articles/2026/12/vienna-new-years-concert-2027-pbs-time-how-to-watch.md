@@ -3,6 +3,7 @@ title: "Vienna New Year's Concert 2027 on PBS: Jan. 1 at 9/8c"
 description: "PBS premieres the Vienna New Year's Concert 2027 Fri., Jan. 1 at 9/8c; live from Vienna is 5:15 a.m. ET. Times in every US zone, how to watch, a printable."
 type: news
 publishedAt: "2026-12-21T10:43:00-05:00"
+updatedAt: "2026-12-31T09:26:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["vienna new year's concert 2027 pbs", "new year's concert 2027 vienna time", "from vienna the new year's celebration 2027", "vienna philharmonic new year's concert 2027 conductor"]
@@ -20,7 +21,7 @@ summary:
   - "PBS Great Performances says \"From Vienna: The New Year's Celebration 2027\" premieres Friday, Jan. 1 at 9/8c on PBS and streams Jan. 2 on pbs.org and the PBS App."
   - "Hugh Bonneville hosts for his tenth and final year, per PBS."
   - "The Vienna Philharmonic says Tugan Sokhiev conducts the concert for the first time; Austria's ORF 2 starts the live broadcast at 11:15 a.m. in Vienna, 5:15 a.m. ET."
-  - "The full 2027 programme is not yet announced; the concert honours Josef Strauss, who was born 200 years ago, per ORF."
+  - "The 2027 program lists 18 works, four of them new to the New Year's Concert, per Vienna.at; ORF says the concert honours Josef Strauss, born 200 years ago."
 assets:
   overlay: true
   kicker: "Vienna New Year's Concert, Fri., Jan. 1, 2027"
@@ -43,7 +44,6 @@ assets:
         - { date: "2027-01-02", time: "TBA", title: "PBS stream", detail: "pbs.org and the PBS App", channel: "PBS", airing: live, src: 4, quote: "streams January 2 on pbs.org and the PBS App" }
       unconfirmed:
         - { label: "PBS runtime", why: "PBS has not published a length" }
-        - { label: "2027 programme", why: "The Vienna Philharmonic has not posted the works list" }
 downloads:
   - group: "Vienna New Year's Concert 2027 Watch Sheet printables"
     title: "Vienna New Year's Concert 2027 Watch Sheet, Jan. 1-2"
@@ -73,6 +73,14 @@ sources:
   - title: "New Year's Concert 2026 - Vienna Philharmonic"
     url: "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2026"
     publisher: "Vienna Philharmonic"
+  - title: "New Year's Concert - Vienna Philharmonic"
+    url: "https://www.wienerphilharmoniker.at/en/konzerte/new-years-concert/10876/"
+    publisher: "Vienna Philharmonic"
+    date: "2026-12-31"
+  - title: "The Programme for the 2027 New Year's Concert in Vienna"
+    url: "https://www.vienna.at/the-programme-for-the-2027-new-years-concert-in-vienna/11708699"
+    publisher: "Vienna.at"
+    date: "2026-12-29"
 internalLinks:
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
@@ -88,6 +96,8 @@ faq:
     a: "Tugan Sokhiev. The Vienna Philharmonic says he takes the podium of the New Year's Concert for the first time."
   - q: "Can you stream the Vienna New Year's Concert 2027?"
     a: "PBS says the program streams on Jan. 2 on pbs.org and the PBS App. PBS has not published a runtime."
+  - q: "Will the Vienna New Year's Concert 2027 end with the Blue Danube Waltz?"
+    a: "Vienna.at says the concert ends with the traditional encores, the Blue Danube Waltz and the Radetzky March. The Vienna Philharmonic's list of 18 works does not include encores."
 ---
 
 **PBS says "From Vienna: The New Year's Celebration 2027" premieres Friday, Jan. 1, 2027 at 9/8c, and streams Jan. 2 on pbs.org and the PBS App, per PBS Great Performances.** The concert itself is played earlier that day in Vienna. Austria's broadcaster Österreichischer Rundfunk (ORF) starts its live broadcast at 11:15 a.m. in Vienna, which is 5:15 a.m. ET (UTC+1 converted to UTC-5). PBS lists Hugh Bonneville as host for his tenth and final year.
@@ -113,7 +123,32 @@ The first six rows are the live concert. The PBS premiere is the Great Performan
 
 Tugan Sokhiev. The Vienna Philharmonic says he "will for the first time take the podium of the Vienna Philharmonic New Year's Concert." ORF Wien says the 2027 concert honours Josef Strauss on the 200th anniversary of his birth. Last year's concert, on Thursday, Jan. 1, 2026, was conducted for the first time by Yannick Nézet-Séguin, per the Vienna Philharmonic.
 
-The full 2027 programme is not yet announced. The sources above say only that the concert honours Josef Strauss.
+## What is on the Vienna New Year's Concert 2027 program?
+
+The Vienna Philharmonic lists 18 works, with Tugan Sokhiev conducting and the Vienna Girls Choir as chorus. Vienna.at puts the interval after No. 5, and the chorus is listed for Nos. 8 and 9.
+
+| No. | Composer | Work | Type |
+|---|---|---|---|
+| 1 | Johann Strauss II and Josef Strauss | Vaterländischer Marsch | March |
+| 2 | Josef Strauss | Delirien (Deliriums), op. 212 | Waltz |
+| 3 | Eduard Strauss | Saat und Ernte, op. 159 | Fast polka |
+| 4 | Johann Strauss II | Künstlerleben (An Artist's Life), op. 316 | Waltz |
+| 5 | Josef Strauss | Auf Ferienreisen, op. 133 | Fast polka |
+| 6 | Josef Hellmesberger II | Danse diabolique | Not listed |
+| 7 | Johann Strauss II | Schatz-Walzer, op. 418 | Waltz |
+| 8 | Johann Strauss II | Bitte schön!, op. 372 | French polka |
+| 9 | Johann Strauss II | Leichtes Blut, op. 319 | Fast polka |
+| 10 | Cécile Chaminade | Callirhoë, op. 37 no. 4, arranged by W. Dörner | Air de ballet |
+| 11 | Johann Strauss II | Perpetuum mobile, op. 257 | Musical joke |
+| 12 | Johann Strauss II | Sophien-Quadrille, op. 75, orchestrated by W. Dörner | Quadrille |
+| 13 | Johann Strauss II and Josef Strauss | Pizzicato-Polka | French polka |
+| 14 | Pyotr Ilyich Tchaikovsky | Waltz from The Sleeping Beauty, op. 66a | Waltz |
+| 15 | Philipp Fahrbach II | Storchschnäbel, op. 149 | Galop |
+| 16 | Josef Strauss | Jocus-Polka, op. 216 | Fast polka |
+| 17 | Josef Strauss | Mein Lebenslauf ist Lieb' und Lust, op. 263 | Waltz |
+| 18 | Johann Strauss II | Éljen a Magyar!, op. 332 | Fast polka |
+
+According to Vienna.at, Nos. 3, 10, 12 and 15 have never before been played at a New Year's Concert. It also says the concert ends with the traditional encores, the Blue Danube Waltz and the Radetzky March. PBS has not said which works its broadcast includes.
 
 ## How big is the Vienna New Year's Concert audience?
 
@@ -122,7 +157,7 @@ The Vienna Philharmonic says the concert is broadcast worldwide in over 150 coun
 ## What is not confirmed for the 2027 broadcast?
 
 - The PBS runtime. PBS does not give a length.
-- The works on the programme.
+- Which works the PBS broadcast includes.
 - Canadian broadcast details.
 
 For the UK side, see the [BBC One and BBC Two New Year's Day TV times for 2027](/news/new-years-day-tv-2027-uk-bbc-one-bbc-two-times/). For the US New Year's Eve lineup the night before, see the [New Year's Eve TV specials schedule](/news/new-years-eve-tv-2026-specials-schedule/) and [New Year's Rockin' Eve 2027 on ABC and Disney+](/news/new-years-rockin-eve-2027-time-hosts-abc-disney-plus/). Mark Jan. 1 and Jan. 2 on the [January 2027 printable calendar](/january-calendars.html); the date question itself is on [when is New Year's Day](/when-is/new-years-day/).
