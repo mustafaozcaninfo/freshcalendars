@@ -1,6 +1,6 @@
 ---
 title: "Is There Mail on New Year's Eve 2026? Offices Close by Noon"
-description: "Post offices close by noon Thu., Dec. 31, 2026, and stay closed Fri., Jan. 1. See the U.S. Postal Service (USPS) delivery limits and a printable."
+description: "Post offices close by noon Thu., Dec. 31, 2026, and stay closed Fri., Jan. 1. See USPS delivery limits for both days and a free printable sheet."
 type: explainer
 publishedAt: "2026-12-31T00:11:00-05:00"
 authors: [christina-gerland]
