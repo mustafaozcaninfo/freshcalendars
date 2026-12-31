@@ -74,6 +74,9 @@ import { datedPages, datedIndexNav, designCards, monthHref, monthRowsNote, month
 import { classroomGuideBody, fiscalGuideBody, mondayGuideBody, printGuideExtra } from "./guideCopy.js";
 import { homeConceptHero, homeCalendarShelf, calendarStudio, calendarLibrary } from "./conceptPages.js";
 
+/** Pinterest checks this tag to keep freshcalendars.com claimed by our account; the shop carries the same one. */
+const PINTEREST_VERIFY = `<meta name="p:domain_verify" content="0ed69b5beab382d9c048d28b5bdf89b9" />`;
+
 /**
  * Measurement on every calendar page and the 404 page: the same Google Analytics 4, Clarity and
  * first-party beacon snippets as /news/, in the nav inline script (no extra script tag). They load
@@ -275,6 +278,7 @@ function metaTags(meta: SeoMeta, opts: { howTo?: boolean } = {}): string {
 <meta name="robots" content="${esc(meta.robots)}" />
 <meta name="author" content="${esc(meta.author)}" />
 <meta name="theme-color" content="${esc(meta.themeColor)}" />
+${PINTEREST_VERIFY}
 ${meta.keywords?.length ? `<meta name="keywords" content="${esc(meta.keywords.join(", "))}" />` : ""}
 <link rel="canonical" href="${esc(meta.canonical)}" />
 ${hreflang}
