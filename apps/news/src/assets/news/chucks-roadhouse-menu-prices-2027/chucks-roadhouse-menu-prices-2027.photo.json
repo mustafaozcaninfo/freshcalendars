@@ -1,0 +1,22 @@
+{
+  "ref": "commons:File:Steakhouse dinner.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Steakhouse dinner",
+  "page": "https://commons.wikimedia.org/wiki/File:Steakhouse_dinner.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Steakhouse_dinner.jpg",
+  "width": 2690,
+  "height": 2030,
+  "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Steakhouse%20dinner.jpg?width=640",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Kim",
+  "authorUrl": "https://www.flickr.com/people/55768440@N00",
+  "ok": true,
+  "slug": "chucks-roadhouse-menu-prices-2027",
+  "fetchedAt": "2026-12-31T11:57:51.422Z",
+  "original": "2690×2030",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Kim / Wikimedia Commons, cropped, edited",
+  "overlay": true
+}
