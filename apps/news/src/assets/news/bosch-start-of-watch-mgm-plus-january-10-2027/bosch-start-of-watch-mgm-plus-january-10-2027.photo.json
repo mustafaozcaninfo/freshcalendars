@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:3cf68ee2-36cb-46ee-8200-65d9dacaa6dc",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "View from behind Hollywood Sign overlooking LA",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=81803836",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/f/f7/View_from_behind_Hollywood_Sign_overlooking_LA.jpg",
+  "width": 5518,
+  "height": 2630,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/3cf68ee2-36cb-46ee-8200-65d9dacaa6dc/thumb/",
+  "author": "Michael E. Arth",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:MichaelEArth",
+  "ok": true,
+  "slug": "bosch-start-of-watch-mgm-plus-january-10-2027",
+  "fetchedAt": "2026-12-31T15:49:31.948Z",
+  "original": "5518×2630",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Michael E. Arth / wikimedia, cropped, edited",
+  "overlay": true
+}

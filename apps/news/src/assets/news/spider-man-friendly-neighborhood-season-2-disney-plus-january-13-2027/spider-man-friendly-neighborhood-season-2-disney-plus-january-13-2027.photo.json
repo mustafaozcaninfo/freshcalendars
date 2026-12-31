@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:0443d653-7166-4491-b247-eb283de925e4",
+  "source": "Openverse",
+  "provider": "wordpress",
+  "title": "The Queensboro Bridge and Manhattan skyline at night in New York City.",
+  "page": "https://wordpress.org/photos/photo/10461ffffc/",
+  "file": "https://pd.w.org/2022/02/10461ffffc095a921.22237213-2048x1536.jpg",
+  "width": 2048,
+  "height": 1536,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "thumb": "https://api.openverse.org/v1/images/0443d653-7166-4491-b247-eb283de925e4/thumb/",
+  "author": "Dave Ryan",
+  "authorUrl": "https://daveryan.work",
+  "ok": true,
+  "slug": "spider-man-friendly-neighborhood-season-2-disney-plus-january-13-2027",
+  "fetchedAt": "2026-12-31T15:45:45.061Z",
+  "original": "2048×1536",
+  "output": "2048×1152",
+  "cropped": true,
+  "credit": "Photo: Dave Ryan / wordpress, cropped, edited",
+  "overlay": true
+}

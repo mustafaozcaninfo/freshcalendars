@@ -95,7 +95,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [backstreet-boys-new-years-eve-2026-sphere-las-vegas-time, new-on-disney-plus-december-2026-release-dates, new-on-hulu-december-2026-release-dates]
+related: [backstreet-boys-new-years-eve-2026-sphere-las-vegas-time, spider-man-friendly-neighborhood-season-2-disney-plus-january-13-2027, new-on-hulu-december-2026-release-dates]
 draft: false
 ---
 
