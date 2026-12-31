@@ -1,12 +1,12 @@
 ---
-title: "Is Five Below Open on Christmas Day 2026? Closed Last Year"
-description: "Five Below has not posted 2026 holiday hours; stores were closed Christmas Day 2025. A table for Dec. 24 to 26 and a printable card with a My store column."
+title: "Five Below New Year's Day 2027 Hours May Be Reduced"
+description: "Five Below hours may be reduced on Jan. 1, 2027, Reader's Digest reported. Hours can vary by store, so check yours. Christmas-week notes are below."
 type: news
 publishedAt: "2026-12-05T06:30:00-05:00"
-updatedAt: "2026-12-05T06:30:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is five below open on christmas day 2026", "five below christmas eve hours 2026", "five below holiday hours", "is five below open dec 26"]
+keywords: ["is five below open on new year's day 2027", "five below new year's day hours", "five below holiday hours", "is five below open on christmas day 2026", "five below christmas eve hours 2026"]
 dateline: "Philadelphia"
 assets:
   overlay: true
@@ -52,11 +52,13 @@ hero:
     author: "G. Edward Johnson"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Lorax"
 summary:
+  - "Reader's Digest reported that Five Below 'hours may be reduced' on New Year's Day, Fri., Jan. 1, 2027; check your store."
   - "Five Below had not posted 2026 hours for Christmas Eve, Christmas Day or Dec. 26 as of Dec. 5, 2026."
   - "Stores were closed on Christmas Day 2025, Thu., Dec. 25, 2025, according to NJ.com and KSAT."
-  - "No Christmas Eve 2025 closing time was confirmed by two newsrooms; hours vary by store."
   - "Five Below reported 2,066 stores in 47 states on Dec. 2, 2026, and has a one-day doorbuster on Sat., Dec. 12."
 faq:
+  - q: "Is Five Below open on New Year's Day 2027?"
+    a: "Check with your store before you go. Reader's Digest wrote on Dec. 25, 2026, that Five Below 'hours may be reduced', so ask your store for its opening and closing times."
   - q: "Is Five Below open on Dec. 26, 2026?"
     a: "Five Below has not posted Dec. 26 hours. The 2025 reports used here do not cover Dec. 26, so confirm with your store."
   - q: "Does every Five Below keep the same Christmas Eve hours?"
@@ -80,6 +82,10 @@ sources:
     url: "https://www.globenewswire.com/news-release/2026/10/27/3388933/21529/en/oh-what-fun-five-below-brings-holiday-value-trends-and-fun-all-under-one-roof-this-season.html"
     publisher: "Five Below via GlobeNewswire"
     date: "2026-10-27"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.rd.com/article/stores-open-on-new-years-day/"
+    publisher: "Reader's Digest"
+    date: "2026-12-25"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -99,6 +105,17 @@ downloads:
     pages: 1
 draft: false
 ---
+
+**Five Below hours may be reduced on New Year's Day, Friday, Jan. 1, 2027, Reader's Digest reported on Dec. 25, 2026, and hours can vary by store.**
+
+## Five Below New Year's Day 2027 hours
+
+| Day | What was reported | Source |
+|---|---|---|
+| Thu., Dec. 31, 2026 (New Year's Eve) | No Five Below hours reported | None |
+| Fri., Jan. 1, 2027 (New Year's Day) | "hours may be reduced" | Reader's Digest, Dec. 25, 2026 |
+
+Confirm your store's hours with the Five Below store locator on fivebelow.com or by phone before you go.
 
 **Five Below has not posted its 2026 hours for Christmas Eve, Thursday, Dec. 24, Christmas Day, Friday, Dec. 25, or Saturday, Dec. 26, and its stores were closed on Christmas Day 2025, according to NJ.com and San Antonio television station (KSAT).** Both newsrooms published their lists on Dec. 23, 2025. Five Below's own releases, checked Dec. 5, 2026, list no holiday hours, and its holiday-hours page and store locator on fivebelow.com blocked automated access, so they could not be read.
 

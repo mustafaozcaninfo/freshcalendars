@@ -1,12 +1,12 @@
 ---
-title: "Is Dollar Tree Open on Christmas Day 2026? Closed in 2025"
-description: "Dollar Tree has not posted 2026 Christmas hours. Stores were closed Dec. 25, 2025. A five-date table and a printable card with a store column."
+title: "Is Dollar Tree Open on New Year's Day 2027? Yes, Hours May Vary"
+description: "Dollar Tree stores are open on New Year's Day, Jan. 1, 2027, Today.com reported. Hours vary by store; 2025 Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-05T06:00:00-05:00"
-updatedAt: "2026-12-05T06:00:00-05:00"
+updatedAt: "2026-12-31T15:28:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is dollar tree open on christmas day 2026", "dollar tree christmas eve hours 2026", "dollar tree holiday hours", "is dollar tree open dec 26"]
+keywords: ["is dollar tree open on new years day 2027", "is dollar tree open on christmas day 2026", "dollar tree christmas eve hours 2026", "dollar tree holiday hours", "is dollar tree open dec 26"]
 assets:
   overlay: true
   kicker: "Dollar Tree, Christmas 2026"
@@ -50,11 +50,13 @@ hero:
     author: "G. Edward Johnson"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Lorax"
 summary:
+  - "Today.com reported that Dollar Tree stores are open on Jan. 1, 2027, New Year's Day; hours can vary by store."
   - "Dollar Tree had not posted Christmas 2026 hours as of Dec. 5, 2026, so Dec. 24, 25 and 26 are not yet announced."
   - "In 2025, NJ.com and GOBankingRates reported Dollar Tree closed on Christmas Day."
   - "For Christmas Eve 2025, NBC Today and NJ.com said most stores were open 8 a.m. to 8 p.m."
-  - "Dollar Tree, Inc. reported 9,511 stores in the U.S. and Canada at the end of its quarter on Oct. 31, 2026, so check your own store's hours."
 faq:
+  - q: "Is Dollar Tree open on New Year's Day 2027?"
+    a: "Yes, according to Today.com, which reported on Dec. 31, 2026 that stores are open and hours may vary. Check your store on the Dollar Tree store locator."
   - q: "Is Dollar Tree open on Christmas Day 2026?"
     a: "Not announced. Two outlets reported stores closed on Christmas Day 2025, which is last year's pattern, not a 2026 confirmation."
   - q: "What time does Dollar Tree close on Christmas Eve 2026?"
@@ -62,6 +64,14 @@ faq:
   - q: "Is Dollar Tree open on Dec. 26, 2026?"
     a: "No Dec. 26 hours are confirmed for 2026 or 2025. Dec. 26, 2026 is a Saturday; check the store locator."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.rd.com/article/stores-open-on-new-years-day/"
+    publisher: "Reader's Digest"
+    date: "2026-12-25"
   - title: "Christmas Eve Store Hours: Walmart, Costco, Target, Trader Joe's and More"
     url: "https://www.today.com/shopping/dollar-tree-christmas-eve-hours-rcna249672"
     publisher: "TODAY"
@@ -102,17 +112,28 @@ downloads:
 draft: false
 ---
 
-**Dollar Tree had not posted its 2026 Christmas hours as of Dec. 5, 2026; last year, stores were closed on Christmas Day and most were open 8 a.m. to 8 p.m. on Christmas Eve, according to 2025 reports.** Those are 2025 reports, not a 2026 schedule.
+**Dollar Tree stores are open on New Year's Day, Friday, Jan. 1, 2027, and hours may vary by store, [Today.com](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) reported on Dec. 31, 2026.**
+
+## Dollar Tree New Year's Day 2027 hours
+
+| Date | Dollar Tree stores | Reported by |
+|---|---|---|
+| Thu., Dec. 31, 2026, New Year's Eve | Open; hours may vary | Today.com |
+| Fri., Jan. 1, 2027, New Year's Day | Open; hours may vary | Today.com |
+
+[Reader's Digest](https://www.rd.com/article/stores-open-on-new-years-day/) wrote on Dec. 25 that "Many Dollar Tree locations will be open on New Year's Day." Neither report gave opening or closing times, so confirm your store's hours on the Dollar Tree store locator before you go.
 
 ## Dollar Tree hours for Dec. 24, 25 and 26, 2026 and 2025
+
+Dollar Tree had not posted its 2026 Christmas hours as of Dec. 5, 2026; last year, stores were closed on Christmas Day and most were open 8 a.m. to 8 p.m. on Christmas Eve, according to 2025 reports. Those are 2025 reports, not a 2026 schedule.
 
 | Date | Dollar Tree 2026 | Dollar Tree 2025 (last year) | Source |
 |---|---|---|---|
 | Thu., Dec. 24, Christmas Eve | Not yet announced | Most stores 8 a.m. to 8 p.m. | NBC Today, NJ.com |
 | Fri., Dec. 25, Christmas Day | Not yet announced | Closed | NJ.com, GOBankingRates |
 | Sat., Dec. 26 | Not yet announced | Not reported | None found |
-| Thu., Dec. 31, New Year's Eve | Not yet announced | Not reported | None found |
-| Fri., Jan. 1, 2027, New Year's Day | Not yet announced | Not reported | None found |
+| Thu., Dec. 31, New Year's Eve | Open; hours may vary | Not reported | Today.com (2026) |
+| Fri., Jan. 1, 2027, New Year's Day | Open; hours may vary | Not reported | Today.com (2026) |
 
 The weekdays are computed. The date pages cover [Christmas Eve](/when-is/christmas-eve/) and [Christmas Day](/when-is/christmas-day/).
 
@@ -128,7 +149,7 @@ No 2026 time is posted for Thursday, Dec. 24. For 2025, [NBC Today](https://www.
 
 ## Is Dollar Tree open on Dec. 26, New Year's Eve and New Year's Day?
 
-Dec. 26, 2026 is a Saturday, Dec. 31 a Thursday and Jan. 1, 2027 a Friday. None of the 2025 reports read for this story gave hours for those days, and no 2026 hours are posted. Regular hours for Dec. 26 are not confirmed; the store locator is the place to check.
+Dec. 26, 2026 is a Saturday, Dec. 31 a Thursday and Jan. 1, 2027 a Friday. Today.com reported that stores are open on New Year's Eve and New Year's Day, with hours that may vary. Regular hours for Dec. 26 are not confirmed; the store locator is the place to check.
 
 ## Why Dollar Tree hours can differ by store
 
@@ -148,7 +169,7 @@ With that many locations, one chain-wide line such as "most stores" cannot stand
 - Christmas Eve closing time
 - Christmas Day status
 - Saturday, Dec. 26 hours
-- New Year's Eve and New Year's Day hours
+- New Year's Eve and New Year's Day opening and closing times
 
 ## Print the Dollar Tree Christmas hours card
 

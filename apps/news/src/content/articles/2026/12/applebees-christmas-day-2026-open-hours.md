@@ -1,12 +1,12 @@
 ---
-title: "Is Applebee's Open on Christmas Day 2026? Eve Hours Were 11-8 in 2025"
-description: "Applebee's had not posted 2026 holiday hours as of Dec. 12. Last year's Christmas Eve hours, the conflicting Christmas Day reports and a free checklist."
+title: "Is Applebee's Open on New Year's Day 2027? At Select Locations"
+description: "Select Applebee's restaurants will be open Jan. 1, 2027, Today.com reports. Hours vary by restaurant, and Christmas-week details are below."
 type: news
 publishedAt: "2026-12-01T06:42:00-05:00"
-updatedAt: "2026-12-12T07:23:00-05:00"
+updatedAt: "2026-12-31T15:28:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is applebee's open on christmas day 2026", "applebee's christmas eve hours", "applebee's hours christmas 2026"]
+keywords: ["is applebee's open on new year's day 2027", "applebee's new year's day hours", "is applebee's open on christmas day 2026", "applebee's christmas eve hours"]
 assets:
   overlay: true
   kicker: "Applebee's, Christmas 2026"
@@ -46,11 +46,13 @@ hero:
     author: "Famartin"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Famartin"
 summary:
+  - "Today.com reported that select Applebee's restaurants will be open on New Year's Day, Jan. 1, 2027, with hours potentially varying by location."
   - "Applebee's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 12; those days are Thursday, Dec. 24 and Friday, Dec. 25."
   - "In 2025, Parade and FOX 9 Minneapolis agreed that Applebee's was open on Christmas Eve from 11 a.m. to 8 p.m."
   - "Their 2025 Christmas Day reports conflict: Parade said all locations were closed, FOX 9 said select locations were open."
-  - "Dine Brands says 1,520 of its Applebee's restaurants were franchised at the end of fiscal 2025, and five franchisees owned 57% of them."
 faq:
+  - q: "Is Applebee's open on New Year's Day 2027?"
+    a: "Some restaurants will be. Today.com's Dec. 31 roundup says select Applebee's will open, and Reader's Digest wrote on Dec. 25 that hours may vary by location. Neither quoted line gives opening or closing times, so check with your restaurant."
   - q: "What are Applebee's Christmas Eve hours 2026?"
     a: "Not announced as of Dec. 12. In 2025, Parade and FOX 9 Minneapolis both reported 11 a.m. to 8 p.m. on Dec. 24, and FOX 9 added that hours vary by location. Treat that as last year's schedule."
   - q: "Which 2025 report on Applebee's Christmas Day was right?"
@@ -60,6 +62,14 @@ faq:
   - q: "When do regular Applebee's hours resume after Christmas?"
     a: "Parade reported that regular hours resumed on Friday, Dec. 26, 2025. For Saturday, Dec. 26, 2026, no source has said, so check the restaurant."
 sources:
+  - title: "61 Restaurants Open on New Year's Day Because You Probably Won't Feel Like Cooking"
+    url: "https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.rd.com/article/stores-open-on-new-years-day/"
+    publisher: "Reader's Digest"
+    date: "2026-12-25"
   - title: "Everything to Know About Applebee's Christmas Hours (Parade, Kelly Bryant, syndicated copy)"
     url: "https://www.aol.com/articles/everything-know-applebees-christmas-hours-122500126.html"
     publisher: "Parade"
@@ -92,9 +102,20 @@ downloads:
 draft: false
 ---
 
-**Applebee's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 12, 2026, and its own website could not be read for this story.** Last year's reports agree on Christmas Eve, 11 a.m. to 8 p.m., but split on Christmas Day, so check your restaurant before you go.
+**Select Applebee's restaurants will be open on New Year's Day, Friday, Jan. 1, 2027, with hours potentially varying by location, Today.com reported on Dec. 31.**
+
+## Applebee's New Year's Day 2027 hours
+
+| Day | Open? | Hours | Reported by |
+|---|---|---|---|
+| Thursday, Dec. 31, 2026 (New Year's Eve) | Not reported | Not reported | Not reported |
+| Friday, Jan. 1, 2027 (New Year's Day) | Select restaurants | May vary by location | [Today.com](https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260), Dec. 31; [Reader's Digest](https://www.rd.com/article/stores-open-on-new-years-day/), Dec. 25 (hours) |
+
+Confirm your restaurant's hours with the Applebee's restaurant locator before you go.
 
 ## Applebee's hours for Dec. 24, 25 and 26, 2026
+
+**Applebee's had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 12, 2026, and its own website could not be read for this story.** Last year's reports agree on Christmas Eve, 11 a.m. to 8 p.m., but split on Christmas Day, so check your restaurant before you go.
 
 | Date | Day | 2026 hours | What was reported for 2025 |
 |---|---|---|---|

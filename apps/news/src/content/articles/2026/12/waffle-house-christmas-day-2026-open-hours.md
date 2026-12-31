@@ -1,11 +1,12 @@
 ---
-title: "Is Waffle House Open on Christmas Day 2026? Hours Not Yet Announced"
-description: "Waffle House has not announced 2026 Christmas hours. In 2025, Fox and Parade reported it open Dec. 25. Dec. 24-26 table, delivery cities and a printable."
+title: "Is Waffle House Open on New Year's Day 2027? Open Every Day"
+description: "Waffle House is open every day, Today.com reported, so that includes Jan. 1, 2027. Hours can vary by store; Christmas-week reports are below."
 type: news
 publishedAt: "2026-12-01T06:30:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is waffle house open on christmas day 2026", "waffle house christmas hours", "is waffle house open christmas eve", "waffle house open 24 hours christmas"]
+keywords: ["is waffle house open on new years day 2027", "waffle house new years day hours", "waffle house new years eve hours", "waffle house christmas hours"]
 assets:
   overlay: true
   kicker: "Waffle House, Christmas 2026"
@@ -46,10 +47,12 @@ hero:
     author: "PenguinSnail"
     authorUrl: "https://commons.wikimedia.org/wiki/User:PenguinSnail"
 summary:
-  - "Waffle House has not announced its Christmas 2026 hours as of Dec. 1, 2026; Christmas Eve is Thursday, Dec. 24 and Christmas Day is Friday, Dec. 25."
+  - "Today.com reported on Dec. 31, 2026 that Waffle House restaurants are open every day, which covers New Year's Day, Friday, Jan. 1, 2027; hours can vary by store."
   - "In 2025, FOX 5 Atlanta reported it open on both days with hours varying by location, and Parade reported it open 24 hours on Christmas Day."
   - "DoorDash said in Sep. 2025 that all-night delivery (9 p.m. to 8 a.m.) runs at select locations in cities including Atlanta, Charleston, Cincinnati, Columbus, Nashville and New Orleans."
 faq:
+  - q: "Is Waffle House open on New Year's Day 2027?"
+    a: "Yes, based on a Today.com report of Dec. 31, 2026 that the chain's restaurants are open every day. The report gives no Jan. 1 hours, so confirm with your own restaurant."
   - q: "Is Waffle House open on Christmas Day 2026?"
     a: "Waffle House has not announced 2026 hours. In 2025, FOX 5 Atlanta and Parade both reported it open on Christmas Day, and Parade said it was open 24 hours. Check your location before you go."
   - q: "Is Waffle House open on Christmas Eve?"
@@ -75,6 +78,10 @@ sources:
     url: "https://www.yahoo.com/lifestyle/articles/waffle-house-taking-valentines-day-231933516.html"
     publisher: "USA Today, via Yahoo"
     date: "2026-01-23"
+  - title: "61 Restaurants Open on New Year's Day Because You Probably Won't Feel Like Cooking"
+    url: "https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260"
+    publisher: "Today.com"
+    date: "2026-12-31"
 internalLinks:
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day 2026?"
@@ -93,9 +100,22 @@ downloads:
 draft: false
 ---
 
-**Waffle House has not announced its Christmas 2026 hours as of Dec. 1, 2026, but two newsrooms reported it open on Christmas Day in 2025.** Christmas Eve is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25. The company's site, wafflehouse.com, blocked our automated check, so nothing here is a Waffle House quote.
+**Waffle House is open on New Year's Day, Friday, Jan. 1, 2027, going by a Today.com report that its restaurants are open every day.**
+
+## Waffle House New Year's Day 2027 hours
+
+Today.com reported on Dec. 31, 2026: "Waffle House restaurants are open every day, including Christmas." The sentence does not name Jan. 1 or give opening and closing times, and hours can vary by store.
+
+| Date | Open? | Hours |
+|---|---|---|
+| Thu., Dec. 31, 2026 (New Year's Eve) | Yes, under "open every day" | Not given in the report |
+| Fri., Jan. 1, 2027 (New Year's Day) | Yes, under "open every day" | Not given in the report |
+
+Confirm your restaurant with the Waffle House store locator before you go.
 
 ## Waffle House hours for Dec. 24, 25 and 26
+
+**Waffle House has not announced its Christmas 2026 hours as of Dec. 1, 2026, but two newsrooms reported it open on Christmas Day in 2025.** Christmas Eve is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25. The company's site, wafflehouse.com, blocked our automated check, so nothing here is a Waffle House quote.
 
 | Date | 2025 reports (last year) | Delivery | 2026 hours |
 |---|---|---|---|

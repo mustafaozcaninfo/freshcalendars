@@ -1,12 +1,12 @@
 ---
-title: "Is Harbor Freight Open on Christmas Day 2026? Closed; Eve Till 5 p.m."
-description: "Harbor Freight listed Christmas Day, Dec. 25, 2026, as closed and Dec. 24 as 8 a.m. to 5 p.m. Hours for Dec. 31 and Jan. 1, plus a printable card."
+title: "Is Harbor Freight Open on New Year's Day 2027? Yes, 8 a.m. to 5 p.m."
+description: "Harbor Freight is open New Year's Day, Jan. 1, 2027, 8 a.m. to 5 p.m. Jan. 2 hours are not posted. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-02T08:45:00-05:00"
-updatedAt: "2026-12-26T21:24:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is harbor freight open on christmas day 2026", "harbor freight christmas eve hours 2026", "harbor freight new year's day hours 2027", "harbor freight holiday hours 2026"]
+keywords: ["is harbor freight open new year's day", "harbor freight new year's day hours 2027", "harbor freight new year's eve hours 2026", "is harbor freight open on christmas day 2026", "harbor freight holiday hours 2026"]
 assets:
   overlay: true
   kicker: "Harbor Freight, Christmas 2026"
@@ -53,21 +53,25 @@ hero:
     author: "Tony Webster"
     authorUrl: "https://www.flickr.com/people/87296837@N00"
 summary:
+  - "Harbor Freight's newsroom lists New Year's Day, Friday, Jan. 1, 2027, and New Year's Eve, Thursday, Dec. 31, as 8 a.m. to 5 p.m."
   - "Harbor Freight's 2026 holiday hours list Christmas Eve, Thursday, Dec. 24, as 8 a.m. to 5 p.m. and Christmas Day, Friday, Dec. 25, as closed."
-  - "New Year's Eve, Thursday, Dec. 31, and New Year's Day, Friday, Jan. 1, 2027, are both 8 a.m. to 5 p.m."
   - "Saturday, Dec. 26 is not in the release, so check your store's page."
 faq:
+  - q: "Is Harbor Freight open on New Year's Day 2027?"
+    a: "Yes, from 8 a.m. to 5 p.m. on Friday, Jan. 1, 2027."
   - q: "Was Harbor Freight open on Christmas Day 2026?"
     a: "No. Harbor Freight listed Friday, Dec. 25, 2026 as closed."
   - q: "What time did Harbor Freight close on Christmas Eve 2026?"
     a: "At 5 p.m. on Thursday, Dec. 24. The release gives the hours as 8 am to 5 pm."
-  - q: "Is Harbor Freight open on New Year's Day 2027?"
-    a: "Yes, from 8 a.m. to 5 p.m. on Friday, Jan. 1, 2027."
   - q: "Is Harbor Freight open on Saturday, Dec. 26, 2026?"
     a: "The holiday hours release does not list Dec. 26. Check your store's page on the Harbor Freight store locator."
 sources:
   - title: "Harbor Freight Announces Upcoming Holiday Store Hours"
     url: "https://newsroom.harborfreight.com/corporate/2026/12/harbor-freight-announces-upcoming-holiday-store-hours/"
+    publisher: "Harbor Freight Newsroom"
+    date: "2026-12-10"
+  - title: "Harbor Freight Announces Upcoming Holiday Store Hours"
+    url: "https://newsroom.harborfreight.com/corporate/2026/11/harbor-freight-announces-upcoming-holiday-store-hours/"
     publisher: "Harbor Freight Newsroom"
     date: "2026-12-10"
 internalLinks:
@@ -90,9 +94,21 @@ downloads:
 draft: false
 ---
 
-**Harbor Freight listed Christmas Day, Friday, Dec. 25, 2026, as closed and Christmas Eve, Thursday, Dec. 24, as 8 a.m. to 5 p.m., according to its newsroom's holiday store hours release.** New Year's Eve, Thursday, Dec. 31, and New Year's Day, Friday, Jan. 1, 2027, are both 8 a.m. to 5 p.m.
+**Harbor Freight is open on New Year's Day, Friday, Jan. 1, 2027, from 8 a.m. to 5 p.m., according to the Harbor Freight Newsroom's holiday store hours release.**
+
+## Harbor Freight New Year's Day 2027 hours
+
+| Date | Harbor Freight hours |
+|---|---|
+| Thursday, Dec. 31, 2026 | 8 a.m. to 5 p.m. |
+| Friday, Jan. 1, 2027 | 8 a.m. to 5 p.m. |
+| Saturday, Jan. 2, 2027 | Not posted |
+
+Harbor Freight has not published Saturday, Jan. 2 hours; check the [store locator](https://www.harborfreight.com/storelocator). The company's release also says customers can shop online at harborfreight.com 24 hours a day, seven days a week.
 
 ## Harbor Freight hours, Dec. 24 to Jan. 1
+
+Harbor Freight listed Christmas Day, Friday, Dec. 25, 2026, as closed and Christmas Eve, Thursday, Dec. 24, as 8 a.m. to 5 p.m. New Year's Eve, Thursday, Dec. 31, and New Year's Day, Friday, Jan. 1, 2027, are both 8 a.m. to 5 p.m.
 
 The table follows the [Harbor Freight Newsroom release](https://newsroom.harborfreight.com/corporate/2026/12/harbor-freight-announces-upcoming-holiday-store-hours/), dated Dec. 10, 2026. Weekdays are computed.
 
@@ -116,7 +132,7 @@ Other chains are in the [Christmas store hours 2026 roundup](/news/christmas-eve
 
 At 5 p.m. on Thursday, Dec. 24. The release reads "8 am to 5 pm."
 
-Hours on other days vary by store; the store locator at harborfreight.com shows each location's regular schedule.
+The store locator at harborfreight.com shows each location's regular schedule.
 
 ## Harbor Freight New Year's Eve and New Year's Day hours
 

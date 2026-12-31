@@ -1,12 +1,12 @@
 ---
-title: "Is JCPenney Open on Christmas Day 2026? Closed Last Year; 2026 Hours"
-description: "JCPenney's 2025 release said stores were closed Christmas Day and opened 9 a.m. Christmas Eve. 2026 hours are not posted. Printable hours card."
+title: "Is JCPenney Open on New Year's Day 2027? Yes, Hours Vary"
+description: "JCPenney stores are open Friday, Jan. 1, 2027, Today.com reported. Hours vary by store, so check yours. JCPenney's 2025 Christmas hours are below."
 type: news
 publishedAt: "2026-12-02T06:20:00-05:00"
-updatedAt: "2026-12-02T06:20:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is jcpenney open on christmas day 2026", "jcpenney christmas eve hours 2026", "jcpenney holiday hours 2026", "jcpenney hours dec 26"]
+keywords: ["is jcpenney open on new year's day 2027", "is jcpenney open on christmas day 2026", "jcpenney christmas eve hours 2026", "jcpenney holiday hours 2026"]
 assets:
   overlay: true
   kicker: "JCPenney, Christmas 2026"
@@ -53,8 +53,10 @@ summary:
   - "JCPenney has not posted 2026 Christmas hours; Christmas Eve is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25."
   - "In 2025, JCPenney said stores would be closed on Christmas Day and open at 9 a.m. local time on Christmas Eve."
   - "No closing time for Christmas Eve and no Dec. 26 hours appear in the 2025 release."
-  - "The JCPenney store locator is the place to check one store's hours."
+  - "JCPenney stores are open on New Year's Day, Jan. 1, 2027, and hours vary by location, Today.com reported."
 faq:
+  - q: "Is JCPenney open on New Year's Day 2027?"
+    a: "Yes. Today.com reported on Dec. 31, 2026, that stores are open and hours vary by location. Confirm yours with the JCPenney store locator."
   - q: "Is JCPenney open on Christmas Day 2026?"
     a: "Not announced for 2026. In 2025, JCPenney said its stores would be closed on Christmas Day."
   - q: "What time does JCPenney open on Christmas Eve 2026?"
@@ -66,6 +68,10 @@ sources:
     url: "https://corporate.jcpenney.com/2025/10/28/jcpenney-reminds-america-that-this-holiday-season-its-what-they-thought-that-counts/"
     publisher: "JCPenney"
     date: "2025-10-28"
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -86,6 +92,17 @@ downloads:
 draft: false
 ---
 
+**JCPenney stores are open on New Year's Day, Friday, Jan. 1, 2027, and hours vary by location, Today.com reported on Dec. 31, 2026.**
+
+## JCPenney New Year's Day 2027 hours
+
+| Date | JCPenney stores |
+|---|---|
+| Thu., Dec. 31, 2026, New Year's Eve | No hours given in the Today.com quote for JCPenney |
+| Fri., Jan. 1, 2027, New Year's Day | Open; hours vary by location (Today.com) |
+
+Confirm your store's hours with the store locator on jcpenney.com before you go.
+
 **JCPenney has not announced 2026 Christmas hours; last year it closed on Christmas Day and opened at 9 a.m. on Christmas Eve, according to its Oct. 28, 2025 company release.** Christmas Eve 2026 is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25.
 
 ## JCPenney Christmas hours: 2026 status and 2025 line
@@ -98,7 +115,6 @@ The 2025 column is last year's official wording. It is not a promise for 2026.
 | Fri., Dec. 25, Christmas Day | Not yet announced | Closed |
 | Sat., Dec. 26 | Not yet announced | Not listed |
 | Thu., Dec. 31, New Year's Eve | Not yet announced | Not listed |
-| Fri., Jan. 1, 2027, New Year's Day | Not yet announced | Not listed |
 
 The weekdays are computed. The [Christmas Eve](/when-is/christmas-eve/) and [New Year's Day](/when-is/new-years-day/) date pages cover the calendar side.
 
@@ -125,7 +141,7 @@ Hours can differ by store. Use the store locator on jcpenney.com, pick your stor
 - Christmas Eve and Christmas Day 2026 hours
 - Christmas Eve closing time, in either year
 - Saturday, Dec. 26 hours
-- New Year's Eve and New Year's Day hours
+- New Year's Eve hours, and opening and closing times for New Year's Day
 - Salon, portrait and other service hours
 
 ## Print the JCPenney holiday hours card

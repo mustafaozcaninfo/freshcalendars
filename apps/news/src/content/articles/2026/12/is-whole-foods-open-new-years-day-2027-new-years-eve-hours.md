@@ -1,12 +1,12 @@
 ---
-title: "Is Whole Foods Open New Year's Day 2027? 9 a.m.-8 p.m. at 9 Stores"
-description: "Whole Foods hours on Jan. 1, 2027 are 9 a.m. to 8 p.m. on nine store pages we read Dec. 29. Compare Dec. 31 closings and Jan. 2 hours; print a card."
+title: "Is Whole Foods Open on New Year's Day 2027? 9 a.m.-8 p.m. at 9 Stores"
+description: "Yes at nine Whole Foods stores we checked Dec. 29: 9 a.m. to 8 p.m. on Jan. 1, 2027. On Dec. 31, eight close at 9 p.m. and Bryant Park, N.Y., at 3 p.m."
 type: news
 publishedAt: "2026-12-14T23:41:00-05:00"
-updatedAt: "2026-12-29T09:27:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is whole foods open on new years day 2027", "whole foods new years eve hours", "whole foods hours new years day", "is whole foods open new years eve 2026"]
+keywords: ["is whole foods open on new years day", "is whole foods open on new years eve", "whole foods new years eve hours", "whole foods hours new years day", "whole foods new years catering"]
 dateline: "New York"
 assets:
   overlay: true
@@ -65,10 +65,10 @@ summary:
   - "All nine show their usual hours again on Saturday, Jan. 2."
   - "Amazon delivery and pickup from Whole Foods on Dec. 31 and Jan. 1 are not confirmed."
 faq:
-  - q: "What time does Whole Foods open on New Year's Day?"
-    a: "At 9 a.m. at each of the nine stores whose pages we read on Dec. 29, from New York to Pasadena. Check your own store page, since we did not read every location."
-  - q: "What time does Whole Foods close on New Year's Eve 2026?"
-    a: "At 9 p.m. at eight of the nine stores. The Bryant Park store in New York lists a 3 p.m. close."
+  - q: "Is Whole Foods open on New Year's Day?"
+    a: "Yes at each of the nine stores whose pages we read on Dec. 29, from New York to Pasadena, with a 9 a.m. opening and an 8 p.m. close. Check your own store page, since we did not read every location."
+  - q: "Is Whole Foods open on New Year's Eve 2026, and what time does it close?"
+    a: "It is open at all nine stores. Eight list a 9 p.m. close on Thursday, Dec. 31, and the Bryant Park store in New York lists 3 p.m."
   - q: "Does Amazon delivery from Whole Foods run on New Year's Day?"
     a: "Not confirmed. Delivery and pickup hours for Dec. 31 and Jan. 1 are not given here."
 sources:
@@ -118,7 +118,7 @@ downloads:
 draft: false
 ---
 
-**Nine Whole Foods Market store pages we read on Dec. 29 list the same hours for New Year's Day, Friday, Jan. 1, 2027: 9 a.m. to 8 p.m.** On New Year's Eve, Thursday, Dec. 31, 2026, eight of them close at 9 p.m. and the Bryant Park store in New York closes at 3 p.m.
+**Yes, Whole Foods is open on New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m. at nine stores whose Whole Foods Market store pages we read on Dec. 29.** On New Year's Eve, Thursday, Dec. 31, 2026, eight of them close at 9 p.m. and the Bryant Park store in New York closes at 3 p.m.
 
 ## Whole Foods New Year's hours at nine stores
 
@@ -136,9 +136,13 @@ draft: false
 
 Times are local. All nine show their usual hours again on Jan. 2. The nine are a sample, so look up your own store before you go. The date pages cover [New Year's Eve](/when-is/new-years-eve/) and [New Year's Day](/when-is/new-years-day/).
 
-## New Year's Eve closing times at Whole Foods
+## Is Whole Foods open on New Year's Eve, and when does it close?
 
-Opening times do not move on Dec. 31: the stores above open at 7 a.m. or 8 a.m., as they do on Dec. 29. The early close is what changes, and Bryant Park's 3 p.m. comes six hours before the 9 p.m. close at the other eight. Picking up food that day? See the order deadlines for [Whole Foods New Year's Eve party platters](/news/whole-foods-new-years-eve-2026-party-platters-order-by/).
+Opening times do not move on Dec. 31: the stores above open at 7 a.m. or 8 a.m., as they do on Dec. 29. The early close is what changes, and Bryant Park's 3 p.m. comes six hours before the 9 p.m. close at the other eight.
+
+## Whole Foods New Year's catering and party platters
+
+Picking up food for New Year's Eve? See the order deadlines for [Whole Foods New Year's Eve party platters](/news/whole-foods-new-years-eve-2026-party-platters-order-by/).
 
 ## How to check your Whole Foods store on Dec. 31 and Jan. 1
 

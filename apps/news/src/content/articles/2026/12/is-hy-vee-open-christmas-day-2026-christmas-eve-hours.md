@@ -1,12 +1,12 @@
 ---
-title: "Is Hy-Vee Open on Christmas Day 2026? All Stores Closed in 2025"
-description: "Hy-Vee has not announced 2026 hours. In 2025 every store closed Dec. 25. A Dec. 24-26 table with pharmacy, Fast & Fresh pump and Wine and Spirits notes."
+title: "Is Hy-Vee Open on New Year's Day 2027? Yes, Normal Hours"
+description: "Today.com reported Hy-Vee stores keep normal hours on New Year's Day, Jan. 1, 2027. Hours vary by store; Christmas-week notes are below."
 type: news
 publishedAt: "2026-12-01T15:25:00-05:00"
-updatedAt: "2026-12-01T15:25:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is hy-vee open on christmas day 2026", "hy-vee christmas eve hours 2026", "is hy-vee open on christmas", "hy-vee hours dec 26"]
+keywords: ["is hy-vee open on new year's day 2027", "hy-vee new year's day hours", "hy-vee new year's eve hours", "is hy-vee open on christmas day 2026", "hy-vee christmas eve hours 2026"]
 assets:
   overlay: true
   kicker: "Hy-Vee, Christmas 2026"
@@ -61,11 +61,13 @@ hero:
     author: "Farragutful"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Farragutful"
 summary:
-  - "Hy-Vee has not announced its 2026 Christmas hours: its newsroom listed no holiday-hours release through Nov. 30, 2026."
+  - "Today.com reported that Hy-Vee stores will be open during normal business hours on New Year's Eve and on New Year's Day, Friday, Jan. 1, 2027; hours can vary by store."
   - "In 2025, KTTC and Little Apple Post reported that all Hy-Vee retail locations were closed on Christmas Day, Thursday, Dec. 25."
   - "Many Hy-Vee stores closed early on Christmas Eve 2025, and all locations reopened at normal hours on Dec. 26, 2025."
   - "Pay-at-the-pump stayed available at Hy-Vee Fast & Fresh locations on Christmas Day 2025; Wine and Spirits locations were closed."
 faq:
+  - q: "Is Hy-Vee open on New Year's Day 2027?"
+    a: "Yes. Today.com reported that stores will be open during normal business hours on Friday, Jan. 1, 2027. Hours can vary by store, so confirm yours with the store finder."
   - q: "Is Hy-Vee open on Christmas Day 2026?"
     a: "Hy-Vee has not announced it. In 2025, KTTC and Little Apple Post reported all retail locations closed on Christmas Day, so closure is last year's pattern, not a 2026 confirmation."
   - q: "What time does Hy-Vee close on Christmas Eve?"
@@ -75,6 +77,10 @@ faq:
   - q: "Can you buy gas at Hy-Vee on Christmas Day?"
     a: "In 2025, pay-at-the-pump stayed available at Hy-Vee Fast & Fresh locations on Christmas Day. No 2026 notice exists yet."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "HyVee announces all retail locations will be closed Christmas Day"
     url: "https://www.kttc.com/2025/12/24/hyvee-announces-all-retail-locations-will-be-closed-christmas-day/"
     publisher: "KTTC"
@@ -117,6 +123,17 @@ downloads:
     pages: 1
 draft: false
 ---
+
+**Hy-Vee is open on New Year's Day, Friday, Jan. 1, 2027, during normal business hours, [Today.com](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) reported; hours can vary by store.**
+
+## Hy-Vee New Year's Day 2027 hours
+
+| Date | Hy-Vee stores, as Today.com reported |
+|---|---|
+| Thu., Dec. 31, 2026, New Year's Eve | Normal business hours |
+| Fri., Jan. 1, 2027, New Year's Day | Normal business hours |
+
+Confirm your location's opening and closing times with the [Hy-Vee store finder](https://www.hy-vee.com/stores/) before you go.
 
 **Hy-Vee has not announced its 2026 Christmas hours; in 2025 every Hy-Vee retail location closed on Christmas Day, many stores closed early on Christmas Eve and all reopened at normal hours on Dec. 26.** [KTTC](https://www.kttc.com/2025/12/24/hyvee-announces-all-retail-locations-will-be-closed-christmas-day/) and [Little Apple Post](https://littleapplepost.com/posts/4b8ff6c1-7bad-4444-91c4-6f5d2aaa9124) both reported that in December 2025. Treat it as last year's schedule, not a 2026 promise.
 

@@ -1,11 +1,12 @@
 ---
-title: "Is Chili's Open on Christmas Day 2026? Closed Last Year"
-description: "Chili's has not posted Christmas 2026 hours. In 2025 it closed Dec. 25 and shut at 4 p.m. on Dec. 24. New Year's Eve hours and a free printable."
+title: "Is Chili's Open New Year's Day 2027? Yes, on Regular Hours"
+description: "Yes, Chili's is open Friday, Jan. 1, 2027, on regular hours, chilis.com shows. Jan. 2 hours are not posted. Christmas-week details are below."
 type: news
 publishedAt: "2026-12-01T18:41:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is chili's open on christmas day 2026", "chili's christmas eve hours 2026", "chili's holiday hours", "chili's new year's eve hours"]
+keywords: ["is chili's open new year's day 2027", "is chili's open on christmas day 2026", "chili's christmas eve hours 2026", "chili's holiday hours", "chili's new year's eve hours"]
 assets:
   overlay: true
   kicker: "Chili's, Christmas 2026"
@@ -45,11 +46,12 @@ hero:
     author: "Michael Rivera"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Mjrmtg"
 summary:
+  - "Chili's is open New Year's Day, Jan. 1, 2027, on regular hours, and closes at 9:30 PM on New Year's Eve, chilis.com shows."
   - "Chili's had not posted Christmas Eve or Christmas Day 2026 hours as of Dec. 1, 2026."
   - "In 2025, Chili's told USA Today it would close at 4 p.m. local time on Christmas Eve, and FOX television stations reported it closed on Christmas Day."
-  - "chilis.com lists New Year's Eve closing at 9:30 PM and regular hours on New Year's Day."
-  - "Brinker International's 10-K shows 1,583 Chili's restaurants, 1,209 of them in the U.S., by our sum."
 faq:
+  - q: "Is Chili's open on New Year's Day 2027?"
+    a: "Yes. The holiday banner on chilis.com, read Dec. 31, 2026, says 'New Year's Day: Regular hours.' It gives no opening or closing time."
   - q: "Is Chili's open on Christmas Day 2026?"
     a: "Chili's has not said. FOX television stations reported the chain closed on Christmas Day in 2025, which is last year's schedule and not a 2026 announcement."
   - q: "What time does Chili's close on Christmas Eve?"
@@ -60,7 +62,7 @@ sources:
   - title: "Chili's Grill & Bar homepage, holiday hours"
     url: "https://www.chilis.com/"
     publisher: "Chili's Grill & Bar"
-    date: "2026-12-01"
+    date: "2026-12-31"
   - title: "What restaurants are open Christmas Eve? Chipotle, Chick-fil-A, Wendy's"
     url: "https://www.yahoo.com/news/articles/restaurants-open-christmas-eve-chipotle-200213726.html"
     publisher: "USA Today via Yahoo News"
@@ -98,6 +100,18 @@ downloads:
     pages: 1
 draft: false
 ---
+
+**Chili's is open on New Year's Day, Friday, Jan. 1, 2027, on regular hours, according to the holiday banner on Chili's own website, [chilis.com](https://www.chilis.com/), read Dec. 31, 2026.**
+
+## Chili's New Year's Day 2027 hours
+
+| Date | Chili's hours on chilis.com |
+|---|---|
+| Thursday, Dec. 31, 2026 (New Year's Eve) | Closing at 9:30 PM |
+| Friday, Jan. 1, 2027 (New Year's Day) | Regular hours |
+| Saturday, Jan. 2, 2027 | Not posted |
+
+The banner prints no year and no opening or closing time for Jan. 1. Look up your restaurant on chilis.com for its times.
 
 **Chili's had not posted Christmas 2026 hours as of Dec. 1, 2026, and the last public reports are from 2025: the chain closed at 4 p.m. local time on Christmas Eve and stayed closed on Christmas Day.** The only holiday hours chilis.com shows are for New Year's.
 

@@ -1,12 +1,12 @@
 ---
-title: "Is Dick's Sporting Goods Open on Christmas Day 2026? 2025 Was Closed"
-description: "Dick's has not posted 2026 Christmas hours. In 2025 stores closed Dec. 25 and ran 7 a.m. to 6 p.m. on Dec. 24. Day-by-day table, store counts, printable."
+title: "Is Dick's Open on New Year's Day 2027? Yes, 10 a.m. to 8 p.m."
+description: "Yes, Dick's is open Jan. 1, 2027, from 10 a.m. to 8 p.m., Today.com reports. Hours can vary by store; Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-02T08:41:00-05:00"
-updatedAt: "2026-12-02T08:41:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is dick's sporting goods open on christmas day 2026", "dick's christmas eve hours 2026", "dick's sporting goods holiday hours 2026", "is dick's open on new year's day 2027"]
+keywords: ["is dick's open on new year's day 2027", "dick's sporting goods new year's day hours", "is dick's sporting goods open on christmas day 2026", "dick's christmas eve hours 2026", "dick's sporting goods holiday hours 2026"]
 assets:
   overlay: true
   kicker: "Dick's Sporting Goods, Christmas 2026"
@@ -49,19 +49,23 @@ hero:
     author: "Tony Webster from Minneapolis, Minnesota, United States"
     authorUrl: "https://www.flickr.com/people/87296837@N00"
 summary:
+  - "Today.com reported that Dick's will be open from 10 a.m. to 8 p.m. on New Year's Day, Friday, Jan. 1, 2027; hours can vary by store."
   - "Dick's Sporting Goods had not announced its 2026 holiday hours as of Dec. 2, 2026, so Christmas Eve, Thursday, Dec. 24, and Christmas Day, Friday, Dec. 25, are unconfirmed."
   - "In 2025, NBC Chicago and Williamson Source reported Christmas Eve hours of 7 a.m. to 6 p.m.; NBC Chicago and ABC30 reported Christmas Day closed."
-  - "Dick's third-quarter release of Nov. 24, 2026 counts 894 Dick's Business stores, plus 47 House of Sport and 55 Dick's Field House locations nationwide."
 faq:
   - q: "Is Dick's Sporting Goods open on Christmas Day 2026?"
     a: "Dick's has not said. Last year, in 2025, NBC Chicago and ABC30 reported its stores closed on Dec. 25."
   - q: "What time does Dick's close on Christmas Eve 2026?"
     a: "Not announced. In 2025 the reported hours were 7 a.m. to 6 p.m. on Dec. 24."
   - q: "Is Dick's open on New Year's Day 2027?"
-    a: "Dick's has not posted hours for Friday, Jan. 1, 2027, and the news reports checked do not give its 2025 New Year's Day hours."
+    a: "Yes. Today.com reported on Dec. 31, 2026, that Dick's will be open from 10 a.m. to 8 p.m. on New Year's Day. Hours can vary by store."
   - q: "How do I check my own Dick's store?"
     a: "Use the store locator on dickssportinggoods.com and open your store's page for its current hours."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "Target, Costco, Walmart holiday store hours across Chicago area for last-minute shopping"
     url: "https://www.nbcchicago.com/news/local/target-costco-walmart-holiday-store-hours-across-chicago-area-for-last-minute-shopping/3866904/"
     publisher: "NBC Chicago"
@@ -98,7 +102,17 @@ downloads:
 draft: false
 ---
 
-**Dick's Sporting Goods has not announced hours for Christmas Eve, Thursday, Dec. 24, 2026, or Christmas Day, Friday, Dec. 25, so both are unconfirmed as of Dec. 2.** Last year, in 2025, NBC Chicago reported Christmas Eve hours of 7 a.m. to 6 p.m. and a Christmas Day closure.
+**Dick's Sporting Goods will be open from 10 a.m. to 8 p.m. on New Year's Day, Friday, Jan. 1, 2027, Today.com reported on Dec. 31, 2026; hours can vary by store.**
+
+## Dick's Sporting Goods New Year's Day 2027 hours
+
+| Day | Reported hours | Source |
+|---|---|---|
+| Fri., Jan. 1, 2027, New Year's Day | 10 a.m. to 8 p.m. | Today.com, Dec. 31, 2026 |
+
+Confirm your own store's hours with the store locator on dickssportinggoods.com before you go.
+
+Dick's Sporting Goods has not announced hours for Christmas Eve, Thursday, Dec. 24, 2026, or Christmas Day, Friday, Dec. 25, so both are unconfirmed as of Dec. 2. Last year, in 2025, NBC Chicago reported Christmas Eve hours of 7 a.m. to 6 p.m. and a Christmas Day closure.
 
 ## Dick's hours Dec. 24 to Jan. 1: 2026 status and 2025
 
@@ -108,7 +122,7 @@ draft: false
 | Fri., Dec. 25, Christmas Day | Not yet announced | Closed |
 | Sat., Dec. 26 | Not yet announced | Not found |
 | Thu., Dec. 31, New Year's Eve | Not yet announced | Not found |
-| Fri., Jan. 1, 2027, New Year's Day | Not yet announced | Not found |
+| Fri., Jan. 1, 2027, New Year's Day | 10 a.m. to 8 p.m. (Today.com report) | Not found |
 
 The weekdays are computed. Dick's hours pages on dickssportinggoods.com blocked our automated check, and no 2026 holiday-hours release turned up. The 2025 column comes from news reports, not from Dick's, and is last year's pattern, not a promise for 2026. The date pages cover [Christmas Eve](/when-is/christmas-eve/) and [New Year's Day](/when-is/new-years-day/).
 
@@ -122,9 +136,9 @@ Dick's did announce a Thanksgiving closure for 2026, covered in the [Dick's Blac
 
 On Wednesday, Dec. 24, 2025, Dick's ran 7 a.m. to 6 p.m., according to NBC Chicago and Williamson Source, a local news site that wrote on Dec. 23, 2025: "Dick's Sporting Goods is open on Christmas Eve from 7 a.m. to 6 p.m. All stores will be closed on Christmas Day." Two reports agree on the Christmas Eve window, but both are about 2025. Treat 6 p.m. as last year's closing time until Dick's posts its own.
 
-## Dick's New Year's Eve and New Year's Day 2027 hours
+## Dick's New Year's Eve 2026 hours
 
-Nothing is posted for Thursday, Dec. 31, 2026, or Friday, Jan. 1, 2027. The news reports checked for 2025 cover Christmas Eve and Christmas Day only, so there is no 2025 value to show for either day, and none is guessed here.
+Dick's had not announced hours for Thursday, Dec. 31, 2026, as of Dec. 2. The 2025 news reports cited here cover Christmas Eve and Christmas Day only, so there is no 2025 value for New Year's Eve.
 
 ## How many Dick's stores are there?
 

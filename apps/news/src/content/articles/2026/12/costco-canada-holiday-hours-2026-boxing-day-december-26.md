@@ -1,9 +1,9 @@
 ---
-title: "Costco Canada Holiday Hours 2026: 5 p.m. Dec. 31, Closed Jan. 1"
+title: "Is Costco Canada Open New Year's Day 2027? No, Closed Jan. 1"
 description: "Nine Costco Canada warehouse pages list a 5 p.m. close Dec. 31 and closed Jan. 1. Business Centres open 7 a.m. to 5 p.m., then close. Free printable."
 type: news
 publishedAt: "2026-12-02T06:10:00-05:00"
-updatedAt: "2026-12-29T15:28:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
@@ -132,6 +132,14 @@ sources:
     url: "https://www.costco.ca/w/-/qc/quebec/503"
     publisher: "Costco Wholesale Canada"
     date: "2026-12-29"
+  - title: "Here's when Costco stores in Canada are open and closed between Christmas and New Year's Day"
+    url: "https://ca.news.yahoo.com/heres-costco-stores-canada-open-175503887.html"
+    publisher: "Narcity via Yahoo News Canada"
+    date: "2026-12-21"
+  - title: "Are Costco and Walmart stores open in Canada on New Year's Day 2027? Opening hours by province"
+    url: "https://arabcanadanews.ca/en/article/are-costco-and-walmart-stores-open-in-canada-on-new-years-day-2027-opening-hours-by-province"
+    publisher: "Arab Canada News"
+    date: "2026-12-26"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -158,7 +166,7 @@ downloads:
 draft: false
 ---
 
-**Nine Costco Canada warehouse pages on costco.ca list a 5 p.m. close on Thursday, Dec. 31, 2026, and are closed on New Year's Day, Friday, Jan. 1, 2027.** Costco Business Centres open 7 a.m. to 5 p.m. on Dec. 31 and are closed Jan. 1, according to Costco Business Centre's holiday page. The nine pages are a sample from seven provinces, out of 115 warehouses in Canada, so check your own.
+**No, Costco Canada is not open on New Year's Day, Friday, Jan. 1, 2027: Narcity and Arab Canada News both reported that all its warehouses are closed, and Costco Business Centre's holiday page lists its centres closed.** On Thursday, Dec. 31, 2026, nine warehouse pages on costco.ca list 8 a.m. to 5 p.m., and Business Centres open 7 a.m. to 5 p.m. The nine pages are a sample from seven provinces, out of 115 warehouses in Canada, so check your own.
 
 ## Costco Canada warehouse hours on New Year's Eve and New Year's Day
 

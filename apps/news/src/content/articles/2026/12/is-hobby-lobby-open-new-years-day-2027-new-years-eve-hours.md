@@ -1,11 +1,12 @@
 ---
-title: "Is Hobby Lobby Open January 1, 2027? Yes, 9 a.m. to 5:30 p.m."
-description: "Hobby Lobby is open 9 a.m. to 5:30 p.m. on New Year's Eve and on New Year's Day, Jan. 1, 2027. See hours through Sunday, Jan. 3, and a printable card."
+title: "Hobby Lobby Hours New Year's Eve and New Year's Day: 9 to 5:30"
+description: "Hobby Lobby is open 9 a.m. to 5:30 p.m. on Dec. 31, 2026, and Jan. 1, 2027. Jan. 2 hours are 9 a.m. to 8 p.m.; stores are closed Sunday, Jan. 3."
 type: news
 publishedAt: "2026-12-31T00:10:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is hobby lobby open january 1 2027", "hobby lobby new year's day hours 2027", "hobby lobby new year's eve hours 2026", "is hobby lobby open on new year's day"]
+keywords: ["hobby lobby hours new years eve", "what time does hobby lobby open today", "hobby lobby holiday hours 2026", "hobby lobby new year's day hours 2027", "is hobby lobby open on new year's day"]
 assets:
   overlay: false
   kicker: "Hobby Lobby, New Year 2027"
@@ -89,7 +90,11 @@ related: [is-post-office-open-new-years-eve-2026-new-years-day-2027-mail, disney
 draft: false
 ---
 
-**Hobby Lobby is open from 9 a.m. to 5:30 p.m. on New Year's Day, Friday, Jan. 1, 2027, according to the company's holiday hours.** New Year's Eve, Thursday, Dec. 31, 2026, has the same schedule. Both close early. The [Hobby Lobby newsroom notice](https://newsroom.hobbylobby.com/articles/holiday-hours-3), dated Nov. 2, 2026, introduces its list as the 2026 holiday hours "for all stores."
+**Hobby Lobby hours on New Year's Eve, Thursday, Dec. 31, 2026, are 9 a.m. to 5:30 p.m., according to the company's holiday hours.** New Year's Day, Friday, Jan. 1, 2027, has the same schedule. Both close early. The [Hobby Lobby newsroom notice](https://newsroom.hobbylobby.com/articles/holiday-hours-3), dated Nov. 2, 2026, introduces its list as the 2026 holiday hours "for all stores."
+
+## What time does Hobby Lobby open today?
+
+Hobby Lobby opens at 9 a.m. on Thursday, Dec. 31, Friday, Jan. 1, and Saturday, Jan. 2. Closing time is 5:30 p.m. on the two holidays and 8 p.m. on Saturday. On Sunday, Jan. 3, stores are closed.
 
 ## Hobby Lobby hours, Dec. 31 to Jan. 3
 

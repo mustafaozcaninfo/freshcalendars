@@ -1,12 +1,12 @@
 ---
-title: "Is Bass Pro Shops Open on Christmas Day 2026? Closed in 2025"
-description: "Bass Pro Shops and Cabela's have not posted 2026 holiday hours. In 2025 both closed at 6 p.m. Dec. 24 and stayed closed Dec. 25. Table and printable."
+title: "Is Bass Pro Shops Open on New Year's Day 2027? Generally Yes"
+description: "Bass Pro Shops on Jan. 1, 2027: generally open, maybe with shorter hours, Reader's Digest says. Hours vary by store; Christmas hours are below."
 type: news
 publishedAt: "2026-12-02T14:40:00-05:00"
-updatedAt: "2026-12-02T14:40:00-05:00"
+updatedAt: "2026-12-31T15:28:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is bass pro shops open on christmas day 2026", "bass pro shops christmas eve hours 2026", "cabela's christmas eve hours 2026", "bass pro hours dec 26 2026"]
+keywords: ["is bass pro shops open on new year's day 2027", "bass pro shops new year's day hours", "is bass pro shops open on christmas day 2026", "bass pro shops christmas eve hours 2026", "cabela's christmas eve hours 2026"]
 assets:
   overlay: true
   kicker: "Bass Pro Shops, Christmas 2026"
@@ -50,11 +50,13 @@ hero:
     author: "Thank you for visiting my page from Canada"
     authorUrl: "https://www.flickr.com/people/92599451@N08"
 summary:
+  - "Reader's Digest reported on Dec. 25, 2026 that Bass Pro Shops locations are generally open on New Year's Day but may have reduced hours; hours can vary by store."
   - "Bass Pro Shops had not announced 2026 holiday hours as of Dec. 2, 2026; its website refused automated access."
   - "In 2025, Bass Pro Shops and Cabela's both ran 9 a.m. to 6 p.m. on Christmas Eve, Wednesday, Dec. 24, and were closed on Christmas Day, Thursday, Dec. 25."
   - "In 2026 Christmas Eve is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25."
-  - "Hours for Saturday, Dec. 26 were not found for 2025 or 2026."
 faq:
+  - q: "Is Bass Pro Shops open on New Year's Day 2027?"
+    a: "Generally, yes, according to Reader's Digest, which reported that locations may have reduced hours on the holiday. Confirm your store's times before you drive."
   - q: "Is Bass Pro Shops open on Christmas Day 2026?"
     a: "Not confirmed. The company had not announced 2026 hours as of Dec. 2, 2026. Both Bass Pro Shops and Cabela's were closed on Christmas Day 2025."
   - q: "What time does Bass Pro Shops close on Christmas Eve 2026?"
@@ -64,6 +66,10 @@ faq:
   - q: "Is Bass Pro Shops open on Dec. 26, 2026?"
     a: "Not announced. Hours for Dec. 26 were not found for 2025 or 2026; check the store locator."
 sources:
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.rd.com/article/stores-open-on-new-years-day/"
+    publisher: "Reader's Digest"
+    date: "2026-12-25"
   - title: "What's open and closed on Christmas Eve"
     url: "https://www.yahoo.com/news/whats-open-closed-christmas-eve-050132293.html"
     publisher: "USA Today via Yahoo"
@@ -99,7 +105,19 @@ downloads:
 draft: false
 ---
 
-**Bass Pro Shops had not announced its 2026 Christmas hours as of Dec. 2, 2026, so whether stores open on Christmas Day, Friday, Dec. 25, is not confirmed.** In 2025, Bass Pro Shops and Cabela's were closed on Christmas Day and ran 9 a.m. to 6 p.m. on Christmas Eve, according to USA Today and NewsNation.
+**Bass Pro Shops locations are generally open on New Year's Day, Friday, Jan. 1, 2027, but may have reduced hours, Reader's Digest reported on Dec. 25, 2026.**
+
+## Bass Pro Shops New Year's Day 2027 hours
+
+| Day | Bass Pro Shops status |
+|---|---|
+| Friday, Jan. 1, 2027 | Generally open; hours may be reduced (Reader's Digest) |
+
+Hours can vary by store, so confirm yours with the [Bass Pro Shops store locator](https://www.basspro.com/shop/en/stores) before you go.
+
+## Bass Pro Shops Christmas 2026 hours
+
+Bass Pro Shops had not announced its 2026 Christmas hours as of Dec. 2, 2026. In 2025, Bass Pro Shops and Cabela's were closed on Christmas Day and ran 9 a.m. to 6 p.m. on Christmas Eve, according to USA Today and NewsNation.
 
 ## Bass Pro Shops and Cabela's hours, Dec. 24 to 26, with 2025 beside 2026
 
@@ -136,7 +154,8 @@ The company's press kit lists "200 stores and Tracker Marine Centers across Nort
 - Christmas Eve, Thursday, Dec. 24, hours
 - Christmas Day, Friday, Dec. 25, hours
 - Saturday, Dec. 26 hours
-- New Year's Eve and New Year's Day hours
+- New Year's Eve hours
+- New Year's Day opening and closing times
 
 Free Santa photos at the stores run through Christmas Eve; dates are in the [Bass Pro Santa's Wonderland story](/news/bass-pro-santas-wonderland-2026-free-photos-dates/). Other chains are in the [Christmas store hours 2026 roundup](/news/christmas-eve-christmas-day-2026-store-hours/) and the [Dick's Sporting Goods Christmas hours story](/news/is-dicks-sporting-goods-open-christmas-day-2026-christmas-eve-hours/).
 
