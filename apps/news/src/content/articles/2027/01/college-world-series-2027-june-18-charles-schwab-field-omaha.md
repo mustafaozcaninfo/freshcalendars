@@ -2,7 +2,7 @@
 title: "College World Series 2027: June 18-27 or 28 in Omaha"
 description: "College World Series 2027 runs June 18 to 27 or 28 in Omaha. Get the weekday for each date and a free printable with a box for your champion pick."
 type: news
-publishedAt: "2027-01-15T12:10:00-05:00"
+publishedAt: "2027-01-04T20:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["college world series 2027", "college world series 2027 dates", "college world series 2027 omaha", "2027 mens college world series"]

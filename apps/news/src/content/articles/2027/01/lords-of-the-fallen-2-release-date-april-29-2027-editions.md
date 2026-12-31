@@ -2,7 +2,7 @@
 title: "Lords of the Fallen 2 Release Date: April 29, 2027, From $59.99"
 description: "Lords of the Fallen II is out Thursday, April 29, 2027. CI Games lists $59.99, $69.99 and $79.99 editions. Includes a free printable release sheet."
 type: news
-publishedAt: "2027-01-13T12:10:00-05:00"
+publishedAt: "2027-01-04T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["lords of the fallen 2 release date", "lords of the fallen 2 price", "lords of the fallen ii", "lords of the fallen 2 ultimate edition"]

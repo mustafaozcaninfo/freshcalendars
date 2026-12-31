@@ -2,7 +2,7 @@
 title: "Washington State Employee Pay Dates 2027: 24 Paydays, Jan. 11 First"
 description: "Washington state employee pay dates 2027: 24 paydays, starting Monday, Jan. 11. Every date with its weekday, the days between paydays and a free PDF."
 type: explainer
-publishedAt: "2027-01-21T08:10:00-05:00"
+publishedAt: "2027-01-06T18:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["washington state employee pay dates 2027", "washington state payday calendar 2027", "washington state paydays 2027", "ofm pay dates 2027"]

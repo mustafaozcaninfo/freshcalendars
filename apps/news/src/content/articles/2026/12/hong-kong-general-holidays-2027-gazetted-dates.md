@@ -2,7 +2,7 @@
 title: "Hong Kong General Holidays 2027: 17 Dates, Lunar New Year Feb. 6-9"
 description: "Hong Kong has 17 general holidays in 2027, on the government's official list. See each weekday, the long weekends and a free printable PDF of the dates."
 type: explainer
-publishedAt: "2026-12-31T12:10:00-05:00"
+publishedAt: "2026-12-31T08:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["hong kong general holidays 2027", "hong kong public holidays 2027", "hong kong lunar new year 2027 holiday"]

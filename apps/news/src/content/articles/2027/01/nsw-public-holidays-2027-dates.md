@@ -2,7 +2,7 @@
 title: "NSW public holidays 2027: Anzac Day adds Monday, April 26"
 description: "New South Wales (NSW) public holidays 2027 add Monday, April 26, for Anzac Day. All 14 dates with weekdays, long weekends and a free printable."
 type: explainer
-publishedAt: "2027-01-25T08:10:00-05:00"
+publishedAt: "2027-01-08T13:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["nsw public holidays 2027", "new south wales public holidays 2027", "nsw long weekends 2027", "anzac day 2027 nsw"]

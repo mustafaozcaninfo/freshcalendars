@@ -2,7 +2,7 @@
 title: "Delaware State Parks Annual Pass 2027: $50 Resident Price"
 description: "Delaware State Parks annual pass 2027: $50 residents, $100 non-residents. Month-by-month day counts for the March 1 to Nov. 30 season, plus a printable."
 type: news
-publishedAt: "2027-01-28T08:10:00-05:00"
+publishedAt: "2027-01-09T17:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["delaware state parks annual pass 2027 price", "delaware state parks annual pass", "delaware state park pass 2027", "delaware surf fishing permit 2027"]

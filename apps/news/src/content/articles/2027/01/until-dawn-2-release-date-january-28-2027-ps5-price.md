@@ -2,7 +2,7 @@
 title: "Until Dawn 2 Release Date: January 28, 2027 on PS5 for $49.99"
 description: "Until Dawn 2 is out on PS5 from Thursday, Jan. 28, 2027. PlayStation lists $49.99 Standard and $59.99 Digital Deluxe. Plus a printable release sheet."
 type: news
-publishedAt: "2027-01-04T12:10:00-05:00"
+publishedAt: "2027-01-01T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["until dawn 2 release date", "until dawn 2 price", "until dawn 2 ps5", "until dawn 2 digital deluxe edition"]

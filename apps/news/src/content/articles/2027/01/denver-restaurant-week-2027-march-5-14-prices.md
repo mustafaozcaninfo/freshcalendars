@@ -2,7 +2,7 @@
 title: "Denver Restaurant Week 2027: March 5-14 Dates and Menu Prices"
 description: "Denver Restaurant Week 2027 runs March 5-14, with $25, $35, $45 and $55 menus. See all ten days by weekday and a free PDF price sheet for two and four."
 type: news
-publishedAt: "2027-01-08T15:10:00-05:00"
+publishedAt: "2027-01-02T19:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["denver restaurant week 2027", "denver restaurant week 2027 dates", "denver restaurant week prices", "denver restaurant week march 2027"]

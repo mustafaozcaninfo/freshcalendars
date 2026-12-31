@@ -2,7 +2,7 @@
 title: "NCAA Wrestling Championships 2027: March 18-20 in St. Louis"
 description: "National Collegiate Athletic Association (NCAA) wrestling championships 2027: March 18-20 in St. Louis. Reported rounds for each day, with a free PDF."
 type: news
-publishedAt: "2027-01-11T08:10:00-05:00"
+publishedAt: "2027-01-03T13:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa wrestling championships 2027", "ncaa wrestling championships 2027 dates", "ncaa wrestling 2027 st louis"]

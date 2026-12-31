@@ -2,7 +2,7 @@
 title: "Wimbledon 2027 Dates: Monday, June 28 to Sunday, July 11"
 description: "Wimbledon 2027 runs June 28 to July 11, the Lawn Tennis Association says. All 14 dates with weekdays, UK to US time gaps and a free calendar PDF."
 type: explainer
-publishedAt: "2027-01-15T17:10:00-05:00"
+publishedAt: "2027-01-05T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["wimbledon 2027 dates", "when is wimbledon 2027", "wimbledon 2027 qualifying", "wimbledon 2027 schedule"]

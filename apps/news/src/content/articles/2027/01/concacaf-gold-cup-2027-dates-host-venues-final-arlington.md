@@ -2,7 +2,7 @@
 title: "Gold Cup 2027 Dates: June 17 to July 11, Final in Arlington"
 description: "Gold Cup 2027 runs June 17 to July 11, with the final in Arlington, Texas. Stage dates with weekdays, draw day, venue counts and a free schedule PDF."
 type: news
-publishedAt: "2027-01-15T09:10:00-05:00"
+publishedAt: "2027-01-04T18:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["gold cup 2027 dates", "gold cup 2027 schedule", "concacaf gold cup 2027", "gold cup 2027 final"]

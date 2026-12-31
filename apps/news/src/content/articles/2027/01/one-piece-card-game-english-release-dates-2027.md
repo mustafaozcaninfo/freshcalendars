@@ -2,7 +2,7 @@
 title: "One Piece Card Game 2027 Release Dates: EB-06 on Jan. 29"
 description: "One Piece Card Game 2027 release dates: EB-06 on Jan. 29, OP-19 on Mar. 5, Premium Extra Booster (PEB) 01 on Apr. 23. Pack prices and a free PDF."
 type: news
-publishedAt: "2027-01-21T11:10:00-05:00"
+publishedAt: "2027-01-06T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["one piece card game 2027 release dates", "one piece card game eb-06 release date", "one piece card game op-19 release date", "one piece card game english release dates"]

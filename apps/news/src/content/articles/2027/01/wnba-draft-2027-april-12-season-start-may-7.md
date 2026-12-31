@@ -2,7 +2,7 @@
 title: "WNBA Draft 2027 Date Is Monday, April 12, the League Says"
 description: "The 2027 Women's National Basketball Association (WNBA) Draft is April 12. See six lottery teams, a reported May 7 season start and a date PDF."
 type: news
-publishedAt: "2027-01-11T17:10:00-05:00"
+publishedAt: "2027-01-03T17:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["wnba draft 2027 date", "wnba season start 2027", "wnba draft lottery 2027", "2027 wnba schedule dates"]

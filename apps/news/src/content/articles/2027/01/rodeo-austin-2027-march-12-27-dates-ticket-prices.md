@@ -2,7 +2,7 @@
 title: "Rodeo Austin 2027: March 12-27 Dates and Ticket Prices"
 description: "Rodeo Austin 2027 runs March 12-27. See general prices for ProRodeo, concerts, parking and rides, a weekday chart and a free printable budget PDF."
 type: explainer
-publishedAt: "2027-01-29T15:10:00-05:00"
+publishedAt: "2027-01-10T11:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["rodeo austin 2027", "rodeo austin 2027 dates", "rodeo austin ticket prices", "rodeo austin parking"]

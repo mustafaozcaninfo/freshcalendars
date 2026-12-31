@@ -2,7 +2,7 @@
 title: "Injustice 3 Releases April 27, 2027: Editions and Prices"
 description: "Injustice 3 releases Tuesday, April 27, 2027. See the $69.99 and $109.99 editions on the PlayStation store page and what the Premium Edition adds."
 type: news
-publishedAt: "2027-01-23T12:10:00-05:00"
+publishedAt: "2027-01-07T17:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["injustice 3 release date", "injustice 3 release date april 2027", "injustice 3 price", "injustice 3 premium edition"]

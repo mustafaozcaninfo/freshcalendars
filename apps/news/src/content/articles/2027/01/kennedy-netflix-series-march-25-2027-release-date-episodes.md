@@ -2,7 +2,7 @@
 title: "Kennedy Netflix Series Release Date: March 25, 2027, 8 Episodes"
 description: "Kennedy comes to Netflix Thursday, March 25, 2027, with eight episodes and Michael Fassbender as Joe Kennedy Sr. Cast table and a free episode tracker."
 type: explainer
-publishedAt: "2027-01-31T14:10:00-05:00"
+publishedAt: "2027-01-11T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["kennedy netflix series release date", "kennedy netflix series", "kennedy netflix cast", "kennedy netflix episodes"]

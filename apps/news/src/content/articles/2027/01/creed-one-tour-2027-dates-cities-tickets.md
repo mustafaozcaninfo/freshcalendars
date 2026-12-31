@@ -2,7 +2,7 @@
 title: "Creed ONE Tour 2027 Dates: Every City, June 2 to Aug. 20"
 description: "Creed's 2027 tour starts June 2 in Louisville and ends Aug. 20 in Noblesville. All 38 dates on creed.com with weekdays, plus a printable PDF."
 type: news
-publishedAt: "2027-01-15T08:10:00-05:00"
+publishedAt: "2027-01-04T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Creed tour 2027", "Creed tour 2027 dates and cities", "Creed ONE Tour 2027", "Creed 2027 tickets"]

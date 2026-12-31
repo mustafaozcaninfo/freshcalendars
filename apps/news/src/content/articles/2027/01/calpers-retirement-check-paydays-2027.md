@@ -2,7 +2,7 @@
 title: "CalPERS Retirement Check Paydays 2027: All 12 Deposit Dates"
 description: "CalPERS retirement check paydays 2027: the January check deposits Feb. 1. All 12 direct deposit dates and both mailing dates, plus a free one-page PDF."
 type: explainer
-publishedAt: "2027-01-04T10:10:00-05:00"
+publishedAt: "2027-01-01T13:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["calpers retirement check payday 2027", "calpers retirement check paydays 2027", "calpers direct deposit dates 2027", "calpers check mailing dates 2027"]

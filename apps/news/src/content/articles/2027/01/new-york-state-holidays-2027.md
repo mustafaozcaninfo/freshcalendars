@@ -2,7 +2,7 @@
 title: "New York State Holidays 2027: Juneteenth, Christmas Are Pass Days"
 description: "New York State holidays 2027: Juneteenth and Christmas Day fall on Saturday as pass days. Dates and weekdays for state employees, plus a printable."
 type: explainer
-publishedAt: "2027-01-21T14:10:00-05:00"
+publishedAt: "2027-01-06T20:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["new york state holidays 2027", "new york state employee holidays 2027", "nys holidays 2027 state employees list", "new york state pass days 2027"]

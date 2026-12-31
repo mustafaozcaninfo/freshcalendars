@@ -2,7 +2,7 @@
 title: "NSW State Election March 13, 2027: Key Dates and Deadlines"
 description: "New South Wales (NSW) votes Saturday, March 13, 2027. Postal applications open Jan. 12 and early voting March 6. Plus poll hours in UK and US time."
 type: explainer
-publishedAt: "2027-01-09T09:10:00-05:00"
+publishedAt: "2027-01-02T21:40:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["NSW state election 2027 key dates", "NSW election date 2027", "NSW early voting 2027", "NSW postal vote 2027"]

@@ -2,7 +2,7 @@
 title: "Valorant Masters Seoul 2027 Dates: Feb. 20 to March 7"
 description: "Valorant Masters Seoul runs Feb. 20 to March 7, 2027, at Kintex in Goyang. Ticket sale times in ET, reported seat prices and a free PDF of the dates."
 type: news
-publishedAt: "2027-01-08T08:10:00-05:00"
+publishedAt: "2027-01-02T16:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["valorant masters seoul 2027 dates", "valorant masters seoul 2027 tickets", "masters seoul 2027", "masters seoul ticket prices", "kintex valorant"]

@@ -2,7 +2,7 @@
 title: "Romancing SaGa 3 Destinies United Release Date: Feb. 4, 2027"
 description: "Romancing SaGa 3 Destinies United comes out Thursday, Feb. 4, 2027. Edition prices, early access, the preorder cutoff and a printable tracker."
 type: news
-publishedAt: "2027-01-06T13:10:00-05:00"
+publishedAt: "2027-01-02T10:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["romancing saga 3 destinies united release date", "romancing saga 3 release date", "romancing saga 3 destinies united price", "romancing saga 3 digital deluxe", "romancing saga 3 switch 2"]

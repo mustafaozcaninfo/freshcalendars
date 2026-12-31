@@ -2,7 +2,7 @@
 title: "NCAA Swimming and Diving Championships 2027: Dates, March 9-27"
 description: "National Collegiate Athletic Association (NCAA) swimming and diving championships 2027: March 9-27. Pools for all three divisions, with a free PDF."
 type: explainer
-publishedAt: "2027-01-08T16:10:00-05:00"
+publishedAt: "2027-01-02T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ncaa swimming and diving championships 2027 dates", "ncaa swimming championships 2027", "ncaa diving championships 2027"]

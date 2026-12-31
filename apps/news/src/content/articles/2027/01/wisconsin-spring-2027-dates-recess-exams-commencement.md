@@ -2,7 +2,7 @@
 title: "UW-Madison Spring 2027 Dates: Recess March 20-28, Exams May 2-7"
 description: "University of Wisconsin-Madison spring recess is March 20-28, 2027, and exams are May 2-7. Weekday table, commencement days and a free printable PDF."
 type: news
-publishedAt: "2027-01-04T11:10:00-05:00"
+publishedAt: "2027-01-01T13:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["uw madison spring 2027 spring break and exam dates", "uw madison spring break 2027", "uw madison spring 2027 exams", "uw madison commencement may 2027", "uw madison academic calendar spring 2027"]

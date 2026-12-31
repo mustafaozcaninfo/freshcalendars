@@ -2,7 +2,7 @@
 title: "B.C. Clocks Don't Change March 14, 2027: No Spring Forward"
 description: "British Columbia (B.C.) clocks do not move on Sunday, March 14, 2027. Vancouver matches Seattle until Nov. 7, when it goes back to an hour ahead."
 type: explainer
-publishedAt: "2027-01-29T19:10:00-05:00"
+publishedAt: "2027-01-10T13:40:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["does bc change clocks march 14 2027", "B.C. time change 2027", "Vancouver time change March 2027", "B.C. permanent daylight saving time"]

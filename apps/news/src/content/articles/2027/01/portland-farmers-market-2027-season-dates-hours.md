@@ -2,7 +2,7 @@
 title: "Portland Farmers Market 2027: Five Markets, Days, Hours and Seasons"
 description: "Portland Farmers Market lists five markets for 2027, one on Saturdays all year. See days, hours, months and corners, and print the free PDF."
 type: explainer
-publishedAt: "2027-01-26T08:10:00-05:00"
+publishedAt: "2027-01-08T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["portland farmers market 2027", "portland farmers market hours", "portland farmers market dates 2027", "psu farmers market 2027 hours"]

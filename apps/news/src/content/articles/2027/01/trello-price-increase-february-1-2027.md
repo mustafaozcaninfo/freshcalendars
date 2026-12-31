@@ -2,7 +2,7 @@
 title: "Trello Price Increase 2027: Standard and Premium on Feb. 1"
 description: "Trello price increase: Standard and Premium rise Monday, Feb. 1, 2027, from your first renewal. Old and new rates, with the percent change for each."
 type: news
-publishedAt: "2027-01-06T07:10:00-05:00"
+publishedAt: "2027-01-02T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["trello price increase 2027", "trello standard price 2027", "trello premium price 2027"]

@@ -2,7 +2,7 @@
 title: "Indiana State Holidays 2027: 15 Weekday Dates, Good Friday Included"
 description: "Indiana state holidays 2027 include 15 weekday dates, with Good Friday on March 26. All 17 listed dates, weekend notes and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-29T16:10:00-05:00"
+publishedAt: "2027-01-10T12:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["indiana state holidays 2027", "indiana state holidays 2027 dates", "indiana state employee holidays 2027", "indiana good friday holiday 2027"]

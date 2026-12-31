@@ -2,7 +2,7 @@
 title: "Netball World Cup 2027 in Sydney: August 25 to September 5"
 description: "Netball World Cup 2027 runs Aug. 25 to Sept. 5 at Afterpay Arena in Sydney. See the 16-team format, US clock conversions and a free date sheet PDF."
 type: explainer
-publishedAt: "2027-01-17T16:10:00-05:00"
+publishedAt: "2027-01-05T17:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["netball world cup 2027", "netball world cup 2027 sydney", "netball world cup 2027 dates", "netball world cup 2027 venue"]

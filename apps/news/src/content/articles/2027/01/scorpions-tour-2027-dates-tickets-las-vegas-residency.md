@@ -2,7 +2,7 @@
 title: "Scorpions Tour 2027 Dates: 25 in Europe, 8 Shows in Las Vegas"
 description: "Scorpions tour 2027 dates start April 29 in Barcelona, move to Mexico in August and end with eight Las Vegas nights, Sept. 9-25. See weekdays and times."
 type: news
-publishedAt: "2027-01-13T08:10:00-05:00"
+publishedAt: "2027-01-04T07:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Scorpions tour 2027 dates", "Scorpions Las Vegas 2027", "Scorpions 2027 tickets", "Love, Peace & Rock 'N' Roll Tour"]

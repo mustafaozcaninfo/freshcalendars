@@ -2,7 +2,7 @@
 title: "Capital Remodel + Garden Show 2027: Feb. 19-21 Hours and Tickets"
 description: "Capital Remodel + Garden Show 2027 runs Feb. 19-21 in Sterling, Virginia. See hours by day, door and online ticket prices and a free printable sheet."
 type: news
-publishedAt: "2027-01-25T14:10:00-05:00"
+publishedAt: "2027-01-08T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["capital remodel garden show 2027 dates hours tickets", "capital remodel and garden show 2027", "capital remodel garden show tickets", "sterling va home show 2027"]

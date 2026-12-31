@@ -2,7 +2,7 @@
 title: "DC Metro Fare Increase Proposed for July 2027: Rail Max $7.50"
 description: "Metro has proposed rail fares of $2.50 to $7.50, up from $2.25 to $6.75, for the year from July 2027. Not yet approved. See weekend fares and a ride log."
 type: news
-publishedAt: "2027-01-16T10:10:00-05:00"
+publishedAt: "2027-01-05T08:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["metro fare increase july 2027", "metrorail prices 2027", "wmata fare increase 2027", "dc metro fares"]

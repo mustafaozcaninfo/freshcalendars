@@ -2,7 +2,7 @@
 title: "Missouri Show Me Green Sales Tax Holiday 2027: April 19 to 25"
 description: "Missouri's Show Me Green sales tax holiday 2027 is April 19 to 25, Monday to Sunday, for Energy Star appliances up to $1,500 each. Free PDF table."
 type: explainer
-publishedAt: "2027-01-12T11:10:00-05:00"
+publishedAt: "2027-01-03T20:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["missouri show me green sales tax holiday 2027 dates", "missouri show me green sales tax holiday", "missouri energy star tax holiday 2027"]

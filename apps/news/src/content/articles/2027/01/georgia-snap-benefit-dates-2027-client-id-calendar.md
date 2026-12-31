@@ -2,7 +2,7 @@
 title: "Georgia SNAP Benefit Dates 2027: Find Your Day by Client ID"
 description: "Georgia Supplemental Nutrition Assistance Program (SNAP) days run 5th to 23rd by client ID. See 2027 weekdays and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-23T11:10:00-05:00"
+publishedAt: "2027-01-07T16:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Georgia SNAP benefit dates 2027", "Georgia SNAP schedule by client ID", "Georgia SNAP deposit dates", "Georgia EBT dates 2027"]

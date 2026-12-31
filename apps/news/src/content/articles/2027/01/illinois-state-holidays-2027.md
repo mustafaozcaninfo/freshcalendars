@@ -2,7 +2,7 @@
 title: "Illinois State Holidays 2027: 13 Dates, Juneteenth on June 18"
 description: "Illinois state holidays 2027 cover 13 dates, with Juneteenth observed Friday, June 18. Weekdays, long weekends and a free printable PDF calendar."
 type: explainer
-publishedAt: "2027-01-25T17:10:00-05:00"
+publishedAt: "2027-01-08T17:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["illinois state holidays 2027", "illinois state employee holidays 2027", "illinois state holidays 2027 list", "illinois juneteenth 2027"]

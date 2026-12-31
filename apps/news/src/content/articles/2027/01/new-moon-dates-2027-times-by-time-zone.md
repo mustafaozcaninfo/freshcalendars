@@ -2,7 +2,7 @@
 title: "New Moon Dates 2027: All 13 Times in Eastern Time"
 description: "New moon dates 2027 run from Jan. 7 to Dec. 27. See all 13 times in Eastern Time, plus Central, Mountain, Pacific and Hawaii times."
 type: explainer
-publishedAt: "2027-01-24T11:10:00-05:00"
+publishedAt: "2027-01-08T07:40:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["new moon dates 2027", "new moon 2027", "when is the new moon in 2027", "new moon calendar 2027", "new moon times 2027"]

@@ -2,7 +2,7 @@
 title: "NJSLA 2027 Testing Window: April 19 to May 21 in New Jersey"
 description: "New Jersey Student Learning Assessment (NJSLA) spring testing runs April 19 to May 21, 2027. Grades by subject, other state windows and a free PDF."
 type: explainer
-publishedAt: "2027-01-22T14:10:00-05:00"
+publishedAt: "2027-01-07T11:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["njsla 2027 testing window", "new jersey njsla dates 2027", "njsla testing dates", "njgpa 2027 dates"]

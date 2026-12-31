@@ -2,7 +2,7 @@
 title: "Miami Grand Prix 2027: Race Sunday, May 2 at 4 p.m. ET"
 description: "Miami Grand Prix 2027 is April 30 to May 2, with the race at 4 p.m. ET. Start times from London to Los Angeles, tickets and a free printable race PDF."
 type: news
-publishedAt: "2027-01-13T09:10:00-05:00"
+publishedAt: "2027-01-04T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["miami grand prix 2027", "miami grand prix 2027 dates", "miami grand prix 2027 race time", "miami grand prix 2027 tickets"]

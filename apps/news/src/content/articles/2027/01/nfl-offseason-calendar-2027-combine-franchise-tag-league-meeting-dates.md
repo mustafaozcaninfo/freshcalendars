@@ -2,7 +2,7 @@
 title: "NFL Offseason 2027 Dates: Combine March 1-8, Tag Deadline March 3"
 description: "NFL offseason 2027 dates from the Super Bowl to the May league meeting: tags, Combine, free agency, draft, weekdays, time zones and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-25T07:10:00-05:00"
+publishedAt: "2027-01-08T12:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nfl offseason 2027 dates", "nfl scouting combine 2027 dates", "nfl franchise tag deadline 2027", "nfl annual league meeting 2027", "2027 nfl offseason calendar"]

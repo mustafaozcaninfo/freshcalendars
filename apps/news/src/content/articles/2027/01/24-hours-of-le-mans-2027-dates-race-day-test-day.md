@@ -2,7 +2,7 @@
 title: "24 Hours of Le Mans 2027: June 9-13, Race Ends Sunday, June 13"
 description: "24 Hours of Le Mans 2027 runs June 9-13 and ends Sunday, June 13. Get the June 6 Test Day, the finish in US and UK time and a free date sheet."
 type: news
-publishedAt: "2027-01-15T07:10:00-05:00"
+publishedAt: "2027-01-04T17:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["24 hours of le mans 2027 dates", "24 hours of le mans 2027", "le mans 2027", "le mans test day 2027"]

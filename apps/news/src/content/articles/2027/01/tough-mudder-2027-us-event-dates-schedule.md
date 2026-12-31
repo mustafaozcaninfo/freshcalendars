@@ -2,7 +2,7 @@
 title: "Tough Mudder 2027 Schedule: 12 Events, Austin Opens February 27"
 description: "Tough Mudder 2027 opens in Austin on Saturday, Feb. 27. Dates and venues for all 12 events on the US events page, plus a free printable PDF schedule."
 type: explainer
-publishedAt: "2027-01-09T08:10:00-05:00"
+publishedAt: "2027-01-02T21:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["tough mudder 2027 schedule", "tough mudder 2027 dates", "tough mudder 2027 locations", "tough mudder usa events 2027"]

@@ -2,7 +2,7 @@
 title: "Netherlands Public Holidays 2027: 8 Holidays on 11 Dates"
 description: "Netherlands public holidays 2027 run from Jan. 1 to Dec. 26. See the weekday for all 11 dates, four that land on weekends and two shifts for 2028."
 type: explainer
-publishedAt: "2026-12-31T15:10:00-05:00"
+publishedAt: "2026-12-31T09:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["netherlands public holidays 2027", "netherlands public holidays 2027 dates", "dutch holidays 2027", "king's day 2027"]

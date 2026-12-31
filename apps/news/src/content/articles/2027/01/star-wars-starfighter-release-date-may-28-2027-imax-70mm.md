@@ -2,7 +2,7 @@
 title: "Star Wars: Starfighter Release Date Is May 28, 2027, in Theaters"
 description: "Star Wars: Starfighter opens in theaters worldwide Friday, May 28, 2027, with IMAX 70mm among the formats. Free printable date card and 2027 dates."
 type: news
-publishedAt: "2027-01-15T06:10:00-05:00"
+publishedAt: "2027-01-04T17:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["star wars starfighter release date 2027", "star wars starfighter imax 70mm", "ryan gosling star wars starfighter release date"]

@@ -2,7 +2,7 @@
 title: "Field Museum Free Wednesdays 2027: Illinois Dates to April 28"
 description: "Field Museum free Wednesdays for Illinois residents: the museum's window runs to April 28, 2027. Accepted proof of residency and a free checklist PDF."
 type: explainer
-publishedAt: "2027-01-26T15:10:00-05:00"
+publishedAt: "2027-01-09T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["field museum illinois free wednesday 2027 dates", "field museum free wednesdays 2027", "field museum free days illinois residents", "field museum proof of illinois residency"]

@@ -2,7 +2,7 @@
 title: "State fair dates 2027: Florida Feb. 4, Ohio July 28, New York Aug. 25"
 description: "State fair dates 2027: Florida opens Thu., Feb. 4, Ohio July 28 and New York Aug. 25. Compare run lengths, weekends and Ohio's 2026 ticket prices."
 type: explainer
-publishedAt: "2027-01-05T14:10:00-05:00"
+publishedAt: "2027-01-01T21:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["state fair dates 2027", "Florida State Fair 2027 dates", "Ohio State Fair 2027 dates", "New York State Fair 2027 dates"]

@@ -2,7 +2,7 @@
 title: "Georgia State Park Camping Reservations: 13 Months, 14 for Residents"
 description: "Georgia state park camping reservations open up to 13 months ahead, 14 for residents. Count-back dates for 2027 arrivals, rates and a free planner."
 type: explainer
-publishedAt: "2027-01-26T17:10:00-05:00"
+publishedAt: "2027-01-09T08:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["georgia state park camping reservations", "georgia state park camping reservations how far in advance", "georgia state parks campsite booking window"]

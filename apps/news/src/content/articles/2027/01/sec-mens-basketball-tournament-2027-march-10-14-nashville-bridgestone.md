@@ -2,7 +2,7 @@
 title: "SEC Men's Basketball Tournament 2027: March 10-14 in Nashville"
 description: "The 2027 Southeastern Conference (SEC) men's basketball tournament is March 10-14 at Bridgestone Arena, Nashville. Printable day grid and 2028 dates."
 type: news
-publishedAt: "2027-01-10T12:10:00-05:00"
+publishedAt: "2027-01-03T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sec men's basketball tournament 2027", "sec basketball tournament 2027 dates", "sec tournament 2027 bridgestone arena", "sec tournament nashville 2027"]

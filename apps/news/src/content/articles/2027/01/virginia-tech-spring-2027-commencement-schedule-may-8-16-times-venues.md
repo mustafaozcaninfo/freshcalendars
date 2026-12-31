@@ -2,7 +2,7 @@
 title: "Virginia Tech Spring 2027 Commencement: May 8-16, Times and Venues"
 description: "Virginia Tech spring 2027 commencement runs May 8-16, with University Commencement May 14 at 8:30 a.m. Times and venues by college, plus a free PDF."
 type: news
-publishedAt: "2027-01-25T18:10:00-05:00"
+publishedAt: "2027-01-08T17:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["virginia tech commencement 2027", "virginia tech commencement schedule", "virginia tech graduation 2027 times", "virginia tech spring 2027 commencement venues"]

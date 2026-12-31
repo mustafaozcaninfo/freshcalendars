@@ -2,7 +2,7 @@
 title: "Frozen Four 2027: April 8-10 at Capital One Arena in D.C."
 description: "Frozen Four 2027 is April 8-10 at Capital One Arena in Washington, D.C. See weekdays, the March 25-28 Hartford regional and a free printable PDF."
 type: news
-publishedAt: "2027-01-12T14:10:00-05:00"
+publishedAt: "2027-01-03T21:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["frozen four 2027", "frozen four 2027 dates", "frozen four 2027 capital one arena", "2027 ncaa hockey regionals"]

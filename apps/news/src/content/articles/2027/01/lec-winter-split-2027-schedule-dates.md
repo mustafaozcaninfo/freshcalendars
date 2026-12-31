@@ -2,7 +2,7 @@
 title: "LEC Winter Split 2027 Schedule: Starts Jan. 15, Finals March 14"
 description: "League of Legends Europe, Middle East and Africa (EMEA) Championship (LEC) Winter opens Fri., Jan. 15, 2027. Finals March 14, plus a free PDF."
 type: news
-publishedAt: "2027-01-04T07:10:00-05:00"
+publishedAt: "2027-01-01T11:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["lec winter split 2027 schedule", "lec 2027 schedule dates", "lec winter 2027 playoffs", "lec winter finals 2027"]

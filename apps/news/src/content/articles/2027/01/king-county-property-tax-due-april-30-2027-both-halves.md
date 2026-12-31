@@ -2,7 +2,7 @@
 title: "King County Property Tax Due April 30, 2027: Both Halves"
 description: "King County first-half property tax is due Friday, April 30, 2027, under the county's yearly rule. Oct. 31 is a Sunday. Both halves and a free PDF."
 type: explainer
-publishedAt: "2027-01-24T09:10:00-05:00"
+publishedAt: "2027-01-08T06:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["king county property tax due dates 2027", "king county property tax due april 30 2027", "king county second half property tax", "king county property tax late charges"]

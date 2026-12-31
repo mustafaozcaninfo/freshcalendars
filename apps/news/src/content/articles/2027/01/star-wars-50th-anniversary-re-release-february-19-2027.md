@@ -2,7 +2,7 @@
 title: "Star Wars 50th Anniversary Re-Release in Theaters on Feb. 19, 2027"
 description: "Star Wars returns to theaters Friday, Feb. 19, 2027, in a restored version of the 1977 release. Ticket news, other 2027 dates and a free printable PDF."
 type: news
-publishedAt: "2027-01-07T14:10:00-05:00"
+publishedAt: "2027-01-02T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["star wars 50th anniversary re-release 2027 date", "star wars 1977 theaters 2027", "star wars 50th anniversary tickets", "star wars 2027 dates"]

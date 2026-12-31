@@ -2,7 +2,7 @@
 title: "France jours fériés 2027: 11 public holidays, Easter Monday March 29"
 description: "France has 11 jours fériés in 2027 and 7 fall on weekdays, per Service-Public.fr. Long weekends, Alsace-Moselle days and a free printable PDF."
 type: explainer
-publishedAt: "2026-12-31T08:10:00-05:00"
+publishedAt: "2026-12-31T07:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["jours fériés 2027 france dates", "jours fériés 2027", "france public holidays 2027", "ponts 2027", "french holidays 2027"]

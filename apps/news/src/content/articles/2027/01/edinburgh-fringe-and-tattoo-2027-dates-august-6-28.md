@@ -2,7 +2,7 @@
 title: "Edinburgh Fringe and Tattoo 2027 Dates: Both Open August 6"
 description: "Edinburgh Fringe and Tattoo 2027 dates: Aug. 6 to 30 and Aug. 6 to 28. See each weekday, the 23 shared dates and a free one-page printable."
 type: news
-publishedAt: "2027-01-16T11:10:00-05:00"
+publishedAt: "2027-01-05T09:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["edinburgh fringe and tattoo 2027 dates", "edinburgh festival fringe 2027 dates", "royal edinburgh military tattoo 2027 dates"]

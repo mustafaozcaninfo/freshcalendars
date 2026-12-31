@@ -2,7 +2,7 @@
 title: "Brewers 2027 Home Opener March 25 vs. Angels, 1:10 p.m. CT"
 description: "The Brewers open 2027 at home Thursday, March 25, vs. the Angels at 1:10 p.m. CT. All six first-homestand games by time zone, plus a free PDF."
 type: explainer
-publishedAt: "2027-01-31T12:10:00-05:00"
+publishedAt: "2027-01-11T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Brewers 2027 home opener time", "Brewers 2027 schedule first homestand", "Brewers 2027 home opener", "Brewers vs Angels March 25 2027"]

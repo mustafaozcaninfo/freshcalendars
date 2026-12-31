@@ -2,7 +2,7 @@
 title: "California Homeowners Exemption 2027: Claim by February 15"
 description: "California homeowners claim the $7,000 exemption by Monday, Feb. 15, 2027, for the full amount. Who qualifies, the form, sample math and a printable."
 type: explainer
-publishedAt: "2027-01-24T12:10:00-05:00"
+publishedAt: "2027-01-08T08:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["california homeowners exemption deadline 2027", "california homeowners exemption", "BOE-266 claim form", "homeowners property tax exemption california"]

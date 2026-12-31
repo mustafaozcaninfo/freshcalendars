@@ -2,7 +2,7 @@
 title: "Canada Disability Benefit 2027 Payment Dates: Jan. 21 to Dec. 16"
 description: "Canada Disability Benefit payment dates for 2027 run Jan. 21 to Dec. 16. All 12 third Thursdays, the days between payments and a free PDF."
 type: explainer
-publishedAt: "2027-01-20T06:10:00-05:00"
+publishedAt: "2027-01-06T10:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["Canada Disability Benefit payment dates 2027", "disability benefit dates 2027", "Canada Disability Benefit 2027"]

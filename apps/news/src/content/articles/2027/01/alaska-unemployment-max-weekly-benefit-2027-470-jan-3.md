@@ -2,7 +2,7 @@
 title: "Alaska Unemployment Max Weekly Benefit 2027: $470 From Jan. 3"
 description: "Alaska's unemployment maximum is $470 a week for new claims filed on or after Jan. 3, 2027, up from $370. Compare child allowances in a free PDF chart."
 type: news
-publishedAt: "2027-01-28T11:10:00-05:00"
+publishedAt: "2027-01-09T18:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["alaska unemployment max weekly benefit 2027", "alaska unemployment 2027", "alaska unemployment dependent allowance 2027"]

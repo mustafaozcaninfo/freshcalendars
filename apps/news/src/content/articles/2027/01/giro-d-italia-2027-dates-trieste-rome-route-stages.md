@@ -2,7 +2,7 @@
 title: "Giro d'Italia 2027 Dates: May 8 Trieste Start, May 30 Rome"
 description: "Giro d'Italia 2027 runs May 8-30, from Trieste to Rome. See the weekend dates, both time trials in km and miles, and a free race sheet PDF."
 type: news
-publishedAt: "2027-01-14T08:10:00-05:00"
+publishedAt: "2027-01-04T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["giro d'italia 2027 dates", "giro d'italia 2027 route", "giro d'italia 2027 start", "giro d'italia 2027 finish"]

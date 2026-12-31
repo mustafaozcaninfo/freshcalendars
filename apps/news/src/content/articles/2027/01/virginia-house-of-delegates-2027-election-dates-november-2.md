@@ -2,7 +2,7 @@
 title: "Virginia 2027 House of Delegates Election Date: Nov. 2"
 description: "Virginia's 2027 general election is Tuesday, Nov. 2, for the House of Delegates and Senate. A primary, if held, is June 15. Free printable date sheet."
 type: explainer
-publishedAt: "2027-01-19T11:10:00-05:00"
+publishedAt: "2027-01-06T08:40:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["virginia 2027 house of delegates election date", "virginia 2027 election date", "virginia primary 2027", "virginia senate election 2027", "virginia voter registration deadline 2027"]

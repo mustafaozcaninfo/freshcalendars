@@ -2,7 +2,7 @@
 title: "Minnesota 2027 Election Dates: Township March 9, Primary August 10"
 description: "Minnesota's 2027 township election is Tue., March 9, the primary Aug. 10 and the general Nov. 2. See the days between them and get a free printable."
 type: explainer
-publishedAt: "2027-01-29T09:10:00-05:00"
+publishedAt: "2027-01-10T08:40:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["Minnesota 2027 election dates", "Minnesota township election 2027", "Minnesota primary 2027", "Minnesota general election 2027"]

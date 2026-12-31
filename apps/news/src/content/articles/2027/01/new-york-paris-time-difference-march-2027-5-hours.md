@@ -2,7 +2,7 @@
 title: "New York to Paris Time Difference March 2027: 5 Hours for 14 Days"
 description: "Paris is 5 hours ahead of New York from Sunday, March 14, through March 27, 2027. Hour-by-hour conversions and the dates the gap changes again."
 type: explainer
-publishedAt: "2027-01-30T11:10:00-05:00"
+publishedAt: "2027-01-10T16:40:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["new york to paris time difference march 2027", "Paris time difference from New York 2027", "what time is it in Paris from New York", "New York Paris 5 hours March 2027"]

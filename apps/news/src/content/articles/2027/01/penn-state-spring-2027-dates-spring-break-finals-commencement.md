@@ -2,7 +2,7 @@
 title: "Penn State Spring 2027 Dates: Spring Break March 7-13, Finals May 3-7"
 description: "Penn State spring break 2027 is March 7-13 and finals run May 3-7. Weekdays for every date from Jan. 11 to commencement, plus a free printable PDF."
 type: news
-publishedAt: "2027-01-03T09:10:00-05:00"
+publishedAt: "2027-01-01T06:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["penn state spring 2027", "penn state spring break 2027", "penn state spring 2027 finals", "penn state academic calendar 2026-27"]

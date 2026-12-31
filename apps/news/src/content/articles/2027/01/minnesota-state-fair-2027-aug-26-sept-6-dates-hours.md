@@ -2,7 +2,7 @@
 title: "Minnesota State Fair 2027 Dates: Aug. 26 to Labor Day, Sept. 6"
 description: "Minnesota State Fair 2027 runs Thu., Aug. 26, to Mon., Sept. 6. See all 12 days, Labor Day hours, last ticket sales and a free printable planner."
 type: explainer
-publishedAt: "2027-01-17T17:10:00-05:00"
+publishedAt: "2027-01-05T18:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["minnesota state fair 2027 dates", "minnesota state fair 2027", "minnesota state fair labor day hours"]

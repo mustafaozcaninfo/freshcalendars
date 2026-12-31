@@ -2,7 +2,7 @@
 title: "Alabama Spring Turkey Season 2027 Dates: Zones Open March 20, 27"
 description: "Alabama spring turkey season 2027: Zones 1 and 3 open March 20, Zone 2 on March 27, all close May 3. Youth and disabled hunt dates in a free PDF."
 type: explainer
-publishedAt: "2027-01-20T18:10:00-05:00"
+publishedAt: "2027-01-06T16:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["alabama spring turkey season 2027 dates by zone", "alabama turkey season 2027", "alabama youth turkey hunt 2027", "alabama turkey zone 2 2027"]

@@ -2,7 +2,7 @@
 title: "Texas Sales Tax Holiday 2027: Aug. 6-8, Clothing Under $100"
 description: "Texas sales tax holiday 2027 dates: Friday, Aug. 6, to Sunday, Aug. 8. See the $100 rule by item, the backpack limit and a free one-page PDF."
 type: explainer
-publishedAt: "2027-01-17T12:10:00-05:00"
+publishedAt: "2027-01-05T15:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["texas sales tax holiday 2027 dates", "texas tax free weekend 2027", "texas sales tax holiday 2027"]

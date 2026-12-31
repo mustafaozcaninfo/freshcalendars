@@ -2,7 +2,7 @@
 title: "FIBA Basketball World Cup 2027 in Doha: Aug. 27 to Sept. 12"
 description: "International Basketball Federation (FIBA) World Cup 2027: Aug. 27 to Sept. 12 in Doha, 32 teams, 92 games, 4 venues and a free date sheet PDF."
 type: explainer
-publishedAt: "2027-01-18T07:10:00-05:00"
+publishedAt: "2027-01-05T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["fiba basketball world cup 2027 dates", "fiba basketball world cup 2027", "basketball world cup 2027 qatar", "basketball world cup 2027 schedule"]

@@ -2,7 +2,7 @@
 title: "New York Auto Show 2027 Dates and Hours: March 26 to April 4"
 description: "New York Auto Show 2027 runs March 26 to April 4 at the Javits Center. See the hours for all 10 days, Easter Sunday included, plus a printable planner."
 type: news
-publishedAt: "2027-01-10T09:10:00-05:00"
+publishedAt: "2027-01-03T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["new york auto show 2027 dates and hours", "new york auto show 2027", "new york auto show 2027 tickets", "new york auto show javits center"]

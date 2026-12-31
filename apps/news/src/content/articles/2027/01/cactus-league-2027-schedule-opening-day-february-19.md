@@ -2,7 +2,7 @@
 title: "Cactus League 2027 Schedule: Opening Day Is February 19"
 description: "Cactus League 2027 Opening Day is Friday, Feb. 19, with eight games from 12:35 p.m. See each MLB team's opponent and park, plus a printable."
 type: explainer
-publishedAt: "2027-01-25T13:10:00-05:00"
+publishedAt: "2027-01-08T15:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["cactus league 2027 schedule", "cactus league opening day 2027", "2027 cactus league spring training"]

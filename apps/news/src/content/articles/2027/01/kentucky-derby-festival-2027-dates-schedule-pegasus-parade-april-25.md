@@ -2,7 +2,7 @@
 title: "Kentucky Derby Festival 2027 Dates: Pegasus Parade April 25, 3 p.m."
 description: "Kentucky Derby Festival 2027 brings the Pegasus Parade on Sunday, April 25, at 3 p.m. ET. See race weekend times, 11 event dates and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-22T17:10:00-05:00"
+publishedAt: "2027-01-07T12:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["kentucky derby festival 2027", "kentucky derby festival 2027 schedule dates", "pegasus parade 2027", "kentucky derby festival marathon 2027"]

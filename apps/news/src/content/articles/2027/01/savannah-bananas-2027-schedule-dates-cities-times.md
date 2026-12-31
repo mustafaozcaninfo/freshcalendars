@@ -2,7 +2,7 @@
 title: "Savannah Bananas 2027 schedule: March 4 in Baton Rouge at 7 p.m."
 description: "Savannah Bananas 2027 games in Savannah, Baton Rouge, San Diego and Tampa Bay, with local start times, ET and PT conversions and a free printable."
 type: news
-publishedAt: "2027-01-28T14:10:00-05:00"
+publishedAt: "2027-01-09T20:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["savannah bananas 2027 schedule", "savannah bananas 2027", "savannah bananas 2027 dates", "banana ball 2027 schedule"]

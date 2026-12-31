@@ -2,7 +2,7 @@
 title: "Colorado Income Tax Refund Wait: 3-5 Weeks by Direct Deposit"
 description: "Colorado e-file refunds by direct deposit average 3-5 weeks and paper checks up to 3 months. See 2027 dates by filing day and get a free one-page PDF."
 type: explainer
-publishedAt: "2027-01-29T06:10:00-05:00"
+publishedAt: "2027-01-10T07:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["how long colorado income tax refund 2027", "colorado tax refund wait time", "colorado refund direct deposit", "colorado paper return refund"]

@@ -2,7 +2,7 @@
 title: "Census Economic Release Dates 2027: Retail Sales on Feb. 17"
 description: "Census economic release dates 2027: retail sales is listed for Feb. 17. Weekdays for selected releases, Jan. 4 to April 8, plus a printable PDF."
 type: explainer
-publishedAt: "2027-01-22T10:10:00-05:00"
+publishedAt: "2027-01-07T09:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["census bureau economic data release dates 2027 calendar", "census economic indicator release schedule 2027", "retail sales report dates 2027", "housing starts release dates 2027"]

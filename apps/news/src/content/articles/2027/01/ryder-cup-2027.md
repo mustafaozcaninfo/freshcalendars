@@ -2,7 +2,7 @@
 title: "Ryder Cup 2027 Dates at Adare Manor: Matches Sept. 17-19"
 description: "Ryder Cup 2027 matches run Friday, Sept. 17 to Sunday, Sept. 19 at Adare Manor, Ireland. See all seven days, U.S. time differences and a free PDF."
 type: news
-publishedAt: "2027-01-19T07:10:00-05:00"
+publishedAt: "2027-01-06T06:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ryder cup 2027 dates adare manor", "ryder cup 2027 dates", "ryder cup 2027 adare manor", "ryder cup 2027 schedule"]

@@ -2,7 +2,7 @@
 title: "The Bachelor Season 30 Premieres Sunday, March 21, 2027 on ABC"
 description: "The Bachelor season 30 premieres Sunday, March 21, 2027, on ABC with Sam Hartman as the lead. See the weeks to go and print a one-page PDF watch sheet."
 type: news
-publishedAt: "2027-01-31T08:10:00-05:00"
+publishedAt: "2027-01-11T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["the bachelor 2027 premiere date", "the bachelor season 30", "sam hartman bachelor", "the bachelor abc"]

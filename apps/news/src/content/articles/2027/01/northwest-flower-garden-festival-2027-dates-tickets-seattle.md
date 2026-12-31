@@ -2,7 +2,7 @@
 title: "Northwest Flower & Garden Festival 2027: February 17-21"
 description: "Northwest Flower & Garden Festival 2027 tickets: $25 early bird before Feb. 17, $30 during the Seattle show, free for ages 12 and under."
 type: news
-publishedAt: "2027-01-07T08:10:00-05:00"
+publishedAt: "2027-01-02T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["northwest flower and garden festival 2027 tickets", "northwest flower and garden festival 2027", "seattle flower and garden show 2027", "northwest flower and garden festival dates"]

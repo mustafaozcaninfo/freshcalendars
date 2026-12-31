@@ -2,7 +2,7 @@
 title: "UCF Spring 2027 Dates: Spring Break March 15-21, Finals April 28"
 description: "University of Central Florida (UCF) spring 2027: spring break March 15-21, finals April 28 to May 4. See weekdays, deadlines and commencement days."
 type: news
-publishedAt: "2027-01-03T13:10:00-05:00"
+publishedAt: "2027-01-01T08:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ucf spring 2027", "ucf spring break 2027", "ucf finals spring 2027", "ucf spring 2027 academic calendar", "ucf commencement spring 2027"]

@@ -2,7 +2,7 @@
 title: "Georgia High School Basketball State Championships 2027: March 10-13"
 description: "Georgia high school basketball state championships are March 10-13, 2027, in Atlanta. A day-by-day table, the GoFan ticket rule and a free PDF."
 type: news
-publishedAt: "2027-01-29T10:10:00-05:00"
+publishedAt: "2027-01-10T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["georgia high school basketball state championships 2027", "ghsa basketball state championships 2027", "ghsa state finals basketball dates", "georgia state convocation center basketball"]

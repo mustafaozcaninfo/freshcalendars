@@ -2,7 +2,7 @@
 title: "Philadelphia Auto Show 2027: Jan. 16-24 Hours and Ticket Prices"
 description: "Philadelphia Auto Show 2027 runs Jan. 16-24. See the hours for all nine days, the $20 adult presale price and a free printable hours and price sheet."
 type: news
-publishedAt: "2027-01-04T09:10:00-05:00"
+publishedAt: "2027-01-01T12:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["philadelphia auto show 2027 hours and tickets", "philadelphia auto show 2027", "philly auto show 2027", "philadelphia auto show 2027 dates"]

@@ -2,7 +2,7 @@
 title: "Jazz Fest 2027 Dates: April 22 to May 2 in New Orleans"
 description: "Jazz Fest 2027 is April 22 to May 2 in New Orleans, with Foo Fighters, Noah Kahan and The Who billed. All 11 dates by weekday, plus ticket details."
 type: explainer
-publishedAt: "2027-01-13T10:10:00-05:00"
+publishedAt: "2027-01-04T08:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Jazz Fest 2027 dates", "Jazz Fest 2027", "New Orleans Jazz Fest 2027", "Jazz Fest 2027 lineup", "Jazz Fest 2027 tickets"]

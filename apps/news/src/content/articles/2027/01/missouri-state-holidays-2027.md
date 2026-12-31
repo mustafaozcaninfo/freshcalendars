@@ -2,7 +2,7 @@
 title: "Missouri State Holidays 2027: Truman Day Observed Friday, May 7"
 description: "Missouri state holidays 2027: 13 dates, with Truman Day observed Friday, May 7. Weekdays, gaps between holidays and a free printable PDF calendar."
 type: explainer
-publishedAt: "2027-01-30T16:10:00-05:00"
+publishedAt: "2027-01-10T19:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["missouri state holidays 2027", "missouri state holidays 2027 list", "missouri truman day 2027", "missouri lincoln's birthday 2027"]

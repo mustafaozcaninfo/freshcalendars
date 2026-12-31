@@ -2,7 +2,7 @@
 title: "PSERS Pension Payment Dates 2027: First Payment Jan. 29"
 description: "Pennsylvania's Public School Employees' Retirement System (PSERS) first pays Jan. 29, 2027. All 12 paydays with weekdays, plus a free PDF."
 type: explainer
-publishedAt: "2027-01-21T12:10:00-05:00"
+publishedAt: "2027-01-06T19:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["psers pension payment dates 2027", "psers payment dates 2027", "pennsylvania teacher pension payment dates", "psers pay dates"]

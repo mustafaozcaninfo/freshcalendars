@@ -2,7 +2,7 @@
 title: "Louisville Home + Garden Show 2027: Feb. 26-28 Hours and Tickets"
 description: "Louisville Home + Garden Show 2027 runs Feb. 26-28 at the Kentucky Exposition Center. See hours for each day and the $10 adult box office price."
 type: explainer
-publishedAt: "2027-01-09T06:10:00-05:00"
+publishedAt: "2027-01-02T20:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["louisville home and garden show 2027 hours", "louisville home show 2027", "louisville home and garden show tickets", "kentucky exposition center home show 2027"]

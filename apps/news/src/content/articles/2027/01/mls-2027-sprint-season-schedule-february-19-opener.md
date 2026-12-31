@@ -2,7 +2,7 @@
 title: "MLS 2027 Sprint Season Starts February 19 in Miami"
 description: "Major League Soccer (MLS) opens its 2027 Sprint Season Friday, Feb. 19, in Miami at 8 p.m. ET. Get start times by zone and a key dates PDF."
 type: explainer
-publishedAt: "2027-01-07T12:10:00-05:00"
+publishedAt: "2027-01-02T14:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["mls 2027 season start date", "mls 2027 schedule", "mls 2027 sprint season", "mls decision day 2027"]

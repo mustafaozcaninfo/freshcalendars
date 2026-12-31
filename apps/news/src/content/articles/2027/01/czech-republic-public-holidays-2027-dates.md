@@ -2,7 +2,7 @@
 title: "Czech Republic public holidays 2027: the 7 state holiday dates"
 description: "Czech Republic public holidays 2027: seven state holidays set by law, six on weekdays and one on Saturday, May 8. Weekdays and days between them."
 type: explainer
-publishedAt: "2027-01-24T10:10:00-05:00"
+publishedAt: "2027-01-08T07:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["czech republic public holidays 2027", "czech state holidays 2027", "czechia holidays 2027"]

@@ -2,7 +2,7 @@
 title: "USPS 2027 Stamp First-Day-of-Issue Dates: Jan. 14 to March 19"
 description: "USPS 2027 stamp first-day-of-issue dates run Jan. 14 to March 19 for eight releases. See each city and ZIP code, weekdays and gaps, plus a free PDF list."
 type: news
-publishedAt: "2027-01-27T17:10:00-05:00"
+publishedAt: "2027-01-09T15:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["usps stamp first day of issue dates 2027", "2027 stamp release dates", "first 2027 stamps", "usps new stamps 2027"]

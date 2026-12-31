@@ -2,7 +2,7 @@
 title: "Sting Las Vegas Residency 2027: 11 Shows in March and October"
 description: "Sting plays Caesars Palace in Las Vegas March 4-12 and Oct. 14-23, 2027, all at 8 p.m. See each date with its weekday, plus the start time in ET."
 type: news
-publishedAt: "2027-01-28T15:10:00-05:00"
+publishedAt: "2027-01-09T20:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["sting las vegas residency 2027 dates", "Sting Caesars Palace 2027", "Sting 3.0", "Sting 2027 tickets"]

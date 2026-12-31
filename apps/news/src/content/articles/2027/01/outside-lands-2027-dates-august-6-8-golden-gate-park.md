@@ -2,7 +2,7 @@
 title: "Outside Lands 2027 Dates: Aug. 6-8 in Golden Gate Park"
 description: "Outside Lands 2027 is Aug. 6-8 in Golden Gate Park, San Francisco. See the weekdays, the presale plan and 2026 presale times in ET, plus a printable PDF."
 type: news
-publishedAt: "2027-01-16T13:10:00-05:00"
+publishedAt: "2027-01-05T10:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Outside Lands 2027 dates", "Outside Lands 2027", "Outside Lands 2027 tickets", "Outside Lands presale 2027"]

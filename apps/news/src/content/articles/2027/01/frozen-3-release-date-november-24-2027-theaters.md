@@ -2,7 +2,7 @@
 title: "Frozen 3 Release Date: Wednesday, November 24, 2027, in Theaters"
 description: "Frozen 3 opens in US theaters Wednesday, November 24, 2027, the day before Thanksgiving. Free printable date card and a holiday week calendar table."
 type: explainer
-publishedAt: "2027-01-19T14:10:00-05:00"
+publishedAt: "2027-01-06T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["frozen 3 release date november 24 2027", "frozen 3 release date", "frozen iii theaters thanksgiving 2027"]

@@ -2,7 +2,7 @@
 title: "UK Local Elections 2027: Register by April 19, Vote May 6"
 description: "UK local elections 2027: register to vote by April 19 for May 6 polls. Postal, proxy and voter ID deadlines from two councils, plus a free PDF."
 type: news
-publishedAt: "2027-01-12T13:10:00-05:00"
+publishedAt: "2027-01-03T21:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["local elections 2027 registration deadline", "postal vote deadline 2027", "uk local elections 6 may 2027", "voter authority certificate deadline 2027"]

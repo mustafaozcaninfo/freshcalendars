@@ -2,7 +2,7 @@
 title: "The Age of Innocence Netflix Release Date: February 18, 2027"
 description: "The Age of Innocence premieres on Netflix Thursday, Feb. 18, 2027, with all eight episodes. Cast and roles, a viewing pace table and a free PDF."
 type: explainer
-publishedAt: "2027-01-25T09:10:00-05:00"
+publishedAt: "2027-01-08T13:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["the age of innocence netflix release date", "the age of innocence netflix", "the age of innocence cast", "the age of innocence episodes"]

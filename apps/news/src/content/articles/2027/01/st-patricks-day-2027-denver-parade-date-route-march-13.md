@@ -2,7 +2,7 @@
 title: "Denver St. Patrick's Day Parade 2027: Saturday, March 13 Route"
 description: "The Denver St. Patrick's Day Parade 2027 is Saturday, March 13. See the route from Wynkoop Street, last year's start time and a free PDF guide."
 type: news
-publishedAt: "2027-01-29T17:10:00-05:00"
+publishedAt: "2027-01-10T12:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["denver st patricks day parade 2027", "denver st patricks day parade route", "denver st patricks day 2027"]

@@ -2,7 +2,7 @@
 title: "Nvidia GTC 2027 Dates: March 15-18 in San Jose, Pass Prices"
 description: "Nvidia AI Conference (GTC) 2027 is March 15-18 in San Jose. Regular pass $2,525, Exhibits Only $930, workshops $495, plus a printable watch guide."
 type: news
-publishedAt: "2027-01-30T13:10:00-05:00"
+publishedAt: "2027-01-10T17:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["nvidia gtc 2027 dates", "nvidia gtc 2027 pass prices", "gtc 2027 san jose", "nvidia gtc 2027 keynote"]

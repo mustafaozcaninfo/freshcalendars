@@ -2,7 +2,7 @@
 title: "Seattle Restaurant Week 2027: April 18 to May 1, Meals $20 to $65"
 description: "Seattle Restaurant Week runs April 18 to May 1, 2027, with menus at $20 to $65. Day-by-day dates, restaurant deadlines and a free printable PDF."
 type: news
-publishedAt: "2027-01-12T09:10:00-05:00"
+publishedAt: "2027-01-03T19:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["seattle restaurant week 2027", "seattle restaurant week 2027 dates", "seattle restaurant week 2027 prices", "seattle restaurant week spring 2027"]

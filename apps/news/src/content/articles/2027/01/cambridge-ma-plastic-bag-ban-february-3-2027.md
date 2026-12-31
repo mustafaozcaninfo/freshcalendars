@@ -2,7 +2,7 @@
 title: "Cambridge MA Plastic Bag Ban 2027: Checkouts Change Feb. 3"
 description: "Cambridge MA plastic bag ban: plastic checkout bags end Feb. 3, 2027, and paper or compostable bags cost at least 10 cents. See food waste rules too."
 type: news
-publishedAt: "2027-01-05T12:10:00-05:00"
+publishedAt: "2027-01-01T20:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["cambridge ma plastic bag ban 2027", "cambridge plastic bag ban", "cambridge bag fee", "cambridge zero waste 2027"]

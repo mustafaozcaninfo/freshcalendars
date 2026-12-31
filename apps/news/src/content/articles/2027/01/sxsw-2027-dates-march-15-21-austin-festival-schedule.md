@@ -2,7 +2,7 @@
 title: "SXSW 2027 Dates: March 15-21 in Austin, by Festival"
 description: "South by Southwest (SXSW) 2027 is March 15-21 in Austin. See Innovation Conference, Music and Comedy dates with day counts, plus a free printable PDF."
 type: explainer
-publishedAt: "2027-01-11T06:10:00-05:00"
+publishedAt: "2027-01-03T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["SXSW 2027 dates", "SXSW 2027", "SXSW 2027 schedule", "SXSW Austin March 2027"]

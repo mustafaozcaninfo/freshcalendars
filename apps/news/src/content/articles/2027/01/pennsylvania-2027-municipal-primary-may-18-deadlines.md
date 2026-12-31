@@ -2,7 +2,7 @@
 title: "Pennsylvania 2027 Municipal Primary: May 18, Register by May 3"
 description: "Pennsylvania's 2027 municipal primary is Tuesday, May 18. Mail ballot requests are due May 11. See both election deadlines and a free printable."
 type: explainer
-publishedAt: "2027-01-13T17:10:00-05:00"
+publishedAt: "2027-01-04T12:10:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["Pennsylvania 2027 municipal primary", "Pennsylvania primary date 2027", "Pennsylvania voter registration deadline 2027", "Pennsylvania mail ballot deadline 2027", "Pennsylvania election November 2 2027"]

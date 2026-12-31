@@ -2,7 +2,7 @@
 title: "Lucy Trojan Asteroid Flybys 2027: August and September Schedule"
 description: "Lucy's Trojan asteroid flybys in 2027: Eurybates on Aug. 12 and Polymele on Sept. 15, per a NASA listing. See weekdays, days between and the wider window."
 type: explainer
-publishedAt: "2027-01-17T14:10:00-05:00"
+publishedAt: "2027-01-05T16:40:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["lucy asteroid flyby 2027 date", "lucy trojan asteroid flybys", "lucy eurybates flyby", "lucy polymele flyby"]

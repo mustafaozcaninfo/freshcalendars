@@ -2,7 +2,7 @@
 title: "WA public holidays 2027: WA Day is Monday 7 June, Labour Day 1 March"
 description: "Western Australia (WA) public holidays 2027: WA Day is Monday 7 June, Labour Day 1 March. All 14 dates, long weekends and a free printable calendar."
 type: explainer
-publishedAt: "2027-01-21T15:10:00-05:00"
+publishedAt: "2027-01-06T21:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["wa public holidays 2027", "western australia public holidays 2027", "wa day 2027", "wa long weekends 2027"]

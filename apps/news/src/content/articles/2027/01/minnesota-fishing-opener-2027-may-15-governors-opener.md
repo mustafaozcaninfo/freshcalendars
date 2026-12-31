@@ -2,7 +2,7 @@
 title: "Minnesota Fishing Opener 2027 Is Saturday, May 15"
 description: "Minnesota fishing opener 2027 is Saturday, May 15, per the state Department of Natural Resources. Stream trout opens April 10. Free trip planner PDF."
 type: news
-publishedAt: "2027-01-13T13:10:00-05:00"
+publishedAt: "2027-01-04T10:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["minnesota fishing opener 2027", "minnesota fishing opener 2027 date", "mn fishing opener 2027", "minnesota governor's fishing opener 2027"]

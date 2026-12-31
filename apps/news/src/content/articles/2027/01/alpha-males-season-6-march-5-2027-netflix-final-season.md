@@ -2,7 +2,7 @@
 title: "Alpha Males Final Season Release Date: March 5, 2027 on Netflix"
 description: "Alpha Males returns for its final season on Netflix on Friday, March 5, 2027, with 10 episodes. Check the cast list and print a free episode log."
 type: news
-publishedAt: "2027-01-28T18:10:00-05:00"
+publishedAt: "2027-01-10T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["alpha males season 6 release date", "alpha males final season", "alpha males netflix", "alpha males cast"]

@@ -2,7 +2,7 @@
 title: "Sunset March 14, 2027: New York 7:02 p.m., Los Angeles 7:00 p.m."
 description: "Sunset on Sunday, March 14, 2027, is 7:02 p.m. in New York and 6:56 p.m. in Chicago. Sunrise, sunset and Eastern Time conversions for four cities."
 type: explainer
-publishedAt: "2027-01-10T16:10:00-05:00"
+publishedAt: "2027-01-03T12:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["sunset time March 14 2027", "sunrise March 14 2027", "sunset New York March 14 2027", "sunset Los Angeles March 14 2027", "clock change day sunset 2027"]

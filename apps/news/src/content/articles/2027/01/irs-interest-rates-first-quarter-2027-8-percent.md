@@ -2,7 +2,7 @@
 title: "IRS Interest Rate for First Quarter 2027 Is 8 Percent"
 description: "The IRS interest rate for the first quarter of 2027 is 8% for individual underpayments and overpayments. All six rates in a table, plus a free PDF."
 type: news
-publishedAt: "2027-01-23T13:10:00-05:00"
+publishedAt: "2027-01-07T17:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["irs interest rate first quarter 2027", "irs underpayment rate 2027", "irs overpayment interest rate 2027"]

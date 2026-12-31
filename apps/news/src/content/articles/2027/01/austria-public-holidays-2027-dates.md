@@ -2,7 +2,7 @@
 title: "Austria Public Holidays 2027: 8 Official Dates, January to August"
 description: "Austria public holidays 2027 from Jan. 1 to Aug. 15: eight official dates with weekdays, two on a weekend, and leave days that make four-day breaks."
 type: news
-publishedAt: "2027-01-22T19:10:00-05:00"
+publishedAt: "2027-01-07T13:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["austria public holidays 2027", "austria public holidays 2027 dates", "austria holidays 2027", "austria bridge days 2027"]

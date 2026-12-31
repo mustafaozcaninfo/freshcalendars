@@ -2,7 +2,7 @@
 title: "Maricopa County Property Tax Due March 1, 2027: Second Half"
 description: "Maricopa County's second-half property tax is due Monday, March 1, 2027. The May 1 delinquency date is a Saturday. Both halves and a free printable."
 type: explainer
-publishedAt: "2027-01-10T06:10:00-05:00"
+publishedAt: "2027-01-03T08:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["maricopa county property tax due date 2027", "maricopa county property tax march 1 2027", "maricopa county second half property tax", "maricopa county property tax delinquent date"]

@@ -2,7 +2,7 @@
 title: "Victoria School Term Dates 2027: Students Start Jan. 28"
 description: "Victoria school term dates 2027: government school students start Thursday, Jan. 28. All four terms with weekdays, week counts and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-21T07:10:00-05:00"
+publishedAt: "2027-01-06T17:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["victoria school term dates 2027", "vic school terms 2027", "victorian school holidays 2027", "when does school start in victoria 2027"]

@@ -2,7 +2,7 @@
 title: "GDC 2027 dates: March 1-4 at Moscone Center, San Francisco"
 description: "The Festival of Gaming (GDC) runs March 1-4, 2027, Monday to Thursday, at Moscone Center, San Francisco. The days of the concert and two awards."
 type: news
-publishedAt: "2027-01-09T14:10:00-05:00"
+publishedAt: "2027-01-03T07:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["GDC 2027 dates", "GDC 2027 schedule", "GDC 2027 Moscone Center", "GDC Festival of Gaming 2027"]

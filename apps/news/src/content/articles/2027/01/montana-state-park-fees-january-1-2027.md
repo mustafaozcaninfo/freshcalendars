@@ -2,7 +2,7 @@
 title: "Montana State Park Fees 2027: $70 Nonresident Annual Pass"
 description: "Montana state park fees 2027 took effect Friday, Jan. 1: $70 nonresident annual pass, $50 for 7 days, $10 to reserve campsites. Free trip planner PDF."
 type: news
-publishedAt: "2027-01-24T17:10:00-05:00"
+publishedAt: "2027-01-08T10:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["montana state park fees 2027", "montana nonresident state park pass", "montana state park camping reservation fee", "montana 7-day nonresident pass"]

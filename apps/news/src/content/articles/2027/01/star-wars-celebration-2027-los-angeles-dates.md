@@ -2,7 +2,7 @@
 title: "Star Wars Celebration 2027 Dates: April 1-4 in Los Angeles"
 description: "Star Wars Celebration 2027 runs April 1-4 at the Los Angeles Convention Center. See the weekdays, day counts to opening and a free printable date sheet."
 type: explainer
-publishedAt: "2027-01-11T09:10:00-05:00"
+publishedAt: "2027-01-03T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["star wars celebration 2027 dates los angeles", "star wars celebration 2027", "star wars celebration los angeles"]

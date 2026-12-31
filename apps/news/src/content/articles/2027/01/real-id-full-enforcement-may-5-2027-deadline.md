@@ -2,7 +2,7 @@
 title: "REAL ID Full Enforcement Deadline Is May 5, 2027, by Rule"
 description: "A federal rule sets May 5, 2027 as the latest start for full REAL ID enforcement. See the 2025 enforcement date, passport use and a free PDF."
 type: explainer
-publishedAt: "2027-01-13T16:10:00-05:00"
+publishedAt: "2027-01-04T11:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["real id full enforcement deadline 2027", "REAL ID May 5 2027", "REAL ID enforcement date", "passport instead of REAL ID"]

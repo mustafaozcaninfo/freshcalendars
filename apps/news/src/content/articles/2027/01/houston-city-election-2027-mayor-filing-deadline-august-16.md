@@ -2,7 +2,7 @@
 title: "Houston Mayor Election 2027: Candidate Filing Closes Aug. 16"
 description: "Houston mayor election 2027: candidate filing closes Monday, Aug. 16, at 5 p.m. for the Nov. 2 vote. See every city office and a free printable date sheet."
 type: explainer
-publishedAt: "2027-01-17T06:10:00-05:00"
+publishedAt: "2027-01-05T12:40:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["Houston mayor election 2027", "Houston mayor filing deadline 2027", "Houston city election 2027", "Houston city council election 2027"]

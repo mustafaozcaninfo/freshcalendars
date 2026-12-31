@@ -2,7 +2,7 @@
 title: "North Carolina State Holidays 2027: Christmas Gets Three Days"
 description: "North Carolina state holidays 2027 put Christmas on Dec. 23, 24 and 27. All 12 dates with weekdays, the days between them and a free PDF list."
 type: explainer
-publishedAt: "2027-01-31T13:10:00-05:00"
+publishedAt: "2027-01-11T08:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["north carolina state holidays 2027", "nc state holidays 2027", "north carolina holiday schedule 2027", "nc christmas holiday 2027"]

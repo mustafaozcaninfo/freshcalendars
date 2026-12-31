@@ -2,7 +2,7 @@
 title: "Penn State Fall 2027 Calendar: Classes Begin Aug. 23, Finals Dec. 13"
 description: "Penn State fall 2027 classes begin Monday, Aug. 23 and end Dec. 10. Finals run Dec. 13-17. Labor Day and Thanksgiving dates, plus a free printable."
 type: news
-publishedAt: "2027-01-17T11:10:00-05:00"
+publishedAt: "2027-01-05T15:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["penn state fall 2027 academic calendar", "penn state calendar 2027-28", "penn state first day of classes fall 2027", "penn state fall 2027 final exams"]

@@ -2,7 +2,7 @@
 title: "2027 PGA Championship at PGA Frisco is May 17 to 23"
 description: "The 2027 Professional Golfers' Association (PGA) Championship is May 17-23 at PGA Frisco, Texas. Weekdays, the defending champion and a printable."
 type: news
-publishedAt: "2027-01-13T15:10:00-05:00"
+publishedAt: "2027-01-04T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["pga championship 2027", "pga championship 2027 pga frisco dates", "2027 pga championship frisco"]

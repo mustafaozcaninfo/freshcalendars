@@ -2,7 +2,7 @@
 title: "Buffalo Wild Wings BOGO Days: Tuesday Wings, Thursday Boneless"
 description: "Buffalo Wild Wings runs Buy One Get One (BOGO) wing deals on Tuesdays and Thursdays. See the channel rules, the fine print and a printable weekly card."
 type: explainer
-publishedAt: "2027-01-20T10:10:00-05:00"
+publishedAt: "2027-01-06T12:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["buffalo wild wings bogo days", "buffalo wild wings tuesday wings", "buffalo wild wings thursday boneless", "bww bogo tuesday thursday"]
