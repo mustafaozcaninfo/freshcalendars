@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T00:47:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["new year's eve party checklist printable", "new year's eve hosting timeline", "new year's eve party checklist", "how long can party food sit out"]
+hero:
+  src: ../../../../assets/news/new-years-eve-party-checklist-2026-printable-hosting-timeline/new-years-eve-party-checklist-2026-printable-hosting-timeline.jpg
+  alt: "Party food: the 2-hour rule: a list card with 2 hours Food left out, at most, 1 hour Above 90°F, 40°F Fridge, or colder, 140°F Top of danger zone"
+  title: "New Year's Eve 2026"
+  caption: "New Year's Eve hosting times from 4 p.m. to midnight"
+downloads:
+  - group: "New Year's Eve Party Checklist 2026 printables"
+    title: "New Year's Eve Party Checklist 2026"
+    description: "A one-page New Year's Eve 2026 party checklist with hosting times, food-time blanks, a guest line and midnight by U.S. time zone."
+    preview: ../../../../assets/news/new-years-eve-party-2026/new-years-eve-party-checklist-2026.png
+    alt: "Printable New Year's Eve party checklist 2026 with a hosting timeline from 4 p.m. to midnight and food-time blanks"
+    pdf: "/news/downloads/new-years-eve-party-2026/new-years-eve-party-checklist-2026.pdf"
+    png: "/news/downloads/new-years-eve-party-2026/new-years-eve-party-checklist-2026.png"
+    pages: 1
 summary:
   - "New Year's Eve 2026 falls on Thursday, Dec. 31, and New Year's Day is Friday, Jan. 1, 2027."
   - "The Centers for Disease Control and Prevention (CDC) says perishable food should never be left out more than 2 hours, or 1 hour above 90°F."

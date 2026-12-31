@@ -47,6 +47,20 @@ assets:
       unconfirmed:
         - { label: "Road closures", why: "Not confirmed" }
         - { label: "TV or live stream", why: "Not yet announced" }
+hero:
+  src: ../../../../assets/news/miami-new-years-eve-2026-fireworks-time-bayfront-park/miami-new-years-eve-2026-fireworks-time-bayfront-park.jpg
+  alt: "Miami fireworks: midnight: a timeline card with 5 p.m. Doors open, Midnight Fireworks on the bay"
+  title: "Miami, Thu., Dec. 31, 2026"
+  caption: "The Countdown Miami at Bayfront Park on Thursday, Dec. 31."
+downloads:
+  - group: "Miami New Year's Eve 2026 printables"
+    title: "Miami New Year's Eve 2026: Bayfront Park Plan"
+    description: "A one-page Miami New Year's Eve 2026 plan with Bayfront Park doors, midnight fireworks, parking and Miami Beach times."
+    preview: ../../../../assets/news/new-years-2026/miami-new-years-eve-2026-bayfront-park-plan.png
+    alt: "Printable Miami New Year's Eve 2026 Bayfront Park fireworks plan"
+    pdf: "/news/downloads/new-years-2026/miami-new-years-eve-2026-bayfront-park-plan.pdf"
+    png: "/news/downloads/new-years-2026/miami-new-years-eve-2026-bayfront-park-plan.png"
+    pages: 1
 summary:
   - "Miami's Bayfront Park fireworks are at midnight as Thursday, Dec. 31, 2026, turns into Friday, Jan. 1, 2027."
   - "Doors open at 5 p.m., and general admission to The Countdown Miami is free, first-come, first-served."

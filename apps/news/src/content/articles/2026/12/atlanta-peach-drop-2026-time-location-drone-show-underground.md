@@ -41,6 +41,20 @@ assets:
       unconfirmed:
         - { label: "Fireworks time", why: "No 2026 fireworks time confirmed for Underground Atlanta" }
         - { label: "TV or livestream", why: "None found" }
+hero:
+  src: ../../../../assets/news/atlanta-peach-drop-2026-time-location-drone-show-underground/atlanta-peach-drop-2026-time-location-drone-show-underground.jpg
+  alt: "Peach Drop 2026: 7 p.m. start: a timeline card with 7 p.m. ET Festival begins, Midnight Drone Peach Drop"
+  title: "Atlanta, Thu., Dec. 31, 2026"
+  caption: "Drones stand in for the lighted peach at midnight in Atlanta."
+downloads:
+  - group: "Atlanta Peach Drop 2026 printables"
+    title: "Atlanta Peach Drop 2026: Time and Night Plan"
+    description: "A one-page plan for the Atlanta Peach Drop 2026 at Underground Atlanta: start time, midnight drone show, roads and security."
+    preview: ../../../../assets/news/new-years-2026/atlanta-peach-drop-2026-night-plan.png
+    alt: "Printable Atlanta Peach Drop 2026 plan with the 7 p.m. start and midnight drone show"
+    pdf: "/news/downloads/new-years-2026/atlanta-peach-drop-2026-night-plan.pdf"
+    png: "/news/downloads/new-years-2026/atlanta-peach-drop-2026-night-plan.png"
+    pages: 1
 summary:
   - "The festival at Underground Atlanta starts at 7 p.m. ET on Thursday, Dec. 31, 2026."
   - "Drones depict the Peach Drop at midnight, with no physical lighted peach, We Are Atlanta reports."

@@ -49,6 +49,20 @@ assets:
       unconfirmed:
         - { label: "Road closures", why: "None confirmed" }
         - { label: "Organizer's own schedule", why: "Not confirmed" }
+hero:
+  src: ../../../../assets/news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/first-night-boston-2026-new-years-eve-fireworks-times-schedule.jpg
+  alt: "Boston fireworks: 7 p.m., midnight: a timeline card with 3 p.m. Frog Pond skating show, 7 p.m. Boston Common fireworks, Midnight Boston Harbor fireworks"
+  title: "Boston, Thu., Dec. 31, 2026"
+  caption: "Free First Night shows on Dec. 31, then fireworks over the harbor."
+downloads:
+  - group: "Boston First Night 2026 printables"
+    title: "Boston First Night 2026: Fireworks and Show Times"
+    description: "A one-page Boston First Night 2026 sheet with show times, both fireworks locations and free MBTA hours."
+    preview: ../../../../assets/news/new-years-2026/boston-first-night-2026-fireworks-schedule.png
+    alt: "Printable Boston First Night 2026 fireworks and show times schedule"
+    pdf: "/news/downloads/new-years-2026/boston-first-night-2026-fireworks-schedule.pdf"
+    png: "/news/downloads/new-years-2026/boston-first-night-2026-fireworks-schedule.png"
+    pages: 1
 summary:
   - "First Night Boston is Thursday, Dec. 31, 2026, and all shows are free, according to Meet Boston, the city's official tourism bureau."
   - "The Mugar Family Fireworks are at 7 p.m. on Boston Common."

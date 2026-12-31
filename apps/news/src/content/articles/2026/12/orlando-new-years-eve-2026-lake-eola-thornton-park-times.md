@@ -48,6 +48,20 @@ assets:
       unconfirmed:
         - { label: "City fireworks time", why: "None listed on the city pages" }
         - { label: "Party street", why: "City and WESH name different streets" }
+hero:
+  src: ../../../../assets/news/orlando-new-years-eve-2026-lake-eola-thornton-park-times/orlando-new-years-eve-2026-lake-eola-thornton-park-times.jpg
+  alt: "Lake Eola shows start 5:45 p.m.: a timeline card with 2 p.m. Thornton Park road shut, 5:45 p.m. First Lake Eola show, 8 p.m. Block party, per WESH"
+  title: "Orlando, Thu., Dec. 31, 2026"
+  caption: "Orlando's Dec. 31 times, from the road closure to midnight."
+downloads:
+  - group: "Orlando New Year's Eve 2026 printables"
+    title: "Orlando New Year's Eve 2026: Dec. 31 Timeline"
+    description: "A one-page Orlando New Year's Eve 2026 timeline with Lake Eola showtimes, the road closure and Thornton Park party details."
+    preview: ../../../../assets/news/new-years-2026/orlando-new-years-eve-2026-timeline.png
+    alt: "Printable Orlando New Year's Eve 2026 timeline for Lake Eola and Thornton Park"
+    pdf: "/news/downloads/new-years-2026/orlando-new-years-eve-2026-timeline.pdf"
+    png: "/news/downloads/new-years-2026/orlando-new-years-eve-2026-timeline.png"
+    pages: 1
 summary:
   - "The free Eola Wonderland Christmas Tree Show at Lake Eola Park runs 5:45 to 10 p.m. on Thursday, Dec. 31, 2026, with five showtimes."
   - "East Washington Street between Summerlin and James avenues closes at 2 p.m. and reopens at 3 a.m. Friday, Jan. 1, 2027."

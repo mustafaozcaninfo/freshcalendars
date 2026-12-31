@@ -6,6 +6,11 @@ publishedAt: "2026-12-31T00:48:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["new year's eve trivia questions and answers printable", "new year's eve trivia", "new year's eve quiz printable", "times square ball trivia"]
+hero:
+  src: ../../../../assets/news/new-years-eve-trivia-questions-answers-printable-2026/new-years-eve-trivia-questions-answers-printable-2026.jpg
+  alt: "13 Questions for New Year's Eve: tiles reading 1907 First ball drop, 1788 Burns sends the song, 1752 11 days omitted"
+  title: "New Year's Eve, Dec. 31, 2026"
+  caption: "The Times Square Ball, Auld Lang Syne and the 1752 calendar change."
 summary:
   - "The Times Square Ball made its first descent in 1907. That first ball was 5 feet wide and weighed 700 pounds, according to the Times Square Alliance."
   - "Robert Burns sent Auld Lang Syne to the Scots Musical Museum in 1788, according to Scotland.org."

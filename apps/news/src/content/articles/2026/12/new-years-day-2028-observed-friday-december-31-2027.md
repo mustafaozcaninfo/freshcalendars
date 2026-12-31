@@ -38,6 +38,20 @@ assets:
       unconfirmed:
         - { label: "Stock exchange trading hours", why: "no holiday is listed, and hours for the day are not given" }
         - { label: "U.S. Postal Service mail", why: "no 2028 holiday statement was found" }
+hero:
+  src: ../../../../assets/news/new-years-day-2028-observed-friday-december-31-2027/new-years-day-2028-observed-friday-december-31-2027.jpg
+  alt: "New Year's 2028: Dec. 31, 2027: a calendar page reading Friday 31, December 2027 New Year's observed"
+  title: "New Year's Day 2028"
+  caption: "Jan. 1, 2028 is a Saturday, so the federal holiday moves to Friday."
+downloads:
+  - group: "New Year's Day 2028 Observed Planner printables"
+    title: "New Year's Day 2028 Observed Planner: Dec. 31, 2027"
+    description: "One-page planner for Dec. 31, 2027, the observed New Year's Day 2028 holiday: federal employees, Federal Reserve Board and Banks, plus a checklist."
+    preview: ../../../../assets/news/new-years-day-2028/new-years-day-2028-observed-planner-december-31-2027.png
+    alt: "Printable planner for New Year's Day 2028 observed on Friday, Dec. 31, 2027, showing who is closed and open and a short checklist"
+    pdf: "/news/downloads/new-years-day-2028/new-years-day-2028-observed-planner-december-31-2027.pdf"
+    png: "/news/downloads/new-years-day-2028/new-years-day-2028-observed-planner-december-31-2027.png"
+    pages: 1
 summary:
   - "The Office of Personnel Management lists Friday, Dec. 31, 2027 as the observed federal holiday for New Year's Day 2028."
   - "Jan. 1, 2028 is a Saturday, and federal law moves a Saturday holiday to the Friday before for federal workers."

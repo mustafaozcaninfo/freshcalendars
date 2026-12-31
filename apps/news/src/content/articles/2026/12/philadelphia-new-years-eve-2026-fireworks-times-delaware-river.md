@@ -47,6 +47,20 @@ assets:
         - { label: "Road closures", why: "Not confirmed" }
         - { label: "Transit service", why: "Not confirmed" }
         - { label: "TV or live stream", why: "Not confirmed" }
+hero:
+  src: ../../../../assets/news/philadelphia-new-years-eve-2026-fireworks-times-delaware-river/philadelphia-new-years-eve-2026-fireworks-times-delaware-river.jpg
+  alt: "Philly fireworks: 6 and midnight: a timeline card with 6 p.m. Family-friendly show, Midnight Second show"
+  title: "Philadelphia, Thu., Dec. 31, 2026"
+  caption: "Two shows over the Delaware River waterfront on Thursday, Dec. 31."
+downloads:
+  - group: "Philadelphia New Year's Eve 2026 Fireworks Plan printables"
+    title: "Philadelphia New Year's Eve 2026 Fireworks Plan"
+    description: "A one-page Philadelphia New Year's Eve 2026 plan with the 6 p.m. and midnight fireworks, free viewing spots and radio."
+    preview: ../../../../assets/news/new-years-2026/philadelphia-new-years-eve-2026-fireworks-plan.png
+    alt: "Printable Philadelphia New Year's Eve 2026 Delaware River fireworks plan"
+    pdf: "/news/downloads/new-years-2026/philadelphia-new-years-eve-2026-fireworks-plan.pdf"
+    png: "/news/downloads/new-years-2026/philadelphia-new-years-eve-2026-fireworks-plan.png"
+    pages: 1
 summary:
   - "Philadelphia has two fireworks shows over the Delaware River on Thursday, Dec. 31, 2026, at 6 p.m. and midnight."
   - "Viewing from the public waterfront spots is free, including Race Street Pier, Penn's Landing and Spruce Street Harbor Park."

@@ -6,6 +6,11 @@ publishedAt: "2026-12-31T00:41:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["loony dook 2027 time", "loony dook 2027 cancelled", "broughty ferry new year's day dook 2027", "south queensferry loony dook 2027"]
+hero:
+  src: ../../../../assets/news/loony-dook-2027-cancelled-broughty-ferry-dook-10am/loony-dook-2027-cancelled-broughty-ferry-dook-10am.jpg
+  alt: "Loony Dook 2027 is cancelled: tiles reading Broughty Ferry 10 a.m., South Queensferry Cancelled, On-day entries 8 to 9 a.m."
+  title: "New Year's Day dooks, 2027"
+  caption: "Broughty Ferry's dook starts at 10 a.m. on Friday, Jan. 1, 2027."
 summary:
   - "Scottish Television (STV) News and The Edinburgh Reporter reported that the South Queensferry Loony Dook is cancelled for New Year's Day 2027 because lifeboat cover was not available."
   - "The Broughty Ferry dook is at Broughty Ferry Harbour at 10 a.m. GMT on Friday, Jan. 1, 2027, the organiser says."

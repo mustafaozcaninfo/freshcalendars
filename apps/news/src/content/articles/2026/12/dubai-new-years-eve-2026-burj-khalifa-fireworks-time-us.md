@@ -7,6 +7,11 @@ authors: [christina-gerland]
 category: holidays
 keywords: ["dubai new year's eve fireworks 2026 time in us", "burj khalifa fireworks time est", "dubai fireworks 2027 live stream time"]
 dateline: "Dubai"
+hero:
+  src: ../../../../assets/news/dubai-new-years-eve-2026-burj-khalifa-fireworks-time-us/dubai-new-years-eve-2026-burj-khalifa-fireworks-time-us.jpg
+  alt: "Dubai midnight: 3 p.m. ET: tiles reading Eastern 3 p.m., Central 2 p.m., Mountain 1 p.m., Pacific Noon"
+  title: "Dubai, Thu., Dec. 31, 2026"
+  caption: "The Burj Khalifa show welcomes 2027 on Dec. 31, US time."
 summary:
   - "Midnight in Dubai, when the Burj Khalifa show welcomes 2027, is 3 p.m. ET, 2 p.m. CT, 1 p.m. MT and noon PT on Thursday, Dec. 31, 2026."
   - "Emaar's official live stream starts at 9 p.m. Dubai time, which is noon ET and 9 a.m. PT."

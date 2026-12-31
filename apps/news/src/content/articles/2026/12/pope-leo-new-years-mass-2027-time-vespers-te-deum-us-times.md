@@ -17,6 +17,11 @@ assets:
     title: "Pope's New Year Mass: 4 a.m. ET"
     dek: "Vespers on Dec. 31 and Mass on Jan. 1 at Saint Peter's Basilica."
     items: [["Dec. 31", "Vespers, 11 a.m. ET"], ["Jan. 1", "Holy Mass, 4 a.m. ET"]]
+hero:
+  src: ../../../../assets/news/pope-leo-new-years-mass-2027-time-vespers-te-deum-us-times/pope-leo-new-years-mass-2027-time-vespers-te-deum-us-times.jpg
+  alt: "Pope's New Year Mass: 4 a.m. ET: a timeline card with Dec. 31 Vespers, 11 a.m. ET, Jan. 1 Holy Mass, 4 a.m. ET"
+  title: "Vatican New Year, Jan. 1, 2027"
+  caption: "Vespers on Dec. 31 and Mass on Jan. 1 at Saint Peter's Basilica."
 summary:
   - "Pope Leo's New Year's Day Mass is on Friday, Jan. 1, 2027, at 10 a.m. Rome time (4 a.m. ET) in Saint Peter's Basilica, per the Holy See Press Office."
   - "First Vespers and the Te Deum are on Thursday, Dec. 31, 2026, at 5 p.m. Rome time, which is 11 a.m. ET."

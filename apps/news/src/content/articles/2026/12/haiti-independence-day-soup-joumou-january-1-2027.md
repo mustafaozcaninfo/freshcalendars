@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T00:36:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["haiti independence day soup joumou january 1 2027", "haiti independence day 2027", "soup joumou", "joumou soup"]
+hero:
+  src: ../../../../assets/news/haiti-independence-day-soup-joumou-january-1-2027/haiti-independence-day-soup-joumou-january-1-2027.jpg
+  alt: "Soup joumou on Jan. 1, 2027: a calendar page reading Friday 1, January 2027 Soup joumou"
+  title: "Haiti Independence Day 2027"
+  caption: "Haiti's Independence Day falls on a Friday in 2027."
+downloads:
+  - group: "Haiti Independence Day 2027 printables"
+    title: "Haiti Independence Day 2027: Soup Joumou Sheet"
+    description: "A one-page sheet with sourced facts on Haiti's Independence Day and a soup joumou shopping checklist, designed by Fresh Calendars."
+    preview: ../../../../assets/news/new-years-day-2027/haiti-independence-day-soup-joumou-2027.png
+    alt: "Printable Haiti Independence Day 2027 sheet with soup joumou facts and a shopping checklist"
+    pdf: "/news/downloads/new-years-day-2027/haiti-independence-day-soup-joumou-2027.pdf"
+    png: "/news/downloads/new-years-day-2027/haiti-independence-day-soup-joumou-2027.png"
+    pages: 1
 summary:
   - "Haiti's Independence Day, Jan. 1, falls on a Friday in 2027, the same day as New Year's Day."
   - "Haiti officially declared independence from French colonial rule on Jan. 1, 1804, Haitian Times and PBS Food report."

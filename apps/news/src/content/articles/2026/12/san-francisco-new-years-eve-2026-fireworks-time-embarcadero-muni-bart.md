@@ -47,6 +47,20 @@ assets:
       unconfirmed:
         - { label: "BART last trains", why: "No 2026 times found on an official page" }
         - { label: "Fireworks show length", why: "Not confirmed for 2026" }
+hero:
+  src: ../../../../assets/news/san-francisco-new-years-eve-2026-fireworks-time-embarcadero-muni-bart/san-francisco-new-years-eve-2026-fireworks-time-embarcadero-muni-bart.jpg
+  alt: "SF Fireworks at Midnight Dec. 31: a timeline card with 8 p.m. Muni turns free, Midnight Fireworks near Pier 14, 2 a.m. Muni subway ends, 5 a.m. Free Muni ends"
+  title: "SF fireworks, Thu., Dec. 31, 2026"
+  caption: "Free show on the Embarcadero; free Muni from 8 p.m. to 5 a.m."
+downloads:
+  - group: "San Francisco New Year's Eve 2026 printables"
+    title: "San Francisco New Year's Eve 2026: Fireworks and Muni"
+    description: "A one-page San Francisco New Year's Eve 2026 sheet with the fireworks time, place, Muni hours, rideshare limits and BART service."
+    preview: ../../../../assets/news/new-years-2026/san-francisco-new-years-eve-2026-fireworks-time-embarcadero-muni-bart.png
+    alt: "Printable San Francisco New Year's Eve 2026 fireworks and Muni night sheet"
+    pdf: "/news/downloads/new-years-2026/san-francisco-new-years-eve-2026-fireworks-time-embarcadero-muni-bart.pdf"
+    png: "/news/downloads/new-years-2026/san-francisco-new-years-eve-2026-fireworks-time-embarcadero-muni-bart.png"
+    pages: 1
 summary:
   - "San Francisco's free New Year's Eve fireworks are on the Embarcadero south of the Ferry Building, near Pier 14, at midnight as Thursday, Dec. 31, 2026 ends."
   - "Muni is free from 8 p.m. Thursday to 5 a.m. Friday, and Muni Metro Subway and Central Subway service runs until 2 a.m."

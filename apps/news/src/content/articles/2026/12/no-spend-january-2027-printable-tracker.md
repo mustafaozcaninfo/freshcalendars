@@ -44,6 +44,20 @@ assets:
     note: "Source: Consumer Financial Protection Bureau, Budgeting: How to create a budget and stick with it; Managing your spending to achieve your goals. The challenge rules are by Fresh Calendars."
     description: "A printable tracker for No Spend January 2027 with 31 dated tick boxes, a spend log, a weekly review and a count box."
     alt: "No spend January 2027 printable tracker with 31 dated boxes, a spend log and a weekly review"
+hero:
+  src: ../../../../assets/news/no-spend-january-2027-printable-tracker/no-spend-january-2027-printable-tracker.jpg
+  alt: "31 Days, Starting Fri., Jan. 1: tiles reading Days in January 31, Weekdays 21, Weekend days 10"
+  title: "No Spend January 2027"
+  caption: "A dated box for every day of January 2027, with a spend log."
+downloads:
+  - group: "No Spend January 2027 Tracker printables"
+    title: "No Spend January 2027 Tracker"
+    description: "A printable tracker for No Spend January 2027 with 31 dated tick boxes, a spend log, a weekly review and a count box."
+    preview: ../../../../assets/news/no-spend-january-2027/no-spend-january-2027-tracker.png
+    alt: "No spend January 2027 printable tracker with 31 dated boxes, a spend log and a weekly review"
+    pdf: "/news/downloads/no-spend-january-2027/no-spend-january-2027-tracker.pdf"
+    png: "/news/downloads/no-spend-january-2027/no-spend-january-2027-tracker.png"
+    pages: 2
 summary:
   - "No Spend January 2027 runs 31 days, from Friday, Jan. 1 through Sunday, Jan. 31."
   - "The month has 21 weekdays and 10 weekend days, with five Fridays, five Saturdays and five Sundays, by our calendar count."

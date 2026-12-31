@@ -46,6 +46,20 @@ assets:
         - { label: "Possum midnight drop", why: "The Possum Drop pages state no midnight time" }
         - { label: "Potato drop time", why: "The official site states none" }
         - { label: "Hershey admission", why: "Not stated on the official page" }
+hero:
+  src: ../../../../assets/news/new-years-eve-2026-drops-times-by-city/new-years-eve-2026-drops-times-by-city.jpg
+  alt: "New Year's Eve drop times: a list card with 5:35 p.m. ET Peep, Bethlehem, Noon Central MoonPie, Mobile, 9 p.m. ET Possum kids' drop"
+  title: "New Year's Eve drops, Dec. 31"
+  caption: "MoonPie, Peep, Kiss and possum drops on Thursday, Dec. 31, 2026."
+downloads:
+  - group: "New Year's Eve Drops Checklist printables"
+    title: "New Year's Eve Drops Checklist, Dec. 31, 2026"
+    description: "A one-page New Year's Eve drops checklist for Dec. 31, 2026: MoonPie, Peep, Kiss and possum times in local time, with a plan to fill in."
+    preview: ../../../../assets/news/new-years-eve-drops-2026/new-years-eve-drops-checklist-2026.png
+    alt: "Printable New Year's Eve 2026 drops checklist with MoonPie, Peep, Kiss and possum drop times and boxes to tick"
+    pdf: "/news/downloads/new-years-eve-drops-2026/new-years-eve-drops-checklist-2026.pdf"
+    png: "/news/downloads/new-years-eve-drops-2026/new-years-eve-drops-checklist-2026.png"
+    pages: 1
 summary:
   - "Bethlehem's Peeps Chick Drop is at 5:35 p.m. ET on Thursday, Dec. 31, 2026, and Hershey counts down to its Kiss raise at 11:59 p.m."
   - "Mobile drops a MoonPie at noon and again at midnight Central, which is 1 a.m. ET on Friday, Jan. 1."

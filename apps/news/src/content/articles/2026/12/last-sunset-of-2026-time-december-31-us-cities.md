@@ -17,6 +17,11 @@ assets:
     title: "Dec. 31 sunset: 4:21 to 5:46"
     dek: "Naval Observatory times for Thursday, each on the local clock."
     items: [["4:21 p.m.", "Boston"], ["4:38 p.m.", "New York"], ["4:54 p.m.", "Los Angeles"], ["5:46 p.m.", "San Antonio"]]
+hero:
+  src: ../../../../assets/news/last-sunset-of-2026-time-december-31-us-cities/last-sunset-of-2026-time-december-31-us-cities.jpg
+  alt: "Dec. 31 sunset: 4:21 to 5:46: a list card with 4:21 p.m. Boston, 4:38 p.m. New York, 4:54 p.m. Los Angeles, 5:46 p.m. San Antonio"
+  title: "Last sunset of 2026"
+  caption: "Naval Observatory times for Thursday, each on the local clock."
 summary:
   - "On Thursday, Dec. 31, 2026, sunset in 15 US cities runs from 4:21 p.m. in Boston to 5:46 p.m. in San Antonio, local time, per the U.S. Naval Observatory."
   - "Seven of the 15 cities have a sunset at 5 p.m. or later."

@@ -48,6 +48,20 @@ assets:
       unconfirmed:
         - { label: "Road closures", why: "Not confirmed" }
         - { label: "Transit service changes", why: "Not confirmed" }
+hero:
+  src: ../../../../assets/news/san-antonio-new-years-eve-2026-celebrate-sa-fireworks-time-downtown/san-antonio-new-years-eve-2026-celebrate-sa-fireworks-time-downtown.jpg
+  alt: "San Antonio fireworks: midnight: a timeline card with 6 p.m. Celebrate SA starts, 8 p.m. Kids countdown, Midnight Fireworks show"
+  title: "San Antonio, Thu., Dec. 31, 2026"
+  caption: "Celebrate SA, downtown, Thursday, Dec. 31, 2026. Central times."
+downloads:
+  - group: "San Antonio New Year's Eve 2026 printables"
+    title: "San Antonio New Year's Eve 2026: Countdown Times"
+    description: "A one-page San Antonio New Year's Eve 2026 card with Celebrate SA, kids countdown, midnight fireworks and parking."
+    preview: ../../../../assets/news/new-years-2026/san-antonio-new-years-eve-2026-countdown-times.png
+    alt: "Printable San Antonio New Year's Eve 2026 fireworks and countdown times"
+    pdf: "/news/downloads/new-years-2026/san-antonio-new-years-eve-2026-countdown-times.pdf"
+    png: "/news/downloads/new-years-2026/san-antonio-new-years-eve-2026-countdown-times.png"
+    pages: 1
 summary:
   - "Celebrate SA, San Antonio's official New Year's Eve celebration, is free on Thursday, Dec. 31, 2026, and starts at 6 p.m. Central."
   - "The fireworks show is at midnight, which is 1 a.m. Eastern on Friday, Jan. 1, 2027."

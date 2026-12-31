@@ -41,6 +41,11 @@ assets:
       unconfirmed:
         - { label: "Queen Mary midnight fireworks", why: "Listed on its page; no official weather statement found" }
         - { label: "Rose Parade", why: "CBS: 8 a.m. Friday, Jan. 1; storm decision not confirmed" }
+hero:
+  src: ../../../../assets/news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/los-angeles-new-years-eve-2026-fireworks-canceled-storm.jpg
+  alt: "Marina del Rey Fireworks Canceled: a list card with Canceled Marina del Rey show, Canceled Grand Park countdown, Midnight Queen Mary listing"
+  title: "New Year's Eve, Dec. 31, 2026"
+  caption: "Weather also canceled Grand Park's midnight countdown."
 summary:
   - "The Marina del Rey New Year's Eve Fireworks & Glow Party, set for 7 p.m. to midnight on Thursday, Dec. 31, 2026, is canceled because of predicted severe weather."
   - "Gloria Molina Grand Park's New Year's Eve event in downtown Los Angeles is canceled too, with no live music or midnight countdown on-site."

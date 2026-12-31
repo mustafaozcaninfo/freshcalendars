@@ -46,6 +46,20 @@ assets:
       unconfirmed:
         - { label: "Street closures and parking", why: "Reported by one outlet only" }
         - { label: "TV channel", why: "No network named for the stream" }
+hero:
+  src: ../../../../assets/news/new-orleans-new-years-eve-2026-fireworks-time-no-fleur-de-lis-drop/new-orleans-new-years-eve-2026-fireworks-time-no-fleur-de-lis-drop.jpg
+  alt: "Midnight fireworks, no drop: a timeline card with 6 p.m. CT Don Lemon stream, 9 p.m. Riverfront music, Midnight Fireworks"
+  title: "New Orleans, Thu., Dec. 31, 2026"
+  caption: "A digital countdown takes the place of the fleur-de-lis drop."
+downloads:
+  - group: "New Orleans New Year's Eve 2026 printables"
+    title: "New Orleans New Year's Eve 2026: Fireworks Night Plan"
+    description: "A one-page New Orleans New Year's Eve 2026 sheet with the midnight fireworks, riverfront celebration and stream time."
+    preview: ../../../../assets/news/new-years-2026/new-orleans-new-years-eve-2026-night-plan.png
+    alt: "Printable New Orleans New Year's Eve 2026 fireworks time and night plan"
+    pdf: "/news/downloads/new-years-2026/new-orleans-new-years-eve-2026-night-plan.pdf"
+    png: "/news/downloads/new-years-2026/new-orleans-new-years-eve-2026-night-plan.png"
+    pages: 1
 summary:
   - "New Orleans fireworks over the river are set for midnight as Thursday, Dec. 31, 2026 ends, FOX 8 and iHeart reported."
   - "A digital countdown replaces the fleur-de-lis drop this year."

@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T00:32:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["2026 year in review worksheet printable", "year in review 2026 printable", "new year reflection worksheet", "kids time capsule 2027"]
+hero:
+  src: ../../../../assets/news/2026-year-in-review-worksheet-printable/2026-year-in-review-worksheet-printable.jpg
+  alt: "2026 Year in Review Sheet: a list card with Look back Best and hardest, Count Books and trips, Keep One habit, Kids Time capsule"
+  title: "New Year's Eve 2026 worksheet"
+  caption: "Prompts for Dec. 31 and a time capsule for kids"
+downloads:
+  - group: "2026 Year in Review Worksheet and Kids' Time Capsule printables"
+    title: "2026 Year in Review Worksheet and Kids' Time Capsule"
+    description: "A 2026 year in review worksheet with reflection prompts, a by-the-numbers list and a kids' time capsule with a letter and drawing space."
+    preview: ../../../../assets/news/year-in-review-2026/2026-year-in-review-worksheet.png
+    alt: "2026 year in review worksheet with write-in lines, a kids' time capsule, a letter and a drawing box"
+    pdf: "/news/downloads/year-in-review-2026/2026-year-in-review-worksheet.pdf"
+    png: "/news/downloads/year-in-review-2026/2026-year-in-review-worksheet.png"
+    pages: 1
 summary:
   - "New Year's Eve 2026 is Thursday, Dec. 31, and Jan. 1, 2027 is a Friday."
   - "Our free worksheet has reflection prompts, blanks for days worked, books read and trips, and a time capsule for kids."

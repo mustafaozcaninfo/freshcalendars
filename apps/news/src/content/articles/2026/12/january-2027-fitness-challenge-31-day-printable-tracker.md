@@ -51,6 +51,20 @@ assets:
         - { text: "Adults need 150 minutes of moderate-intensity activity a week.", src: 1, quote: "adults need 150 minutes of moderate-intensity physical activity a week." }
         - { text: "Adults need at least 2 days of muscle-strengthening activity each week.", src: 1, quote: "adults need at least 2 days of muscle-strengthening activity each week." }
         - { text: "Lifting weights or doing push-ups counts as muscle-strengthening.", src: 2, quote: "like lifting weights or doing push-ups" }
+hero:
+  src: ../../../../assets/news/january-2027-fitness-challenge-31-day-printable-tracker/january-2027-fitness-challenge-31-day-printable-tracker.jpg
+  alt: "150 minutes a week in January: tiles reading Each week 150 minutes, Strength At least 2 days, Whole month About 664 minutes, Four full weeks 600 minutes"
+  title: "January 2027 · 31-day tracker"
+  caption: "A 31-day tracker built on the federal activity figure for adults."
+downloads:
+  - group: "January 2027 Fitness Challenge printables"
+    title: "January 2027 Fitness Challenge: 31-Day Tracker"
+    description: "31 dated lines from Friday, Jan. 1 to Sunday, Jan. 31, 2027, with a minutes blank, a strength tick box and weekly totals against 150 minutes."
+    preview: ../../../../assets/news/january-2027-fitness-challenge/january-2027-fitness-challenge-tracker.png
+    alt: "January 2027 fitness challenge printable: 31 dated lines with minutes blanks and strength tick boxes, grouped by week, and weekly total lines"
+    pdf: "/news/downloads/january-2027-fitness-challenge/january-2027-fitness-challenge-tracker.pdf"
+    png: "/news/downloads/january-2027-fitness-challenge/january-2027-fitness-challenge-tracker.png"
+    pages: 2
 summary:
   - "The Centers for Disease Control and Prevention (CDC) says adults need 150 minutes of moderate-intensity activity a week, plus at least 2 days of muscle-strengthening activity."
   - "Spread across the 31 days of January 2027, 150 minutes a week works out to about 664 minutes, or about 11 hours 4 minutes."
