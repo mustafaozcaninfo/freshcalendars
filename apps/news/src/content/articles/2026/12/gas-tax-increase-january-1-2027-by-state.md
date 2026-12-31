@@ -73,7 +73,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [toll-increases-january-2027-by-road, new-laws-january-1-2027-by-state, minimum-wage-increases-january-1-2027-by-state]
+related: [toll-increases-january-2027-by-road, illinois-sales-tax-rate-changes-january-1-2027, minimum-wage-increases-january-1-2027-by-state]
 downloads:
   - group: "Gas Tax Increase January 2027 printables"
     title: "Gas Tax Increase January 2027: State Rate Card"
