@@ -1,6 +1,15 @@
 ---
+import { evergreenYear, hrefForLabel, resolveBakeToday } from "@freshcalendars/engine";
 interface Props { links: { href: string; label: string }[] }
-const { links } = Astro.props;
+const today = resolveBakeToday();
+// Each link goes to the page that shows the year its label names; a label whose year is over
+// ("November 2026 printable calendar") names the year its page shows now.
+const links = Astro.props.links.map((link) => {
+  const href = hrefForLabel(link.href, link.label, today), shown = evergreenYear(href, today);
+  const named = [...new Set(link.label.match(/\b20\d\d\b/g))];
+  const over = shown && named.length === 1 && +named[0]! < shown;
+  return { href, label: over ? link.label.replaceAll(named[0]!, String(shown)) : link.label };
+});
 ---
 <aside class="cal-links" aria-labelledby="cal-links-title">
   <h2 id="cal-links-title">On Fresh Calendars</h2>

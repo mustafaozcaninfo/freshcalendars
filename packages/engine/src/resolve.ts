@@ -10,9 +10,21 @@ export function resolveMonthYear(month: number, today: Date = new Date()): numbe
   return y;
 }
 
-/** Yearly hub planning year = civil year (flips Jan 1). */
+/** The site turns to the new year this many days before Jan 1, when people print next year's calendar. */
+export const PLANNING_LEAD_DAYS = 7;
+
+/** Year the yearly hubs, titles and menus lead with: the civil year, and from Dec 25 the next one. */
 export function resolvePlanningYear(today: Date = new Date()): number {
-  return today.getFullYear();
+  return new Date(today.getFullYear(), today.getMonth(), today.getDate() + PLANNING_LEAD_DAYS).getFullYear();
+}
+
+/**
+ * Month to lead with beside the planning year: this month, and January once the planning year has
+ * turned, so Dec 25-31 never pairs December with the new year ("December 2027").
+ */
+export function resolveFeaturedMonth(today: Date = new Date()): { year: number; month: number } {
+  const year = resolvePlanningYear(today);
+  return { year, month: year > today.getFullYear() ? 1 : today.getMonth() + 1 };
 }
 
 /**

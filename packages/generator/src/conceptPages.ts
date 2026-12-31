@@ -1,5 +1,5 @@
 /** Page structures from the supplied concept; all cards link to real generated files. */
-import { MONTH_SLUGS, monthNumberToName, resolvePlanningYear, buildMonthGrid, schoolYearOverviewAssetPaths, schoolYearStartYear, type SeoMeta } from "@freshcalendars/engine";
+import { MONTH_SLUGS, monthNumberToName, resolveFeaturedMonth, resolvePlanningYear, buildMonthGrid, schoolYearOverviewAssetPaths, schoolYearStartYear, type SeoMeta } from "@freshcalendars/engine";
 import { breadcrumbNavHtml, esc, iconHtml, siteSearchHtml } from "@freshcalendars/site-chrome";
 import { STUDIO_STYLES, studioAssets } from "./studio.js";
 import { studioDisplaySrcset } from "./previews.js";
@@ -47,7 +47,7 @@ export function homeConceptHero(today: Date): string {
   return `<section class="home-hero"><img class="hero-photograph" src="/img/design/planning-lake-v1.webp" width="1920" height="640" alt="A blank desk calendar and a mug on a wooden table beside a mountain lake" title="Free printable calendars from Fresh Calendars" fetchpriority="high"><div class="concept-wrap hero-copy"><p class="overline">No sign-up, no watermark</p><h1>Free printable calendars<br> for ${y} and ${y + 1}</h1><p class="hero-intro">Monthly, yearly, blank and weekly calendars in PDF and PNG,<br class="desktop-break"> with holiday dates and date calculators.</p>${siteSearchHtml(today, true)}<nav class="category-launchers" aria-label="Explore Fresh Calendars">${categories.map(([icon, label, href, color]) => `<a href="${href}" class="tone-${color}">${iconHtml(icon!)}<span>${label}</span></a>`).join("")}</nav></div><a class="hero-paper" href="/${MONTH_SLUGS[month - 1]}-calendars.html" aria-label="${monthLabel} printable calendar"><strong>${monthLabel}</strong><span class="hero-mini-months">${grid}</span><small>FRESHCALENDARS</small></a></section>`;
 }
 export function homeCalendarShelf(today: Date): string {
-  const y = resolvePlanningYear(today), m = today.getMonth() + 1;
+  const { year: y, month: m } = resolveFeaturedMonth(today);
   const month = studioAssets(y, m), floral = studioAssets(y, m, "floral"), planner = studioAssets(y, m, "notes-planner");
   const schoolStart = schoolYearStartYear(today), school = schoolYearOverviewAssetPaths(schoolStart);
   const cards = [
@@ -61,6 +61,11 @@ export function homeCalendarShelf(today: Date): string {
   ];
   return `<section class="concept-wrap popular-calendars" data-shelf><div class="shelf-heading"><h2>Popular Printable Calendars</h2><div class="shelf-filters" role="group" aria-label="Filter popular calendars">${[[String(y), String(y)], [String(y + 1), String(y + 1)], ["monthly", "Monthly"], ["yearly", "Yearly"], ["holidays", "Holidays"], ["planners", "Planners"], ["school", "School"], ["blank", "Blank"], ["all", "All"]].map(([id, label]) => `<button data-shelf-filter="${id}" aria-pressed="${id === "all"}">${label}</button>`).join("")}</div><a href="/calendars/">View all</a></div><div class="calendar-shelf">${cards.map(c => `<article class="shelf-card" data-shelf-card data-tags="${c.tags}"><a href="${c.href}" class="shelf-preview"><img src="${"preview" in c ? c.preview : c.png.replace("calendar.png", "calendar-preview.webp")}" alt="${esc(c.title)}, free printable PDF" title="${esc(c.title)}, free printable PDF" width="220" height="285" loading="lazy"></a><h3><a href="${c.href}">${esc(c.title)}</a></h3><div class="file-chips">${smallDownload(c.pdf, "PDF")}${smallDownload(c.png, "PNG")}</div></article>`).join("")}</div><button class="shelf-next" data-shelf-next aria-label="Show more calendars">${iconHtml("arrow")}</button></section>`;
 }
+/** The planning year and the four after it; on Dec 25-31 the December page still shows the year before them. */
+function studioYearOptions(shown: number): number[] {
+  const first = resolvePlanningYear();
+  return Array.from({ length: 5 }, (_, i) => Math.min(shown, first) + i);
+}
 export function calendarStudio(meta: SeoMeta, lead: string, selection: {year?: number; month?: number; start?: "monday" | "sunday"} = {}): string {
   const year = selection.year ?? meta.calendar.year ?? new Date().getFullYear(), month = selection.month ?? meta.calendar.month;
   const styles: {id:string;label:string;description:string;pdf?:string;png?:string}[] = month ? STUDIO_STYLES.map(s => ({...s})) : (meta.variants?.length ? meta.variants.map(v => ({ id: v.id, label: v.shortLabel, description: v.description, pdf: v.pdf, png: v.png })) : [{ id: "classic", label: "Classic", description: "Free printable calendar", pdf: meta.download.pdf, png: meta.download.png }]);
@@ -70,7 +75,7 @@ export function calendarStudio(meta: SeoMeta, lead: string, selection: {year?: n
   const initial = month ? studioAssets(year, month, "scenic", "letter", selection.start ?? "sunday") : { png: "png" in styles[0]! ? styles[0]!.png : meta.download.png, pdf: "pdf" in styles[0]! ? styles[0]!.pdf : meta.download.pdf };
   const monthName = month ? monthNumberToName(month) : "";
   const description = month ? `Free ${monthName} ${year} calendar to print. Pick a design, the paper size and the day the week starts, then download the PDF or PNG.` : lead;
-  const model = { dated: !!month || (meta.calendar.year !== null && meta.pageId !== "guide-weekly"), defaultStart: selection.start ?? "sunday", titleKind: selection.start === "monday" ? "Monday-Start Calendar" : "Calendar", year, month, monthName, lead: description, baseTitle: studioHeading(meta.breadcrumbs.at(-1)!.name), crumb: meta.breadcrumbs.at(-1)!.name, years: month || meta.calendar.family === "yearly" ? Array.from({length:5},(_,i)=>resolvePlanningYear()+i) : [year], styles };
+  const model = { dated: !!month || (meta.calendar.year !== null && meta.pageId !== "guide-weekly"), defaultStart: selection.start ?? "sunday", titleKind: selection.start === "monday" ? "Monday-Start Calendar" : "Calendar", year, month, monthName, lead: description, baseTitle: studioHeading(meta.breadcrumbs.at(-1)!.name), crumb: meta.breadcrumbs.at(-1)!.name, years: month || meta.calendar.family === "yearly" ? studioYearOptions(year) : [year], styles };
   // Image search reads the alt text: name the month and year on every preview, not only the design.
   const altBase = month ? `${monthName} ${year} printable calendar` : meta.calendar.family === "yearly" ? `${year} printable yearly calendar` : model.baseTitle;
   const choice = (kind: string, value: string, label: string, selected = false) => `<button type="button" data-choice="${kind}" data-value="${value}" aria-pressed="${selected}">${label}</button>`;

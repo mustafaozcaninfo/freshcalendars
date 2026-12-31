@@ -3,6 +3,7 @@ import { describe, it } from "node:test";
 import {
   resolveMonthYear,
   resolvePlanningYear,
+  resolveFeaturedMonth,
   resolveAllMonthYears,
   resolveBakeToday,
   sundayWeekRangeLabel,
@@ -35,9 +36,23 @@ describe("resolveMonthYear", () => {
 });
 
 describe("resolvePlanningYear", () => {
-  it("equals civil year", () => {
+  it("turns to the next year on Dec 25, a week before Jan 1", () => {
     assert.equal(resolvePlanningYear(new Date(2026, 7, 2)), 2026);
+    assert.equal(resolvePlanningYear(new Date(2027, 11, 24, 23)), 2027);
+    assert.equal(resolvePlanningYear(new Date(2027, 11, 25)), 2028);
+    assert.equal(resolvePlanningYear(new Date(2027, 11, 31)), 2028);
+    assert.equal(resolvePlanningYear(new Date(2028, 0, 1)), 2028);
     assert.equal(resolvePlanningYear(new Date(2027, 0, 1)), 2027);
+  });
+});
+
+describe("resolveFeaturedMonth", () => {
+  it("never pairs December with the new year", () => {
+    assert.deepEqual(resolveFeaturedMonth(new Date(2027, 11, 24)), { year: 2027, month: 12 });
+    assert.deepEqual(resolveFeaturedMonth(new Date(2027, 11, 25)), { year: 2028, month: 1 });
+    assert.deepEqual(resolveFeaturedMonth(new Date(2028, 0, 1)), { year: 2028, month: 1 });
+    // The December page itself keeps this year's December until it ends.
+    assert.equal(resolveMonthYear(12, new Date(2027, 11, 31)), 2027);
   });
 });
 
