@@ -6,11 +6,6 @@ publishedAt: "2026-12-31T16:16:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["california vehicle registration fee 2027", "california dmv fee increase 2027", "california transportation improvement fee 2027", "california road improvement fee 2027"]
-hero:
-  src: ../../../../assets/news/california-vehicle-registration-fee-january-1-2027/california-vehicle-registration-fee-january-1-2027.jpg
-  alt: "Base fee: $73 to $76 on Jan. 1: a bar chart comparing 2026 $73, 2027 $76"
-  title: "California DMV fees, Jan. 1, 2027"
-  caption: "California's base registration fee rises on Friday, Jan. 1, 2027."
 downloads:
   - group: "California Vehicle Registration Fee 2027 Checklist printables"
     title: "California Vehicle Registration Fee 2027 Checklist"
@@ -20,6 +15,11 @@ downloads:
     pdf: "/news/downloads/california-vehicle-registration-fees-2027/california-vehicle-registration-fee-2027-checklist.pdf"
     png: "/news/downloads/california-vehicle-registration-fees-2027/california-vehicle-registration-fee-2027-checklist.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/california-vehicle-registration-fee-january-1-2027/california-vehicle-registration-fee-january-1-2027.jpg
+  alt: "Base fee: $73 to $76 on Jan. 1: tiles reading 2026 $73, 2027 $76"
+  title: "California DMV fees, Jan. 1, 2027"
+  caption: "California's base registration fee rises on Friday, Jan. 1, 2027."
 summary:
   - "California's base registration fee rises from $73 to $76 on Friday, Jan. 1, 2027, according to a Department of Motor Vehicles memo issued Sept. 17, 2026."
   - "The California Highway Patrol fee goes from $34 to $35, and the Transportation Improvement Fee rises by $2 to $11 depending on vehicle value."
@@ -50,7 +50,7 @@ assets:
   date: "2027-01-01"
   card: { top: "California base registration", big: "$76", bottom: "Up from $73 on Jan. 1, 2027" }
   art:
-    kind: bars
+    kind: tiles
     title: "Base fee: $73 to $76 on Jan. 1"
     dek: "California's base registration fee rises on Friday, Jan. 1, 2027."
     items: [["2026", "$73"], ["2027", "$76"]]

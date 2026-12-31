@@ -12,7 +12,7 @@ assets:
   date: "2027-01-06"
   card: { top: "DGA Awards nominations", big: "Jan. 6 and 7", bottom: "TV first, feature film next" }
   art:
-    kind: timeline
+    kind: list
     title: "DGA nominations: Jan. 6 and 7"
     dek: "TV, commercial and documentary names come a day before feature film."
     items:
@@ -52,11 +52,6 @@ assets:
       unconfirmed:
         - { label: "Announcement time", why: "Not given in the schedule" }
         - { label: "Where nominees are revealed", why: "Not given in the schedule" }
-hero:
-  src: ../../../../assets/news/dga-awards-nominations-2027-january-6-7/dga-awards-nominations-2027-january-6-7.jpg
-  alt: "DGA nominations: Jan. 6 and 7: a timeline card with Jan. 6 TV, commercial, docs, Jan. 7 Feature film, Jan. 30 Awards ceremony"
-  title: "DGA Awards, Jan. 6 and 7, 2027"
-  caption: "TV, commercial and documentary names come a day before feature film."
 downloads:
   - group: "DGA Awards 2027 Key Dates printables"
     title: "DGA Awards 2027 Key Dates"
@@ -66,6 +61,11 @@ downloads:
     pdf: "/news/downloads/dga-awards-2027/dga-awards-2027-key-dates.pdf"
     png: "/news/downloads/dga-awards-2027/dga-awards-2027-key-dates.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/dga-awards-nominations-2027-january-6-7/dga-awards-nominations-2027-january-6-7.jpg
+  alt: "DGA nominations: Jan. 6 and 7: a list card with Jan. 6 TV, commercial, docs, Jan. 7 Feature film, Jan. 30 Awards ceremony"
+  title: "DGA Awards, Jan. 6 and 7, 2027"
+  caption: "TV, commercial and documentary names come a day before feature film."
 summary:
   - "Television, commercial and documentary nominees will be announced Wednesday, Jan. 6, 2027, according to the Directors Guild of America."
   - "Theatrical feature film and First-Time Theatrical Feature Film nominees follow on Thursday, Jan. 7."

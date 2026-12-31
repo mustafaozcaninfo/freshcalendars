@@ -12,10 +12,10 @@ assets:
   date: "2027-01-07"
   card: { top: "SVU returns on NBC", big: "Thu., Jan. 7", bottom: "9 p.m. ET, Peacock next day" }
   art:
-    kind: tearoff
+    kind: timeline
     title: "SVU returns Jan. 7 at 9 p.m. ET"
     dek: "Law & Order follows at 10 p.m. ET on NBC the same Thursday."
-    items: [["Thursday", "7"], ["January 2027", "9 p.m. ET on NBC"]]
+    items: [["9 p.m. ET", "SVU returns Jan. 7"], ["10 p.m. ET", "Law & Order on NBC"]]
   printable:
     kit: watch-guide
     slug: law-order-svu-january-7-2027-watch-sheet
@@ -33,11 +33,6 @@ assets:
       fill:
         title: "Your later Thursdays"
         labels: ["Thu., Jan. 14", "Thu., Jan. 21", "Thu., Jan. 28", "Thu., Feb. 4"]
-hero:
-  src: ../../../../assets/news/law-order-svu-return-date-january-7-2027-nbc/law-order-svu-return-date-january-7-2027-nbc.jpg
-  alt: "SVU returns Jan. 7 at 9 p.m. ET: a calendar page reading Thursday 7, January 2027 9 p.m. ET on NBC"
-  title: "Law & Order: SVU, Jan. 7, 2027"
-  caption: "Law & Order follows at 10 p.m. ET on NBC the same Thursday."
 downloads:
   - group: "Law and Order SVU Return 2027 Watch Sheet printables"
     title: "Law and Order SVU Return 2027 Watch Sheet"
@@ -47,6 +42,11 @@ downloads:
     pdf: "/news/downloads/law-order-svu-2027/law-order-svu-january-7-2027-watch-sheet.pdf"
     png: "/news/downloads/law-order-svu-2027/law-order-svu-january-7-2027-watch-sheet.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/law-order-svu-return-date-january-7-2027-nbc/law-order-svu-return-date-january-7-2027-nbc.jpg
+  alt: "SVU returns Jan. 7 at 9 p.m. ET: a timeline card with 9 p.m. ET SVU returns Jan. 7, 10 p.m. ET Law & Order on NBC"
+  title: "Law & Order: SVU, Jan. 7, 2027"
+  caption: "Law & Order follows at 10 p.m. ET on NBC the same Thursday."
 summary:
   - "NBC Insider says Law & Order: SVU and Law & Order return Thursday, Jan. 7, 2027, starting at 9 p.m. ET on NBC."
   - "SVU airs first at 9 p.m. ET, and Law & Order follows at 10 p.m. ET."

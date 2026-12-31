@@ -12,10 +12,10 @@ assets:
   date: "2027-01-08"
   card: { top: "Billy Knight opens", big: "Fri., Jan. 8", bottom: "Only in theaters" }
   art:
-    kind: tearoff
+    kind: list
     title: "Billy Knight opens Jan. 8"
     dek: "Al Pacino and Charlie Heaton star in the 90-minute film."
-    items: [["Friday", "8"], ["January 2027", "Only in theaters"]]
+    items: [["Fri., Jan. 8", "Opens in theaters"], ["90 minutes", "Running time"], ["Al Pacino", "With Charlie Heaton"]]
   printable:
     kit: release-tracker
     slug: billy-knight-release-date-2027
@@ -32,11 +32,6 @@ assets:
       unconfirmed:
         - { label: "Theater count", why: "not announced" }
         - { label: "Showtimes", why: "check with your theater" }
-hero:
-  src: ../../../../assets/news/billy-knight-movie-release-date-january-8-2027-al-pacino/billy-knight-movie-release-date-january-8-2027-al-pacino.jpg
-  alt: "Billy Knight opens Jan. 8: a calendar page reading Friday 8, January 2027 Only in theaters"
-  title: "Billy Knight in theaters"
-  caption: "Al Pacino and Charlie Heaton star in the 90-minute film."
 downloads:
   - group: "Billy Knight Movie Release Date printables"
     title: "Billy Knight Movie Release Date, 2027"
@@ -46,6 +41,11 @@ downloads:
     pdf: "/news/downloads/billy-knight-2027/billy-knight-release-date-2027.pdf"
     png: "/news/downloads/billy-knight-2027/billy-knight-release-date-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/billy-knight-movie-release-date-january-8-2027-al-pacino/billy-knight-movie-release-date-january-8-2027-al-pacino.jpg
+  alt: "Billy Knight opens Jan. 8: a list card with Fri., Jan. 8 Opens in theaters, 90 minutes Running time, Al Pacino With Charlie Heaton"
+  title: "Billy Knight in theaters"
+  caption: "Al Pacino and Charlie Heaton star in the 90-minute film."
 summary:
   - "Billy Knight opens in theaters on Friday, Jan. 8, 2027, according to the film's official website and Fandango."
   - "Al Pacino plays the title role and Charlie Heaton plays Alex Hubbs, a film student looking for him."

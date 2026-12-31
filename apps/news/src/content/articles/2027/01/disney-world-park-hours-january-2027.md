@@ -12,7 +12,7 @@ assets:
   date: "2027-01-04"
   card: { top: "Epcot extended evening", big: "Mon., Jan. 4", bottom: "9 to 11 p.m., select hotel guests" }
   art:
-    kind: timeline
+    kind: tiles
     title: "Extended nights: Jan. 4 and 6"
     dek: "Magic Kingdom is open to 11 p.m. through Jan. 4, a news site says."
     items:
@@ -60,11 +60,6 @@ assets:
       unconfirmed:
         - { label: "Epcot regular hours", why: "no confirmed figure for these dates" }
         - { label: "Jan. 7", why: "Magic Kingdom closes at 10 p.m.; other parks are not confirmed" }
-hero:
-  src: ../../../../assets/news/disney-world-park-hours-january-2027/disney-world-park-hours-january-2027.jpg
-  alt: "Extended nights: Jan. 4 and 6: a timeline card with Jan. 4 Epcot, 9 to 11 p.m., Jan. 6 Magic Kingdom 9-11 p.m., Jan. 11 Epcot, 9 to 11 p.m."
-  title: "Disney World hours, January 2027"
-  caption: "Magic Kingdom is open to 11 p.m. through Jan. 4, a news site says."
 downloads:
   - group: "Disney World Park Hours printables"
     title: "Disney World Park Hours, Jan. 3-9, 2027"
@@ -74,6 +69,11 @@ downloads:
     pdf: "/news/downloads/disney-world-park-hours-january-2027/disney-world-park-hours-january-3-9-2027.pdf"
     png: "/news/downloads/disney-world-park-hours-january-2027/disney-world-park-hours-january-3-9-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/disney-world-park-hours-january-2027/disney-world-park-hours-january-2027.jpg
+  alt: "Extended nights: Jan. 4 and 6: tiles reading Jan. 4 Epcot, 9 to 11 p.m., Jan. 6 Magic Kingdom 9-11 p.m., Jan. 11 Epcot, 9 to 11 p.m."
+  title: "Disney World hours, January 2027"
+  caption: "Magic Kingdom is open to 11 p.m. through Jan. 4, a news site says."
 summary:
   - "Magic Kingdom is open until 11 p.m. on Jan. 1-4, 2027, and until 10 p.m. on Jan. 5 and 7-9, WDW News Today reported."
   - "Extended evening hours for select hotel guests are listed at Epcot on Mon., Jan. 4 and at Magic Kingdom on Wed., Jan. 6, 9 to 11 p.m."

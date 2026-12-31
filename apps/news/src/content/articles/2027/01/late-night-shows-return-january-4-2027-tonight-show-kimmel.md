@@ -12,7 +12,7 @@ assets:
   date: "2027-01-04"
   card: { top: "Late night returns", big: "Mon., Jan. 4", bottom: "Fallon at 11:35 p.m. ET" }
   art:
-    kind: list
+    kind: timeline
     title: "Late night is back Jan. 4"
     dek: "Fallon, Meyers and Kimmel are set to return Monday, Jan. 4, 2027."
     items:
@@ -31,7 +31,7 @@ assets:
     data:
       pick: "Watched"
       events:
-        - { start: "2027-01-04T23:35-05:00", title: "The Tonight Show Starring Jimmy Fallon", detail: "Also 11:35 p.m. Pacific", channel: "NBC", stream: "Peacock next day", airing: eastern, src: "https://www.yahoo.com/entertainment/tv/articles/nbc-complete-winter-2027-schedule-170020252.html", quote: "The Tonight Show Starring Jimmy Fallon returns on Monday, January 4 at 11:35 p.m. ET/PT" }
+        - { start: "2027-01-04T23:35-05:00", title: "The Tonight Show Starring Jimmy Fallon", channel: "NBC", stream: "Peacock next day", airing: eastern, src: "https://www.yahoo.com/entertainment/tv/articles/nbc-complete-winter-2027-schedule-170020252.html", quote: "The Tonight Show Starring Jimmy Fallon returns on Monday, January 4 at 11:35 p.m. ET/PT" }
         - { date: "2027-01-04", time: TBA, title: "Late Night with Seth Meyers", detail: "After The Tonight Show", channel: "NBC", stream: "Peacock next day", src: "https://www.nbc.com/nbc-insider/nbc-winter-midseason-2027-schedule-full-lineup", quote: "Late Night with Seth Meyers: returns Monday, January 4" }
         - { date: "2027-01-04", time: TBA, title: "Jimmy Kimmel Live", detail: "Date reported by LateNighter", channel: "ABC", src: "https://latenighter.com/news/late-night-dark-for-the-holidays-2026/", quote: "Kimmel is set to return with new episodes Monday, January 4." }
       fill:
@@ -40,11 +40,6 @@ assets:
       unconfirmed:
         - { label: "Late Night start time", why: "NBC's page prints 12:35 p.m. ET" }
         - { label: "Jimmy Kimmel Live air time", why: "No ABC listing confirmed" }
-hero:
-  src: ../../../../assets/news/late-night-shows-return-january-4-2027-tonight-show-kimmel/late-night-shows-return-january-4-2027-tonight-show-kimmel.jpg
-  alt: "Late night is back Jan. 4: a list card with 11:35 p.m. ET Fallon on NBC, Jan. 4 Seth Meyers returns, Jan. 4 Jimmy Kimmel Live"
-  title: "Late night TV, Jan. 4, 2027"
-  caption: "Fallon, Meyers and Kimmel are set to return Monday, Jan. 4, 2027."
 downloads:
   - group: "Late Night Return Watch Sheet printables"
     title: "Late Night Return Watch Sheet, Jan. 4, 2027"
@@ -54,6 +49,11 @@ downloads:
     pdf: "/news/downloads/late-night-2027/late-night-return-watch-sheet-january-2027.pdf"
     png: "/news/downloads/late-night-2027/late-night-return-watch-sheet-january-2027.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/late-night-shows-return-january-4-2027-tonight-show-kimmel/late-night-shows-return-january-4-2027-tonight-show-kimmel.jpg
+  alt: "Late night is back Jan. 4: a timeline card with 11:35 p.m. ET Fallon on NBC, Jan. 4 Seth Meyers returns, Jan. 4 Jimmy Kimmel Live"
+  title: "Late night TV, Jan. 4, 2027"
+  caption: "Fallon, Meyers and Kimmel are set to return Monday, Jan. 4, 2027."
 summary:
   - "The Tonight Show Starring Jimmy Fallon returns Monday, Jan. 4, 2027, at 11:35 p.m. ET and PT on NBC, with next-day streaming on Peacock."
   - "NBC also sets Late Night with Seth Meyers to return on Jan. 4, after Fallon."
