@@ -3,7 +3,7 @@ title: "NHL Games Today, Jan. 13, 2027: 5 Games, Penguins at Islanders on TNT"
 description: "5 NHL games Wednesday, Jan. 13, 2027, from 7 p.m. ET; Penguins at Islanders is at 7:30. Times in four zones, U.S. and Canada TV and a free PDF."
 type: news
 publishedAt: "2026-12-23T16:47:00-05:00"
-updatedAt: "2026-12-23T16:47:00-05:00"
+updatedAt: "2026-12-31T05:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nhl games today", "nhl games tonight january 13 2027", "nhl schedule january 13", "nhl games wednesday"]
@@ -19,7 +19,7 @@ assets:
     group: nhl-2026-27
     title: "NHL Wednesday Jan. 13, 2027 Watch Sheet"
     subtitle: "All 5 games with Eastern, Central, Mountain and Pacific start times and TV"
-    note: "Source: NHL schedule data for Jan. 13, 2027, read Dec. 23, 2026. Eastern, Central, Mountain and Pacific times are computed from the listed start. Listings can change."
+    note: "Source: NHL schedule data for Jan. 13, 2027, read Dec. 31, 2026. Eastern, Central, Mountain and Pacific times are computed from the listed start. Listings can change."
     description: "Printable of all 5 NHL games on Wednesday, Jan. 13, 2027, with Eastern, Central, Mountain and Pacific start times, TV listings and a My pick column."
     alt: "Printable watch sheet of the 5 NHL games on Wednesday, Jan. 13, 2027, with start times in four U.S. time zones and TV"
     data:
@@ -29,10 +29,10 @@ assets:
         - { start: "2027-01-14T00:00Z", title: "Devils at Canadiens", detail: "Centre Bell", channel: "Prime (CA); MSGSN (US)", airing: live, src: 1, quote: "NJD @ MTL startTimeUTC 2027-01-14 00:00:00Z" }
         - { start: "2027-01-14T00:30Z", title: "Penguins at Islanders", detail: "UBS Arena", channel: "TNT, HBO Max, SN-PIT (US)", airing: live, src: 1, quote: "PIT @ NYI startTimeUTC 2027-01-14 00:30:00Z" }
         - { start: "2027-01-14T02:00Z", title: "Red Wings at Mammoth", detail: "Delta Center", channel: "DSN, Mammoth+, Utah16 (US)", airing: live, src: 1, quote: "DET @ UTA startTimeUTC 2027-01-14 02:00:00Z" }
-        - { start: "2027-01-14T02:00Z", title: "Sharks at Oilers", detail: "Rogers Place", channel: "SNW (CA); NBCSCA (US)", airing: live, src: 1, quote: "SJS @ EDM startTimeUTC 2027-01-14 02:00:00Z" }
+        - { start: "2027-01-14T02:00Z", title: "Sharks at Oilers", detail: "Rogers Place, 8 p.m. in Edmonton", channel: "SNW (CA); NBCSCA (US)", airing: live, src: 1, quote: "SJS @ EDM startTimeUTC 2027-01-14 02:00:00Z" }
         - { start: "2027-01-14T03:00Z", title: "Blues at Kings", detail: "Crypto.com Arena", channel: "ABTV, BN+, STLNHL (US)", airing: live, src: 1, quote: "STL @ LAK startTimeUTC 2027-01-14 03:00:00Z" }
       unconfirmed:
-        - { label: "TV listings", why: "NHL listings as of Dec. 23, 2026 and can change" }
+        - { label: "TV listings", why: "NHL listings as of Dec. 31, 2026 and can change" }
 hero:
   src: ../../../../assets/news/nhl-games-today-january-13-2027/nhl-games-today-january-13-2027.webp
   alt: "Inside UBS Arena in Elmont, N.Y., Islanders banners hang above the rink where Penguins at Islanders airs on TNT in the NHL games today, Jan. 13, 2027"
@@ -57,10 +57,10 @@ summary:
   - "The National Hockey League (NHL) lists 5 games on Wednesday, Jan. 13, 2027, with puck drops from 7 p.m. to 10 p.m. Eastern Time (ET)."
   - "Penguins at Islanders is on TNT and HBO Max in the U.S. at 7:30 p.m. ET."
   - "Canadian listings are Prime for Devils at Canadiens and SNW for Sharks at Oilers."
-  - "Edmonton (58 points) and New Jersey (54) have the most among the 10 teams playing, in standings as of Dec. 23."
+  - "Edmonton (62 points) and New Jersey (54) have the most among the 10 teams playing, in standings as of Dec. 31."
 faq:
   - q: "What time do the Sharks play the Oilers in Edmonton on Jan. 13, 2027?"
-    a: "7 p.m. Mountain Time at Rogers Place, which is 9 p.m. ET and 6 p.m. Pacific."
+    a: "8 p.m. in Edmonton at Rogers Place, which is 9 p.m. ET and 6 p.m. Pacific."
   - q: "How can viewers watch Devils at Canadiens on Jan. 13?"
     a: "The NHL's data lists Prime in Canada and MSGSN, a regional listing, in the U.S. The game starts at 7 p.m. ET at Centre Bell."
   - q: "Is there an NHL game on ESPN or ABC on Jan. 13?"
@@ -69,11 +69,15 @@ sources:
   - title: "NHL schedule data, Jan. 13, 2027"
     url: "https://api-web.nhle.com/v1/schedule/2027-01-13"
     publisher: "National Hockey League"
-    date: "2026-12-23"
-  - title: "NHL standings data as of Dec. 23, 2026"
-    url: "https://api-web.nhle.com/v1/standings/2026-12-23"
+    date: "2026-12-31"
+  - title: "NHL standings data as of Dec. 31, 2026"
+    url: "https://api-web.nhle.com/v1/standings/2026-12-31"
     publisher: "National Hockey League"
-    date: "2026-12-23"
+    date: "2026-12-31"
+  - title: "Alberta's new time system (ABT)"
+    url: "https://www.alberta.ca/albertas-new-time-system"
+    publisher: "Government of Alberta"
+    date: "2026-12-31"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -87,7 +91,7 @@ draft: false
 
 ## Puck drop for all 5 Wednesday games in ET, CT, MT and PT
 
-Away teams come first, and each matchup links to its NHL.com game page. Central Time (CT), Mountain Time (MT) and Pacific Time (PT) are computed from the listed start. CA marks a Canadian TV listing and US a U.S. one, as read on Dec. 23.
+Away teams come first, and each matchup links to its NHL.com game page. Central Time (CT), Mountain Time (MT) and Pacific Time (PT) are computed from the listed start. CA marks a Canadian TV listing and US a U.S. one, as read on Dec. 31.
 
 Channel codes in the listings include (MSGSN), (SN-PIT), (DSN), (SNW), (NBCSCA), (ABTV), (BN+) and (STLNHL).
 
@@ -99,9 +103,11 @@ Channel codes in the listings include (MSGSN), (SN-PIT), (DSN), (SNW), (NBCSCA),
 | [Sharks at Oilers](https://www.nhl.com/gamecenter/sjs-vs-edm/2027/01/13/2026020741) | 9:00 p.m. | 8:00 p.m. | 7:00 p.m. | 6:00 p.m. | Rogers Place | SNW (CA); NBCSCA (US) |
 | [Blues at Kings](https://www.nhl.com/gamecenter/stl-vs-lak/2027/01/13/2026020742) | 10:00 p.m. | 9:00 p.m. | 8:00 p.m. | 7:00 p.m. | Crypto.com Arena | ABTV, BN+, STLNHL (US) |
 
+The MT column is U.S. Mountain Time, as used in Utah. Edmonton is an hour ahead of it, so the Sharks at Oilers game starts at 8 p.m. local.
+
 ## Penguins at Islanders is the TNT game at UBS Arena
 
-It is the night's only national U.S. game. TNT and HBO Max carry the Pittsburgh visit, and SN-PIT appears as a regional listing for the same game. The Islanders have 43 points from 37 games and the Penguins 33 from 37, per the NHL's standings as of Dec. 23. On the West Coast, the 7:30 start is 4:30 p.m.
+It is the night's only national U.S. game. TNT and HBO Max carry the Pittsburgh visit, and SN-PIT appears as a regional listing for the same game. The Islanders have 45 points from 40 games and the Penguins 33 from 39, per the NHL's standings as of Dec. 31. On the West Coast, the 7:30 start is 4:30 p.m.
 
 For the rest of the night on television, including basketball, see [sports on TV for Jan. 13, 2027](/news/sports-on-tv-today-january-13-2027/).
 
@@ -109,13 +115,13 @@ For the rest of the night on television, including basketball, see [sports on TV
 
 | Game | Away: points, games played | Home: points, games played |
 |---|---|---|
-| Devils at Canadiens | 54, 38 | 44, 38 |
-| Penguins at Islanders | 33, 37 | 43, 37 |
-| Red Wings at Mammoth | 33, 37 | 45, 39 |
-| Sharks at Oilers | 41, 40 | 58, 39 |
-| Blues at Kings | 46, 39 | 33, 35 |
+| Devils at Canadiens | 54, 41 | 48, 41 |
+| Penguins at Islanders | 33, 39 | 45, 40 |
+| Red Wings at Mammoth | 35, 40 | 47, 41 |
+| Sharks at Oilers | 45, 43 | 62, 42 |
+| Blues at Kings | 46, 41 | 39, 38 |
 
-These NHL figures are as of Dec. 23, three weeks before the games, and games played before Jan. 13 can change them.
+These NHL figures are as of Dec. 31, before that day's games, about two weeks ahead of Jan. 13. Games played in between can change them.
 
 ## Canadian TV and regional channels for Jan. 13
 
