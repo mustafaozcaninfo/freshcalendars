@@ -216,3 +216,5 @@ Examiner Live says Iceland urged customers to check its online store locator for
 ## Print the Iceland Christmas hours card
 
 The free printable covers Dec. 24 to Jan. 4 with the 2025 figures, the Sunday limit and a line for your store's hours.
+
+For New Year, [B&M New Year opening times 2027](/news/b-and-m-new-year-opening-hours-2027/) are listed store by store for Dec. 31 to Jan. 2.

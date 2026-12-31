@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:5fa6b1b1-52a3-45c2-8aaf-35e9864a9c15",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Halfords store in Tees Bay Retail Park - geograph.org.uk - 3549249",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=118361537",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/4/49/Halfords_store_in_Tees_Bay_Retail_Park_-_geograph.org.uk_-_3549249.jpg",
+  "width": 3550,
+  "height": 2600,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/5fa6b1b1-52a3-45c2-8aaf-35e9864a9c15/thumb/",
+  "author": "peter robinson",
+  "authorUrl": "https://www.geograph.org.uk/profile/35478",
+  "ok": true,
+  "slug": "halfords-new-year-opening-hours-2027",
+  "fetchedAt": "2026-12-30T23:48:04.383Z",
+  "original": "3550×2600",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: peter robinson / wikimedia, cropped, edited",
+  "overlay": true
+}
