@@ -1,12 +1,12 @@
 ---
-title: "Boots Christmas Opening Hours 2026: New Year's Day Branch List"
-description: "Fri., Jan. 1: 24 Boots pharmacies on National Health Service (NHS) lists we read are open; no chain-wide hours. Branches, plus Jan. 4 in Scotland."
+title: "Is Boots Open on New Year's Day 2027? Selected Branches Only"
+description: "Selected Boots pharmacies open Fri., Jan. 1, 2027; no chain-wide hours are announced. A 24-branch list and Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-03T18:38:00-05:00"
-updatedAt: "2026-12-31T13:28:00-05:00"
+updatedAt: "2026-12-31T15:45:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
-keywords: ["boots christmas opening times 2026", "boots new year's day opening hours", "boots boxing day opening hours", "is boots open on christmas day", "pharmacies open christmas day 2026 uk"]
+keywords: ["is boots open on new year's day", "boots new year's day opening hours", "boots christmas opening times 2026", "boots boxing day opening hours", "is boots open on christmas day"]
 dateline: "London"
 assets:
   overlay: true
@@ -68,12 +68,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Boots_at_Castlepoint.jpg"
     author: "Dorsetdude"
 summary:
+  - "Selected Boots stores open on New Year's Day 2027, Retail Times reported, and the Gazette Herald reported that selected opticians will open too."
   - "On Friday, Jan. 1, 2027, 24 Boots pharmacies on the National Health Service (NHS) area lists we read are open, and three single-store listings add London and Birmingham. Boots has announced no chain-wide hours, and 24 is not a national total."
   - "NHS Highland and NHS Grampian list 17 Boots branches each, 34 in all, as open on Monday, Jan. 4, a bank holiday in Scotland. That is two health boards, not a national total."
   - "Retail Times (Dec. 9, 2026) and The Pharmacist (Dec. 14, 2026) reported that over 750 Boots pharmacies would stay open over the 2026 festive bank holidays, on one or more of the days. NHS England rotas for Hampshire and the Isle of Wight listed 19 Boots branches for Monday, Dec. 28."
 faq:
   - q: "Is Boots open on New Year's Day 2027?"
-    a: "Some branches are. Boots has announced no chain-wide hours. National Health Service (NHS) area lists for parts of England and the Highlands name individual pharmacies, such as Stockport, Grantham and Nairn, and their hours differ, so check the branch before you go."
+    a: "Yes, at selected branches. The Gazette Herald reported that Boots says selected opticians will open too, and Retail Times reported a reduced Boots Online Doctor service. Branch hours differ and no chain-wide times are announced, so check your store on boots.com."
   - q: "Was Boots open on Christmas Day 2026?"
     a: "Boots has published no chain-wide list of hours. Retail Times (Dec. 9, 2026) reported that over 750 Boots pharmacies would stay open over the festive period, with selected pharmacies open on one or more of the bank holidays, so not every store was due to open. Retail Times also reported that Boots Opticians and Online Doctor would be closed on Christmas Day. A National Health Service (NHS) England South East rota listed Boots branches in Alton, Andover and Ringwood as open for three hours on Dec. 25."
   - q: "What were Boots Boxing Day opening hours 2026?"
@@ -162,6 +163,13 @@ sources:
     url: "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/pages/public-holiday-opening-hours"
     publisher: "Community Pharmacy Scotland"
     date: "2026-12-11"
+  - title: "Boots issues Christmas deadline warning to anyone with a repeat prescription"
+    url: "https://www.gazetteherald.co.uk/news/26805606.boots-christmas-repeat-prescription-deadline-patients/"
+    publisher: "Gazette Herald"
+  - title: "750+ Boots pharmacies open during Christmas holidays for patient support"
+    url: "https://www.pharmacy.biz/boots-pharmacies-open-christmas-holidays/"
+    publisher: "Pharmacy Business"
+    date: "2025-12-09"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -190,7 +198,19 @@ downloads:
 draft: false
 ---
 
-**On Friday, Jan. 1, 2027, 24 Boots pharmacies on the National Health Service (NHS) area lists we read are open.** Boots has announced no chain-wide hours, and 24 is not a national total. Three single-store listings are added below; hours can change, so call first.
+**Selected Boots stores will be open on New Year's Day, Friday, Jan. 1, 2027, Retail Times reported on Dec. 9, 2026.**
+
+On the National Health Service (NHS) area lists we read, 24 Boots pharmacies are open that day. Boots has announced no chain-wide hours, and 24 is not a national total. Three single-store listings are added below; hours can change, so call first.
+
+## Boots New Year's Day 2027 opening times
+
+| Date | Boots opening |
+|---|---|
+| Thu., Dec. 31, 2026 | No chain-wide hours; Birmingham High Street (one store) listed 8 a.m. to 7 p.m. |
+| Fri., Jan. 1, 2027 | Selected stores open; chain-wide hours not announced |
+| Sat., Jan. 2, 2027 | Chain-wide hours not posted; some Scottish branches are listed [below](#which-boots-branches-open-in-scotland-on-monday-jan-4) |
+
+Hours vary by branch, so check yours on boots.com.
 
 ## Boots branches open on New Year's Day, Jan. 1, 2027
 

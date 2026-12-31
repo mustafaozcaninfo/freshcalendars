@@ -1,12 +1,12 @@
 ---
-title: "Is Hannaford Open on Christmas Day 2026? Closed, Eve to 6 p.m."
-description: "Hannaford closed Dec. 25. Nine store pages list a 9 p.m. close on Dec. 31, regular store hours on Jan. 1 and pharmacies closed that day, with a printable."
+title: "Is Hannaford Open New Year's Day 2027? Yes, Hours Vary by Store"
+description: "Yes, Hannaford is open Friday, Jan. 1, 2027, with hours varying by store, NBC's Today and the Democrat and Chronicle report. Christmas hours are below."
 type: news
 publishedAt: "2026-12-03T14:50:00-05:00"
-updatedAt: "2026-12-27T07:22:00-05:00"
+updatedAt: "2026-12-31T15:45:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is hannaford open on christmas day 2026", "hannaford christmas eve hours 2026", "hannaford new year's eve hours 2026", "hannaford holiday hours"]
+keywords: ["is hannaford open on new year's day", "is hannaford open on christmas day 2026", "hannaford christmas eve hours 2026", "hannaford new year's eve hours 2026", "hannaford holiday hours"]
 assets:
   overlay: true
   kicker: "Hannaford, Christmas 2026"
@@ -58,22 +58,34 @@ hero:
     author: "Tyler A. McNeil"
     authorUrl: "https://commons.wikimedia.org/wiki/User:CapitalRegion"
 summary:
+  - "Hannaford is open on New Year's Day, Friday, Jan. 1, 2027, with hours that vary by location, according to NBC's Today show and the Democrat and Chronicle."
   - "Hannaford stores close at 9 p.m. on New Year's Eve, Thursday, Dec. 31, 2026, on all nine store pages checked on Dec. 27."
   - "For New Year's Day, Friday, Jan. 1, 2027, the pages show regular Friday store hours and no holiday line; six of the nine list 7 a.m. to 10 p.m."
   - "The seven pages with a pharmacy list it as closing at 6 p.m. on Dec. 31 and closed on Jan. 1."
-  - "All nine pages listed Christmas Day, Dec. 25, 2026, as Closed and a 6 p.m. close on Dec. 24."
 faq:
+  - q: "Is Hannaford open on New Year's Day 2027?"
+    a: "Yes. NBC's Today show reported modified hours, and the Democrat and Chronicle reported that hours vary by location. Call your store or check its page before you go."
   - q: "Is Hannaford open on Christmas Day 2026?"
     a: "No. The nine store pages checked listed Friday, Dec. 25, 2026 as Closed."
   - q: "What time did Hannaford close on Christmas Eve 2026?"
     a: "At 6 p.m. on Thursday, Dec. 24, 2026, on all nine store pages checked. Opening was 7 a.m. at seven stores and 6 a.m. at two."
   - q: "What are Hannaford's New Year's Eve 2026 hours?"
     a: "The nine pages list Thursday, Dec. 31, 2026 as 9 p.m. closing, with a 7 a.m. opening at seven stores and 6 a.m. at Albany and Burlington."
-  - q: "Is Hannaford open on New Year's Day 2027?"
-    a: "The nine pages show regular Friday hours for that week and no holiday line for Jan. 1, 2027. Check your store's page before you go."
   - q: "Is the Hannaford pharmacy open on New Year's Day 2027?"
     a: "No, on the seven pages that list a pharmacy. They show it closed on Friday, Jan. 1, and closing at 6 p.m. on Thursday, Dec. 31."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "NBC News"
+    date: "2026-12-31"
+  - title: "Christmas 2026 grocery store hours: What's open and closed?"
+    url: "https://shopping.yahoo.com/home-garden/kitchen/articles/christmas-2026-grocery-store-hours-091917579.html"
+    publisher: "Democrat and Chronicle via Yahoo"
+    date: "2026-12-23"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.aol.com/articles/40-stores-open-day-2027-205041000.html"
+    publisher: "Reader's Digest via AOL"
+    date: "2026-12-25"
   - title: "Hannaford Portland, 295 Forest Avenue (store 8351)"
     url: "https://stores.hannaford.com/me/portland/8351"
     publisher: "Hannaford Bros. Co., LLC"
@@ -134,9 +146,21 @@ downloads:
 draft: false
 ---
 
-**Hannaford stores were closed on Christmas Day, Friday, Dec. 25, 2026, and close at 9 p.m. on New Year's Eve, Thursday, Dec. 31, according to nine store pages checked on Dec. 27.** For New Year's Day, the pages show regular Friday store hours, with pharmacies closed. The hours come from stores.hannaford.com, the chain's own store site.
+**Yes, Hannaford is open on New Year's Day, Friday, Jan. 1, 2027, with hours that vary by location, according to NBC's Today show and the Democrat and Chronicle.** The nine Hannaford store pages checked on Dec. 27 carried no holiday line for Jan. 1, so check your store before you go.
+
+## Hannaford New Year's Day 2027 hours
+
+| Day | Hannaford hours |
+|---|---|
+| Thursday, Dec. 31, 2026 | Closes at 9 p.m. (Democrat and Chronicle) |
+| Friday, Jan. 1, 2027 | Open; hours vary by location |
+| Saturday, Jan. 2, 2027 | Not confirmed |
+
+NBC's Today show reported on Dec. 31: "Hannaford stores are open on New Year's Eve and New Year's Day with modified hours." The Democrat and Chronicle, in a story carried by Yahoo, reported that stores "will be open New Year's Day, although hours will vary by location."
 
 ## Hannaford Christmas and New Year's hours at nine stores
+
+Hannaford stores were closed on Christmas Day, Friday, Dec. 25, 2026, and close at 9 p.m. on New Year's Eve, Thursday, Dec. 31, according to nine store pages checked on Dec. 27. For New Year's Day, the pages show regular Friday store hours, with pharmacies closed. The hours come from stores.hannaford.com, the chain's own store site.
 
 | Store | Thu., Dec. 24 | Fri., Dec. 25 | Thu., Dec. 31 | Fri., Jan. 1 (regular Friday hours) | Pharmacy, Dec. 31; Jan. 1 |
 |---|---|---|---|---|---|

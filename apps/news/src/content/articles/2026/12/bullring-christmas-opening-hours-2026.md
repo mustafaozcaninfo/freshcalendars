@@ -1,8 +1,9 @@
 ---
-title: "Bullring Christmas Opening Hours 2026: Christmas Eve 9am to 5pm"
-description: "Bullring and Grand Central close at 5pm on Christmas Eve 2026, with late nights to 10pm from Dec. 14. Day-by-day hours to Jan. 2 and a printable."
+title: "Is Bullring Birmingham Open New Year's Day 2027? Yes, 10am to 7pm"
+description: "Yes, Bullring is open on New Year's Day, Jan. 1, 2027, from 10am to 7pm. Jan. 2 is listed as usual hours. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-07T13:42:00-05:00"
+updatedAt: "2026-12-31T15:45:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["bullring christmas opening hours 2026", "bullring boxing day opening times", "grand central birmingham christmas opening hours", "bullring late night shopping"]
@@ -133,7 +134,9 @@ downloads:
 draft: false
 ---
 
-**Bullring and Grand Central in Birmingham close at 5pm on Christmas Eve, Thursday, Dec. 24, 2026, and are shut on Christmas Day, according to the centres' joint opening-hours page.** The page was checked on Dec. 7, 2026, and says: "We're open later in the run-up to Christmas, with late-night shopping until 10:00pm from 14 December."
+**Yes, Bullring in Birmingham is open on New Year's Day, Friday, Jan. 1, 2027, from 10am to 7pm, according to the Bullring & Grand Central opening-hours page.**
+
+For Christmas, the page listed a 5pm close at Bullring and Grand Central on Christmas Eve, Thursday, Dec. 24, 2026, and both centres as closed on Christmas Day. It was checked on Dec. 7, 2026, and says: "We're open later in the run-up to Christmas, with late-night shopping until 10:00pm from 14 December."
 
 ## Bullring and Grand Central hours, Dec. 14 to Jan. 2
 

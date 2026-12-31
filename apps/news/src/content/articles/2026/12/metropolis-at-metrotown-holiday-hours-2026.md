@@ -1,12 +1,12 @@
 ---
-title: "Metrotown Holiday Hours 2026: Boxing Day 8 a.m. to 9 p.m."
-description: "Metropolis at Metrotown opens 8 a.m. to 9 p.m. on Boxing Day, Dec. 26, 2026, and closes Dec. 25. Each holiday against a regular day, plus a free printable."
+title: "Is Metropolis at Metrotown Open New Year's Day? 11 a.m. to 7 p.m."
+description: "Metrotown is open 11 a.m. to 7 p.m. on New Year's Day, Jan. 1, 2027, and 10 a.m. to 9 p.m. on Jan. 2. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-07T13:42:00-05:00"
-updatedAt: "2026-12-25T03:07:00-05:00"
+updatedAt: "2026-12-31T15:45:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
-keywords: ["metrotown holiday hours 2026", "metrotown boxing day hours 2026", "metropolis at metrotown christmas eve hours", "metrotown new year's day hours"]
+keywords: ["is metropolis at metrotown open new year's day", "metrotown new year's day hours", "metrotown holiday hours 2026", "metrotown boxing day hours 2026", "metropolis at metrotown christmas eve hours"]
 dateline: "Burnaby, B.C."
 assets:
   overlay: true
@@ -76,7 +76,7 @@ sources:
   - title: "Visit | Metropolis at Metrotown"
     url: "https://www.metropolisatmetrotown.com/visit/"
     publisher: "Metropolis at Metrotown"
-    date: "2026-12-25"
+    date: "2026-12-31"
   - title: "Statutory holidays - Province of British Columbia"
     url: "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays"
     publisher: "Province of British Columbia"
@@ -115,7 +115,7 @@ downloads:
 draft: false
 ---
 
-**Metropolis at Metrotown in Burnaby, B.C., opens 8 a.m. to 9 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and is closed on Christmas Day, according to the mall's Visit page (checked Dec. 7 and Dec. 25, 2026).** The page also lists Christmas Eve, New Year's Eve and New Year's Day, and this story sets each against the mall's regular weekly hours.
+**Metropolis at Metrotown in Burnaby, B.C., is open 11 a.m. to 7 p.m. on New Year's Day, Friday, Jan. 1, 2027, according to the mall's Visit page (checked Dec. 31, 2026).** The same page shows 10 a.m. to 9 p.m. for Saturday, Jan. 2. Christmas-week hours are below.
 
 ## Metrotown hours from Christmas Eve to New Year's Day
 
@@ -130,9 +130,9 @@ The Visit page lists five open dates and one closure. Its regular weekly hours, 
 | Mon., Dec. 28 | Not listed | Regular Monday hours are 10 a.m. to 9 p.m. |
 | Thu., Dec. 31, New Year's Eve | 10 a.m. to 6 p.m. | Same opening, closes 3 hours early |
 | Fri., Jan. 1, 2027, New Year's Day | 11 a.m. to 7 p.m. | Opens 1 hour late, closes 2 hours early |
-| Sat., Jan. 2, 2027 | Not listed | Regular Saturday hours are 10 a.m. to 9 p.m. |
+| Sat., Jan. 2, 2027 | 10 a.m. to 9 p.m. | Same as regular Saturday hours |
 
-The mall lists no special hours for Dec. 28 or Jan. 2. The regular hours in the table are the mall's regular weekly hours, not a confirmed schedule for those dates, so check with the mall before going.
+The mall listed no special hours for Dec. 28; the hours shown for that date are its regular Monday hours.
 
 ## Metrotown Boxing Day hours
 

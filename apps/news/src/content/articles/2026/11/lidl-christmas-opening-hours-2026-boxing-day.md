@@ -1,13 +1,13 @@
 ---
-title: "Lidl Christmas Opening Hours 2026: Most Closed Boxing Day in 2025"
-description: "Lidl has not posted 2026 Christmas hours; in 2024 it said most stores close on Boxing Day. Every day Dec. 24 to Jan. 4 in a table and printable PDF."
+title: "Is Lidl Open on New Year's Day 2027? Only Inside the M25"
+description: "Lidl on Jan. 1, 2027: only stores in England inside the M25 open, 10 a.m. to 6 p.m. No Jan. 2 hours posted. Christmas-week hours are below."
 type: news
 publishedAt: "2026-11-30T18:38:00-05:00"
-updatedAt: "2026-11-30T18:38:00-05:00"
+updatedAt: "2026-12-31T15:45:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
-keywords: ["lidl christmas opening times 2026", "is lidl open on boxing day 2026", "lidl new year's day opening hours", "lidl christmas eve opening times"]
+keywords: ["is lidl open on new year's day 2027", "lidl new year's eve opening times", "lidl christmas opening times 2026", "is lidl open on boxing day 2026", "lidl christmas eve opening times"]
 assets:
   overlay: true
   kicker: "Lidl, Boxing Day, Sat., Dec. 26"
@@ -69,7 +69,7 @@ hero:
     author: "Ian S"
     authorUrl: "https://www.geograph.org.uk/profile/48731"
 summary:
-  - "Lidl has not published 2026 Christmas or New Year hours on any page that could be read on Nov. 30, 2026."
+  - "On Friday, Jan. 1, 2027, Lidl lists England stores inside the M25 as open 10 a.m. to 6 p.m.; those outside it, in Wales and in Scotland as closed."
   - "Lidl's Nov. 28, 2024 press release said all stores close on Christmas Day and most stay closed on Boxing Day and New Year's Day; Retail Gazette quoted the same line from Lidl in October 2025."
   - "Boxing Day, Saturday, Dec. 26, 2026, has its bank holiday on Monday, Dec. 28, per GOV.UK; Scotland's New Year substitute day is Monday, Jan. 4, 2027."
   - "Large shops in England and Wales may open only six hours on Sunday, Dec. 27, within 10 a.m. to 6 p.m., under the Sunday Trading Act 1994."
@@ -77,9 +77,9 @@ faq:
   - q: "Is Lidl open on Boxing Day 2026?"
     a: "Lidl has not said. Boxing Day is Saturday, Dec. 26. Lidl's 2024 release and its 2025 statement to Retail Gazette both said most stores stay closed that day."
   - q: "What time does Lidl close on Christmas Eve?"
-    a: "The 2026 time is not announced. In 2025, Hello! magazine, LBC and The Manc reported 7 a.m. to 6 p.m."
+    a: "No 2026 time had been found as of Nov. 30, 2026. In 2025, Hello! magazine, LBC and The Manc reported 7 a.m. to 6 p.m."
   - q: "Is Lidl open on New Year's Day 2027?"
-    a: "Not announced for Friday, Jan. 1, 2027. For 2026, LBC and Hello! magazine reported stores closed in England and Wales and open in Scotland from 9 a.m. to 6 p.m."
+    a: "Only in England inside the M25, from 10 a.m. to 6 p.m. on Friday, Jan. 1, per Lidl Great Britain's page. It lists stores outside the M25, in Wales and in Scotland as closed."
   - q: "Why do some Lidl stores open on Boxing Day?"
     a: "Lidl's 2024 release named a split: stores inside the M25 were the exception to a closure that covered most stores outside it. The release does not give hours."
   - q: "Can big shops open all day on Sunday, Dec. 27?"
@@ -122,6 +122,9 @@ sources:
     url: "https://www.heart.co.uk/lifestyle/supermarket-christmas-opening-hours-2025-sainsburys-tesco-aldi-asda-morrisons/"
     publisher: "Heart"
     date: "2025-12-22"
+  - title: "Lidl Christmas Opening Times 2026"
+    url: "https://www.lidl.co.uk/c/christmas-store-opening-hours/s10084501"
+    publisher: "Lidl Great Britain"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -150,11 +153,21 @@ downloads:
 draft: false
 ---
 
-**Lidl Great Britain has not announced its 2026 Christmas opening hours; in its Nov. 28, 2024 press release it said all stores close on Christmas Day and most stay closed on Boxing Day and New Year's Day.** Lidl's own pages showed no 2026 hours on Nov. 30, 2026, so every 2026 hour below is "not yet announced" and older hours are labelled with their year.
+**Lidl stores in England inside the M25 open from 10 a.m. to 6 p.m. on New Year's Day, Friday, Jan. 1, 2027, while stores outside the M25 and in Wales and Scotland are closed, according to Lidl Great Britain's opening times page.**
+
+## Lidl New Year's Day 2027 opening times
+
+| Date | England inside M25 | England outside M25 | Wales | Scotland |
+|---|---|---|---|---|
+| Thu., Dec. 31, 2026, New Year's Eve | 8 a.m. to 7 p.m. | 8 a.m. to 6 p.m. | 8 a.m. to 6 p.m. | 8 a.m. to 8 p.m. |
+| Fri., Jan. 1, 2027, New Year's Day | 10 a.m. to 6 p.m. | Closed | Closed | Closed |
+| Sat., Jan. 2, 2027 | Not posted | Not posted | Not posted | Not posted |
+
+[Lidl's page](https://www.lidl.co.uk/c/christmas-store-opening-hours/s10084501) adds: "Please see your local store for the most accurate opening times."
 
 ## Lidl Christmas and New Year hours, Dec. 24 to Jan. 4
 
-The table adds the bank holiday shift (Boxing Day falls on a Saturday) and the Sunday limit. The "Lidl's own words" column holds only what Lidl said in 2024 and 2025; the last column holds what newsrooms reported for 2025.
+The table adds the bank holiday shift (Boxing Day falls on a Saturday) and the Sunday limit. The Christmas rows show what had been found as of Nov. 30, 2026. The "Lidl's own words" column holds only what Lidl said in 2024 and 2025; the last column holds what newsrooms reported for 2025.
 
 | Date | 2026 status | Lidl's own words, 2024-25 | 2025 hours, newsrooms |
 |---|---|---|---|
@@ -163,11 +176,11 @@ The table adds the bank holiday shift (Boxing Day falls on a Saturday) and the S
 | Sat., Dec. 26, Boxing Day | Not yet announced | Most stores closed | Reports differ |
 | Sun., Dec. 27 | Not yet announced; large stores in England and Wales limited to six hours | Not given | No 2025 match |
 | Mon., Dec. 28 | Bank holiday (Boxing Day substitute); not yet announced | Not given | No 2025 match |
-| Thu., Dec. 31, New Year's Eve | Not yet announced | Not given | 8 a.m. to 6 p.m. |
-| Fri., Jan. 1, 2027, New Year's Day | Bank holiday; not yet announced | Most stores closed | Closed in England and Wales; Scotland 9 a.m. to 6 p.m. |
+| Thu., Dec. 31, New Year's Eve | 8 a.m. to 6, 7 or 8 p.m. by area | Not given | 8 a.m. to 6 p.m. |
+| Fri., Jan. 1, 2027, New Year's Day | Bank holiday; open only in England inside the M25, 10 a.m. to 6 p.m. | Most stores closed | Closed in England and Wales; Scotland 9 a.m. to 6 p.m. |
 | Mon., Jan. 4, 2027 | Scotland only: 2nd January substitute day; not yet announced | Not given | No 2025 match |
 
-"No 2025 match" means the 2025 calendar fell differently and the newsrooms' lists have no row for that day. A [free printable](#print-the-lidl-christmas-hours-sheet) carries the same rows.
+"No 2025 match" means the 2025 calendar fell differently and the newsrooms' lists have no row for that day. A [free printable](#print-the-lidl-christmas-hours-sheet) lists the same dates, with statuses as of Nov. 30, 2026.
 
 ## What Lidl has said about Boxing Day and New Year's Day
 
@@ -175,7 +188,7 @@ The 2024 release, "Lidl reveals holiday hours and seasonal savings", said: "As i
 
 The notes to editors gave the split. Lidl wrote that "most stores outside the M25 and Wales will be shut for Boxing Day" and that "all stores outside the M25 will be closed on New Year's Day". The M25 is London's orbital motorway, so the stores most likely to open are the London ones. The release does not list opening hours for those stores, and it is two years old.
 
-In October 2025, Retail Gazette wrote: "Lidl has confirmed all of its stores in Britain will be closed on Christmas Day" and "most stores will also remain closed on Boxing Day and New Year's Day." Nothing for 2026 has followed on the pages that could be read. See the [UK Boxing Day date](/when-is/uk-boxing-day/) for how the holiday falls this year.
+In October 2025, Retail Gazette wrote: "Lidl has confirmed all of its stores in Britain will be closed on Christmas Day" and "most stores will also remain closed on Boxing Day and New Year's Day." No 2026 statement had been found on the pages that could be read on Nov. 30, 2026. See the [UK Boxing Day date](/when-is/uk-boxing-day/) for how the holiday falls this year.
 
 ## Lidl store hours last year: Christmas Eve to New Year's Day
 
@@ -197,18 +210,18 @@ Lidl's closure covers all stores, so it goes past what the law requires for smal
 
 Boxing Day 2026 is Saturday, Dec. 26, so GOV.UK lists the bank holiday on Monday, Dec. 28 as "Boxing Day (substitute day)". Sunday, Dec. 27 sits between them. Under the Sunday Trading Act 1994, a large shop may open "during any continuous period of six hours on a Sunday beginning no earlier than 10 am and ending no later than 6 pm."
 
-A large Lidl in England or Wales therefore cannot trade its usual long day on Dec. 27. Smaller stores are not limited by that rule. Which six hours each store picks is Lidl's decision and is not announced.
+A large Lidl in England or Wales therefore cannot trade its usual long day on Dec. 27. Smaller stores are not limited by that rule. Which six hours each store picks is Lidl's decision and had not been announced as of Nov. 30, 2026.
 
 ## Scotland and the Jan. 4 substitute day
 
-GOV.UK lists Christmas Day (Fri., Dec. 25) and New Year's Day (Fri., Jan. 1, 2027) as bank holidays across the UK, and "4 January | Monday | 2nd January (substitute day)" for Scotland only. Saturday, Jan. 2 is not itself a bank holiday row. LBC and Hello! magazine reported Lidl open in Scotland on New Year's Day 2026; nothing is announced for Jan. 4, 2027.
+GOV.UK lists Christmas Day (Fri., Dec. 25) and New Year's Day (Fri., Jan. 1, 2027) as bank holidays across the UK, and "4 January | Monday | 2nd January (substitute day)" for Scotland only. Saturday, Jan. 2 is not itself a bank holiday row. LBC and Hello! magazine reported Lidl open in Scotland on New Year's Day 2026; no Jan. 4, 2027 hours had been found as of Nov. 30, 2026.
 
-Northern Ireland has its own shop-hours law, which is not covered here, and Lidl's Northern Ireland hours for 2026 are not confirmed.
+Northern Ireland has its own shop-hours law, which is not covered here, and Lidl's Northern Ireland hours are not confirmed.
 
 ## Check your Lidl store before you go
 
-Lidl's 2026 hours are not announced, so check the store page or the posted notice closer to Christmas. To compare chains, see the [Aldi](/news/aldi-uk-christmas-opening-hours-2026-boxing-day/), [Tesco](/news/tesco-christmas-opening-hours-2026-boxing-day/) and [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/) hours stories.
+Check the store page or the posted notice before you travel. To compare chains, see the [Aldi](/news/aldi-uk-christmas-opening-hours-2026-boxing-day/), [Tesco](/news/tesco-christmas-opening-hours-2026-boxing-day/) and [Asda](/news/asda-christmas-opening-hours-2026-boxing-day/) hours stories.
 
 ## Print the Lidl Christmas hours sheet
 
-The free printable lists each day from Dec. 24 to Jan. 4 with the legal rule, Lidl's own closure wording and the 2025 hours, and a line to write your store's posted times.
+The free printable, prepared on Nov. 30, 2026, lists each day from Dec. 24 to Jan. 4 with the legal rule, Lidl's own closure wording and the 2025 hours, and a line to write your store's posted times.

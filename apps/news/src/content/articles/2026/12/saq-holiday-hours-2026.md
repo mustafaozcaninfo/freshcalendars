@@ -1,13 +1,13 @@
 ---
-title: "SAQ Christmas Hours 2026: Last Year Stores Closed at 5 p.m. Dec. 24"
-description: "Société des alcools du Québec (SAQ) stores close at 5 p.m. on Dec. 31, 2026 and stay shut on Jan. 1, 2027. Quebec's rule for each date, plus a printable."
+title: "Is SAQ (Quebec) Open New Year's Day 2027? No, Closed Jan. 1"
+description: "Closed on Jan. 1, 2027: Société des alcools du Québec (SAQ) stores open from 1 p.m. on Saturday, Jan. 2. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-01T18:41:00-05:00"
-updatedAt: "2026-12-28T16:36:00-05:00"
+updatedAt: "2026-12-31T15:45:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Montreal"
-keywords: ["saq christmas hours 2026", "saq holiday hours 2026", "saq heures des fêtes 2026", "is the saq open on boxing day", "saq new year's eve hours"]
+keywords: ["is saq open new year's day 2027", "saq new year's eve hours", "saq holiday hours 2026", "saq christmas hours 2026", "saq heures des fêtes 2026"]
 assets:
   overlay: true
   kicker: "SAQ, holidays 2026"
@@ -61,18 +61,32 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:SAQ_-_8070_boul_Champlain_-_02.jpg"
     author: "Jeangagnon"
 summary:
-  - "The Société des alcools du Québec (SAQ) says all stores are open until 5 p.m. on Thursday, Dec. 31, 2026, SAQ Express until 7 p.m., and all are closed on Friday, Jan. 1, 2027."
+  - "SAQ stores are closed on Friday, Jan. 1, 2027, New Year's Day, and open from 1 p.m. on Saturday, Jan. 2, the Société des alcools du Québec (SAQ) says."
   - "In 2025 the SAQ said stores were open until 5 p.m. on Dec. 24 and Dec. 31, closed on Dec. 25 and Jan. 1, and open from 1 p.m. on Dec. 26."
   - "Quebec's government says SAQ branches follow the food-store rules: large stores close on Dec. 25, 2026 and Jan. 1, 2027, while small ones may open at normal hours."
-  - "SAQ Express branches stayed open until 7 p.m. on Dec. 31, 2025, two hours after other stores."
+  - "On Thursday, Dec. 31, 2026, stores are open until 5 p.m., and SAQ Express and certain other branches until 7 p.m."
 faq:
+  - q: "Is SAQ open on New Year's Day 2027?"
+    a: "No. The SAQ's release of Dec. 16, 2026 marks Friday, Jan. 1 as closed, and Radio-Canada reported on Dec. 29 that all SAQ branches are shut that day. The release points customers to SAQ.com to check hours before travelling."
   - q: "Is the SAQ open on Boxing Day?"
-    a: "In 2025 the SAQ said all stores opened from 1 p.m. on Dec. 26. For Saturday, Dec. 26, 2026, Quebec's page lists a pilot project that allows large food stores to open from 6 a.m., and normal hours for small ones. We found no SAQ statement of its hours for that day."
+    a: "The SAQ's release of Dec. 16, 2026 gives an opening from 1 p.m. on Saturday, Dec. 26, 2026. In 2025 it also said all stores opened from 1 p.m. that day."
   - q: "Do SAQ Express branches close later on New Year's Eve?"
-    a: "Yes. The notice on SAQ.com says all stores are open until 5 p.m. on Thursday, Dec. 31, 2026, except SAQ Express branches, open until 7 p.m. The SAQ's 2025 release gave the same hours."
+    a: "Yes. The SAQ's 2026 release says stores are open until 5 p.m. on Thursday, Dec. 31, and SAQ Express and certain other branches until 7 p.m. In 2025, SAQ Express also closed at 7 p.m."
   - q: "Can an SAQ branch stay open late on Dec. 24 and Dec. 31?"
     a: "Quebec allows food stores and SAQ branches to open from 5 p.m. to midnight on those dates with no more than four people running the commercial part of the store. Whether the SAQ uses that window is not stated."
 sources:
+  - title: "HEURES D'OUVERTURE DES SUCCURSALES DE LA SAQ POUR LE TEMPS DES FÊTES 2026"
+    url: "https://www.newswire.ca/fr/news-releases/heures-d-ouverture-des-succursales-de-la-saq-pour-le-temps-des-fetes-2026-819301118.html"
+    publisher: "Société des alcools du Québec via Newswire"
+    date: "2026-12-16"
+  - title: "Ouvert ou fermé pour le Nouvel An?"
+    url: "https://ici.radio-canada.ca/rci/fr/nouvelle/2309719/ouvert-ferme-nouvel-an-commerce"
+    publisher: "Radio-Canada"
+    date: "2026-12-29"
+  - title: "Jour de l'An 2027 : voici ce qui sera ouvert ou fermé au Québec le 1er janvier"
+    url: "https://www.monfric.ca/nouvelles/jour-de-lan-2027-voici-ce-qui-sera-ouvert-ou-ferme-au-quebec-le-1er-janvier"
+    publisher: "Mon Fric"
+    date: "2026-12-29"
   - title: "HEURES D'OUVERTURE DES SUCCURSALES DE LA SAQ À LA PÉRIODE DES FÊTES"
     url: "https://www.newswire.ca/fr/news-releases/heures-d-ouverture-des-succursales-de-la-saq-a-la-periode-des-fetes-823631728.html"
     publisher: "Société des alcools du Québec via Newswire"
@@ -127,20 +141,32 @@ downloads:
 draft: false
 ---
 
-**The Société des alcools du Québec (SAQ) says all its stores are open until 5 p.m. on Thursday, Dec. 31, 2026, SAQ Express branches until 7 p.m., and all are closed on Friday, Jan. 1, 2027.** That matches the pattern in its release of Dec. 17, 2025: open until 5 p.m. on Dec. 24 and Dec. 31, closed on Dec. 25 and Jan. 1. The table sets both years beside what the Quebec government's page allows for each date.
+**No: the Société des alcools du Québec (SAQ) says its stores are closed on Friday, Jan. 1, 2027, New Year's Day, in its [holiday hours release of Dec. 16, 2026](https://www.newswire.ca/fr/news-releases/heures-d-ouverture-des-succursales-de-la-saq-pour-le-temps-des-fetes-2026-819301118.html).**
+
+## SAQ New Year's Day 2027 hours
+
+| Date | SAQ store hours |
+|---|---|
+| Thursday, Dec. 31, 2026 | Open until 5 p.m.; SAQ Express and certain other branches until 7 p.m. |
+| Friday, Jan. 1, 2027 | Closed |
+| Saturday, Jan. 2, 2027 | Open from 1 p.m. |
+
+Radio-Canada reported on Dec. 29 that all SAQ branches are closed on Jan. 1. The release asks customers to check hours on SAQ.com before travelling.
 
 ## SAQ hours Dec. 24 to Jan. 2, beside Quebec's 2026 rules
 
+The 2026 schedule follows the pattern in the SAQ's release of Dec. 17, 2025: open until 5 p.m. on Dec. 24 and Dec. 31, closed on Dec. 25 and Jan. 1. The table sets both years beside what the Quebec government's page allows for each date.
+
 | 2026-27 date | 2026 status | SAQ, 2025 | Quebec rule for 2026-27 |
 |---|---|---|---|
-| Thu., Dec. 24 | Reported: open until 5 p.m. | Wed., Dec. 24, 2025: open until 5 p.m. | No restriction before 5 p.m.; from 5 p.m. to midnight, at most four people running the store |
-| Fri., Dec. 25 | Reported: closed | Thu., Dec. 25, 2025: closed | Stores over 375 m² (4,000 sq ft): closed; 375 m² or less: normal hours |
-| Sat., Dec. 26 | Not confirmed by the SAQ | Fri., Dec. 26, 2025: all stores open from 1 p.m. | Over 375 m²: pilot project, opening allowed from 6 a.m.; 375 m² or less: normal hours |
-| Thu., Dec. 31 | Open until 5 p.m.; SAQ Express until 7 p.m. | Wed., Dec. 31, 2025: open until 5 p.m.; SAQ Express until 7 p.m. | No restriction before 5 p.m.; from 5 p.m. to midnight, at most four people running the store |
+| Thu., Dec. 24 | Open until 5 p.m. | Wed., Dec. 24, 2025: open until 5 p.m. | No restriction before 5 p.m.; from 5 p.m. to midnight, at most four people running the store |
+| Fri., Dec. 25 | Closed | Thu., Dec. 25, 2025: closed | Stores over 375 m² (4,000 sq ft): closed; 375 m² or less: normal hours |
+| Sat., Dec. 26 | Open from 1 p.m. | Fri., Dec. 26, 2025: all stores open from 1 p.m. | Over 375 m²: pilot project, opening allowed from 6 a.m.; 375 m² or less: normal hours |
+| Thu., Dec. 31 | Open until 5 p.m.; SAQ Express and certain other branches until 7 p.m. | Wed., Dec. 31, 2025: open until 5 p.m.; SAQ Express until 7 p.m. | No restriction before 5 p.m.; from 5 p.m. to midnight, at most four people running the store |
 | Fri., Jan. 1, 2027 | All stores closed | Thu., Jan. 1, 2026: closed | Over 375 m²: closed; 375 m² or less: normal hours |
-| Sat., Jan. 2, 2027 | Not yet announced | Fri., Jan. 2, 2026: open from 1 p.m. | Normal hours for large and small food stores |
+| Sat., Jan. 2, 2027 | Open from 1 p.m. | Fri., Jan. 2, 2026: open from 1 p.m. | Normal hours for large and small food stores |
 
-The 2025 column comes from the [SAQ's release on Newswire](https://www.newswire.ca/fr/news-releases/heures-d-ouverture-des-succursales-de-la-saq-a-la-periode-des-fetes-823631728.html) (Dec. 17, 2025) and, for Jan. 2, from [Noovo Info](https://www.noovo.info/nouvelles/societe/article/ouvert-ou-ferme-pendant-le-temps-des-fetes-2025/) (Dec. 18, 2025). The rule column is from the Government of Quebec's page on [opening hours on public holidays](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries), updated Dec. 15, 2026. The 2026 status for Dec. 31 and Jan. 1 is the notice at the top of [SAQ.com](https://www.saq.com/fr/) as it read on Dec. 28, 2026. For Dec. 24 and Dec. 25 it is what two newsrooms reported: [Noovo Moi](https://www.noovomoi.ca/tendances/infos-pratiques/article/ouvert-ou-ferme-temps-des-fetes/) on Dec. 16, 2026 and [Narcity](https://www.narcity.com/fr/ouvert-ou-ferme-24-25-decembre-2026-noel-quebec) on Dec. 21, 2026 both listed SAQ branches as open until 5 p.m. on Dec. 24 and closed on Dec. 25. The two did not agree on the Dec. 26 opening time, so that row stays unconfirmed. Weekdays are our computation. A [printable version](/news/saq-holiday-hours-2026/#downloads) has a line for your own branch, and the [December 2026 printable calendar](/december-calendars.html) shows the whole month. For the date itself, see [when is Christmas Eve](/when-is/christmas-eve/).
+The 2025 column comes from the [SAQ's release on Newswire](https://www.newswire.ca/fr/news-releases/heures-d-ouverture-des-succursales-de-la-saq-a-la-periode-des-fetes-823631728.html) (Dec. 17, 2025) and, for Jan. 2, from [Noovo Info](https://www.noovo.info/nouvelles/societe/article/ouvert-ou-ferme-pendant-le-temps-des-fetes-2025/) (Dec. 18, 2025). The rule column is from the Government of Quebec's page on [opening hours on public holidays](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/ouverture-commerces/jours-feries), updated Dec. 15, 2026. The 2026 status column comes from the [SAQ's 2026 release](https://www.newswire.ca/fr/news-releases/heures-d-ouverture-des-succursales-de-la-saq-pour-le-temps-des-fetes-2026-819301118.html). Weekdays are our computation. A [printable version](/news/saq-holiday-hours-2026/#downloads) has a line for your own branch, and the [December 2026 printable calendar](/december-calendars.html) shows the whole month. For the date itself, see [when is Christmas Eve](/when-is/christmas-eve/).
 
 ## What did the SAQ say about holiday hours last year?
 
@@ -156,7 +182,7 @@ So the rule leaves room for a small outlet to open on both dates. In 2025, thoug
 
 ## When do SAQ stores reopen on Dec. 26 and Jan. 2?
 
-Last year the SAQ said all stores opened from 1 p.m. on Dec. 26, and Noovo Info reported the same 1 p.m. start for Jan. 2. Those were late openings, not full days. For Saturday, Dec. 26, 2026, Quebec's page lists a pilot project under which large food stores may open from 6 a.m., and normal hours for small ones. For Saturday, Jan. 2, 2027, it lists normal hours for both sizes. The page sets what is allowed; the SAQ sets its own hours.
+Last year the SAQ said all stores opened from 1 p.m. on Dec. 26, and Noovo Info reported the same 1 p.m. start for Jan. 2. Those were late openings, not full days. The SAQ's 2026 release again gives 1 p.m. openings, on Saturday, Dec. 26, 2026 and Saturday, Jan. 2, 2027. For Saturday, Dec. 26, 2026, Quebec's page lists a pilot project under which large food stores may open from 6 a.m., and normal hours for small ones. For Saturday, Jan. 2, 2027, it lists normal hours for both sizes. The page sets what is allowed; the SAQ sets its own hours.
 
 ## What does the four-person rule mean on Dec. 24 and Dec. 31?
 
@@ -168,6 +194,6 @@ The page adds that a business that cannot operate normally with four people "dev
 
 The SAQ's release said stores were open until 5 p.m. on Dec. 31, 2025, "sauf les succursales Express ouvertes jusqu'à 19h", meaning SAQ Express branches were open until 7 p.m. The notice on SAQ.com gives the Express format the same treatment on Thursday, Dec. 31, 2026: all stores open until 5 p.m., "sauf les SAQ Express, qui seront ouvertes jusqu'à 19 h."
 
-## When will the SAQ post its 2026 holiday hours?
+## When did the SAQ post its 2026 holiday hours?
 
-We found no 2026 release like the one of Dec. 17, 2025. As of Dec. 28, 2026, the notice at the top of SAQ.com covers two dates, Dec. 31 and Jan. 1, and points to the store locator for each branch. It does not give an opening time for Saturday, Jan. 2, 2027, so that row shows last year's hours only.
+The SAQ published its [2026 release](https://www.newswire.ca/fr/news-releases/heures-d-ouverture-des-succursales-de-la-saq-pour-le-temps-des-fetes-2026-819301118.html) on Dec. 16, 2026. It covers Dec. 24, 25 and 26, Dec. 31, Jan. 1 and Jan. 2. [Mon Fric](https://www.monfric.ca/nouvelles/jour-de-lan-2027-voici-ce-qui-sera-ouvert-ou-ferme-au-quebec-le-1er-janvier) also reported on Dec. 29 that SAQ stores open only at 1 p.m. on Jan. 2.

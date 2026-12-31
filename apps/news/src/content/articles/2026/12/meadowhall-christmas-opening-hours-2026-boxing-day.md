@@ -1,9 +1,9 @@
 ---
-title: "Meadowhall Christmas Opening Hours 2026: Boxing Day 8am to 8pm"
+title: "Is Meadowhall Sheffield Open New Year's Day 2027? Yes, 10am-4pm"
 description: "Meadowhall opens 8am to 8pm on Boxing Day, Sat., Dec. 26, 2026, and is closed Dec. 25. Day-by-day hours to Jan. 2, Cirque show times and a printable."
 type: news
 publishedAt: "2026-12-06T12:48:00-05:00"
-updatedAt: "2026-12-27T13:22:00-05:00"
+updatedAt: "2026-12-31T15:45:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["meadowhall christmas opening hours 2026", "meadowhall boxing day opening times", "meadowhall new year's day opening hours", "meadowhall late night shopping"]
@@ -127,7 +127,7 @@ downloads:
 draft: false
 ---
 
-**Meadowhall in Sheffield opens 8am to 8pm on Boxing Day, Saturday, Dec. 26, 2026, and is closed on Christmas Day, according to the centre's own Christmas opening times page.** The page was last updated on Dec. 14, 2026, and Meadowhall's general opening-times page gives the same Dec. 28 to Jan. 1 hours.
+**Meadowhall in Sheffield is open from 10am to 4pm on New Year's Day, Friday, Jan. 1, 2027, according to the centre's own opening-times page.** It lists 9am to 8pm for Saturday, Jan. 2, and says some retailers may vary from the posted times. Christmas-week hours are in the table below.
 
 ## Meadowhall hours from Christmas Eve to Jan. 2
 
