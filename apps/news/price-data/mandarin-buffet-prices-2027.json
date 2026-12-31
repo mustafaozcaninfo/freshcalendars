@@ -1,0 +1,403 @@
+{
+ "chain": "Mandarin",
+ "currency": "CAD",
+ "note": "Buffet price per adult from the two location pages, read in a browser on Dec. 31, 2026 (a holiday-priced day; the page lists every meal period). Take-out items with the menu's calories are from the chain-wide take-out menu; appetizers and per-piece desserts are left out. Prices before tax.",
+ "readings": [
+  {
+   "date": "2026-12-31",
+   "restaurant": "North York",
+   "source": "https://mandarinrestaurant.com/locations/north-york/",
+   "items": [
+    {
+     "name": "Lunch, Monday to Friday",
+     "price": 27.99,
+     "kcal": null
+    },
+    {
+     "name": "Lunch, Saturday, Sunday and holidays",
+     "price": 32.99,
+     "kcal": null
+    },
+    {
+     "name": "Dinner, Monday to Thursday",
+     "price": 37.99,
+     "kcal": null
+    },
+    {
+     "name": "Dinner, Friday",
+     "price": 42.99,
+     "kcal": null
+    },
+    {
+     "name": "Dinner, Saturday, Sunday and holidays",
+     "price": 42.99,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "restaurant": "Kanata",
+   "source": "https://mandarinrestaurant.com/locations/kanata/",
+   "items": [
+    {
+     "name": "Lunch, Monday to Friday",
+     "price": 28.99,
+     "kcal": null
+    },
+    {
+     "name": "Lunch, Saturday, Sunday and holidays",
+     "price": 33.99,
+     "kcal": null
+    },
+    {
+     "name": "Dinner, Monday to Thursday",
+     "price": 38.99,
+     "kcal": null
+    },
+    {
+     "name": "Dinner, Friday",
+     "price": 43.99,
+     "kcal": null
+    },
+    {
+     "name": "Dinner, Saturday, Sunday and holidays",
+     "price": 43.99,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "restaurant": "Take-out and delivery menu (chain-wide page)",
+   "source": "https://www.mandarinrestaurant.com/menu/",
+   "items": [
+    {
+     "name": "Plain Fried Rice",
+     "price": 10.49,
+     "kcal": 1050
+    },
+    {
+     "name": "Shrimp Fried Rice",
+     "price": 15.99,
+     "kcal": 950
+    },
+    {
+     "name": "Chicken Fried Rice",
+     "price": 14.99,
+     "kcal": 1090
+    },
+    {
+     "name": "Pork Fried Rice",
+     "price": 14.99,
+     "kcal": 1180
+    },
+    {
+     "name": "Beef Fried Rice",
+     "price": 14.99,
+     "kcal": 1110
+    },
+    {
+     "name": "Vegetable Fried Rice",
+     "price": 12.49,
+     "kcal": 700
+    },
+    {
+     "name": "Mandarin Combination Fried Rice",
+     "price": 14.99,
+     "kcal": 970
+    },
+    {
+     "name": "Black Pepper Steak Ho-Fen",
+     "price": 17.99,
+     "kcal": 1180
+    },
+    {
+     "name": "Shanghai Noodles",
+     "price": 16.99,
+     "kcal": 1080
+    },
+    {
+     "name": "Plain Soft Noodles",
+     "price": 11.99,
+     "kcal": 950
+    },
+    {
+     "name": "Beef Ho-Fen",
+     "price": 17.99,
+     "kcal": 830
+    },
+    {
+     "name": "Shrimp Soft Noodles",
+     "price": 17.99,
+     "kcal": 950
+    },
+    {
+     "name": "Chicken Soft Noodles",
+     "price": 15.99,
+     "kcal": 1060
+    },
+    {
+     "name": "Mandarin Rice Noodles",
+     "price": 15.99,
+     "kcal": 1090
+    },
+    {
+     "name": "Beef Soft Noodles",
+     "price": 15.99,
+     "kcal": 1020
+    },
+    {
+     "name": "Singapore Noodles",
+     "price": 16.99,
+     "kcal": 880
+    },
+    {
+     "name": "Cantonese Chow Mein",
+     "price": 19.99,
+     "kcal": 970
+    },
+    {
+     "name": "Plain Almonds & Diced Vegetables",
+     "price": 11.99,
+     "kcal": 370
+    },
+    {
+     "name": "Garlic Broccoli",
+     "price": 12.99,
+     "kcal": 360
+    },
+    {
+     "name": "Sautéed Mushrooms",
+     "price": 14.99,
+     "kcal": 610
+    },
+    {
+     "name": "Wok-Fried Mixed Vegetables",
+     "price": 12.99,
+     "kcal": 390
+    },
+    {
+     "name": "Barbecued Spareribs",
+     "price": 18.99,
+     "kcal": 1750
+    },
+    {
+     "name": "Honey Garlic Spareribs",
+     "price": 19.99,
+     "kcal": 2290
+    },
+    {
+     "name": "Sweet & Sour Pork",
+     "price": 15.99,
+     "kcal": 1640
+    },
+    {
+     "name": "Peking Style Pork",
+     "price": 15.99,
+     "kcal": 1720
+    },
+    {
+     "name": "Teriyaki Meatballs",
+     "price": 15.99,
+     "kcal": 1100
+    },
+    {
+     "name": "Beef with Almonds & Diced Vegetables",
+     "price": 15.99,
+     "kcal": 780
+    },
+    {
+     "name": "Beef with Broccoli",
+     "price": 16.99,
+     "kcal": 450
+    },
+    {
+     "name": "Beef with Mushrooms",
+     "price": 17.99,
+     "kcal": 670
+    },
+    {
+     "name": "Beef with Mixed Vegetables",
+     "price": 16.99,
+     "kcal": 520
+    },
+    {
+     "name": "Beef with Green Peppers in Black Bean Sauce",
+     "price": 16.99,
+     "kcal": 620
+    },
+    {
+     "name": "Black Pepper Steak",
+     "price": 16.99,
+     "kcal": 650
+    },
+    {
+     "name": "Zesty Beef",
+     "price": 17.99,
+     "kcal": 2210
+    },
+    {
+     "name": "Honey Garlic Beef",
+     "price": 17.99,
+     "kcal": 1680
+    },
+    {
+     "name": "Chicken with Almonds & Diced Vegetables",
+     "price": 14.99,
+     "kcal": 700
+    },
+    {
+     "name": "Chicken with Broccoli",
+     "price": 15.99,
+     "kcal": 520
+    },
+    {
+     "name": "Moo Goo Gai Pan",
+     "price": 16.99,
+     "kcal": 690
+    },
+    {
+     "name": "Curry Chicken",
+     "price": 15.99,
+     "kcal": 970
+    },
+    {
+     "name": "Chicken with Mixed Vegetables",
+     "price": 15.99,
+     "kcal": 410
+    },
+    {
+     "name": "General Tao Chicken",
+     "price": 17.99,
+     "kcal": 1260
+    },
+    {
+     "name": "Teriyaki Chicken",
+     "price": 17.99,
+     "kcal": 1050
+    },
+    {
+     "name": "Kung Pao Chicken",
+     "price": 16.99,
+     "kcal": 1280
+    },
+    {
+     "name": "Peking Style Chicken",
+     "price": 16.99,
+     "kcal": 1600
+    },
+    {
+     "name": "Sweet & Sour Chicken Balls",
+     "price": 15.99,
+     "kcal": 1790
+    },
+    {
+     "name": "Lemon Chicken",
+     "price": 16.99,
+     "kcal": 1500
+    },
+    {
+     "name": "Almond Soo Gai",
+     "price": 16.99,
+     "kcal": 1340
+    },
+    {
+     "name": "Sweet & Sour Soo Gai",
+     "price": 16.99,
+     "kcal": 1590
+    },
+    {
+     "name": "Baby Shrimp with Almonds & Diced Vegetables",
+     "price": 17.99,
+     "kcal": 520
+    },
+    {
+     "name": "Baked Teriyaki Salmon (8 oz)",
+     "price": 17.99,
+     "kcal": 490
+    },
+    {
+     "name": "Shrimp with Mixed Vegetables",
+     "price": 17.99,
+     "kcal": 490
+    },
+    {
+     "name": "Tai Dop Voy",
+     "price": 16.99,
+     "kcal": 680
+    },
+    {
+     "name": "Salt & Pepper Shrimp",
+     "price": 18.99,
+     "kcal": 920
+    },
+    {
+     "name": "Golden Fried Fish Fillet",
+     "price": 16.99,
+     "kcal": 1240
+    },
+    {
+     "name": "Kung Pao Shrimp",
+     "price": 19.99,
+     "kcal": 540
+    },
+    {
+     "name": "Teriyaki Shrimp",
+     "price": 18.99,
+     "kcal": 470
+    },
+    {
+     "name": "Breaded Torpedo Shrimp",
+     "price": 15.99,
+     "kcal": 940
+    },
+    {
+     "name": "Combination A",
+     "price": 16.99,
+     "kcal": 1890
+    },
+    {
+     "name": "Combination B",
+     "price": 16.99,
+     "kcal": 1600
+    },
+    {
+     "name": "Shrimp Combo",
+     "price": 18.99,
+     "kcal": 1300
+    },
+    {
+     "name": "Vegetable Combo",
+     "price": 13.99,
+     "kcal": 920
+    },
+    {
+     "name": "Dinner for Two",
+     "price": 42.99,
+     "kcal": 3790
+    },
+    {
+     "name": "Dinner for Three",
+     "price": 57.99,
+     "kcal": 4630
+    },
+    {
+     "name": "Dinner for Four",
+     "price": 79.99,
+     "kcal": 7180
+    },
+    {
+     "name": "Dinner for Five",
+     "price": 101.99,
+     "kcal": 8480
+    },
+    {
+     "name": "Dinner for Six",
+     "price": 116.99,
+     "kcal": 8670
+    }
+   ]
+  }
+ ]
+}
