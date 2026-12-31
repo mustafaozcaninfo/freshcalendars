@@ -1,5 +1,6 @@
 [
-  { "date": "2026-12-24", "label": "Christmas Eve: Morrisons 6 a.m. to 6 p.m. per The Northern Echo and Surrey Extra (hours vary by store)" },
-  { "date": "2026-12-26", "label": "Boxing Day: Morrisons 9 a.m. to 6 p.m. per The Northern Echo and Surrey Extra (hours vary by store)" },
-  { "date": "2027-01-01", "label": "New Year's Day: Morrisons North East stores 9 a.m. to 6 p.m. per The Northern Echo; other stores not yet listed" }
+  { "date": "2026-12-24", "label": "Christmas Eve: Morrisons 6 a.m. to 6 p.m. on six store pages (hours vary by store)" },
+  { "date": "2026-12-26", "label": "Boxing Day: Morrisons 9 a.m. to 6 p.m. on six store pages (hours vary by store)" },
+  { "date": "2026-12-31", "label": "New Year's Eve: Morrisons 7 a.m. to 7 p.m. on six store pages (hours vary by store)" },
+  { "date": "2027-01-01", "label": "New Year's Day: Morrisons 9 a.m. to 6 p.m. on six store pages (hours vary by store)" }
 ]
