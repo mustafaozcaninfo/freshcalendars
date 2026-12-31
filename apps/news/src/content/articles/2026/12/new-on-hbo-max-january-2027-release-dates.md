@@ -83,7 +83,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-disney-plus-and-hulu-january-2027-release-dates, the-pitt-season-3-premiere-january-7-9pm-et-hbo-max, harry-potter-hbo-series-episode-schedule-sundays-8pm-et]
+related: [palladino-files-ronan-farrow-hbo-january-14-2027, the-pitt-season-3-premiere-january-7-9pm-et-hbo-max, ringleader-vince-mcmahon-docuseries-id-january-5-2027]
 draft: false
 ---
 
