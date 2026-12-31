@@ -63,11 +63,11 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-netflix-december-2026-release-dates, 2027-movies-release-dates-calendar, mark-rober-schooled-netflix-release-date-january-1-2027]
+related: [3-body-problem-season-2-netflix-january-14-2027, 2027-movies-release-dates-calendar, mark-rober-schooled-netflix-release-date-january-1-2027]
 draft: false
 ---
 
-**Ginny & Georgia season 4 arrives on Netflix on Thursday, Jan. 21, 2027, according to TVLine, /Film and What's on Netflix.** 3 Body Problem season 2 comes a week earlier, on Jan. 14. We could not read a January list from Netflix itself, so these dates rest on the three outlets and can move.
+**Ginny & Georgia season 4 arrives on Netflix on Thursday, Jan. 21, 2027, according to TVLine, /Film and What's on Netflix.** [3 Body Problem season 2](/news/3-body-problem-season-2-netflix-january-14-2027/) comes a week earlier, on Jan. 14. We could not read a January list from Netflix itself, so these dates rest on the three outlets and can move.
 
 TVLine and /Film published their lists on Dec. 10, 2026. What's on Netflix posted on Dec. 28 and says "this list applies to Netflix in the United States."
 
@@ -121,7 +121,7 @@ Two other series arrive with two seasons at once: Gypsy Rose: Life After Lock Up
 The 29 titles that all three lists date Friday, Jan. 1:
 
 - [Mark Rober's Schooled!](/news/mark-rober-schooled-netflix-release-date-january-1-2027/)
-- The Twin, Atomic Blonde, Best in Show, Blade Runner 2049, The Change-Up and Get Hard
+- [The Twin](/news/the-twin-netflix-release-date-january-1-2027/), Atomic Blonde, Best in Show, Blade Runner 2049, The Change-Up and Get Hard
 - House Party, House Party 2 and House Party 3
 - Kingsman: The Secret Service, Kingsman: The Golden Circle and The King's Man
 - Knives Out and Madea's Family Reunion

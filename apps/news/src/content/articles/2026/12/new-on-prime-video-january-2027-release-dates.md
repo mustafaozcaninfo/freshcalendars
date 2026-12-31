@@ -93,7 +93,7 @@ related: [new-on-hbo-max-january-2027-release-dates, new-on-prime-video-december
 draft: false
 ---
 
-**Criminal, the Charlie Hunnam series, premieres on Prime Video on Wednesday, Jan. 13, 2027, with four episodes, Collider reported.** The last four arrive two weeks later. /Film and TV Guide give the same two dates.
+**[Criminal](/news/criminal-prime-video-release-date-january-13-2027/), the Charlie Hunnam series, premieres on Prime Video on Wednesday, Jan. 13, 2027, with four episodes, Collider reported.** The last four arrive two weeks later. /Film and TV Guide give the same two dates.
 
 Amazon's own January studio press page could not be read. The dates here rest on newsrooms, so they can change.
 

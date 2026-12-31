@@ -79,7 +79,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [midseason-tv-premiere-dates-2027-every-network-show, the-rookie-north-premiere-january-6-10pm-et-abc, ncis-return-date-january-12-2027-cbs]
+related: [midseason-tv-premiere-dates-2027-every-network-show, sheriff-country-return-date-january-8-2027-cbs, ncis-return-date-january-12-2027-cbs]
 downloads:
   - group: "Fire Country Season 5 Winter 2027 Watch Schedule printables"
     title: "Fire Country Season 5 Winter 2027 Watch Schedule"
@@ -92,7 +92,7 @@ downloads:
 draft: false
 ---
 
-Fire Country returns on Friday, Jan. 8, 2027, from 9 to 10 p.m. ET and PT on CBS, according to [the network's Dec. 14 release](https://www.paramountpressexpress.com/cbs-entertainment/shows/fire-country/releases/?view=113716-when-a-disaster-at-a-charity-cycling-event-puts-multiple-lives-at-risk-station-42-races-to-the-rescue-on-fire-country-friday-jan-8). Sheriff Country comes back the same night at 8 p.m. ET, per Paramount+'s CBS midseason schedule.
+Fire Country returns on Friday, Jan. 8, 2027, from 9 to 10 p.m. ET and PT on CBS, according to [the network's Dec. 14 release](https://www.paramountpressexpress.com/cbs-entertainment/shows/fire-country/releases/?view=113716-when-a-disaster-at-a-charity-cycling-event-puts-multiple-lives-at-risk-station-42-races-to-the-rescue-on-fire-country-friday-jan-8). [Sheriff Country](/news/sheriff-country-return-date-january-8-2027-cbs/) comes back the same night at 8 p.m. ET, per Paramount+'s CBS midseason schedule.
 
 | Jan. 8 show | ET | CT | MT | PT |
 |---|---|---|---|---|

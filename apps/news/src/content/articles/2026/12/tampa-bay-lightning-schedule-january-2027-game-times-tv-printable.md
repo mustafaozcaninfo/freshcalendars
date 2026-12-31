@@ -3,6 +3,7 @@ title: "Lightning Schedule January 2027: 12 Games, Bruins on TNT Jan. 18"
 description: "The Lightning play 12 games in January 2027, five at home, opening Jan. 2 against Buffalo. Every start in ET with U.S. and Canadian TV, plus a printable."
 type: news
 publishedAt: "2026-12-18T16:36:00-05:00"
+updatedAt: "2026-12-31T03:30:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["lightning schedule january 2027", "tampa bay lightning january 2027 games", "lightning games january 2027 tv"]
@@ -18,8 +19,8 @@ assets:
     group: nhl-2026-27
     title: "Lightning Schedule, January 2027"
     subtitle: "All 12 January games in Eastern Time, with U.S. and Canadian TV"
-    note: "Source: National Hockey League club schedule for Tampa Bay, January 2027, read Dec. 18, 2026. Times are Eastern Time (ET), converted from the feed's UTC start times. TV listings can change."
-    description: "All 12 Lightning games in January 2027 with Eastern Time start times, home or away and U.S. and Canadian TV, from the NHL schedule read Dec. 18, 2026."
+    note: "Source: National Hockey League club schedule for Tampa Bay, January 2027, read Dec. 31, 2026. Times are Eastern Time (ET), converted from the feed's UTC start times. TV listings can change."
+    description: "All 12 Lightning games in January 2027 with Eastern Time start times, home or away and U.S. and Canadian TV, from the NHL schedule read Dec. 31, 2026."
     alt: "Printable Lightning schedule for January 2027 listing 12 games with Eastern Time start times and TV channels"
     data:
       pick: "Result"
@@ -34,7 +35,7 @@ assets:
         - { start: "2027-01-16T20:30Z", title: "Senators at Lightning", detail: "Home, afternoon", channel: "The Spot; SN, TVAS (Canada)", airing: live, src: 1, quote: "OTT @ TBL startTimeUTC 2027-01-16 20:30:00Z SN CA N; TVAS CA N; The Spot US H" }
         - { start: "2027-01-18T18:30Z", title: "Lightning at Bruins", detail: "Away, national TV, afternoon", channel: "TNT, truTV, HBO Max; SN+ (Canada)", airing: live, src: 1, quote: "TBL @ BOS startTimeUTC 2027-01-18 18:30:00Z TNT US N; truTV US N; HBO MAX US N; SN+ CA N" }
         - { start: "2027-01-22T00:00Z", title: "Lightning at Devils", detail: "Away, Newark", channel: "The Spot", airing: live, src: 1, quote: "TBL @ NJD startTimeUTC 2027-01-22 00:00:00Z The Spot US A; MSGSN US H" }
-        - { start: "2027-01-23T17:30Z", title: "Lightning at Red Wings", detail: "Away, Detroit, midday", channel: "The Spot; SN, TVAS (Canada)", airing: live, src: 1, quote: "TBL @ DET startTimeUTC 2027-01-23 17:30:00Z SN CA N; TVAS CA N; The Spot US A; DSN US H" }
+        - { start: "2027-01-23T17:30Z", title: "Lightning at Red Wings", detail: "Away, Detroit, midday, national TV", channel: "NHL Network, The Spot; SN, TVAS (Canada)", airing: live, src: 1, quote: "TBL @ DET startTimeUTC 2027-01-23 17:30:00Z NHLN US N; SN CA N; TVAS CA N; The Spot US A; DSN US H" }
         - { start: "2027-01-27T00:00Z", title: "Kings at Lightning", detail: "Home", channel: "The Spot", airing: live, src: 1, quote: "LAK @ TBL startTimeUTC 2027-01-27 00:00:00Z The Spot US H; ABTV US A" }
         - { start: "2027-01-31T00:00Z", title: "Islanders at Lightning", detail: "Home", channel: "The Spot", airing: live, src: 1, quote: "NYI @ TBL startTimeUTC 2027-01-31 00:00:00Z The Spot US H; MSGSN US A" }
       unconfirmed:
@@ -52,31 +53,39 @@ hero:
 downloads:
   - group: "Lightning Schedule printables"
     title: "Lightning Schedule, January 2027"
-    description: "All 12 Lightning games in January 2027 with Eastern Time start times, home or away and U.S. and Canadian TV, from the NHL schedule read Dec. 18, 2026."
+    description: "All 12 Lightning games in January 2027 with Eastern Time start times, home or away and U.S. and Canadian TV, from the NHL schedule read Dec. 31, 2026."
     preview: ../../../../assets/news/nhl-2026-27/tampa-bay-lightning-schedule-january-2027.png
     alt: "Printable Lightning schedule for January 2027 listing 12 games with Eastern Time start times and TV channels"
     pdf: "/news/downloads/nhl-2026-27/tampa-bay-lightning-schedule-january-2027.pdf"
     png: "/news/downloads/nhl-2026-27/tampa-bay-lightning-schedule-january-2027.png"
     pages: 1
 summary:
-  - "The Tampa Bay Lightning play 12 games in January 2027, five at Benchmark International Arena and seven away, per the National Hockey League (NHL) club schedule read Dec. 18, 2026."
+  - "The Tampa Bay Lightning play 12 games in January 2027, five at Benchmark International Arena and seven away, per the National Hockey League (NHL) club schedule read Dec. 31, 2026."
   - "The month opens Sat., Jan. 2, against Buffalo (7 p.m. ET) and closes Sat., Jan. 30, against the New York Islanders (7 p.m. ET)."
-  - "One game has a national U.S. listing: Mon., Jan. 18, at Boston (TNT, truTV, HBO Max, 1:30 p.m. ET)."
+  - "Two games have a national U.S. listing: Mon., Jan. 18, at Boston (TNT, truTV, HBO Max) and Sat., Jan. 23, at Detroit (NHL Network)."
   - "Jan. 5, 7, 9 and 11 are four straight road games at Seattle, Vancouver, Calgary and Edmonton."
 faq:
   - q: "Which Lightning games are on national TV in January 2027?"
-    a: "One in the U.S. feed: Mon., Jan. 18, at Boston at 1:30 p.m. ET on TNT, truTV and HBO Max. The feed lists the other 11 games on regional channels in the U.S."
+    a: "Two in the U.S. feed: Mon., Jan. 18, at Boston at 1:30 p.m. ET on TNT, truTV and HBO Max, and Sat., Jan. 23, at Detroit at 12:30 p.m. ET on NHL Network."
   - q: "Do the Lightning play back-to-back games in January 2027?"
     a: "No, our count from the feed finds none. Every game has at least one day off before the next."
   - q: "What time are the Lightning western games in January 2027?"
-    a: "Jan. 5 at Seattle starts at 9:40 p.m. ET (6:40 p.m. Pacific Time), Jan. 7 at Vancouver at 9 p.m. ET (6 p.m. Pacific Time), Jan. 9 at Calgary at 3:30 p.m. ET (1:30 p.m. Mountain Time) and Jan. 11 at Edmonton at 8:30 p.m. ET (6:30 p.m. Mountain Time)."
+    a: "Jan. 5 at Seattle starts at 9:40 p.m. ET (6:40 p.m. in Seattle), Jan. 7 at Vancouver at 9 p.m. ET (7 p.m. in Vancouver), Jan. 9 at Calgary at 3:30 p.m. ET (2:30 p.m. in Calgary) and Jan. 11 at Edmonton at 8:30 p.m. ET (7:30 p.m. in Edmonton)."
   - q: "Can the Lightning TV listings change?"
-    a: "Yes. The feed lists broadcasters as of Dec. 18, 2026, and they can change, so check NHL.com on game day."
+    a: "Yes. The feed lists broadcasters as of Dec. 31, 2026, and they can change, so check NHL.com on game day."
 sources:
   - title: "Tampa Bay Lightning club schedule, January 2027 (NHL web API)"
     url: "https://api-web.nhle.com/v1/club-schedule/TBL/month/2027-01"
     publisher: "National Hockey League"
-    date: "2026-12-18"
+    date: "2026-12-31"
+  - title: "Alberta's new time system (ABT)"
+    url: "https://www.alberta.ca/albertas-new-time-system"
+    publisher: "Government of Alberta"
+    date: "2026-12-31"
+  - title: "B.C.'s new time zone (Pacific time)"
+    url: "https://www2.gov.bc.ca/gov/content/governments/celebrating-british-columbia/daylight-saving-time"
+    publisher: "Government of British Columbia"
+    date: "2026-10-30"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -90,7 +99,7 @@ draft: false
 
 ## Lightning game times and TV for every January game
 
-The source is the NHL's club schedule feed for Tampa Bay, read Dec. 18, 2026. It gives each start in UTC. We converted the times to ET, which is Tampa time, and calculated the weekdays. Network names are as the feed lists them. The Spot is the Lightning's regional channel in the U.S. feed, and the U.S. column leaves out the opponents' regional channels. Sportsnet (SN), SN1, SN+ and Télé-Diffuseurs Associés (TVA) Sports (TVAS), TVAS2 are Canadian networks. Turner Network Television (TNT), truTV and HBO Max carry the Jan. 18 game.
+The source is the NHL's club schedule feed for Tampa Bay, read Dec. 31, 2026. It gives each start in UTC. We converted the times to ET, which is Tampa time, and calculated the weekdays. Network names are as the feed lists them. The Spot is the Lightning's regional channel in the U.S. feed, and the U.S. column leaves out the opponents' regional channels. Sportsnet (SN), SN1, SN+ and Télé-Diffuseurs Associés (TVA) Sports (TVAS), TVAS2 are Canadian networks. Turner Network Television (TNT), truTV, HBO Max and NHL Network (NHLN) carry the national games.
 
 | Date | Game | Venue | Home or away | Time (ET) | TV in the U.S. | TV in Canada |
 |---|---|---|---|---|---|---|
@@ -103,21 +112,21 @@ The source is the NHL's club schedule feed for Tampa Bay, read Dec. 18, 2026. It
 | Sat., Jan. 16 | Senators at Lightning | Benchmark International Arena | Home | 3:30 p.m. | The Spot | SN, TVAS |
 | Mon., Jan. 18 | Lightning at Bruins | TD Garden | Away | 1:30 p.m. | TNT, truTV, HBO Max | SN+ |
 | Thu., Jan. 21 | Lightning at Devils | Prudential Center | Away | 7 p.m. | The Spot | None listed |
-| Sat., Jan. 23 | Lightning at Red Wings | Little Caesars Arena | Away | 12:30 p.m. | The Spot | SN, TVAS |
+| Sat., Jan. 23 | Lightning at Red Wings | Little Caesars Arena | Away | 12:30 p.m. | NHL Network, The Spot | SN, TVAS |
 | Tue., Jan. 26 | Kings at Lightning | Benchmark International Arena | Home | 7 p.m. | The Spot | None listed |
 | Sat., Jan. 30 | Islanders at Lightning | Benchmark International Arena | Home | 7 p.m. | The Spot | None listed |
 
 On Jan. 7 the feed lists only a Canucks home-market channel, so no Canadian national listing is counted.
 
-## Lightning at Boston on national TV, Jan. 18
+## Lightning on TNT and NHL Network: Jan. 18 and 23
 
-The feed marks one Lightning game with a national U.S. listing. Monday, Jan. 18, is Martin Luther King Jr. Day, and the Lightning are at TD Garden against the Bruins at 1:30 p.m. ET on TNT, truTV and HBO Max. SN+ carries it in Canada. The Bruins side is in our [Bruins January schedule](/news/boston-bruins-schedule-january-2027-game-times-tv-printable/). The other 11 games show only regional listings in the U.S.
+The feed marks two Lightning games with a national U.S. listing. Monday, Jan. 18, is Martin Luther King Jr. Day, and the Lightning are at TD Garden against the Bruins at 1:30 p.m. ET on TNT, truTV and HBO Max. SN+ carries it in Canada. The Bruins side is in our [Bruins January schedule](/news/boston-bruins-schedule-january-2027-game-times-tv-printable/). Saturday, Jan. 23, is the Lightning at Detroit at 12:30 p.m. ET on NHL Network, with The Spot also listed. The other 10 games show only regional listings in the U.S.
 
 In Canada, the feed gives a national listing to six games: Jan. 5 (TVAS), Jan. 9 (SN1), Jan. 11 (SN+ and TVAS2), Jan. 16 (SN and TVAS), Jan. 18 (SN+) and Jan. 23 (SN and TVAS). The other six have none.
 
 ## Lightning road trip through Seattle and Western Canada, Jan. 5-11
 
-After the Jan. 2 opener at home, the Lightning play four straight road games: Tuesday, Jan. 5, at Seattle, Thursday, Jan. 7, at Vancouver, Saturday, Jan. 9, at Calgary and Monday, Jan. 11, at Edmonton. In our conversion the starts are 9:40 p.m. ET (6:40 p.m. Pacific Time, PT), 9 p.m. ET (6 p.m. PT), 3:30 p.m. ET (1:30 p.m. Mountain Time, MT) and 8:30 p.m. ET (6:30 p.m. MT). The Jan. 5 game is the latest start of the month in ET. The Edmonton game is in our [Oilers January schedule](/news/edmonton-oilers-schedule-january-2027-game-times-tv-printable/).
+After the Jan. 2 opener at home, the Lightning play four straight road games: Tuesday, Jan. 5, at Seattle, Thursday, Jan. 7, at Vancouver, Saturday, Jan. 9, at Calgary and Monday, Jan. 11, at Edmonton. In ET and local time, the starts are 9:40 p.m. ET (6:40 p.m. in Seattle), 9 p.m. ET (7 p.m. in Vancouver), 3:30 p.m. ET (2:30 p.m. in Calgary) and 8:30 p.m. ET (7:30 p.m. in Edmonton). Vancouver is an hour ahead of Seattle because British Columbia stayed seven hours behind Coordinated Universal Time (UTC) instead of turning clocks back on Nov. 1, 2026, while Seattle is on standard time. Alberta did not turn back either. The Jan. 5 game is the latest start of the month in ET. The Edmonton game is in our [Oilers January schedule](/news/edmonton-oilers-schedule-january-2027-game-times-tv-printable/).
 
 Three more road games follow later: Jan. 18 at Boston, Jan. 21 at New Jersey in Newark (see our [Devils January schedule](/news/new-jersey-devils-schedule-january-2027-game-times-tv-printable/)) and Jan. 23 at Detroit, 12:30 p.m. ET, the earliest start of the month.
 
