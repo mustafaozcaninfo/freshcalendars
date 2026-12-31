@@ -63,7 +63,8 @@
   var ok=isProduct || /^\/(articles|categories|brands)\//.test(path);
   if(!ok) return;
   var phone=window.matchMedia && matchMedia('(max-width:640px)').matches;
-  if(isProduct && phone) return;
+  /* Not on phones: on category pages and guides its close button was the most tapped thing there (Clarity, Dec. 24-31, 2026). */
+  if(phone) return;
   /* Since Dec. 11, 2026 the sticky buy bar also shows on wide screens ("fc-dock" below), so the product card would repeat it. */
   if(isProduct && document.querySelector('[data-cr-dock]') && 'IntersectionObserver' in window) return;
   function ev(name,p){ try{ if(window.gtag) gtag('event',name,p||{}); }catch(e){} }
@@ -238,5 +239,20 @@
       if(s.textContent.indexOf('"'+u+'"')>-1) s.textContent=s.textContent.split('"'+u+'"').join('"'+full[u]+'"');
     });
   });
+})();
+</script>
+<script>
+(function(){
+  /* Category pages open on the products: the kinds stay in one row (two on wide screens) and the intro on two lines until asked for. All links stay in the HTML. */
+  function toggle(cls,host,box,more,less){
+    var b=document.createElement('button'); b.type='button'; b.className=cls; b.textContent=more; b.setAttribute('aria-expanded','false');
+    b.addEventListener('click',function(){ var o=box.classList.toggle('is-open'); b.textContent=o?less:more; b.setAttribute('aria-expanded',String(o)); if(!o) box.scrollLeft=0; });
+    host.appendChild(b);
+  }
+  var chips=document.querySelector('.cr-band--head~div .cr-chips'), n=chips?chips.children.length:0;
+  if(n>(matchMedia('(min-width:768px)').matches?12:3)) toggle('fc-types',chips.closest('.flow-root'),chips,'Show all '+n+' types','Show fewer types');
+  var intro=document.querySelector('.fs-category-intro'), prose=intro&&intro.querySelector('.prose');
+  if(prose && !intro.querySelector('.fs-intro__more') && prose.scrollHeight>prose.clientHeight+4) toggle('fc-more',prose.parentNode,intro,'Read more','Read less');
+  document.querySelectorAll('a[href*="facebook.com/freshcalendars"],a[href*="pinterest.com/freshcalendarscom"]').forEach(function(a){ if(!a.textContent.trim() && !a.getAttribute('aria-label')) a.setAttribute('aria-label','Fresh Calendars on '+(/facebook/.test(a.href)?'Facebook':'Pinterest')); });
 })();
 </script>
