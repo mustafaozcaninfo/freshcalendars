@@ -1,9 +1,9 @@
 ---
 title: "Is GO Transit Free on New Year's Eve 2026? Yes, 7 p.m. to 8 a.m."
-description: "GO Transit is free from 7 p.m. Dec. 31 to 8 a.m. Jan. 1, 2027. The last train from Union Station on all 7 lines, plus a printable sheet."
+description: "GO Transit is free from 7 p.m. Dec. 31 to 8 a.m. Jan. 1, 2027. Last Union Station trains on all 7 GO lines and UP Express, plus a printable sheet."
 type: news
 publishedAt: "2026-12-05T19:40:00-05:00"
-updatedAt: "2026-12-28T12:58:00-05:00"
+updatedAt: "2026-12-30T21:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
@@ -19,13 +19,13 @@ assets:
     group: go-transit-new-years-eve-2026
     title: "GO Transit New Year's Eve 2026 Last Trains from Union Station"
     subtitle: "Free GO service from 7 p.m. Dec. 31, 2026 to 8 a.m. Jan. 1, 2027"
-    note: "Source: GO Transit, 2026 New Year's Eve Ride GO for Free (read Dec. 5, 2026). Tap on and off as usual with your fare card. GO buses run a modified schedule on Dec. 31."
-    description: "One-page GO Transit New Year's Eve 2026 sheet: free service hours and the last train from Union Station on Lakeshore West and East, Milton, Kitchener, Richmond Hill, Barrie and Stouffville."
-    alt: "Printable GO Transit New Year's Eve 2026 table with the last train from Union Station on each of the seven GO lines"
+    note: "Source: GO Transit, 2026 New Year's Eve Ride GO for Free; Metrolinx, Special holiday service on GO & UP including free travel on NYE (Dec. 4, 2026). Checked Dec. 30, 2026. Tap on and off as usual. GO buses run a modified schedule on Dec. 31."
+    description: "One-page GO Transit New Year's Eve 2026 sheet: free GO hours and last Union Station trains on Lakeshore West and East, Milton, Kitchener, Richmond Hill, Barrie, Stouffville and UP Express."
+    alt: "Printable GO Transit New Year's Eve 2026 table with the last train from Union Station on each of the seven GO lines and UP Express"
     data:
       columns:
-        - { key: line, label: "GO line" }
-        - { key: last, label: "Last train from Union Station (GO)" }
+        - { key: line, label: "Line" }
+        - { key: last, label: "Last train from Union Station" }
       rows:
         - cells: { line: "Lakeshore West", last: "Fri., Jan. 1, 2027, 7:47 a.m." }
           src: 1
@@ -48,9 +48,12 @@ assets:
         - cells: { line: "Stouffville", last: "Fri., Jan. 1, 2027, 3:01 a.m." }
           src: 1
           quote: "Stouffville: 3:01 a.m. (Jan 1, 2027)"
-      note: "Free service starts after 7 p.m. on Thu., Dec. 31, 2026 and ends at 8 a.m. on Fri., Jan. 1, 2027. Check the departure board for your stop."
+        - cells: { line: "UP Express", last: "Fri., Jan. 1, 2027, 3:45 a.m." }
+          src: 7
+          quote: "The last train will depart Union Station at 3:45 a.m."
+      note: "Free GO service starts after 7 p.m. on Thu., Dec. 31, 2026 and ends at 8 a.m. on Fri., Jan. 1, 2027. UP Express is free starting at 7 p.m. on Dec. 31. Check the departure board for your stop."
       unconfirmed:
-        - { label: "UP Express free service", why: "Not mentioned on the GO page as of Dec. 5, 2026" }
+        - { label: "Last UP Express train from Pearson Airport", why: "Not stated in Metrolinx's release" }
 hero:
   src: ../../../../assets/news/is-go-transit-free-new-years-eve-2026-last-trains-union-station/is-go-transit-free-new-years-eve-2026-last-trains-union-station.webp
   alt: "GO trains on the tracks east of Union Station in downtown Toronto, for GO Transit free New Year's Eve 2026 service"
@@ -66,7 +69,7 @@ summary:
   - "GO Transit service is free after 7 p.m. on Dec. 31, 2026 until 8 a.m. on Jan. 1, 2027, per GO Transit's New Year's Eve page."
   - "GO lists extra late-night trains on every line; the last Union Station departures run from 1:15 a.m. (Richmond Hill) to 7:50 a.m. (Lakeshore East) on Jan. 1."
   - "Riders who pay with the electronic fare card (PRESTO) should tap on and off as usual; GO buses run a modified schedule on Dec. 31."
-  - "The Toronto Transit Commission (TTC) is free from 7 p.m. on Dec. 31 to 8 a.m. on Jan. 1; UP Express free service is not announced."
+  - "The Toronto Transit Commission (TTC) is free from 7 p.m. on Dec. 31 to 8 a.m. on Jan. 1; UP Express is also free starting at 7 p.m. on Dec. 31."
 faq:
   - q: "Do I still tap PRESTO on GO Transit on New Year's Eve?"
     a: "Yes. GO asks PRESTO riders to tap on and off as usual. The fare shows $0, and the taps help GO plan service."
@@ -101,6 +104,14 @@ sources:
     url: "https://www.translink.ca/rider-guide/holiday-guide"
     publisher: "TransLink"
     date: "2026-12-05"
+  - title: "Special holiday service on GO & UP including free travel on NYE"
+    url: "https://www.metrolinx.com/en/news/special-holiday-service-on-go-and-up-including-free-travel-on-nye"
+    publisher: "Metrolinx"
+    date: "2026-12-04"
+  - title: "UP Express"
+    url: "https://www.upexpress.com/"
+    publisher: "UP Express (Metrolinx)"
+    date: "2026-12-30"
 internalLinks:
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
@@ -110,17 +121,17 @@ related: [new-years-eve-2026-canada-fireworks-calgary-niagara-falls-montreal, ne
 downloads:
   - group: "GO Transit New Year's Eve 2026 Last Trains from Union Station printables"
     title: "GO Transit New Year's Eve 2026 Last Trains from Union Station"
-    description: "One-page GO Transit New Year's Eve 2026 sheet: free service hours and the last train from Union Station on Lakeshore West and East, Milton, Kitchener, Richmond Hill, Barrie and Stouffville."
+    description: "One-page GO Transit New Year's Eve 2026 sheet: free GO hours and last Union Station trains on Lakeshore West and East, Milton, Kitchener, Richmond Hill, Barrie, Stouffville and UP Express."
     preview: ../../../../assets/news/go-transit-new-years-eve-2026/go-transit-new-years-eve-2026-last-trains.png
-    alt: "Printable GO Transit New Year's Eve 2026 table with the last train from Union Station on each of the seven GO lines"
+    alt: "Printable GO Transit New Year's Eve 2026 table with the last train from Union Station on each of the seven GO lines and UP Express"
     pdf: "/news/downloads/go-transit-new-years-eve-2026/go-transit-new-years-eve-2026-last-trains.pdf"
     png: "/news/downloads/go-transit-new-years-eve-2026/go-transit-new-years-eve-2026-last-trains.png"
     pages: 1
   - group: "GO Transit New Year's Eve 2026 Last Trains from Union Station printables"
     title: "GO Transit New Year's Eve 2026 Last Trains from Union Station (A4)"
-    description: "One-page GO Transit New Year's Eve 2026 sheet: free service hours and the last train from Union Station on Lakeshore West and East, Milton, Kitchener, Richmond Hill, Barrie and Stouffville. A4 paper."
+    description: "One-page GO Transit New Year's Eve 2026 sheet: free GO hours and last Union Station trains on Lakeshore West and East, Milton, Kitchener, Richmond Hill, Barrie, Stouffville and UP Express. A4 paper."
     preview: ../../../../assets/news/go-transit-new-years-eve-2026/go-transit-new-years-eve-2026-last-trains-a4.png
-    alt: "Printable GO Transit New Year's Eve 2026 table with the last train from Union Station on each of the seven GO lines, A4"
+    alt: "Printable GO Transit New Year's Eve 2026 table with the last train from Union Station on each of the seven GO lines and UP Express, A4"
     pdf: "/news/downloads/go-transit-new-years-eve-2026/go-transit-new-years-eve-2026-last-trains-a4.pdf"
     png: "/news/downloads/go-transit-new-years-eve-2026/go-transit-new-years-eve-2026-last-trains-a4.png"
     pages: 1
@@ -131,9 +142,9 @@ draft: false
 
 ## When is the last GO train from Union Station on New Year's Eve?
 
-All seven times below are for Friday, Jan. 1, 2027, as [GO Transit lists them](https://www.gotransit.com/nyeservice). They are the last train from Union Station on each line, not the full late-night timetable.
+All times below are for Friday, Jan. 1, 2027. The seven GO line times are as [GO Transit lists them](https://www.gotransit.com/nyeservice), and the UP Express time is from [Metrolinx's release](https://www.metrolinx.com/en/news/special-holiday-service-on-go-and-up-including-free-travel-on-nye). They are the last train from Union Station on each line, not the full late-night timetable.
 
-| GO line | Last train from Union Station listed by GO |
+| Line | Last train from Union Station |
 |---|---|
 | [Lakeshore West](https://www.gotransit.com/nyeservice) | 7:47 a.m. |
 | [Lakeshore East](https://www.gotransit.com/nyeservice) | 7:50 a.m. |
@@ -142,8 +153,9 @@ All seven times below are for Friday, Jan. 1, 2027, as [GO Transit lists them](h
 | [Richmond Hill](https://www.gotransit.com/nyeservice) | 1:15 a.m. |
 | [Barrie](https://www.gotransit.com/nyeservice) | 2:54 a.m. |
 | [Stouffville](https://www.gotransit.com/nyeservice) | 3:01 a.m. |
+| [UP Express](https://www.metrolinx.com/en/news/special-holiday-service-on-go-and-up-including-free-travel-on-nye) | 3:45 a.m. |
 
-Richmond Hill has the earliest last train and Lakeshore East the latest. Departures between 7 p.m. and these times are not listed in this story; use the GO schedule or the departure board at your station. A [free printable](#print-the-go-transit-new-years-eve-sheet) carries the same seven rows.
+Richmond Hill has the earliest last train and Lakeshore East the latest. Departures between 7 p.m. and these times are not listed in this story; use the GO schedule or the departure board at your station. A [free printable](#print-the-go-transit-new-years-eve-sheet) carries the same eight rows.
 
 ## How does free GO service work on New Year's Eve?
 
@@ -151,7 +163,9 @@ GO's page says: "Enjoy free GO Transit service after 7 p.m. on December 31, 2026
 
 Riders who pay with the electronic fare card (PRESTO) should tap on and off as usual. The fare shows $0, and the taps help GO plan service.
 
-GO buses run on a modified schedule on Dec. 31. GO asks riders to check departure boards, and no bus times are listed in this story. UP Express is not mentioned on GO's page, so free UP Express service is not announced for 2026.
+GO buses run on a modified schedule on Dec. 31. GO asks riders to check departure boards, and no bus times are listed in this story.
+
+UP Express is free from 7 p.m. on Dec. 31, [Metrolinx said on Dec. 4, 2026](https://www.metrolinx.com/en/news/special-holiday-service-on-go-and-up-including-free-travel-on-nye). Late-night trains leave Union Station every 30 minutes beginning at 1:15 a.m. on Jan. 1, and the last one leaves at 3:45 a.m. The [UP Express website](https://www.upexpress.com/) also lists free rides starting at 7 p.m.
 
 ## What schedule does GO run on Christmas and New Year's Day?
 
@@ -182,4 +196,4 @@ Fireworks times and places are in the story on [New Year's Eve 2026 fireworks in
 
 ## Print the GO Transit New Year's Eve sheet
 
-The one-page sheet lists the free service hours and the last Union Station train on each of the seven lines. The [printable yearly calendar](/printable-yearly-calendar.html) covers 2027 planning.
+The one-page sheet lists the free service hours and the last Union Station train on each of the seven GO lines and on UP Express. The [printable yearly calendar](/printable-yearly-calendar.html) covers 2027 planning.
