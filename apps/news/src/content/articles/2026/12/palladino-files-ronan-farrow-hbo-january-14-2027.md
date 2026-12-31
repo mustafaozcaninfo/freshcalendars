@@ -24,7 +24,7 @@ assets:
     data:
       pick: "Watched"
       events:
-        - { start: "2027-01-14T21:00-05:00", title: "Episodes 1 and 2", detail: "Next: episodes 3 and 4 on Thu., Jan. 21", channel: "HBO", stream: "HBO Max", airing: eastern, src: 1, quote: "debuts Thursday, January 14 at 9:00 p.m. ET/PT on HBO." }
+        - { start: "2027-01-14T21:00-05:00", title: "Episodes 1 and 2", detail: "Episodes 3 and 4 follow on Thu., Jan. 21", channel: "HBO", stream: "HBO Max", airing: eastern, src: 1, quote: "debuts Thursday, January 14 at 9:00 p.m. ET/PT on HBO." }
         - { start: "2027-01-28T21:00-05:00", title: "Episodes 5 and 6", detail: "Series finale night", channel: "HBO", stream: "HBO Max", airing: eastern, src: 1, quote: ["concluding with episodes five and six on Thursday, January 28.", "debuts Thursday, January 14 at 9:00 p.m. ET/PT on HBO."] }
       fill:
         title: "Tick list: six episodes"
