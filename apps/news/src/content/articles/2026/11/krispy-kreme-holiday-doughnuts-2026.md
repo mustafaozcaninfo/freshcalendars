@@ -92,7 +92,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [krispy-kreme-day-of-the-dozens-2026-december-12, dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu, crumbl-cookie-flavors-this-week-december-14-20-2026]
+related: [krispy-kreme-day-of-the-dozens-2026-december-12, dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu, krispy-kreme-new-years-deal-2027-two-dozen-for-20-27]
 downloads:
   - group: "Krispy Kreme Holiday Menu 2026 Checklist printables"
     title: "Krispy Kreme Holiday Menu 2026 Checklist"
@@ -105,7 +105,7 @@ downloads:
 draft: false
 ---
 
-**Krispy Kreme's 2026 holiday doughnuts and Sugar Cookie Latte are available from Tuesday, Nov. 3, 2026, through Monday, Jan. 4, 2027, at participating shops, according to the company's holiday page.** The page prints the window as "Tuesday, 11/03 thru Monday, 1/04/27!" and repeats it as "available November 3, 2026 through January 4, 2027 at participating shops."
+**Krispy Kreme's 2026 holiday doughnuts and Sugar Cookie Latte are available from Tuesday, Nov. 3, 2026, through Monday, Jan. 4, 2027, at participating shops, according to the company's holiday page.** The page prints the window as "Tuesday, 11/03 thru Monday, 1/04/27!" and repeats it as "available November 3, 2026 through January 4, 2027 at participating shops." Through Jan. 1, there is also a [Krispy Kreme New Year's deal of two dozen for $20.27](/news/krispy-kreme-new-years-deal-2027-two-dozen-for-20-27/).
 
 ## Krispy Kreme holiday menu 2026, item by item
 
