@@ -1,9 +1,12 @@
 {
   "v": 3,
   "kit": "holiday-planner",
-  "hash": "d262ed79b40211eb",
+  "hash": "cbbccf25563f38fa",
   "files": [
     "/news/downloads/rose-parade-2027/rose-parade-2027-postponement-status.pdf"
   ],
-  "computed": []
+  "computed": [
+    "January 1",
+    "January 2"
+  ]
 }
