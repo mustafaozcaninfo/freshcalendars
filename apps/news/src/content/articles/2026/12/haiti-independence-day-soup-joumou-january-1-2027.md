@@ -52,7 +52,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [is-new-years-eve-a-state-holiday-2026-states-closed-december-31, coming-of-age-day-2027-japan-january-11-monday, cracker-barrel-new-years-2027-pancakes-black-eyed-peas-hours]
+related: [first-night-boston-2026-new-years-eve-fireworks-times-schedule, is-new-years-eve-a-state-holiday-2026-states-closed-december-31, coming-of-age-day-2027-japan-january-11-monday]
 assets:
   overlay: false
   kicker: "Haiti Independence Day 2027"

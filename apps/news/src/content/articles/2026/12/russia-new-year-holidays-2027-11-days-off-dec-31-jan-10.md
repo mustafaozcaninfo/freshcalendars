@@ -53,7 +53,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [orthodox-christmas-2027-january-7-three-kings-day-january-6, easter-dates-2027-2036-orthodox-easter, federal-holidays-2027-observed-dates-list]
+related: [round-fruits-new-year-2027-filipino-media-noche, orthodox-christmas-2027-january-7-three-kings-day-january-6, easter-dates-2027-2036-orthodox-easter]
 assets:
   overlay: false
   kicker: "Russia holidays 2027"
@@ -81,7 +81,7 @@ assets:
       columns: ["What happens", "Also in the calendar"]
       rows:
         - date: "2026-12-31"
-          cells: { "What happens": "The 11-day break begins", "Also in the calendar": { text: "This day off was moved from Sunday, Jan. 3", src: 2 } }
+          cells: { "What happens": "The 11-day break begins", "Also in the calendar": { text: "Day off moved from Sunday, Jan. 3", src: 2 } }
           src: 3
           quote: "Next year's New Year's break will last 11 days, from December 31, 2026, through January 10, 2027."
         - date: "2027-01-10"

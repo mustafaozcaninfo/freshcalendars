@@ -82,7 +82,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [times-square-ball-drop-2026-time-how-to-watch-time-zones, new-years-countdown-2027-midnight-every-time-zone, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour]
+related: [tracker-cbs-return-date-january-17-2027, times-square-ball-drop-2026-time-how-to-watch-time-zones, new-years-countdown-2027-midnight-every-time-zone]
 draft: false
 ---
 

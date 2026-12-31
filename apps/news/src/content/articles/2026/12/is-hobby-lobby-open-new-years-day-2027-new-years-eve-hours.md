@@ -85,7 +85,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours, grocery-stores-open-new-years-day-2027-by-chain, hobby-lobby-christmas-clearance-2026]
+related: [is-post-office-open-new-years-eve-2026-new-years-day-2027-mail, disney-world-new-years-eve-2026-fireworks-times-by-park, is-hobby-lobby-open-christmas-day-2026-christmas-eve-hours]
 draft: false
 ---
 

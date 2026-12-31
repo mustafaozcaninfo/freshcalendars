@@ -11,6 +11,15 @@ hero:
   alt: "13 Questions for New Year's Eve: tiles reading 1907 First ball drop, 1788 Burns sends the song, 1752 11 days omitted"
   title: "New Year's Eve, Dec. 31, 2026"
   caption: "The Times Square Ball, Auld Lang Syne and the 1752 calendar change."
+downloads:
+  - group: "New Year's Eve Trivia Quiz 2026 printables"
+    title: "New Year's Eve Trivia Quiz 2026"
+    description: "A New Year's Eve 2026 trivia quiz with 13 questions on the Times Square Ball, the 1752 calendar change, Auld Lang Syne and football."
+    preview: ../../../../assets/news/new-years-eve-trivia-2026/new-years-eve-trivia-quiz-2026.png
+    alt: "Printable New Year's Eve 2026 trivia quiz with 13 questions and an answer strip"
+    pdf: "/news/downloads/new-years-eve-trivia-2026/new-years-eve-trivia-quiz-2026.pdf"
+    png: "/news/downloads/new-years-eve-trivia-2026/new-years-eve-trivia-quiz-2026.png"
+    pages: 1
 summary:
   - "The Times Square Ball made its first descent in 1907. That first ball was 5 feet wide and weighed 700 pounds, according to the Times Square Alliance."
   - "Robert Burns sent Auld Lang Syne to the Scots Musical Museum in 1788, according to Scotland.org."
@@ -39,7 +48,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-eve-2026-printables-bingo-resolution-cards, new-years-countdown-2027-midnight-every-time-zone, new-years-eve-2026-moon-phase-moonrise-time-midnight-new-york]
+related: [no-spend-january-2027-printable-tracker, new-years-eve-party-checklist-2026-printable-hosting-timeline, new-years-eve-2026-printables-bingo-resolution-cards]
 draft: false
 assets:
   overlay: false

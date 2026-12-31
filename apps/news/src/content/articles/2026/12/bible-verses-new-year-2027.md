@@ -59,7 +59,7 @@ internalLinks:
     label: "Printable yearly calendar for 2027"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [new-years-eve-2026-printables-bingo-resolution-cards, new-years-countdown-2027-midnight-every-time-zone, lunar-new-year-2027-year-of-the-goat]
+related: [auld-lang-syne-lyrics-and-meaning-2027, new-years-eve-2026-printables-bingo-resolution-cards, new-years-countdown-2027-midnight-every-time-zone]
 draft: false
 assets:
   overlay: false

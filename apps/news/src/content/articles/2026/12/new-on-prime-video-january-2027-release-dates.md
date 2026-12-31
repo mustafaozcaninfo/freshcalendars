@@ -89,7 +89,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-prime-video-december-2026-release-dates, new-on-netflix-january-2027-release-dates, video-game-release-dates-january-2027]
+related: [new-on-hbo-max-january-2027-release-dates, new-on-prime-video-december-2026-release-dates, new-on-netflix-january-2027-release-dates]
 draft: false
 ---
 

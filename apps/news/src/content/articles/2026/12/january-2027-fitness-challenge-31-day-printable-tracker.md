@@ -93,7 +93,7 @@ internalLinks:
     label: "January printable calendars"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly planner"
-related: [2027-habit-tracker-printable, january-2027-reset-planner-printable, january-2027-calendar-printable]
+related: [2026-year-in-review-worksheet-printable, 2027-habit-tracker-printable, january-2027-reset-planner-printable]
 draft: false
 ---
 

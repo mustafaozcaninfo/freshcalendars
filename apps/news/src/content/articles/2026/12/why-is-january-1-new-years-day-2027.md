@@ -49,7 +49,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January printable calendars"
-related: [calendar-act-1752-eleven-days-skipped, why-does-february-have-28-days, 2027-in-roman-numerals-mmxxvii-year-chart]
+related: [what-color-to-wear-new-years-eve-2027-by-country, calendar-act-1752-eleven-days-skipped, why-does-february-have-28-days]
 assets:
   overlay: false
   kicker: "New Year's Day 2027"

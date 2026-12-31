@@ -95,7 +95,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-disney-plus-december-2026-release-dates, new-on-hulu-december-2026-release-dates, new-on-netflix-january-2027-release-dates]
+related: [backstreet-boys-new-years-eve-2026-sphere-las-vegas-time, new-on-disney-plus-december-2026-release-dates, new-on-hulu-december-2026-release-dates]
 draft: false
 ---
 

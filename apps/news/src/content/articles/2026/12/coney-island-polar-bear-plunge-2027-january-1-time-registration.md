@@ -60,7 +60,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [lewes-polar-bear-plunge-2027-february-7, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour, mummers-parade-2027-start-time-route-tv]
+related: [bible-verses-new-year-2027, lewes-polar-bear-plunge-2027-february-7, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour]
 assets:
   overlay: false
   kicker: "Coney Island Plunge, Jan. 1, 2027"

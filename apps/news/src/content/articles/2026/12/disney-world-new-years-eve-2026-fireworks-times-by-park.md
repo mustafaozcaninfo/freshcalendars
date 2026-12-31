@@ -100,7 +100,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [new-years-eve-fireworks-2026-times-by-city, disney-universal-christmas-2026-dates-epcot-disneyland-universal-holidays, disney-ride-closures-january-2027-disneyland-disney-world]
+related: [department-stores-open-new-years-eve-day-2027-kohls-macys-hours, new-years-eve-fireworks-2026-times-by-city, disney-universal-christmas-2026-dates-epcot-disneyland-universal-holidays]
 draft: false
 ---
 

@@ -37,7 +37,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year’s Day?"
-related: [new-years-countdown-2027-midnight-every-time-zone, new-years-eve-2026-printables-bingo-resolution-cards, stamp-prices-2027-usps-no-january-increase-canada-post-2-dollar-stamp]
+related: [coney-island-polar-bear-plunge-2027-january-1-time-registration, new-years-countdown-2027-midnight-every-time-zone, new-years-eve-2026-printables-bingo-resolution-cards]
 draft: false
 assets:
   noKit: "A collection of greeting messages has no dates, deadlines or schedule for a holiday kit to hold."

@@ -56,7 +56,7 @@ internalLinks:
     label: "April 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [lunar-new-year-2027-year-of-the-goat, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour, whats-open-new-years-day-2027-uk]
+related: [happy-new-year-2027-wishes-messages-cards-postage, lunar-new-year-2027-year-of-the-goat, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour]
 assets:
   overlay: false
   kicker: "India New Year dates 2027"

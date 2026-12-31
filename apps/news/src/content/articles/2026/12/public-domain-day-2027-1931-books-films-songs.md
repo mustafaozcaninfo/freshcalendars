@@ -54,7 +54,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [2027-movies-release-dates-calendar, cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve, hallmark-winter-escape-2027-movies-schedule-saturdays-8pm-et]
+related: [new-on-prime-video-january-2027-release-dates, 2027-movies-release-dates-calendar, cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve]
 draft: false
 ---
 

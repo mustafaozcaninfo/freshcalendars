@@ -12,7 +12,8 @@ assets:
   date: "2026-12-31"
   card: { top: "Thu., Dec. 31, festival starts", big: "7 p.m. ET", bottom: "Drone show at midnight" }
   art:
-    kind: timeline
+    kind: list
+    palette: 4
     title: "Peach Drop 2026: 7 p.m. start"
     dek: "Drones stand in for the lighted peach at midnight in Atlanta."
     items: [["7 p.m. ET", "Festival begins"], ["Midnight", "Drone Peach Drop"]]
@@ -41,11 +42,6 @@ assets:
       unconfirmed:
         - { label: "Fireworks time", why: "No 2026 fireworks time confirmed for Underground Atlanta" }
         - { label: "TV or livestream", why: "None found" }
-hero:
-  src: ../../../../assets/news/atlanta-peach-drop-2026-time-location-drone-show-underground/atlanta-peach-drop-2026-time-location-drone-show-underground.jpg
-  alt: "Peach Drop 2026: 7 p.m. start: a timeline card with 7 p.m. ET Festival begins, Midnight Drone Peach Drop"
-  title: "Atlanta, Thu., Dec. 31, 2026"
-  caption: "Drones stand in for the lighted peach at midnight in Atlanta."
 downloads:
   - group: "Atlanta Peach Drop 2026 printables"
     title: "Atlanta Peach Drop 2026: Time and Night Plan"
@@ -55,6 +51,11 @@ downloads:
     pdf: "/news/downloads/new-years-2026/atlanta-peach-drop-2026-night-plan.pdf"
     png: "/news/downloads/new-years-2026/atlanta-peach-drop-2026-night-plan.png"
     pages: 1
+hero:
+  src: ../../../../assets/news/atlanta-peach-drop-2026-time-location-drone-show-underground/atlanta-peach-drop-2026-time-location-drone-show-underground.jpg
+  alt: "Peach Drop 2026: 7 p.m. start: a list card with 7 p.m. ET Festival begins, Midnight Drone Peach Drop"
+  title: "Atlanta, Thu., Dec. 31, 2026"
+  caption: "Drones stand in for the lighted peach at midnight in Atlanta."
 summary:
   - "The festival at Underground Atlanta starts at 7 p.m. ET on Thursday, Dec. 31, 2026."
   - "Drones depict the Peach Drop at midnight, with no physical lighted peach, We Are Atlanta reports."
@@ -84,7 +85,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-eve-fireworks-2026-times-by-city, free-rides-new-years-eve-2026-transit-by-city, new-years-eve-tv-2026-specials-schedule]
+related: [why-is-january-1-new-years-day-2027, new-years-eve-fireworks-2026-times-by-city, free-rides-new-years-eve-2026-transit-by-city]
 draft: false
 ---
 

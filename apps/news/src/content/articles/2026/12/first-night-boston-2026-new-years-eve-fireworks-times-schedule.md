@@ -86,7 +86,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-eve-fireworks-2026-times-by-city, free-rides-new-years-eve-2026-transit-by-city, new-years-eve-tv-2026-specials-schedule]
+related: [dubai-new-years-eve-2026-burj-khalifa-fireworks-time-us, new-years-eve-fireworks-2026-times-by-city, free-rides-new-years-eve-2026-transit-by-city]
 draft: false
 ---
 

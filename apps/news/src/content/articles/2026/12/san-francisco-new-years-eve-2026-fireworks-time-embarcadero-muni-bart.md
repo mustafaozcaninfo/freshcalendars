@@ -90,7 +90,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-eve-fireworks-2026-times-by-city, free-rides-new-years-eve-2026-transit-by-city, is-new-years-eve-a-state-holiday-2026-states-closed-december-31]
+related: [san-antonio-new-years-eve-2026-celebrate-sa-fireworks-time-downtown, new-years-eve-fireworks-2026-times-by-city, free-rides-new-years-eve-2026-transit-by-city]
 draft: false
 ---
 

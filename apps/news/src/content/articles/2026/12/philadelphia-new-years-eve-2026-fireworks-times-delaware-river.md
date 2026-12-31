@@ -89,7 +89,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-eve-fireworks-2026-times-by-city, new-years-eve-tv-2026-specials-schedule, free-rides-new-years-eve-2026-transit-by-city]
+related: [orlando-new-years-eve-2026-lake-eola-thornton-park-times, new-years-eve-fireworks-2026-times-by-city, new-years-eve-tv-2026-specials-schedule]
 draft: false
 ---
 

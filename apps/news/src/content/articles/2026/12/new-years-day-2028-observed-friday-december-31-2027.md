@@ -83,7 +83,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [federal-holidays-2027-observed-dates-list, federal-reserve-holidays-2027-bank-closures, stock-market-holidays-2027-nyse-closed-dates]
+related: [new-orleans-new-years-eve-2026-fireworks-time-no-fleur-de-lis-drop, federal-holidays-2027-observed-dates-list, federal-reserve-holidays-2027-bank-closures]
 draft: false
 ---
 

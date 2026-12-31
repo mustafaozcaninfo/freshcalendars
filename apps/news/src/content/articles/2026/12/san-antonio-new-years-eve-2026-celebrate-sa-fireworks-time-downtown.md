@@ -93,7 +93,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-eve-fireworks-2026-times-by-city, new-years-eve-tv-2026-specials-schedule, new-years-countdown-2027-midnight-every-time-zone]
+related: [pope-leo-new-years-mass-2027-time-vespers-te-deum-us-times, new-years-eve-fireworks-2026-times-by-city, new-years-eve-tv-2026-specials-schedule]
 draft: false
 ---
 

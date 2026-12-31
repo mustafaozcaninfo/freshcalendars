@@ -13,13 +13,14 @@ assets:
   date: "2027-01-01"
   card: { top: "Cadillac Mountain, Maine", big: "7:05 a.m.", bottom: "About, Friday, Jan. 1, 2027" }
   art:
-    kind: list
+    kind: timeline
+    palette: 2
     title: "First sunrise 2027: about 7:05"
     dek: "Maine's Cadillac Mountain, U.S. territories aside, Jan. 1."
     items: [["7:05 a.m.", "Cadillac, about"], ["7:20 a.m.", "New York"], ["7:18 a.m.", "Chicago"], ["6:59 a.m.", "Los Angeles"]]
 hero:
   src: ../../../../assets/news/first-sunrise-of-2027-time-january-1-us-cities/first-sunrise-of-2027-time-january-1-us-cities.jpg
-  alt: "First sunrise 2027: about 7:05: a list card with 7:05 a.m. Cadillac, about, 7:20 a.m. New York, 7:18 a.m. Chicago, 6:59 a.m. Los Angeles"
+  alt: "First sunrise 2027: about 7:05: a timeline card with 7:05 a.m. Cadillac, about, 7:20 a.m. New York, 7:18 a.m. Chicago, 6:59 a.m. Los Angeles"
   title: "First sunrise of 2027"
   caption: "Maine's Cadillac Mountain, U.S. territories aside, Jan. 1."
 summary:
@@ -55,7 +56,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [latest-sunrise-2027-dates-by-city-when-mornings-get-lighter, perihelion-2027-earth-closest-to-sun-january-2, winter-solstice-2026-december-21-shortest-day-sunset-times]
+related: [last-sunset-of-2026-time-december-31-us-cities, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter, perihelion-2027-earth-closest-to-sun-january-2]
 draft: false
 ---
 

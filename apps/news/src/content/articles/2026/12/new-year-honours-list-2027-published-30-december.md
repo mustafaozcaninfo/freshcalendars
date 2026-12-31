@@ -77,7 +77,7 @@ internalLinks:
     label: "When is New Year's Day"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [london-new-years-day-parade-2027-start-time-route-tickets, new-years-day-tv-2027-uk-bbc-one-bbc-two-times, london-new-years-eve-fireworks-2026-tickets-times-closures]
+related: [london-tube-new-years-eve-2026-night-service-closures-free-travel, london-new-years-day-parade-2027-start-time-route-tickets, new-years-day-tv-2027-uk-bbc-one-bbc-two-times]
 assets:
   overlay: false
   kicker: "New Year Honours 2027"

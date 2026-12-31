@@ -67,7 +67,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/uk-holidays/"
     label: "UK holidays"
-related: [london-new-years-eve-fireworks-2026-tickets-times-closures, london-tube-strike-dates-november-december-2026-january-2027, london-tube-bus-christmas-2026-no-service-december-25]
+related: [lucky-new-years-foods-2027-black-eyed-peas-lentils-soba-by-country, loony-dook-2027-cancelled-broughty-ferry-dook-10am, london-new-years-eve-fireworks-2026-tickets-times-closures]
 draft: false
 assets:
   overlay: false

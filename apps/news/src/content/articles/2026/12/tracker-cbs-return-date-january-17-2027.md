@@ -81,7 +81,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [midseason-tv-premiere-dates-2027-every-network-show, fire-country-return-date-january-8-2027-cbs, ncis-return-date-january-12-2027-cbs]
+related: [public-domain-day-2027-1931-books-films-songs, midseason-tv-premiere-dates-2027-every-network-show, fire-country-return-date-january-8-2027-cbs]
 draft: false
 ---
 

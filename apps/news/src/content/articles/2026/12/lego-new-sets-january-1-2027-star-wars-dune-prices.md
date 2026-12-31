@@ -104,7 +104,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [lego-advent-calendars-2026-prices-whats-inside, legoland-annual-pass-holiday-sale-ends-january-3-2027, lego-insiders-weekend-black-friday-2026-dates-november-21-22]
+related: [is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours, lego-advent-calendars-2026-prices-whats-inside, legoland-annual-pass-holiday-sale-ends-january-3-2027]
 draft: false
 ---
 

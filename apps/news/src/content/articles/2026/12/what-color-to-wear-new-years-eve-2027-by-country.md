@@ -52,7 +52,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-countdown-2027-midnight-every-time-zone, new-years-eve-2026-printables-bingo-resolution-cards, new-years-eve-tv-2026-specials-schedule]
+related: [twelve-grapes-new-years-eve-spain-2026-puerta-del-sol-midnight, new-years-countdown-2027-midnight-every-time-zone, new-years-eve-2026-printables-bingo-resolution-cards]
 draft: false
 assets:
   noKit: "An activity sheet must quote a source printing the Dec. 31 date, and none of these custom reports does."

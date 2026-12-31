@@ -105,7 +105,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [whats-open-new-years-eve-new-years-day-2027, is-kohls-open-christmas-day-2026-christmas-eve-hours, is-macys-open-christmas-day-2026-christmas-eve-hours]
+related: [lego-new-sets-january-1-2027-star-wars-dune-prices, whats-open-new-years-eve-new-years-day-2027, is-kohls-open-christmas-day-2026-christmas-eve-hours]
 draft: false
 ---
 

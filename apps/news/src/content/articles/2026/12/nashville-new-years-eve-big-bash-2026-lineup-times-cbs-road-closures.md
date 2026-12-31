@@ -88,7 +88,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve, new-years-eve-tv-2026-specials-schedule, new-years-eve-fireworks-2026-times-by-city]
+related: [las-vegas-new-years-eve-2026-fireworks-time-strip-closures, cbs-holiday-specials-2026-schedule-kids-choice-awards-soul-train-new-years-eve, new-years-eve-tv-2026-specials-schedule]
 draft: false
 ---
 

@@ -11,6 +11,23 @@ hero:
   alt: "Loony Dook 2027 is cancelled: tiles reading Broughty Ferry 10 a.m., South Queensferry Cancelled, On-day entries 8 to 9 a.m."
   title: "New Year's Day dooks, 2027"
   caption: "Broughty Ferry's dook starts at 10 a.m. on Friday, Jan. 1, 2027."
+downloads:
+  - group: "New Year's Day Dook 2027 printables"
+    title: "New Year's Day Dook 2027: Broughty Ferry Times"
+    description: "One-page sheet for New Year's Day 2027: the Broughty Ferry dook start, on-day entry window and fees, and the South Queensferry cancellation."
+    preview: ../../../../assets/news/new-years-day-dook-2027/new-years-day-dook-2027-broughty-ferry-times.png
+    alt: "Printable New Year's Day Dook 2027 table with Broughty Ferry times and fees and the cancelled Loony Dook"
+    pdf: "/news/downloads/new-years-day-dook-2027/new-years-day-dook-2027-broughty-ferry-times.pdf"
+    png: "/news/downloads/new-years-day-dook-2027/new-years-day-dook-2027-broughty-ferry-times.png"
+    pages: 1
+  - group: "New Year's Day Dook 2027 printables"
+    title: "New Year's Day Dook 2027: Broughty Ferry Times (A4)"
+    description: "One-page sheet for New Year's Day 2027: the Broughty Ferry dook start, on-day entry window and fees, and the South Queensferry cancellation. A4 paper."
+    preview: ../../../../assets/news/new-years-day-dook-2027/new-years-day-dook-2027-broughty-ferry-times-a4.png
+    alt: "Printable New Year's Day Dook 2027 table with Broughty Ferry times and fees and the cancelled Loony Dook, A4"
+    pdf: "/news/downloads/new-years-day-dook-2027/new-years-day-dook-2027-broughty-ferry-times-a4.pdf"
+    png: "/news/downloads/new-years-day-dook-2027/new-years-day-dook-2027-broughty-ferry-times-a4.png"
+    pages: 1
 summary:
   - "Scottish Television (STV) News and The Edinburgh Reporter reported that the South Queensferry Loony Dook is cancelled for New Year's Day 2027 because lifeboat cover was not available."
   - "The Broughty Ferry dook is at Broughty Ferry Harbour at 10 a.m. GMT on Friday, Jan. 1, 2027, the organiser says."
@@ -37,7 +54,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight, stonehaven-fireballs-2026-hogmanay-midnight-no-tickets, lewes-polar-bear-plunge-2027-february-7]
+related: [new-year-honours-list-2027-published-30-december, edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight, stonehaven-fireballs-2026-hogmanay-midnight-no-tickets]
 assets:
   overlay: false
   kicker: "New Year's Day dooks, 2027"

@@ -41,7 +41,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [pope-leo-christmas-2026-mass-schedule-vatican-times, new-years-eve-tv-2026-specials-schedule, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour]
+related: [philadelphia-new-years-eve-2026-fireworks-times-delaware-river, pope-leo-christmas-2026-mass-schedule-vatican-times, new-years-eve-tv-2026-specials-schedule]
 draft: false
 ---
 

@@ -86,7 +86,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-eve-fireworks-2026-times-by-city, free-rides-new-years-eve-2026-transit-by-city, is-new-years-eve-a-state-holiday-2026-states-closed-december-31]
+related: [los-angeles-new-years-eve-2026-fireworks-canceled-storm, new-years-eve-fireworks-2026-times-by-city, free-rides-new-years-eve-2026-transit-by-city]
 draft: false
 ---
 

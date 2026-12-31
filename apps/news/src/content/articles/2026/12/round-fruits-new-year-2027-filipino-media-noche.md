@@ -47,7 +47,7 @@ internalLinks:
     label: "When is New Year’s Eve?"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [new-years-countdown-2027-midnight-every-time-zone, us-philippines-time-difference-after-november-1-2026-manila-13-hours, new-years-eve-2026-printables-bingo-resolution-cards]
+related: [new-year-eve-customs-superstitions-around-the-world-2027, new-years-countdown-2027-midnight-every-time-zone, us-philippines-time-difference-after-november-1-2026-manila-13-hours]
 draft: false
 assets:
   overlay: false

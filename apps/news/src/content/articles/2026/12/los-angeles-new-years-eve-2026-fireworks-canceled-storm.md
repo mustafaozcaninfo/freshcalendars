@@ -46,6 +46,15 @@ hero:
   alt: "Marina del Rey Fireworks Canceled: a list card with Canceled Marina del Rey show, Canceled Grand Park countdown, Midnight Queen Mary listing"
   title: "New Year's Eve, Dec. 31, 2026"
   caption: "Weather also canceled Grand Park's midnight countdown."
+downloads:
+  - group: "Los Angeles New Year's Eve 2026 printables"
+    title: "Los Angeles New Year's Eve 2026: Event Status"
+    description: "A one-page status sheet for New Year's Eve 2026 in Los Angeles County: two canceled events and two items not yet confirmed."
+    preview: ../../../../assets/news/new-years-2026/los-angeles-new-years-eve-2026-event-status.png
+    alt: "Printable status sheet for Los Angeles New Year's Eve 2026 fireworks and countdown events"
+    pdf: "/news/downloads/new-years-2026/los-angeles-new-years-eve-2026-event-status.pdf"
+    png: "/news/downloads/new-years-2026/los-angeles-new-years-eve-2026-event-status.png"
+    pages: 1
 summary:
   - "The Marina del Rey New Year's Eve Fireworks & Glow Party, set for 7 p.m. to midnight on Thursday, Dec. 31, 2026, is canceled because of predicted severe weather."
   - "Gloria Molina Grand Park's New Year's Eve event in downtown Los Angeles is canceled too, with no live music or midnight countdown on-site."
@@ -76,7 +85,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-eve-fireworks-2026-times-by-city, new-years-rockin-eve-2027-time-hosts-abc-disney-plus, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour]
+related: [haiti-independence-day-soup-joumou-january-1-2027, new-years-eve-fireworks-2026-times-by-city, new-years-rockin-eve-2027-time-hosts-abc-disney-plus]
 draft: false
 ---
 

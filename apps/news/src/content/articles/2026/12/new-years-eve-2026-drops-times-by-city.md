@@ -99,7 +99,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [times-square-ball-drop-2026-time-how-to-watch-time-zones, new-years-eve-fireworks-2026-times-by-city, new-years-eve-2026-printables-bingo-resolution-cards]
+related: [new-years-day-2028-observed-friday-december-31-2027, times-square-ball-drop-2026-time-how-to-watch-time-zones, new-years-eve-fireworks-2026-times-by-city]
 draft: false
 ---
 

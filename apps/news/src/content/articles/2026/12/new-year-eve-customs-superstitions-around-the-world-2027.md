@@ -46,7 +46,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-countdown-2027-midnight-every-time-zone, new-years-eve-2026-printables-bingo-resolution-cards, new-years-eve-2026-moon-phase-moonrise-time-midnight-new-york]
+related: [nashville-new-years-eve-big-bash-2026-lineup-times-cbs-road-closures, new-years-countdown-2027-midnight-every-time-zone, new-years-eve-2026-printables-bingo-resolution-cards]
 draft: false
 assets:
   overlay: false

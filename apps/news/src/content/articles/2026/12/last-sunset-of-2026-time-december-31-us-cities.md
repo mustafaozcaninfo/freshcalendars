@@ -45,7 +45,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [winter-solstice-2026-december-21-shortest-day-sunset-times, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter, perihelion-2027-earth-closest-to-sun-january-2]
+related: [first-sunrise-of-2027-time-january-1-us-cities, winter-solstice-2026-december-21-shortest-day-sunset-times, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter]
 draft: false
 ---
 

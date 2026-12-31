@@ -28,7 +28,7 @@ assets:
     data:
       platforms: ["HBO Max"]
       releases:
-        - { date: "2027-01-01", title: "Library movies", note: "Includes Raiders of the Lost Ark and Uncut Gems", platforms: ["HBO Max"], src: 1, quote: "Friday, January 1 (movies)" }
+        - { date: "2027-01-01", title: "Library movies", note: "Raiders of the Lost Ark and Uncut Gems", platforms: ["HBO Max"], src: 1, quote: "Friday, January 1 (movies)" }
         - { date: "2027-01-03", title: "Harry Potter, Episode 3", note: "Sundays at 8 p.m. ET", platforms: ["HBO Max"], src: 1, quote: "Sunday, January 3 - 8 p.m. 'Harry Potter and the Philosopher's Stone' Episode 3 (HBO original series, time slot premiere)" }
         - { date: "2027-01-05", title: "Ringleader: Vince McMahon and the Dark World of Wrestling", note: "Vital Thrills list only", platforms: ["HBO Max"], src: 2, quote: "AVAILABLE JANUARY 5: 'Ringleader: Vince McMahon and the Dark World of Wrestling (ID)'" }
         - { date: "2027-01-07", title: "The Pitt season 3", note: "9 p.m.", platforms: ["HBO Max"], src: 1, quote: "Thursday, January 7 - 9 p.m. 'The Pitt' Season 3 (Max original series)" }
@@ -83,7 +83,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [the-pitt-season-3-premiere-january-7-9pm-et-hbo-max, harry-potter-hbo-series-episode-schedule-sundays-8pm-et, new-on-hbo-max-december-2026-harry-potter-december-25]
+related: [new-on-disney-plus-and-hulu-january-2027-release-dates, the-pitt-season-3-premiere-january-7-9pm-et-hbo-max, harry-potter-hbo-series-episode-schedule-sundays-8pm-et]
 draft: false
 ---
 

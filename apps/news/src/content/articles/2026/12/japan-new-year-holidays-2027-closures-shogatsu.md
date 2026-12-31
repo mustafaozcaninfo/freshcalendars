@@ -38,7 +38,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [coming-of-age-day-2027-japan-january-11-monday, us-japan-korea-china-time-difference-after-november-1-2026-tokyo-14-hours, new-years-countdown-2027-midnight-every-time-zone]
+related: [india-new-year-2027-january-1-and-regional-new-year-dates, coming-of-age-day-2027-japan-january-11-monday, us-japan-korea-china-time-difference-after-november-1-2026-tokyo-14-hours]
 assets:
   noKit: "The official Cabinet Office and Imperial Household pages print their dates only in Japanese, which the kit quote check cannot read."
   overlay: false

@@ -75,7 +75,7 @@ internalLinks:
     label: "January printable calendars"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [how-old-in-2027-age-chart-by-birth-year, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour, new-years-eve-2026-printables-bingo-resolution-cards]
+related: [january-2027-fitness-challenge-31-day-printable-tracker, how-old-in-2027-age-chart-by-birth-year, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour]
 draft: false
 ---
 

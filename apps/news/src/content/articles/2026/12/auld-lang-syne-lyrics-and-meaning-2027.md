@@ -8,7 +8,7 @@ category: holidays
 keywords: ["auld lang syne lyrics and meaning", "auld lang syne meaning", "who wrote auld lang syne", "auld lang syne new year's eve"]
 hero:
   src: ../../../../assets/news/auld-lang-syne-lyrics-and-meaning-2027/auld-lang-syne-lyrics-and-meaning-2027.jpg
-  alt: "Auld Lang Syne: its meaning: a list card with days long past Oxford blog, Good old times Library of Congress, for old times' sake scotland.org"
+  alt: "Auld Lang Syne: its meaning: tiles reading days long past Oxford blog, Good old times Library of Congress, for old times' sake scotland.org"
   title: "Auld Lang Syne, Dec. 31, 2026"
   caption: "Robert Burns sent the song to the Scots Musical Museum in 1788."
 summary:
@@ -45,7 +45,7 @@ internalLinks:
     label: "When is New Year's Eve?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [new-years-countdown-2027-midnight-every-time-zone, edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight, stonehaven-fireballs-2026-hogmanay-midnight-no-tickets]
+related: [san-francisco-new-years-eve-2026-fireworks-time-embarcadero-muni-bart, new-years-countdown-2027-midnight-every-time-zone, edinburghs-christmas-2026-dates-big-wheel-hogmanay-torchlight]
 assets:
   noKit: "A sheet for this song would be its lyrics, and no verified verse text is available to print."
   overlay: false
@@ -53,7 +53,8 @@ assets:
   date: "2026-12-31"
   card: { top: "The Scots title means", big: "Days long past", bottom: "Sung just before midnight in Scotland" }
   art:
-    kind: list
+    kind: tiles
+    palette: 5
     title: "Auld Lang Syne: its meaning"
     dek: "Robert Burns sent the song to the Scots Musical Museum in 1788."
     items:
