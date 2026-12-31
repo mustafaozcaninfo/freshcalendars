@@ -3307,16 +3307,16 @@
   "published_at": "2026-11-23T11:30:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-27",
-  "refresh_by": "2027-01-23",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
    "126": 9.99,
    "706": 21.99,
    "743": 5.99,
    "893": 10.99,
    "1371": 8.99,
-   "1507": 19.99,
-   "2284": 21.02,
+   "1507": 17.99,
+   "2284": 18.99,
    "2285": 13.99
   }
  },
@@ -3960,16 +3960,16 @@
   "published_at": "2026-11-25T06:30:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
    "214": 29.99,
    "252": 24.95,
    "829": 6.99,
+   "840": 6.99,
    "1067": 7.39,
-   "1070": 9.99,
-   "1194": 14.99,
-   "840": 6.99
+   "1070": 14.98,
+   "1194": 14.99
   }
  },
  {
@@ -11003,9 +11003,9 @@
    5099,
    6081,
    9678,
-   15221,
    9968,
-   9986
+   9986,
+   15221
   ],
   "h2": [
    "How this under $150 list is built",
@@ -11074,17 +11074,17 @@
   "published_at": "2026-12-05T10:27:46.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
    "2598": 24.99,
    "2618": 53.0,
-   "9901": 13.59,
+   "9901": 16.99,
    "10518": 27.99,
-   "14741": 43.0,
+   "14741": 42.0,
    "14748": 19.99,
    "15112": 32.5,
-   "15118": 25.99
+   "15118": 25.98
   }
  },
  {
@@ -11314,24 +11314,27 @@
   "primary_query": "full focus planner alternatives",
   "cluster": "full-focus-planner-alternatives",
   "products": [
-   106,
-   107,
    523,
+   537,
+   540,
    1252,
    1929,
+   2352,
    3129,
-   3200,
-   10124
+   10889
   ],
   "h2": [
-   "What does the Full Focus Leather Planner include?",
-   "Which Full Focus planner alternatives are undated?",
-   "What size are these Full Focus planner alternatives?",
-   "Which alternative has an hourly daily layout?",
-   "Do any Full Focus planner alternatives cover 2027 dates?"
+   "How did we choose these Full Focus alternatives?",
+   "Full Focus and seven others: size, span and price",
+   "Seven alternatives, matched to the habit you want to keep",
+   "Which Full Focus planner alternative costs less per book?",
+   "Which Full Focus alternative has an hourly schedule?",
+   "How long does one Full Focus book last, and how many a year?",
+   "Is there a dated 2027 alternative to the Full Focus Planner?",
+   "When is the Full Focus Planner still the right buy?"
   ],
   "related": [
-   "happy-planner-alternatives",
+   "panda-planner-alternatives",
    "passion-planner-alternatives",
    "best-hourly-planners-for-time-blocking"
   ],
@@ -11339,17 +11342,17 @@
   "published_at": "2026-12-05T10:29:59.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-30",
-  "refresh_by": "2027-01-27",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "106": 18.99,
    "523": 8.95,
+   "537": 36.7,
+   "540": 31.99,
    "1252": 24.99,
    "1929": 59.99,
-   "3200": 26.46,
-   "10124": 17.99,
-   "107": 13.99,
-   "3129": 34.95
+   "2352": 34.99,
+   "3129": 34.95,
+   "10889": 25.3
   }
  },
  {
@@ -12738,11 +12741,11 @@
    9679,
    9979,
    9981,
+   10346,
    10351,
    10352,
-   10363,
    11372,
-   11387
+   15293
   ],
   "h2": [
    "How did we choose these digital calendars under $200?",
@@ -12756,11 +12759,11 @@
    "Westsee 15.6 inch with a stand and a wall-mount kit",
    "Bulldex 21.5 inch with 1080P anti-glare and 32GB",
    "MJLQN 15.6 inch with voice input and a wood-grain finish",
-   "YosaToo 21.5 inch with Full HD and six synced calendar services",
+   "Ankra 21.5 inch in walnut, for up to 20 family members",
    "The 21.5 inch model with 32GB and AI import",
    "The 21.5 inch smart calendar with weather and a meal plan",
    "Winnovo 15.6 inch with a light wood frame and 32GB",
-   "Lehwey 21.5 inch with 64GB and wall-only mounting"
+   "HOOCEN 21.5 inch with built-in fridge magnets"
   ],
   "related": [
    "digital-calendars-under-150",
@@ -12771,19 +12774,19 @@
   "published_at": "2026-12-09T09:29:38.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "5101": 159.99,
+   "5101": 149.99,
    "5103": 159.99,
-   "9679": 189.0,
+   "9679": 179.0,
    "9979": 189.69,
    "9981": 169.0,
+   "10346": 179.99,
    "10351": 199.99,
    "10352": 188.0,
-   "10363": 179.99,
-   "11387": 199.99,
-   "11372": 159.99
+   "11372": 159.99,
+   "15293": 199.99
   }
  },
  {
@@ -13122,20 +13125,20 @@
   "primary_query": "21 inch digital calendar under $200",
   "cluster": "digital-calendar-21-inch-under-200",
   "products": [
+   6070,
+   9977,
    9979,
-   10052,
-   10080,
+   10346,
    10351,
    10352,
-   10363,
    11384,
-   11387,
-   11391
+   11390,
+   15293
   ],
   "h2": [
    "Which 21 inch digital calendar should you pick?",
    "How did we find the screens in this band?",
-   "What does each of the nine cost on Dec. 29, 2026?",
+   "What does each of the nine cost on Dec. 31, 2026?",
    "Which listings state a subscription and which stay silent?",
    "Which calendars will these screens sync with?",
    "Do 21.5 inch digital calendars have the same screen quality?",
@@ -13152,18 +13155,18 @@
   "published_at": "2026-12-10T09:33:45.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
+   "6070": 199.99,
+   "9977": 199.99,
    "9979": 189.69,
-   "10363": 179.99,
-   "10052": 197.99,
-   "11384": 199.99,
-   "11387": 199.99,
-   "10080": 189.98,
-   "11391": 205.99,
+   "10346": 179.99,
    "10351": 199.99,
-   "10352": 188.0
+   "10352": 188.0,
+   "11384": 199.99,
+   "11390": 199.95,
+   "15293": 199.99
   }
  },
  {
@@ -13324,19 +13327,19 @@
   "published_at": "2026-12-11T09:23:46.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "400": 12.99,
-   "10095": 19.95,
+   "400": 13.99,
+   "10095": 18.95,
    "10211": 15.99,
-   "11570": 20.99,
+   "11570": 20.69,
    "11572": 18.99,
    "11573": 22.95,
+   "11575": 24.51,
    "11798": 25.6,
-   "11801": 25.99,
-   "11802": 21.99,
-   "11575": 24.61
+   "11801": 24.98,
+   "11802": 21.99
   }
  },
  {
@@ -15036,9 +15039,9 @@
    5110,
    5117,
    9676,
+   9677,
    9688,
    10337,
-   9677,
    10366,
    11373,
    15289
@@ -15252,8 +15255,8 @@
    9684,
    9939,
    9964,
-   10080,
    10064,
+   10080,
    11803
   ],
   "h2": [
@@ -15689,13 +15692,13 @@
   "primary_query": "2027 planner with pen loop under 15",
   "cluster": "planners-with-pen-loop-under-15",
   "products": [
-   15060,
    15047,
    15052,
    15053,
    15055,
    15056,
    15059,
+   15060,
    15062,
    15065,
    15066,
@@ -15885,17 +15888,17 @@
   "published_at": "2026-12-22T09:39:36.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-28",
-  "refresh_by": "2027-01-24",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
    "5109": 79.99,
    "5428": 169.99,
-   "6081": 42.99,
-   "10051": 149.99,
+   "6081": 47.99,
+   "10051": 151.99,
    "10067": 169.99,
    "10079": 149.99,
    "11373": 134.99,
-   "13446": 159.99,
+   "13446": 149.99,
    "14456": 53.99
   }
  },
@@ -15989,17 +15992,17 @@
   "published_at": "2026-12-23T09:33:26.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "11361": 299.99,
-   "10334": 299.99,
-   "11365": 569.99,
-   "10354": 422.99,
    "9963": 351.49,
-   "11379": 499.99,
+   "10334": 299.99,
+   "10354": 422.99,
    "10356": 259.99,
-   "11387": 199.99
+   "11361": 299.99,
+   "11365": 569.99,
+   "11379": 499.99,
+   "11387": 249.99
   }
  },
  {
@@ -16487,12 +16490,12 @@
    11754,
    11756,
    11761,
+   11762,
    14921,
    14927,
    14930,
    14931,
    14935,
-   11762,
    14938,
    15230
   ],
@@ -16895,6 +16898,119 @@
    "10350": 99.99,
    "11372": 159.99,
    "13438": 179.99
+  }
+ },
+ {
+  "slug": "digital-wall-calendars-for-office",
+  "id": 346,
+  "title": "Digital Wall Calendar for Office: 10 Screens by Work Sync",
+  "type": "best",
+  "primary_query": "digital wall calendar for office",
+  "cluster": "digital-calendar-office",
+  "products": [
+   5108,
+   10061,
+   10351,
+   10352,
+   10354,
+   10358,
+   11370,
+   11382,
+   11386,
+   14458
+  ],
+  "h2": [
+   "What we read to build this office shortlist",
+   "Calendar services, office wording and fees across ten screens",
+   "Sync direction is the line to read before an office purchase",
+   "JAV 25-inch: the conference-room candidate",
+   "DAKboard 22-inch: for a team that lives in Slack and task apps",
+   "Cryonavis 21.5-inch: broad workplace wording",
+   "zcobro and Bulldex: two 21.5-inch screens with different strengths",
+   "CYPID and LiviNGPAi: the 32-inch pair",
+   "Viewzio, ikismet and Annalivkg: what to confirm first",
+   "Can an office wall calendar show Outlook meetings?",
+   "Which screens say they need no subscription?",
+   "How big should a shared office calendar screen be?",
+   "Is a paper planner still worth keeping at the desk?"
+  ],
+  "related": [
+   "digital-calendars-with-outlook-sync",
+   "dakboard-alternatives",
+   "best-digital-wall-calendars"
+  ],
+  "image": "https://images.unsplash.com/photo-1675752521573-fe6fe0433ff8?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjB0b3VjaHNjcmVlbiUyMHdhbGx8ZW58MXwwfHx8MTc5ODcwODg5OHww&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2026-12-31T09:19:59.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
+  "prices": {
+   "5108": 229.99,
+   "10061": 269.98,
+   "10351": 199.99,
+   "10352": 188.0,
+   "10354": 422.99,
+   "10358": 243.76,
+   "11370": 579.0,
+   "11382": 459.99,
+   "11386": 699.95,
+   "14458": 49.99
+  }
+ },
+ {
+  "slug": "magnetic-dry-erase-fridge-calendars",
+  "id": 347,
+  "title": "Best Magnetic Dry Erase Calendar for Fridge: 9 Picks by Size",
+  "type": "best",
+  "primary_query": "best magnetic dry erase calendar for fridge",
+  "cluster": "fridge-dry-erase",
+  "products": [
+   361,
+   1448,
+   1449,
+   2668,
+   10377,
+   10486,
+   10497,
+   10500,
+   14421
+  ],
+  "h2": [
+   "Which listings made the cut, and in what order we judged them",
+   "Fridge dry erase calendars by board size, set and price",
+   "Month board area and price for each board",
+   "One large month: Quick Canary, Yes4Quality and Mag-Fancy",
+   "Month, week and day sets: AUVIREC and VITEVER",
+   "Four pieces in one pack: Clever Clean and DIYMAG",
+   "VZS and LCPCX: a paired set and a three-board acrylic kit",
+   "Will a dry erase calendar hold on a stainless steel fridge?",
+   "Is acrylic or a magnetic sheet better for the fridge?",
+   "Which sets come with markers that stick to the fridge?",
+   "How big a month board does a household need?",
+   "Related reading and a paper backup"
+  ],
+  "related": [
+   "magnetic-fridge-calendars-2027",
+   "best-dry-erase-calendars",
+   "family-wall-calendars"
+  ],
+  "image": "https://images.pexels.com/photos/6835157/pexels-photo-6835157.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2026-12-31T09:20:24.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2026-12-31",
+  "refresh_by": "2027-01-30",
+  "prices": {
+   "361": 24.69,
+   "1448": 12.99,
+   "1449": 29.9,
+   "2668": 9.99,
+   "10377": 24.98,
+   "10486": 27.99,
+   "10497": 23.99,
+   "10500": 14.99,
+   "14421": 18.59
   }
  }
 ]
