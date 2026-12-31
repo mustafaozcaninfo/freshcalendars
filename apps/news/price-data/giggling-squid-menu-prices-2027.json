@@ -1,0 +1,902 @@
+{
+ "chain": "Giggling Squid",
+ "currency": "GBP",
+ "note": "Read in a browser from gigglingsquid.com/menu (All Day Menu). With Wimbledon, Shrewsbury and York selected under \"Select local menu\" the page was identical to the default, so one price list is recorded. Calories are the figures the menu prints. A null price or kcal means the menu shows none.",
+ "readings": [
+  {
+   "date": "2026-12-31",
+   "restaurant": "Wimbledon, Shrewsbury and York (same prices)",
+   "source": "https://www.gigglingsquid.com/menu",
+   "items": [
+    {
+     "section": "Thai Tapas Lunch Sets",
+     "name": "Forager Set",
+     "price": 14.95,
+     "kcal": 736
+    },
+    {
+     "section": "Thai Tapas Lunch Sets",
+     "name": "Sea Breeze Set",
+     "price": 17.95,
+     "kcal": 478
+    },
+    {
+     "section": "Thai Tapas Lunch Sets",
+     "name": "Amber Honey Set",
+     "price": 15.95,
+     "kcal": 835
+    },
+    {
+     "section": "Thai Tapas Lunch Sets",
+     "name": "Bangkok Chinatown Set",
+     "price": 15.95,
+     "kcal": 658
+    },
+    {
+     "section": "Thai Tapas Lunch Sets",
+     "name": "Scrummy Set",
+     "price": 13.95,
+     "kcal": 936
+    },
+    {
+     "section": "Thai Tapas Lunch Sets",
+     "name": "Melt in Mouth Set",
+     "price": 16.95,
+     "kcal": 792
+    },
+    {
+     "section": "Thai Tapas Lunch Sets",
+     "name": "Big Wallet Set",
+     "price": 17.95,
+     "kcal": 888
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Kids Boiled Broccoli & Carrots",
+     "price": null,
+     "kcal": 113
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Spring Rolls",
+     "price": null,
+     "kcal": 100
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Moo Ping Pork Skewers",
+     "price": null,
+     "kcal": 222
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Salt & Pepper Squid Bites",
+     "price": null,
+     "kcal": 251
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Sticky Chicken",
+     "price": null,
+     "kcal": 364
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Chicken Satay Skewers",
+     "price": null,
+     "kcal": 187
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Mild Chicken Massaman Curry",
+     "price": null,
+     "kcal": 314
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Kids Mild Massaman Veg Curry",
+     "price": null,
+     "kcal": 556
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Jasmine Rice",
+     "price": null,
+     "kcal": 259
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Egg Fried Rice",
+     "price": null,
+     "kcal": 281
+    },
+    {
+     "section": "Kids Tapas Set",
+     "name": "Stir Fry Yellow Noodles",
+     "price": null,
+     "kcal": 144
+    },
+    {
+     "section": "Nibbles & Bar Snacks",
+     "name": "Prawn Crackers",
+     "price": 4.5,
+     "kcal": 203
+    },
+    {
+     "section": "Nibbles & Bar Snacks",
+     "name": "Golden Flying Prawns",
+     "price": 8.95,
+     "kcal": 138
+    },
+    {
+     "section": "Nibbles & Bar Snacks",
+     "name": "Golden Money Bags",
+     "price": 7.95,
+     "kcal": 215
+    },
+    {
+     "section": "Nibbles & Bar Snacks",
+     "name": "Crunchy Noodle Nests",
+     "price": 4.95,
+     "kcal": 266
+    },
+    {
+     "section": "Nibbles & Bar Snacks",
+     "name": "Chilli Chickpeas",
+     "price": 3.95,
+     "kcal": 436
+    },
+    {
+     "section": "Nibbles & Bar Snacks",
+     "name": "Spicy Popcorn Chicken",
+     "price": 8.95,
+     "kcal": 219
+    },
+    {
+     "section": "Nibbles & Bar Snacks",
+     "name": "Thai Crispy Chicken Wings",
+     "price": 7.95,
+     "kcal": 522
+    },
+    {
+     "section": "Sharing Platters",
+     "name": "Street Food Sharer",
+     "price": 19.95,
+     "kcal": 434
+    },
+    {
+     "section": "Sharing Platters",
+     "name": "Bangkok Bites",
+     "price": 22.95,
+     "kcal": 379
+    },
+    {
+     "section": "Sharing Platters",
+     "name": "Satay Four Ways",
+     "price": 19.95,
+     "kcal": 259
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Salt & Pepper Squid",
+     "price": 9.95,
+     "kcal": 390
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Tamarind Mushrooms & Greens",
+     "price": 7.95,
+     "kcal": 396
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Moo Ping",
+     "price": 7.95,
+     "kcal": 402
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Khao Mok Pla",
+     "price": 11.95,
+     "kcal": 1036
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Tall Husband's Favourite",
+     "price": 8.95,
+     "kcal": 508
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Classic Papaya Salad",
+     "price": 8.95,
+     "kcal": 232
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Yummy Duck Spring Rolls",
+     "price": 8.95,
+     "kcal": 382
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Samui Zingy Prawns",
+     "price": 8.95,
+     "kcal": 140
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Khao Mok Moo",
+     "price": 9.95,
+     "kcal": 766
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Prawn & Squid Herb Lettuce Cups",
+     "price": 8.95,
+     "kcal": 166
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Caramelised Pork Belly",
+     "price": 9.95,
+     "kcal": 732
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Veg Spring Rolls",
+     "price": 7.95,
+     "kcal": 285
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Salt & Pepper Chilli Mushrooms",
+     "price": 7.95,
+     "kcal": 341
+    },
+    {
+     "section": "Sides & Starters",
+     "name": "Chicken Satay",
+     "price": 7.95,
+     "kcal": 423
+    },
+    {
+     "section": "Noodles",
+     "name": "Yellow Noodle Tamarind Duck",
+     "price": 18.95,
+     "kcal": 520
+    },
+    {
+     "section": "Noodles",
+     "name": "Drunken Noodles - Chicken",
+     "price": 14.95,
+     "kcal": 948
+    },
+    {
+     "section": "Noodles",
+     "name": "Drunken Noodles - Prawn",
+     "price": 15.95,
+     "kcal": 957
+    },
+    {
+     "section": "Noodles",
+     "name": "Drunken Noodles - Chicken & Prawns",
+     "price": 17.95,
+     "kcal": 994
+    },
+    {
+     "section": "Noodles",
+     "name": "Drunken Noodles - Vegetable",
+     "price": 14.95,
+     "kcal": 908
+    },
+    {
+     "section": "Noodles",
+     "name": "Chicken & Prawn Glass Noodles",
+     "price": 8.95,
+     "kcal": 228
+    },
+    {
+     "section": "Noodles",
+     "name": "Live Long Noodles",
+     "price": 13.95,
+     "kcal": 489
+    },
+    {
+     "section": "Noodles",
+     "name": "Garlic Steamed Noodles",
+     "price": 6.95,
+     "kcal": 425
+    },
+    {
+     "section": "Noodles",
+     "name": "Pad Thai - Giant Butterfly King Prawn Pad Thai",
+     "price": 19.95,
+     "kcal": 984
+    },
+    {
+     "section": "Noodles",
+     "name": "Pad Thai - Chicken",
+     "price": 14.95,
+     "kcal": 1076
+    },
+    {
+     "section": "Noodles",
+     "name": "Pad Thai - Prawn",
+     "price": 15.95,
+     "kcal": 1085
+    },
+    {
+     "section": "Noodles",
+     "name": "Pad Thai - Chicken & Prawn",
+     "price": 18.95,
+     "kcal": 1122
+    },
+    {
+     "section": "Noodles",
+     "name": "Pad Thai - Vegetable",
+     "price": 14.95,
+     "kcal": 1042
+    },
+    {
+     "section": "Noodles",
+     "name": "Pad Thai - Vegan",
+     "price": 14.95,
+     "kcal": 970
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Sticky Chicken",
+     "price": 16.95,
+     "kcal": 567
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Feisty Chicken Khua Kling",
+     "price": 16.95,
+     "kcal": 442
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Morning Glory",
+     "price": 8.95,
+     "kcal": 219
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Wholesome Cashew - Chicken",
+     "price": 16.95,
+     "kcal": 424
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Wholesome Cashew - Duck",
+     "price": 17.95,
+     "kcal": 480
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Wholesome Cashew - Prawn",
+     "price": 17.95,
+     "kcal": 422
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Wholesome Cashew - Vegetable",
+     "price": 14.95,
+     "kcal": 396
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Spicy Crispy Pork Belly",
+     "price": 16.95,
+     "kcal": 487
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Pak Choi & Tenderstems",
+     "price": 7.95,
+     "kcal": 228
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Chilli & Basil Gra Pao - Chicken",
+     "price": 16.95,
+     "kcal": 300
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Chilli & Basil Gra Pao - Prawn",
+     "price": 17.95,
+     "kcal": 295
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Chilli & Basil Gra Pao - Slow-cooked Beef",
+     "price": 17.95,
+     "kcal": 352
+    },
+    {
+     "section": "Stir Fries",
+     "name": "Chilli & Basil Gra Pao - Vegetable",
+     "price": 14.95,
+     "kcal": 246
+    },
+    {
+     "section": "Big Appetites",
+     "name": "Lamb Shank Massaman",
+     "price": 23.95,
+     "kcal": 1088
+    },
+    {
+     "section": "Big Appetites",
+     "name": "Red Duck Rising Star",
+     "price": 21.95,
+     "kcal": 706
+    },
+    {
+     "section": "Big Appetites",
+     "name": "Thai Melting Beef",
+     "price": 21.95,
+     "kcal": 541
+    },
+    {
+     "section": "Big Appetites",
+     "name": "Tamarind Duck Confit",
+     "price": 21.95,
+     "kcal": 1011
+    },
+    {
+     "section": "Seafood Specials",
+     "name": "Sea Bass Samun Prai",
+     "price": 24.95,
+     "kcal": 1431
+    },
+    {
+     "section": "Seafood Specials",
+     "name": "Chilli Lime Sea Bass",
+     "price": 19.95,
+     "kcal": 412
+    },
+    {
+     "section": "Seafood Specials",
+     "name": "Salmon Paneang",
+     "price": 21.95,
+     "kcal": 1028
+    },
+    {
+     "section": "Seafood Specials",
+     "name": "Prawn & Soft Shell Crab",
+     "price": 18.95,
+     "kcal": 619
+    },
+    {
+     "section": "Seafood Specials",
+     "name": "Steamed Seafood Feast",
+     "price": 23.95,
+     "kcal": 651
+    },
+    {
+     "section": "Seafood Specials",
+     "name": "Whole Sea Bass Green Curry",
+     "price": 24.95,
+     "kcal": 1279
+    },
+    {
+     "section": "Seafood Specials",
+     "name": "Red Prawn Hot Pot",
+     "price": 19.95,
+     "kcal": 575
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Thai Green - Chicken",
+     "price": 17.95,
+     "kcal": 678
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Thai Green - Slow-cooked Beef",
+     "price": 18.95,
+     "kcal": 716
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Thai Green - Prawn",
+     "price": 18.95,
+     "kcal": 589
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Thai Green - Vegetable",
+     "price": 16.95,
+     "kcal": 614
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Massaman - Chicken",
+     "price": 17.95,
+     "kcal": 770
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Massaman - Slow-cooked Beef",
+     "price": 18.95,
+     "kcal": 818
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Massaman - Prawn",
+     "price": 18.95,
+     "kcal": 761
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Massaman - Vegetable",
+     "price": 16.95,
+     "kcal": 776
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Thai Red - Chicken",
+     "price": 17.95,
+     "kcal": 608
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Thai Red - Slow-cooked Beef",
+     "price": 18.95,
+     "kcal": 656
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Thai Red - Prawn",
+     "price": 18.95,
+     "kcal": 600
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Thai Red - Vegetable",
+     "price": 16.95,
+     "kcal": 625
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Paneang - Chicken",
+     "price": 17.95,
+     "kcal": 608
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Paneang - Slow-cooked Beef",
+     "price": 18.95,
+     "kcal": 650
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Paneang - Prawn",
+     "price": 18.95,
+     "kcal": 568
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Paneang - Vegetable",
+     "price": 16.95,
+     "kcal": 594
+    },
+    {
+     "section": "Classic Curry",
+     "name": "Jungle Firepot",
+     "price": 18.95,
+     "kcal": 318
+    },
+    {
+     "section": "Rice & Roti",
+     "name": "Jasmine rice",
+     "price": 3.95,
+     "kcal": 380
+    },
+    {
+     "section": "Rice & Roti",
+     "name": "Coconut Rice",
+     "price": 5.95,
+     "kcal": 401
+    },
+    {
+     "section": "Rice & Roti",
+     "name": "Sticky Rice",
+     "price": 4.75,
+     "kcal": 510
+    },
+    {
+     "section": "Rice & Roti",
+     "name": "Roti",
+     "price": 4.95,
+     "kcal": 528
+    },
+    {
+     "section": "Rice & Roti",
+     "name": "Egg Fried Rice",
+     "price": 5.95,
+     "kcal": 412
+    },
+    {
+     "section": "Rice & Roti",
+     "name": "Garlic Steamed Noodles",
+     "price": 6.95,
+     "kcal": 425
+    },
+    {
+     "section": "Desserts",
+     "name": "Thai Apple Pie Spring Rolls",
+     "price": 6.95,
+     "kcal": 424
+    },
+    {
+     "section": "Desserts",
+     "name": "Lychee Yoghurt Ice Cream",
+     "price": 4.95,
+     "kcal": 184
+    },
+    {
+     "section": "Desserts",
+     "name": "Vanilla Ice Cream",
+     "price": 4.95,
+     "kcal": 206
+    },
+    {
+     "section": "Desserts",
+     "name": "Coconut Pudding with Mango Lime Sauce",
+     "price": 6.95,
+     "kcal": 378
+    },
+    {
+     "section": "Desserts",
+     "name": "Cookies & Cream Ice Cream",
+     "price": 4.95,
+     "kcal": 222
+    },
+    {
+     "section": "Desserts",
+     "name": "Mother in Law's Chocolate Mousse",
+     "price": 6.95,
+     "kcal": 292
+    },
+    {
+     "section": "Desserts",
+     "name": "Thai Salted Caramel Ice Cream",
+     "price": 4.95,
+     "kcal": 208
+    },
+    {
+     "section": "Soft Drinks",
+     "name": "Still Water 330ml",
+     "price": 2.95,
+     "kcal": null
+    },
+    {
+     "section": "Soft Drinks",
+     "name": "Mango Passion Smoothie",
+     "price": 4.95,
+     "kcal": 130
+    },
+    {
+     "section": "Soft Drinks",
+     "name": "Still Water 750ml",
+     "price": 5.95,
+     "kcal": null
+    },
+    {
+     "section": "Soft Drinks",
+     "name": "Diet Pepsi",
+     "price": 3.95,
+     "kcal": 2
+    },
+    {
+     "section": "Soft Drinks",
+     "name": "7up Zero",
+     "price": 3.95,
+     "kcal": 7
+    },
+    {
+     "section": "Soft Drinks",
+     "name": "Pepsi",
+     "price": 3.95,
+     "kcal": 61
+    },
+    {
+     "section": "Soft Drinks",
+     "name": "Pepsi Max",
+     "price": 3.95,
+     "kcal": 1
+    },
+    {
+     "section": "Soft Drinks",
+     "name": "Pineapple Banana Coconut Smoothie",
+     "price": 4.95,
+     "kcal": 150
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "English Breakfast Tea",
+     "price": 3.75,
+     "kcal": 1
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Fresh Mint",
+     "price": 3.75,
+     "kcal": 2
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Double Espresso",
+     "price": 4.5,
+     "kcal": 5
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Flat White",
+     "price": 4.5,
+     "kcal": 58
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Jasmine Tea",
+     "price": 3.95,
+     "kcal": 0
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Thai Iced Coffee",
+     "price": 5.5,
+     "kcal": 309
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Caffe Latte",
+     "price": 4.5,
+     "kcal": 81
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Organic Sencha Green",
+     "price": 4.5,
+     "kcal": 1
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Lemongrass Tea",
+     "price": 3.95,
+     "kcal": 17
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Single Espresso",
+     "price": 3.95,
+     "kcal": 3
+    },
+    {
+     "section": "Tea & Cofee",
+     "name": "Americano",
+     "price": 3.95,
+     "kcal": 4
+    },
+    {
+     "section": "Beer & Cider",
+     "name": "Chang 5% ABV (320ml)",
+     "price": 4.95,
+     "kcal": null
+    },
+    {
+     "section": "Beer & Cider",
+     "name": "Orchard Pig Reveller Cider 4.5% ABV (500ml)",
+     "price": 7.25,
+     "kcal": null
+    },
+    {
+     "section": "Beer & Cider",
+     "name": "Chang Large 5% ABV (620ml)",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "Beer & Cider",
+     "name": "Cobra Zero (330ml)",
+     "price": 4.95,
+     "kcal": 79
+    },
+    {
+     "section": "Beer & Cider",
+     "name": "Cobra 4.5% ABV (330ml)",
+     "price": 4.95,
+     "kcal": null
+    },
+    {
+     "section": "Red",
+     "name": "Merlot, Altoritas, Central Valley, Chile",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "Red",
+     "name": "Malbec, Los Romeros, Central Valley, Chile",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "Red",
+     "name": "Mount Rozier, Pinot Noir, South Africa",
+     "price": 9.95,
+     "kcal": null
+    },
+    {
+     "section": "Red",
+     "name": "Shiraz, Short Mile Bay, South Eastern Australia",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "section": "White",
+     "name": "Colombard Monsoon Valley, Thailand",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "White",
+     "name": "Rebeland Chenin Blanc, South Africa",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "section": "White",
+     "name": "Pinot Grigio, Pontebello, Australia",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "White",
+     "name": "Picpoul De Pinet, Mas Peuch, France",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "section": "White",
+     "name": "Petal and Stem, Sauvignon Blanc, New Zealand",
+     "price": 9.95,
+     "kcal": null
+    },
+    {
+     "section": "Rose",
+     "name": "Rose Monsoon Valley, Thailand",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "Rose",
+     "name": "Rose de Cinsault, Granfort, Pays d'Oc, France",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "section": "Rose",
+     "name": "Pinot Grigio Rosato, Corte Vigna, delle Venezie, Italy",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "Fizz",
+     "name": "Spumante Rosato, Galanti, Italty",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "Fizz",
+     "name": "Le Altane Prosecco Extra Dry, Galanti, Italy",
+     "price": 6.95,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}

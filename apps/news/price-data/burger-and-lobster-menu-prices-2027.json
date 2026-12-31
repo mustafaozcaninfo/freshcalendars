@@ -1,0 +1,1503 @@
+{
+ "chain": "Burger & Lobster",
+ "currency": "GBP",
+ "note": "Read in a browser from the chain's own menu pages for Bond Street and Brighton. Calories are the figures the menu prints (The burger & lobster prints 1015 without the unit). Wine and beer are one item per size. A null price means the menu says Market price; 0 means on the house.",
+ "readings": [
+  {
+   "date": "2026-12-31",
+   "restaurant": "Burger & Lobster Bond Street (London), menu page",
+   "source": "https://www.burgerandlobster.com/locations/london/bond-street/menu/",
+   "items": [
+    {
+     "section": "Starters",
+     "name": "West Mersea oysters",
+     "price": 12,
+     "kcal": 160
+    },
+    {
+     "section": "Starters",
+     "name": "Lobster, prawn & mozzarella croquettes",
+     "price": 12,
+     "kcal": 664
+    },
+    {
+     "section": "Starters",
+     "name": "Wagyu & cheddar croquettes",
+     "price": 12,
+     "kcal": 883
+    },
+    {
+     "section": "Starters",
+     "name": "Beetroot, feta and quinoa salad",
+     "price": 12,
+     "kcal": 298
+    },
+    {
+     "section": "Mains",
+     "name": "The B&L burger",
+     "price": 25,
+     "kcal": 1307
+    },
+    {
+     "section": "Mains",
+     "name": "The lobster roll",
+     "price": 25,
+     "kcal": 1048
+    },
+    {
+     "section": "Mains",
+     "name": "Sirloin steak",
+     "price": 40,
+     "kcal": 1285
+    },
+    {
+     "section": "Mains",
+     "name": "Lobster",
+     "price": 40,
+     "kcal": 830
+    },
+    {
+     "section": "Mains",
+     "name": "Bone-in rib-eye",
+     "price": 55,
+     "kcal": 1462
+    },
+    {
+     "section": "Mains",
+     "name": "Large lobster",
+     "price": 55,
+     "kcal": 1040
+    },
+    {
+     "section": "Specials",
+     "name": "The burger & lobster",
+     "price": 40,
+     "kcal": 1015
+    },
+    {
+     "section": "Specials",
+     "name": "Surf & turf",
+     "price": 55,
+     "kcal": 1510
+    },
+    {
+     "section": "Specials",
+     "name": "The originals",
+     "price": 85,
+     "kcal": 2678
+    },
+    {
+     "section": "Specials",
+     "name": "Lobster from the tank",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "Puddings",
+     "name": "S'more",
+     "price": 6,
+     "kcal": 418
+    },
+    {
+     "section": "Puddings",
+     "name": "Affogato",
+     "price": 6,
+     "kcal": 385
+    },
+    {
+     "section": "Puddings",
+     "name": "Add a shot of bourbon, dark rum or Frangelico",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Puddings",
+     "name": "Flourless chocolate cake",
+     "price": 6,
+     "kcal": 538
+    },
+    {
+     "section": "House cocktails",
+     "name": "Martini",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "House cocktails",
+     "name": "Manhattan",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "House cocktails",
+     "name": "Dark & Stormy",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "House cocktails",
+     "name": "Margarita",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "House cocktails",
+     "name": "Amaretto Sour",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Via Vai Prosecco (glass)",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Via Vai Prosecco (bottle)",
+     "price": 39,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Taittinger Brut Reserve (glass)",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Taittinger Brut Reserve (bottle)",
+     "price": 79,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Taittinger Prestige Rosé (bottle)",
+     "price": 89,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Taittinger Prelude Grand Crus (bottle)",
+     "price": 119,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Domaine Evremond Classic Cuvee (bottle)",
+     "price": 60,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Pinot Grigio Blush, Il Sospiro (175ml)",
+     "price": 8.75,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Pinot Grigio Blush, Il Sospiro (250ml)",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Pinot Grigio Blush, Il Sospiro (750ml)",
+     "price": 35,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Cuatro Pasos Rosé, Martin Codax (175ml)",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Cuatro Pasos Rosé, Martin Codax (250ml)",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Cuatro Pasos Rosé, Martin Codax (750ml)",
+     "price": 40,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Chateau Rose Organic, 25 Chateau Leoube (175ml)",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Chateau Rose Organic, 25 Chateau Leoube (250ml)",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Chateau Rose Organic, 25 Chateau Leoube (750ml)",
+     "price": 54,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Azure, Mirabeau (175ml)",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Azure, Mirabeau (250ml)",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Azure, Mirabeau (750ml)",
+     "price": 54,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Sangiovese, Rubicone, Rometta (bottle)",
+     "price": 29,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "La Lande Rouge Carignon / Grenache, Vin de France (175ml)",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "La Lande Rouge Carignon / Grenache, Vin de France (250ml)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "La Lande Rouge Carignon / Grenache, Vin de France (750ml)",
+     "price": 32,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Are You Game Pinot Noir, Fowles (175ml)",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Are You Game Pinot Noir, Fowles (250ml)",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Are You Game Pinot Noir, Fowles (750ml)",
+     "price": 48,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Artolas Red, Vidigal (175ml)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Artolas Red, Vidigal (250ml)",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Artolas Red, Vidigal (750ml)",
+     "price": 34,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Merlot Reserva, Tarapaca (175ml)",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Merlot Reserva, Tarapaca (250ml)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Merlot Reserva, Tarapaca (750ml)",
+     "price": 40,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Puente de Sal. Crianza Rioja Vina Salceda (175ml)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Puente de Sal. Crianza Rioja Vina Salceda (250ml)",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Puente de Sal. Crianza Rioja Vina Salceda (750ml)",
+     "price": 43,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Primitivo Salento, Boheme (175ml)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Primitivo Salento, Boheme (250ml)",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Primitivo Salento, Boheme (750ml)",
+     "price": 37,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Petit Cabernet Sauvignon, Forrester (175ml)",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Petit Cabernet Sauvignon, Forrester (250ml)",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Petit Cabernet Sauvignon, Forrester (750ml)",
+     "price": 46,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Catena Appellation Vista Flores, Malbec (175ml)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Catena Appellation Vista Flores, Malbec (250ml)",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Catena Appellation Vista Flores, Malbec (750ml)",
+     "price": 53,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Chateau La Croix Romane, Lalande-de-Pomerol (bottle)",
+     "price": 68,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Chateauneuf du Pape Cuvee Les Pierres (bottle)",
+     "price": 78,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Barolo DOCG Ascheri (bottle)",
+     "price": 89,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Trebbiano IGT, Rubicone, Rometta (bottle)",
+     "price": 29,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Vinho Verde, Quinta da Lixa (175ml)",
+     "price": 8.25,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Vinho Verde, Quinta da Lixa (250ml)",
+     "price": 11.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Vinho Verde, Quinta da Lixa (750ml)",
+     "price": 33,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Pinot Grigio, Arco dei Giovi (175ml)",
+     "price": 9.25,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Pinot Grigio, Arco dei Giovi (250ml)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Pinot Grigio, Arco dei Giovi (750ml)",
+     "price": 37,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Gavi di Gavi, La Minaia, Nicola Bergaglio (175ml)",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Gavi di Gavi, La Minaia, Nicola Bergaglio (250ml)",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Gavi di Gavi, La Minaia, Nicola Bergaglio (750ml)",
+     "price": 54,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Le Creete Lugana (bottle)",
+     "price": 64,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chablis 1er Cru Vaillons, Defaix (bottle)",
+     "price": 89,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chenin Blanc Chenin Blanc, Stormy Cape (175ml)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chenin Blanc Chenin Blanc, Stormy Cape (250ml)",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chenin Blanc Chenin Blanc, Stormy Cape (750ml)",
+     "price": 34,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Riesling, Stump Jump (175ml)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Riesling, Stump Jump (250ml)",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Riesling, Stump Jump (750ml)",
+     "price": 43,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Albarino, Alba Martin, Martín Códax (bottle)",
+     "price": 46,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Sauvignon Blanc, Rapura Springs (175ml)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Sauvignon Blanc, Rapura Springs (250ml)",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Sauvignon Blanc, Rapura Springs (750ml)",
+     "price": 48,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chardonnay, Padstal, MAN Family (175ml)",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chardonnay, Padstal, MAN Family (250ml)",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chardonnay, Padstal, MAN Family (750ml)",
+     "price": 40,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Journeys End, V1 Chardonnay (bottle)",
+     "price": 57,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "IPA Lucky Saint 0.5% (330ml)",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "1936 Alcohol Free 0% (330ml)",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "Lady Squirrel, Wignac Alcohol Free Cider 0% (330ml)",
+     "price": 6.25,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "Wild Idol Alcohol Free Sparkling Wine (glass)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "Wild Idol Alcohol Free Sparkling Wine (bottle)",
+     "price": 45,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "Red Claw Lager 4% (Pint)",
+     "price": 6.9,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "Bear Island Pale Ale 4% (Pint)",
+     "price": 7.7,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "Guinness 4.2% (Half)",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "Guinness 4.2% (Pint)",
+     "price": 8.2,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "Singha Lager 5% (330ml)",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "India Pale Ale Shepheard Neame 6.1% (500ml)",
+     "price": 7,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "1936 Lager 4.7% (330ml)",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "1936 Lager 4.7% (3L)",
+     "price": 48,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "Whitstable Bay Pale Ale 4% (500ml)",
+     "price": 7,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "NOAM beer 5.2% (340ml)",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "Cider",
+     "name": "Gypsy Fox, Wignac Rosé Cider 4.5% (330ml)",
+     "price": 7,
+     "kcal": null
+    },
+    {
+     "section": "Cider",
+     "name": "The Dandy Hare, Wignac Natural Cider 4.5% (330ml)",
+     "price": 6.9,
+     "kcal": null
+    },
+    {
+     "section": "Cider",
+     "name": "Rekorderlig 4% (500ml)",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "Shirley Temple",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "Garden Bramble",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "French 86",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "The Pink Club",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "Refashioned",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Children's menu",
+     "name": "The beef burger",
+     "price": 8,
+     "kcal": 584
+    },
+    {
+     "section": "Children's menu",
+     "name": "Half a lobster",
+     "price": 20,
+     "kcal": 334
+    },
+    {
+     "section": "Children's menu",
+     "name": "Panko chicken tenders",
+     "price": 8,
+     "kcal": 395
+    },
+    {
+     "section": "Children's menu",
+     "name": "A scoop of vanilla ice-cream, on the house",
+     "price": 0,
+     "kcal": 133
+    },
+    {
+     "section": "Festive",
+     "name": "Festive: The Original, two courses",
+     "price": 35,
+     "kcal": null
+    },
+    {
+     "section": "Festive",
+     "name": "Festive: Surf & Turf, two courses",
+     "price": 50,
+     "kcal": null
+    },
+    {
+     "section": "Festive",
+     "name": "Festive menus, add pudding",
+     "price": 6,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "restaurant": "Burger & Lobster Brighton (Market Street), menu page",
+   "source": "https://www.burgerandlobster.com/locations/brighton/market-street/menu/",
+   "items": [
+    {
+     "section": "Starters",
+     "name": "West Mersea oysters",
+     "price": 12,
+     "kcal": 160
+    },
+    {
+     "section": "Starters",
+     "name": "Lobster, prawn & mozzarella croquettes",
+     "price": 12,
+     "kcal": 664
+    },
+    {
+     "section": "Starters",
+     "name": "Wagyu & cheddar croquettes",
+     "price": 12,
+     "kcal": 883
+    },
+    {
+     "section": "Starters",
+     "name": "Beetroot, feta and quinoa salad",
+     "price": 12,
+     "kcal": 298
+    },
+    {
+     "section": "Mains",
+     "name": "The B&L burger",
+     "price": 25,
+     "kcal": 1307
+    },
+    {
+     "section": "Mains",
+     "name": "The lobster roll",
+     "price": 25,
+     "kcal": 1048
+    },
+    {
+     "section": "Mains",
+     "name": "Sirloin steak",
+     "price": 40,
+     "kcal": 1285
+    },
+    {
+     "section": "Mains",
+     "name": "Lobster",
+     "price": 40,
+     "kcal": 830
+    },
+    {
+     "section": "Mains",
+     "name": "Bone-in rib-eye",
+     "price": 55,
+     "kcal": 1462
+    },
+    {
+     "section": "Mains",
+     "name": "Large lobster",
+     "price": 55,
+     "kcal": 1040
+    },
+    {
+     "section": "Specials",
+     "name": "The burger & lobster",
+     "price": 40,
+     "kcal": 1015
+    },
+    {
+     "section": "Specials",
+     "name": "Surf & turf",
+     "price": 55,
+     "kcal": 1510
+    },
+    {
+     "section": "Specials",
+     "name": "The originals",
+     "price": 85,
+     "kcal": 2678
+    },
+    {
+     "section": "Specials",
+     "name": "Lobster from the tank",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "Puddings",
+     "name": "Affogato",
+     "price": 6,
+     "kcal": 385
+    },
+    {
+     "section": "Puddings",
+     "name": "Add a shot of bourbon, dark rum or Frangelico",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Puddings",
+     "name": "Flourless chocolate cake",
+     "price": 6,
+     "kcal": 538
+    },
+    {
+     "section": "Puddings",
+     "name": "Tres leches",
+     "price": 6,
+     "kcal": 940
+    },
+    {
+     "section": "House cocktails",
+     "name": "Martini",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "House cocktails",
+     "name": "Manhattan",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "House cocktails",
+     "name": "Dark & Stormy",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "House cocktails",
+     "name": "Margarita",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "House cocktails",
+     "name": "Amaretto Sour",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "IPA Lucky Saint 0.5% (330ml)",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "1936 Alcohol Free 0% (330ml)",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "Wild Idol Alcohol Free Sparkling Wine (glass)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "Wild Idol Alcohol Free Sparkling Wine (bottle)",
+     "price": 45,
+     "kcal": null
+    },
+    {
+     "section": "Non-Alcoholic Beer & Bubbles",
+     "name": "Lady Squirrel, Wignac Alcohol Free Cider 0% (330ml)",
+     "price": 6.25,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Via Vai Prosecco (glass)",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Via Vai Prosecco (bottle)",
+     "price": 39,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Taittinger Brut Reserve (glass)",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Taittinger Brut Reserve (bottle)",
+     "price": 79,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Taittinger Prestige Rosé (bottle)",
+     "price": 89,
+     "kcal": null
+    },
+    {
+     "section": "Champagne & Sparkling",
+     "name": "Taittinger Prelude Grand Crus (bottle)",
+     "price": 119,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Pinot Grigio Blush, Il Sospiro (175ml)",
+     "price": 8.75,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Pinot Grigio Blush, Il Sospiro (250ml)",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Pinot Grigio Blush, Il Sospiro (750ml)",
+     "price": 35,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Cuatro Pasos Rosé, Martin Codax (175ml)",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Cuatro Pasos Rosé, Martin Codax (250ml)",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Cuatro Pasos Rosé, Martin Codax (750ml)",
+     "price": 40,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Chateau Rose Organic, 25 Chateau Leoube (175ml)",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Chateau Rose Organic, 25 Chateau Leoube (250ml)",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Chateau Rose Organic, 25 Chateau Leoube (750ml)",
+     "price": 54,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Azure, Mirabeau (175ml)",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Azure, Mirabeau (250ml)",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "section": "Rosé",
+     "name": "Azure, Mirabeau (750ml)",
+     "price": 54,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Sangiovese, Rubicone, Rometta (bottle)",
+     "price": 29,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "La Lande Rouge Carignon / Grenache, Vin de France (175ml)",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "La Lande Rouge Carignon / Grenache, Vin de France (250ml)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "La Lande Rouge Carignon / Grenache, Vin de France (750ml)",
+     "price": 32,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Artolas Red, Vidigal (175ml)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Artolas Red, Vidigal (250ml)",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Artolas Red, Vidigal (750ml)",
+     "price": 34,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Primitivo Salento, Boheme (175ml)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Primitivo Salento, Boheme (250ml)",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Primitivo Salento, Boheme (750ml)",
+     "price": 37,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Merlot Reserva, Tarapaca (175ml)",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Merlot Reserva, Tarapaca (250ml)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Merlot Reserva, Tarapaca (750ml)",
+     "price": 40,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Puente de Sal. Crianza Rioja Vina Salceda (175ml)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Puente de Sal. Crianza Rioja Vina Salceda (250ml)",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Puente de Sal. Crianza Rioja Vina Salceda (750ml)",
+     "price": 43,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Petit Cabernet Sauvignon, Forrester (175ml)",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Petit Cabernet Sauvignon, Forrester (250ml)",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Petit Cabernet Sauvignon, Forrester (750ml)",
+     "price": 46,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Are You Game Pinot Noir, Fowles (175ml)",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Are You Game Pinot Noir, Fowles (250ml)",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Are You Game Pinot Noir, Fowles (750ml)",
+     "price": 48,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Catena Appellation Vista Flores, Malbec (175ml)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Catena Appellation Vista Flores, Malbec (250ml)",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Catena Appellation Vista Flores, Malbec (750ml)",
+     "price": 53,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Chateau La Croix Romane, Lalande-de-Pomerol (bottle)",
+     "price": 68,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Chateauneuf du Pape Cuvee Les Pierres (bottle)",
+     "price": 78,
+     "kcal": null
+    },
+    {
+     "section": "Red Wine",
+     "name": "Barolo DOCG Ascheri (bottle)",
+     "price": 89,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Trebbiano IGT, Rubicone, Rometta (bottle)",
+     "price": 29,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Vinho Verde, Quinta da Lixa (175ml)",
+     "price": 8.25,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Vinho Verde, Quinta da Lixa (250ml)",
+     "price": 11.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Vinho Verde, Quinta da Lixa (750ml)",
+     "price": 33,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chenin Blanc Chenin Blanc, Stormy Cape (175ml)",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chenin Blanc Chenin Blanc, Stormy Cape (250ml)",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chenin Blanc Chenin Blanc, Stormy Cape (750ml)",
+     "price": 34,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Pinot Grigio, Arco dei Giovi (175ml)",
+     "price": 9.25,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Pinot Grigio, Arco dei Giovi (250ml)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Pinot Grigio, Arco dei Giovi (750ml)",
+     "price": 37,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chardonnay, Padstal, MAN Family (175ml)",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chardonnay, Padstal, MAN Family (250ml)",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chardonnay, Padstal, MAN Family (750ml)",
+     "price": 40,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Riesling, Stump Jump (175ml)",
+     "price": 11,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Riesling, Stump Jump (250ml)",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Riesling, Stump Jump (750ml)",
+     "price": 43,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Albarino, Alba Martin, Martín Códax (bottle)",
+     "price": 46,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Sauvignon Blanc, Rapura Springs (175ml)",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Sauvignon Blanc, Rapura Springs (250ml)",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Sauvignon Blanc, Rapura Springs (750ml)",
+     "price": 48,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Gavi di Gavi, La Minaia, Nicola Bergaglio (175ml)",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Gavi di Gavi, La Minaia, Nicola Bergaglio (250ml)",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Gavi di Gavi, La Minaia, Nicola Bergaglio (750ml)",
+     "price": 54,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Journeys End, V1 Chardonnay (bottle)",
+     "price": 57,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Le Creete Lugana (bottle)",
+     "price": 64,
+     "kcal": null
+    },
+    {
+     "section": "White Wine",
+     "name": "Chablis 1er Cru Vaillons, Defaix (bottle)",
+     "price": 89,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "1936 Lager 4.7% (330ml)",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "1936 Lager 4.7% (3L)",
+     "price": 48,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "India Pale Ale Shepheard Neame 6.1% (500ml)",
+     "price": 7,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "Whitstable Bay Pale Ale 4% (500ml)",
+     "price": 7,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "Singha Lager 5% (330ml)",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Beer",
+     "name": "NOAM beer 5.2% (340ml)",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "Cider",
+     "name": "Gypsy Fox, Wignac Rosé Cider 4.5% (330ml)",
+     "price": 7,
+     "kcal": null
+    },
+    {
+     "section": "Cider",
+     "name": "The Dandy Hare, Wignac Natural Cider 4.5% (330ml)",
+     "price": 6.9,
+     "kcal": null
+    },
+    {
+     "section": "Cider",
+     "name": "Rekorderlig 4% (500ml)",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "Shirley Temple",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "Garden Bramble",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "French 86",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "The Pink Club",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Non-alcoholic cocktails",
+     "name": "Refashioned",
+     "price": 10,
+     "kcal": null
+    },
+    {
+     "section": "Children's menu",
+     "name": "The beef burger",
+     "price": 8,
+     "kcal": 584
+    },
+    {
+     "section": "Children's menu",
+     "name": "Half a lobster",
+     "price": 20,
+     "kcal": 334
+    },
+    {
+     "section": "Children's menu",
+     "name": "Panko chicken tenders",
+     "price": 8,
+     "kcal": 395
+    },
+    {
+     "section": "Children's menu",
+     "name": "A scoop of vanilla ice-cream, on the house",
+     "price": 0,
+     "kcal": 133
+    },
+    {
+     "section": "Festive",
+     "name": "Festive: The Original, two courses",
+     "price": 35,
+     "kcal": null
+    },
+    {
+     "section": "Festive",
+     "name": "Festive: Surf & Turf, two courses",
+     "price": 50,
+     "kcal": null
+    },
+    {
+     "section": "Festive",
+     "name": "Festive menus, add pudding",
+     "price": 6,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,645 @@
+{
+ "chain": "Wahaca",
+ "currency": "GBP",
+ "note": "Text extracted with pdftotext from the menus Wahaca links on wahaca.co.uk/menu. Wahaca prints one restaurant menu (Main Estate) for its sites; the takeaway menu is read alongside it. Calories are the figures the menus print; null means none printed (or a range: churros 641/584, ice cream 56 to 88).",
+ "readings": [
+  {
+   "date": "2026-12-31",
+   "restaurant": "Wahaca restaurant table menu, Winter 26-27 (one menu for its sites)",
+   "source": "https://www.wahaca.co.uk/wp-content/uploads/2026/10/0377_Main_Estate_Table_Menu_Winter_26-27_191026_WEB.pdf",
+   "items": [
+    {
+     "section": "Starters and nachos",
+     "name": "Butter Bean & Confit Garlic Dip, jalapeño oil",
+     "price": 6.75,
+     "kcal": 530
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "Butter Bean & Confit Garlic Dip, sobrasada chorizo",
+     "price": 7.25,
+     "kcal": 590
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "Guacamole with tortilla chips",
+     "price": 7.5,
+     "kcal": 570
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "House Nachos",
+     "price": 10.95,
+     "kcal": 654
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "Chorizo Nachos",
+     "price": 11.95,
+     "kcal": 834
+    },
+    {
+     "section": "Tacos",
+     "name": "Pork Pibil tacos",
+     "price": 7.95,
+     "kcal": 279
+    },
+    {
+     "section": "Tacos",
+     "name": "Roast Ancho Mushroom tacos",
+     "price": 7.75,
+     "kcal": 325
+    },
+    {
+     "section": "Tacos",
+     "name": "Beef Gringa tacos",
+     "price": 9.5,
+     "kcal": 343
+    },
+    {
+     "section": "Tacos",
+     "name": "Plantain tacos",
+     "price": 7.25,
+     "kcal": 496
+    },
+    {
+     "section": "Tacos",
+     "name": "'Halloumi' Al Pastor tacos",
+     "price": 8.25,
+     "kcal": 418
+    },
+    {
+     "section": "Tacos",
+     "name": "Grilled Chicken & Avocado tacos",
+     "price": 8.25,
+     "kcal": 326
+    },
+    {
+     "section": "Tacos",
+     "name": "Buttermilk Chicken tacos",
+     "price": 8.95,
+     "kcal": 444
+    },
+    {
+     "section": "Tacos",
+     "name": "Baja Fish tacos",
+     "price": 8.95,
+     "kcal": 463
+    },
+    {
+     "section": "Quesadillas",
+     "name": "Grilled Ajillo Chicken Club quesadilla",
+     "price": 8.95,
+     "kcal": 522
+    },
+    {
+     "section": "Quesadillas",
+     "name": "Black Bean & Three Cheese quesadilla",
+     "price": 7.25,
+     "kcal": 407
+    },
+    {
+     "section": "Quesadillas",
+     "name": "Grilled Brindisa Chorizo quesadilla",
+     "price": 8.25,
+     "kcal": 570
+    },
+    {
+     "section": "Small plates",
+     "name": "Sweet Potato & Feta Taquito",
+     "price": 7.95,
+     "kcal": 385
+    },
+    {
+     "section": "Small plates",
+     "name": "Crispy Cauliflower Bites",
+     "price": 7.75,
+     "kcal": 642
+    },
+    {
+     "section": "Small plates",
+     "name": "Smoky Pork Belly Skewer",
+     "price": 8.95,
+     "kcal": 493
+    },
+    {
+     "section": "Small plates",
+     "name": "Yellowfin Tuna Tostadas",
+     "price": 10.5,
+     "kcal": 383
+    },
+    {
+     "section": "Small plates",
+     "name": "Riverford Organic Squash",
+     "price": 7.75,
+     "kcal": 304
+    },
+    {
+     "section": "Small plates",
+     "name": "Corn, Bean & Feta Tostadas",
+     "price": 6.95,
+     "kcal": 336
+    },
+    {
+     "section": "Mains",
+     "name": "Sunshine Bowl",
+     "price": 11.95,
+     "kcal": 605
+    },
+    {
+     "section": "Mains",
+     "name": "Sunshine Bowl with 'Halloumi' Al Pastor",
+     "price": 14.95,
+     "kcal": 828
+    },
+    {
+     "section": "Mains",
+     "name": "Sunshine Bowl with Mojo Sweet Potato",
+     "price": 13.95,
+     "kcal": 793
+    },
+    {
+     "section": "Mains",
+     "name": "Sunshine Bowl with Grilled Chicken",
+     "price": 14.95,
+     "kcal": 749
+    },
+    {
+     "section": "Mains",
+     "name": "Roast Ancho Mushroom burrito",
+     "price": 15.95,
+     "kcal": 974
+    },
+    {
+     "section": "Mains",
+     "name": "Grilled Chicken burrito",
+     "price": 16.95,
+     "kcal": 1076
+    },
+    {
+     "section": "Mains",
+     "name": "Pork Pibil burrito",
+     "price": 16.25,
+     "kcal": 1111
+    },
+    {
+     "section": "Mains",
+     "name": "Slow-Cooked Beef burrito",
+     "price": 16.95,
+     "kcal": 1059
+    },
+    {
+     "section": "Mains",
+     "name": "Grilled Seabass Taco Board",
+     "price": 18.95,
+     "kcal": 792
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Sweet Potato",
+     "price": 5.75,
+     "kcal": 310
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Sweet Potato 'Bravas'",
+     "price": 6.75,
+     "kcal": 642
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Frijoles Crema",
+     "price": 4.75,
+     "kcal": 137
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Frijoles Chorizo",
+     "price": 5.25,
+     "kcal": 240
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Grilled Tenderstem Broccoli",
+     "price": 6.25,
+     "kcal": 254
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Avocado, Cos & Rocket Salad",
+     "price": 6.25,
+     "kcal": 279
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Trio of Fresh Salsas",
+     "price": 2.5,
+     "kcal": 430
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "House Hot Sauce",
+     "price": 1.0,
+     "kcal": 10
+    },
+    {
+     "section": "Desserts",
+     "name": "Churros, chocolate or dulce de leche caramel",
+     "price": 6.95,
+     "kcal": null
+    },
+    {
+     "section": "Desserts",
+     "name": "Warm Chocolate & Pecan Cake",
+     "price": 7.95,
+     "kcal": 793
+    },
+    {
+     "section": "Desserts",
+     "name": "Ice Cream Taco",
+     "price": 8.95,
+     "kcal": 360
+    },
+    {
+     "section": "Desserts",
+     "name": "Ice Cream, by the scoop",
+     "price": 2.75,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Mini Marg Trio",
+     "price": 14.95,
+     "kcal": null
+    },
+    {
+     "section": "Set menus",
+     "name": "Wahaca for One",
+     "price": 17.75,
+     "kcal": null
+    },
+    {
+     "section": "Set menus",
+     "name": "Feasting menu for two, Favourites",
+     "price": 52,
+     "kcal": null
+    },
+    {
+     "section": "Set menus",
+     "name": "Feasting menu for two, Veggie",
+     "price": 52,
+     "kcal": null
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "Add chilli oil",
+     "price": 0.25,
+     "kcal": 49
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "restaurant": "Wahaca takeaway menu, Winter",
+   "source": "https://www.wahaca.co.uk/wp-content/uploads/2026/11/0377_Takeaway_Menu_Winter_191026_WEB.pdf",
+   "items": [
+    {
+     "section": "Starters and nachos",
+     "name": "Butter Bean & Confit Garlic Dip, jalapeño oil",
+     "price": 6.75,
+     "kcal": 530
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "Butter Bean & Confit Garlic Dip, sobrasada chorizo",
+     "price": 7.25,
+     "kcal": 590
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "Guacamole with tortilla chips",
+     "price": 7.5,
+     "kcal": 570
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "House Nachos",
+     "price": 10.95,
+     "kcal": 654
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "Chorizo Nachos",
+     "price": 11.95,
+     "kcal": 834
+    },
+    {
+     "section": "Tacos",
+     "name": "Pork Pibil tacos",
+     "price": 7.95,
+     "kcal": 279
+    },
+    {
+     "section": "Tacos",
+     "name": "Roast Ancho Mushroom tacos",
+     "price": 7.75,
+     "kcal": 325
+    },
+    {
+     "section": "Tacos",
+     "name": "Beef Gringa tacos",
+     "price": 9.5,
+     "kcal": 343
+    },
+    {
+     "section": "Tacos",
+     "name": "Plantain tacos",
+     "price": 7.25,
+     "kcal": 496
+    },
+    {
+     "section": "Tacos",
+     "name": "'Halloumi' Al Pastor tacos",
+     "price": 8.25,
+     "kcal": 418
+    },
+    {
+     "section": "Tacos",
+     "name": "Grilled Chicken & Avocado tacos",
+     "price": 8.25,
+     "kcal": 326
+    },
+    {
+     "section": "Tacos",
+     "name": "Buttermilk Chicken tacos",
+     "price": 8.95,
+     "kcal": 444
+    },
+    {
+     "section": "Tacos",
+     "name": "Baja Fish tacos",
+     "price": 8.95,
+     "kcal": 463
+    },
+    {
+     "section": "Quesadillas",
+     "name": "Grilled Ajillo Chicken Club quesadilla",
+     "price": 8.95,
+     "kcal": 522
+    },
+    {
+     "section": "Quesadillas",
+     "name": "Black Bean & Three Cheese quesadilla",
+     "price": 7.25,
+     "kcal": 407
+    },
+    {
+     "section": "Quesadillas",
+     "name": "Grilled Brindisa Chorizo quesadilla",
+     "price": 8.25,
+     "kcal": 570
+    },
+    {
+     "section": "Small plates",
+     "name": "Sweet Potato & Feta Taquito",
+     "price": 7.95,
+     "kcal": 385
+    },
+    {
+     "section": "Small plates",
+     "name": "Crispy Cauliflower Bites",
+     "price": 7.75,
+     "kcal": 642
+    },
+    {
+     "section": "Mains",
+     "name": "Sunshine Bowl",
+     "price": 11.95,
+     "kcal": 605
+    },
+    {
+     "section": "Mains",
+     "name": "Sunshine Bowl with 'Halloumi' Al Pastor",
+     "price": 14.95,
+     "kcal": 828
+    },
+    {
+     "section": "Mains",
+     "name": "Sunshine Bowl with Mojo Sweet Potato",
+     "price": 13.95,
+     "kcal": 793
+    },
+    {
+     "section": "Mains",
+     "name": "Sunshine Bowl with Grilled Chicken",
+     "price": 14.95,
+     "kcal": 749
+    },
+    {
+     "section": "Mains",
+     "name": "Roast Ancho Mushroom burrito",
+     "price": 15.95,
+     "kcal": 1015
+    },
+    {
+     "section": "Mains",
+     "name": "Grilled Chicken burrito",
+     "price": 16.95,
+     "kcal": 1116
+    },
+    {
+     "section": "Mains",
+     "name": "Pork Pibil burrito",
+     "price": 16.25,
+     "kcal": 1153
+    },
+    {
+     "section": "Mains",
+     "name": "Slow-Cooked Beef burrito",
+     "price": 16.95,
+     "kcal": 1099
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Sweet Potato",
+     "price": 5.75,
+     "kcal": 310
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Sweet Potato 'Bravas'",
+     "price": 6.75,
+     "kcal": 642
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Frijoles Crema",
+     "price": 4.75,
+     "kcal": 137
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Frijoles Chorizo",
+     "price": 5.25,
+     "kcal": 240
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Grilled Tenderstem Broccoli",
+     "price": 6.25,
+     "kcal": 254
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Avocado, Cos & Rocket Salad",
+     "price": 6.25,
+     "kcal": 279
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "Trio of Fresh Salsas",
+     "price": 2.5,
+     "kcal": 430
+    },
+    {
+     "section": "Sides and salsas",
+     "name": "House Hot Sauce",
+     "price": 1.0,
+     "kcal": 10
+    },
+    {
+     "section": "Desserts",
+     "name": "Churros, chocolate or dulce de leche caramel",
+     "price": 6.95,
+     "kcal": null
+    },
+    {
+     "section": "Desserts",
+     "name": "Warm Chocolate & Pecan Cake",
+     "price": 7.95,
+     "kcal": 793
+    },
+    {
+     "section": "Starters and nachos",
+     "name": "Vegan House Nachos",
+     "price": 10.95,
+     "kcal": 658
+    },
+    {
+     "section": "Desserts",
+     "name": "Vegan Churros",
+     "price": 6.95,
+     "kcal": 620
+    },
+    {
+     "section": "Set menus",
+     "name": "Feast for two",
+     "price": 37.5,
+     "kcal": null
+    },
+    {
+     "section": "Set menus",
+     "name": "Veggie Feast for two",
+     "price": 34.5,
+     "kcal": null
+    },
+    {
+     "section": "Set menus",
+     "name": "Wahaca for One",
+     "price": 17.75,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Classic Margarita, can",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Picante Margarita, can",
+     "price": 7.95,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Sir Veza Lager",
+     "price": 6.25,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Bandit Pale Ale",
+     "price": 6.25,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Gravity Theory Cider",
+     "price": 6.25,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Pacifico Clara",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Modelo Especial",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Corona Extra",
+     "price": 5.95,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Lucky Saint",
+     "price": 5.95,
+     "kcal": 53
+    },
+    {
+     "section": "Drinks",
+     "name": "Karma Ginger Ale",
+     "price": 4.75,
+     "kcal": 60
+    },
+    {
+     "section": "Drinks",
+     "name": "Karma Lemonade",
+     "price": 4.75,
+     "kcal": 62
+    },
+    {
+     "section": "Drinks",
+     "name": "Coke",
+     "price": 3.25,
+     "kcal": 139
+    },
+    {
+     "section": "Drinks",
+     "name": "Diet Coke",
+     "price": 2.95,
+     "kcal": 1
+    },
+    {
+     "section": "Drinks",
+     "name": "Coke Zero",
+     "price": 2.95,
+     "kcal": 1
+    },
+    {
+     "section": "Drinks",
+     "name": "Sprite",
+     "price": 2.95,
+     "kcal": 3
+    }
+   ]
+  }
+ ]
+}
