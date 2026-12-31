@@ -1,9 +1,9 @@
 ---
-title: "Grocery Stores Open New Year's Day 2027: 16 Chains Checked"
-description: "Grocery stores open New Year's Day 2027: Walmart, Target, Publix, Kroger, Meijer and BJ's. Closed: Costco, Sam's Club, Aldi and Trader Joe's."
+title: "Grocery Stores Open on New Year's Day 2027: Costco, Aldi Closed"
+description: "Grocery stores open New Year's Day 2027 include Walmart, Target, Publix and Kroger. Costco and Aldi are closed. Dec. 31 closing times and a printable."
 type: news
 publishedAt: "2026-12-29T15:00:00-05:00"
-updatedAt: "2026-12-31T11:27:21-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["grocery stores open new year's day 2027", "is the grocery store open on new year's day", "grocery stores open new year's eve 2026", "what grocery stores are closed on new year's day"]
@@ -105,6 +105,8 @@ faq:
     a: "At Publix, eight of nine Whole Foods stores and five Target stores we checked, until 9 p.m. Closing times at Safeway stores with Dec. 31 hours run from 10 p.m. to 1 a.m., and one is open 24 hours."
   - q: "Will grocery stores be back to normal on Jan. 2, 2027?"
     a: "Jan. 2 is a Saturday, not a holiday. The nine Whole Foods pages show their usual hours that day; no other chain's Jan. 2 hours are given here."
+  - q: "Are any grocery stores open 24 hours on New Year's?"
+    a: "The Safeway store in Honolulu lists 24 hours. It is one of 14 Safeway store pages read on Dec. 29, so check your own store before a late trip."
 sources:
   - title: "What are Walmart's holiday 2026 store hours?"
     url: "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours"
@@ -250,7 +252,7 @@ related: [whats-open-new-years-eve-new-years-day-2027, is-walmart-open-new-years
 draft: false
 ---
 
-**On New Year's Day, Friday, Jan. 1, 2027, Walmart, Target, Publix, Whole Foods, Safeway, Sprouts and the Brooklyn Wegmans list opening, and Meijer, Kroger and BJ's are reported open, while Costco, Sam's Club, Trader Joe's and Aldi are closed.** Hours can differ by store.
+**Grocery stores open on New Year's Day, Friday, Jan. 1, 2027, include Walmart, Target, Publix, Whole Foods, Safeway, Sprouts, the Brooklyn Wegmans, Meijer, Kroger and BJ's, while Costco, Sam's Club, Trader Joe's and Aldi are closed.** Meijer, Kroger and BJ's openings come from news reports, and hours can differ by store. On New Year's Eve, Thursday, Dec. 31, Walmart keeps regular hours and Publix closes at 9 p.m.
 
 ## Grocery store hours on New Year's Eve and New Year's Day by chain
 
@@ -287,7 +289,7 @@ Sprouts' holiday-hours Frequently Asked Questions (FAQ) page lists 7 a.m. to 10 
 
 [USA Today](https://www.yahoo.com/lifestyle/food-drink/articles/whats-open-years-day-2027-110048941.html) reports that BJ's warehouses and gas stations are open 9 a.m. to 7 p.m. on Jan. 1, and [Today.com](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) gives the same hours. Meijer stores are open 6 a.m. to midnight that day, according to USA Today and [Yahoo Shopping](https://shopping.yahoo.com/general/article/new-years-day-2027-store-hours-what-time-do-meijer-kroger-best-buy-the-home-depot-target-walmart-and-other-retailers-open-121227321.html). USA Today and Today.com both say Kroger stores are open, with hours that may vary; Today.com says the same for Dec. 31.
 
-## Trader Joe's, Aldi, Costco and Sam's Club closures on New Year's Day
+## What grocery stores are closed on New Year's Day?
 
 USA Today and Today.com list all four chains as closed nationwide on Jan. 1.
 

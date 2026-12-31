@@ -1,12 +1,12 @@
 ---
-title: "Spring Semester 2027 Start Dates: 24 Universities, Jan. 6 to Jan. 27"
-description: "First day of spring semester 2027: Jan. 6 (Florida State) to Jan. 27 (Maryland) at 24 universities; 12 start Mon., Jan. 11. Add deadlines in one table."
+title: "When Does Spring 2027 Start for College? Jan. 6-27 at 24 Universities"
+description: "Spring 2027 classes start Jan. 6 to Jan. 27 at 24 universities; 12 begin Mon., Jan. 11. Add deadlines, spring break and finals dates in one table."
 type: news
 publishedAt: "2026-11-04T13:10:00-05:00"
-updatedAt: "2026-12-22T11:25:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
-keywords: ["spring semester 2027 start date", "when does spring semester start 2027", "spring 2027 classes begin", "spring 2027 first day of classes"]
+keywords: ["when does spring 2027 start for college", "when do classes start spring 2027", "first day of spring semester 2027", "spring semester 2027 start date", "when does spring 2027 semester start"]
 hero:
   src: ../../../../assets/news/spring-semester-2027-start-dates-colleges/spring-semester-2027-start-dates-colleges.webp
   alt: "Empty tiered lecture hall with blue seats before the spring semester 2027 start date"
@@ -29,6 +29,8 @@ faq:
     a: "Of the 24 calendars checked, the University of Maryland, College Park lists Wednesday, Jan. 27, 2027, the latest first day in the table."
   - q: "Why do many spring semesters start on Jan. 19, 2027?"
     a: "Jan. 18, 2027 is Martin Luther King Jr. Day, a Monday. Rutgers, Illinois, Minnesota, Wisconsin, Iowa, Tennessee and Virginia Tech list Tuesday, Jan. 19 as their first day."
+  - q: "When is the last day of spring semester 2027?"
+    a: "Among the universities in the table that list it, the last class falls between Apr. 21 (Florida) and May 11 (Maryland), and finals end between Apr. 30 and May 20."
   - q: "Where is the last day to add a class?"
     a: "Registrars word it differently (add, drop/add, late registration). The table shows the date each page prints and says Not listed where the page we read has none."
   - q: "What about schools not in the table?"
@@ -198,7 +200,7 @@ downloads:
 draft: false
 ---
 
-The first day of spring semester 2027 ranges from Wednesday, Jan. 6 to Wednesday, Jan. 27 at the 24 big universities whose registrar calendars we read. Classes begin on Monday, Jan. 11 at 12 of the 24: Ohio State, the University of Texas (UT) at Austin, Florida, Penn State, Arizona State University (ASU), Kentucky, the University of Southern California (USC), NC State, Utah, the University of Georgia (UGA), Louisiana State University (LSU) and Indiana Bloomington. We rechecked the registrar pages on Dec. 4, 2026; the North Carolina (Chapel Hill), Florida, NC State, Iowa and Maryland pages did not load that day, so their dates are from Nov. 4; Georgia's are from its calendar page as of Dec. 22. Seven more start Tuesday, Jan. 19, the day after Martin Luther King Jr. (MLK) Day on Monday, Jan. 18.
+**Spring 2027 classes start between Wednesday, Jan. 6 and Wednesday, Jan. 27 at the 24 universities checked, and 12 of them begin Monday, Jan. 11.** The Jan. 11 group is Ohio State, the University of Texas (UT) at Austin, Florida, Penn State, Arizona State University (ASU), Kentucky, the University of Southern California (USC), NC State, Utah, the University of Georgia (UGA), Louisiana State University (LSU) and Indiana Bloomington. We rechecked the registrar pages on Dec. 4, 2026; the North Carolina (Chapel Hill), Florida, NC State, Iowa and Maryland pages did not load that day, so their dates are from Nov. 4; Georgia's are from its calendar page as of Dec. 22. Seven more start Tuesday, Jan. 19, the day after Martin Luther King Jr. (MLK) Day on Monday, Jan. 18.
 
 Florida State University (FSU) and the University of North Carolina (UNC) at Chapel Hill start earliest, on Wednesday, Jan. 6. The University of Maryland, College Park starts latest, on Wednesday, Jan. 27. Every date below is 2027, and every registrar warns that calendars can change.
 

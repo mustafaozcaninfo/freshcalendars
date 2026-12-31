@@ -1,13 +1,13 @@
 ---
-title: "B&Q New Year Opening Times 2027: 9 of 11 Stores Open Jan. 1"
-description: "B&Q lists 10 a.m. to 4 p.m. on Jan. 1, 2027 at nine of 11 stores checked; both Scottish ones are closed. Store table and a free printable."
+title: "Is B&Q Open on New Year's Day 2027? 10 a.m.-4 p.m. at 9 of 11 Stores"
+description: "Nine of 11 B&Q stores checked list 10 a.m. to 4 p.m. on Jan. 1; the two Scottish ones are closed. New Year's Eve close is 4 p.m. Store table and PDF."
 type: news
 publishedAt: "2026-12-29T18:51:00-05:00"
-updatedAt: "2026-12-29T18:51:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
-keywords: ["b&q new year opening times", "b&q opening times new years day 2027", "is b&q open on new year's day", "b&q new year's eve opening hours"]
+keywords: ["is b and q open new years day", "is b&q open new years day", "b&q new years eve opening times", "b&q new year's day opening times", "b and q new year opening times"]
 assets:
   overlay: true
   kicker: "B&Q New Year hours, Jan. 1, 2027"
@@ -83,8 +83,8 @@ summary:
   - "The two Scottish stores checked, Edinburgh Newcraighall and Dundee, are closed on Jan. 1 and list 9 a.m. to 6 p.m. on Saturday, Jan. 2."
   - "All 11 stores list a 4 p.m. close on Thursday, Dec. 31."
 faq:
-  - q: "What time does B&Q open on New Year's Eve 2026?"
-    a: "Ten of the 11 stores checked list a 7 a.m. opening on Thursday, Dec. 31. Coleraine lists 8 a.m."
+  - q: "Is B&Q open on New Year's Eve 2026?"
+    a: "Yes, at all 11 stores checked. On Thursday, Dec. 31, ten list 7 a.m. to 4 p.m. and Coleraine lists 8 a.m. to 4 p.m."
   - q: "Is B&Q open on Jan. 2, 2027?"
     a: "The Edinburgh Newcraighall and Dundee pages list 9 a.m. to 6 p.m. The other nine store pages list no special hours for that Saturday, so check your store's page."
   - q: "Is New Year's Eve a bank holiday in the UK?"
@@ -165,7 +165,7 @@ downloads:
 draft: false
 ---
 
-**Most B&Q stores checked open 10 a.m. to 4 p.m. on New Year's Day, Friday, Jan. 1, 2027, while the two in Scotland are closed, according to their diy.com store pages read on Dec. 29, 2026.** That is nine of 11 stores, in England, Wales and Northern Ireland.
+**Yes, B&Q is open on New Year's Day, Friday, Jan. 1, 2027, from 10 a.m. to 4 p.m. at nine of 11 stores checked, while the two checked in Scotland are closed, according to their diy.com store pages read on Dec. 29, 2026.** The nine open stores are in England, Wales and Northern Ireland.
 
 ## B&Q New Year hours at 11 stores, Dec. 31 to Jan. 2
 
@@ -185,7 +185,7 @@ draft: false
 
 "Not listed" means the store page showed no special hours for that day. A [free printable](#print-the-b-q-new-year-hours-sheet) carries the same 11 rows.
 
-## B&Q New Year's Eve closing time
+## B&Q New Year's Eve opening times and closing time
 
 Every store in the table lists a 4 p.m. close on Thursday, Dec. 31. Ten open at 7 a.m.; Coleraine opens an hour later, at 8 a.m. [GOV.UK](https://www.gov.uk/bank-holidays) lists no bank holiday that day. The date is marked on our [New Year's Eve page](/when-is/new-years-eve/).
 
@@ -195,7 +195,7 @@ The Edinburgh Newcraighall and Dundee pages show "Closed" for Friday, Jan. 1. Bo
 
 Scotland also has a second holiday. GOV.UK lists Monday, Jan. 4 as the substitute day for 2nd January there, on top of New Year's Day. None of the 11 store pages listed special hours for Jan. 4, so check your branch page before a trip that day. The other nine pages showed none for Jan. 2 either.
 
-## B&Q New Year's Day hours in England, Wales and Northern Ireland
+## B&Q New Year's Day opening times in England, Wales and Northern Ireland
 
 The stores checked in Plymouth, Bolton, York, Bognor Regis, Swansea, Newport, Belfast, Newry and Coleraine all list the same Jan. 1 hours, 10 a.m. to 4 p.m. At Bolton, those match the store's regular Sunday hours. New Year's Day is a bank holiday across the [UK nations on GOV.UK](https://www.gov.uk/bank-holidays). For other chains, see [what's open on New Year's Day in the UK](/news/whats-open-new-years-day-2027-uk/).
 

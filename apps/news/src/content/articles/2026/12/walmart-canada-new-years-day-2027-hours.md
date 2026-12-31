@@ -1,13 +1,13 @@
 ---
 title: "Is Walmart Open on New Year's Day in Canada? 7 of 17 Stores Closed"
-description: "Walmart Canada stores checked in Quebec and the Atlantic provinces close Jan. 1; 8 western ones open 9 a.m. to 9 p.m. See all 17, with a free printable."
+description: "Walmart Canada stores checked close 5 to 11 p.m. on Dec. 31; on Jan. 1, 10 of 17 are open and 7 closed. Store-by-store hours and a free printable."
 type: news
 publishedAt: "2026-12-30T00:50:00-05:00"
-updatedAt: "2026-12-30T00:50:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
-keywords: ["is walmart open on new year's day canada", "walmart canada new year's eve hours 2026", "walmart hours january 1 2027 canada", "walmart canada holiday hours"]
+keywords: ["walmart new years eve hours canada", "walmart hours new years eve", "is walmart open on new year's day canada", "walmart hours january 1 2027 canada", "walmart canada holiday hours"]
 assets:
   overlay: true
   kicker: "Walmart Canada, New Year's Day 2027"
@@ -97,6 +97,8 @@ summary:
   - "On Friday, Jan. 1, 2027, seven are closed: three in Quebec, three in Atlantic Canada and one in Waterloo, Ontario."
   - "The eight stores checked in Alberta, British Columbia, Manitoba and Saskatchewan open 9 a.m. to 9 p.m. on Jan. 1."
 faq:
+  - q: "Is Walmart open on New Year's Eve in Canada?"
+    a: "Yes at all 17 stores checked. Fourteen open at 7 a.m. on Thursday, Dec. 31, and the three in Quebec open at 8 a.m."
   - q: "What time does Walmart close on New Year's Eve in Canada?"
     a: "It depends on the store. Among the 17 checked, three close at 5 p.m., eight at 6 p.m., four at 8 p.m., one at 10 p.m. and one at 11 p.m."
   - q: "Are Ontario Walmart stores open on Jan. 1, 2027?"
@@ -105,6 +107,8 @@ faq:
     a: "The holiday rows on the store pages do not give pharmacy hours, so check with the pharmacy at your branch before going."
   - q: "Do U.S. Walmart hours apply in Canada?"
     a: "No. U.S. stores follow a different schedule, so use the walmart.ca page for your Canadian store."
+  - q: "Is Walmart open 24 hours on New Year's Eve or New Year's Day in Canada?"
+    a: "None of the 17 stores checked lists 24-hour opening for either day. The latest close is 11 p.m., in Richmond on Dec. 31 and in Thornhill on Jan. 1."
 sources:
   - title: "Walmart Canada store page: Waterloo #3156, Ontario"
     url: "https://www.walmart.ca/en/store/3156"
@@ -205,7 +209,7 @@ downloads:
 draft: false
 ---
 
-**Walmart is open on New Year's Day, Friday, Jan. 1, 2027, at 10 of 17 Canadian stores checked and closed at the other seven, according to each store's walmart.ca page, read Dec. 30, 2026.** The closed ones are all three checked in Quebec, all three in Atlantic Canada and the Waterloo, Ontario, store. All 17 are open on New Year's Eve, Thursday, Dec. 31.
+**Walmart's New Year's Eve hours in Canada end between 5 p.m. and 11 p.m. on Thursday, Dec. 31, 2026, at the 17 stores checked, all of them open, according to each store's walmart.ca page, read Dec. 30, 2026.** On New Year's Day, Friday, Jan. 1, 2027, 10 are open and seven are closed: all three checked in Quebec, all three in Atlantic Canada and the Waterloo, Ontario, store.
 
 ## Walmart Canada New Year's Eve and New Year's Day hours at 17 stores
 

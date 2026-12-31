@@ -1,13 +1,13 @@
 ---
-title: "Are Banks Open New Year's Day 2027? Closed Fri., Jan. 1"
-description: "New Year's Day 2027 is Friday, Jan. 1: Chase and Wells Fargo are closed. Bank of America, mail, markets and stores for Dec. 31 and Jan. 1."
+title: "What's Open on New Year's Day 2027? Walmart Open, Banks Closed"
+description: "Walmart keeps regular hours Friday, Jan. 1, Home Depot opens 9 a.m. to 8 p.m., Chase and Wells Fargo close. Store, bank and mail hours for Dec. 31 too."
 type: news
 publishedAt: "2026-10-30T15:49:00-04:00"
 featuredUntil: "2027-01-01T23:00:00-05:00"
-updatedAt: "2026-12-30T17:37:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [christina-gerland]
 category: holidays
-keywords: ["what's closed on new year's day 2027", "is mail delivered on new year's day", "stock market new year's eve 2026", "new year's eve 2026 closures"]
+keywords: ["what's open on new year's day 2027", "is walmart open on new year's day 2027", "is lowe's open on new year's day 2027", "what's closed on new year's day 2027", "stores open on new year's eve 2026"]
 hero:
   src: ../../../../assets/news/whats-open-new-years-eve-new-years-day-2027/whats-open-new-years-eve-new-years-day-2027.webp
   alt: "Federal Reserve Board's Eccles Building in Washington, closed Friday, Jan. 1, 2027, in a guide to what is open on New Year's Day 2027"
@@ -33,6 +33,12 @@ internalLinks:
     label: "January printable calendars"
 related: [costco-holiday-hours-closures-2026-2027, is-lowes-open-new-years-day-2027-new-years-eve-hours, is-trader-joes-open-new-years-day-2027-new-years-eve-hours]
 faq:
+  - q: "Is Lowe's open on New Year's Day 2027?"
+    a: "Yes, with hours that can differ by location, according to CNN and Reader's Digest reports. Lowe's hours for Thursday, Dec. 31, are not confirmed, so check the store."
+  - q: "Is Walmart open on New Year's Day 2027?"
+    a: "Yes. Walmart's holiday hours page says stores open and close at their regular hours on Friday, Jan. 1, and also on Thursday, Dec. 31."
+  - q: "What time do stores close on New Year's Eve 2026?"
+    a: "Home Depot closes at 6 p.m. and Sam's Club at 8 p.m. (CNN report). Trader Joe's stores we checked are open until 5 p.m., the three Aldi stores we checked close at 7 p.m., and eight of nine Whole Foods stores we checked close at 9 p.m."
   - q: "Is the stock market open on New Year's Eve 2026?"
     a: "Yes. The New York Stock Exchange (NYSE) has no early close on Thursday, Dec. 31, 2026. Its only early close in late 2026 is Thursday, Dec. 24, at 1:00 p.m. Eastern Time (ET)."
   - q: "Is the stock market open on New Year's Day 2027?"
@@ -214,7 +220,7 @@ downloads:
     pages: 1
 ---
 
-**New Year's Day falls on Friday, Jan. 1, 2027, and the Office of Personnel Management (OPM) lists it as a federal holiday, so federal offices are closed.** New Year's Eve, Thursday, Dec. 31, 2026, is not a federal holiday. For many people the holiday makes a three-day weekend, Friday, Jan. 1, through Sunday, Jan. 3. The table below puts mail, banks, markets and stores side by side for both days; the date itself is covered on our [New Year's Day](/when-is/new-years-day/) and [New Year's Eve](/when-is/new-years-eve/) pages.
+**On New Year's Day, Friday, Jan. 1, 2027, Walmart stores keep regular hours and Home Depot opens 9 a.m. to 8 p.m., while Chase, Wells Fargo, the stock market and post offices are closed.** The Office of Personnel Management (OPM) lists the day as a federal holiday, so federal offices are closed too. New Year's Eve, Thursday, Dec. 31, 2026, is not a federal holiday. For many people the holiday makes a three-day weekend, Friday, Jan. 1, through Sunday, Jan. 3. The table below puts mail, banks, markets and stores side by side for both days; the date itself is covered on our [New Year's Day](/when-is/new-years-day/) and [New Year's Eve](/when-is/new-years-eve/) pages.
 
 ## New Year's Eve and New Year's Day 2027 closures by service
 
@@ -286,4 +292,4 @@ All 13 Trader Joe's store pages we checked, from [New York](https://locations.tr
 
 [Walgreens](/news/is-walgreens-open-new-years-day-2027-new-years-eve-hours/) says in its 2026 Holiday Hub that stores are open regular hours on New Year's Eve and New Year's Day. Many pharmacies are open too, with hours that vary by location; 11 of the 19 store pages we read on Dec. 29 list the pharmacy closed on Jan. 1, and two of them list the whole store closed. Walmart's 2026 holiday hours page says its stores open and close at their regular hours on both Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027. Home Depot's 2026 holiday hours page lists New Year's Eve, Thursday, Dec. 31, with a 6 p.m. close and New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 8 p.m.; it notes that times can vary by location. Target's 2026 holiday shopping fact sheet, updated Dec. 10, 2026, says all stores are open on New Year's Eve, Dec. 31, and that on New Year's Day, Jan. 1, store hours vary by location, with hours for any store in Target's Store Locator. CNN, in a [report carried by ABC13](https://abc13.com/post/whats-open-new-years-2027-closed-what-know-pharmacies-grocery-stores-more/20205819/), and [Reader's Digest](https://www.aol.com/articles/40-stores-open-day-2027-205041000.html) report that Kroger and Lowe's stores are open on Jan. 1, with hours that can differ by location. Starbucks hours vary by location that day, according to Reader's Digest and [Yahoo Shopping](https://shopping.yahoo.com/general/article/new-years-day-2027-store-hours-when-do-walmart-target-home-depot-whole-foods-and-more-stores-open-115503045.html). Sam's Club closes at 8 p.m. on Dec. 31 and is closed Jan. 1, CNN reports. We could not confirm FedEx's schedule for the two days, so check fedex.com. The same question for the previous holiday is answered in our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story, and the federal calendar for the year is in [federal holidays 2027 and observed dates](/news/federal-holidays-2027-observed-dates-list/).
 
-Plan the first week of the year on our [January printable calendars](/january-calendars.html). For the New Year's Eve celebration itself, see our [Times Square ball drop](/news/times-square-ball-drop-2026-time-how-to-watch-time-zones/) guide, with the time and how to watch.
+Plan the first week of the year on our [January printable calendars](/january-calendars.html). Shoppers outside the U.S. can check [what's open on New Year's Day in the UK](/news/whats-open-new-years-day-2027-uk/). For the New Year's Eve celebration itself, see our [Times Square ball drop](/news/times-square-ball-drop-2026-time-how-to-watch-time-zones/) guide, with the time and how to watch.

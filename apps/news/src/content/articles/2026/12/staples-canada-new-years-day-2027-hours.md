@@ -1,13 +1,13 @@
 ---
 title: "Is Staples Open on New Year's Day in Canada? Closed East of Manitoba"
-description: "Staples is closed Jan. 1 at all 22 stores checked east of Manitoba; 11 of 16 western ones open. All 38 close 5 p.m. Dec. 31. Store table and free PDF."
+description: "All 38 Staples Canada stores checked close 5 p.m. Dec. 31. New Year's Day: closed east of Manitoba, 11 of 16 western ones open. Store table and PDF."
 type: news
 publishedAt: "2026-12-30T00:52:00-05:00"
-updatedAt: "2026-12-30T00:52:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
-keywords: ["is staples open on new year's day canada", "staples canada new year's eve hours", "staples hours january 1 2027", "bureau en gros heures jour de l'an"]
+keywords: ["staples new years eve hours", "is staples open on new year's eve", "is staples open on new year's day", "staples new years day hours", "staples canada holiday hours"]
 assets:
   overlay: true
   kicker: "Staples Canada, New Year's Day 2027"
@@ -86,6 +86,10 @@ summary:
   - "In Manitoba, Saskatchewan, Alberta and British Columbia, 11 of 16 stores checked open on Jan. 1 and five are closed."
   - "All 38 stores checked close at 5 p.m. on Thursday, Dec. 31, 2026."
 faq:
+  - q: "Is Staples open on New Year's Eve?"
+    a: "Yes at the 38 Canadian stores checked. Each lists hours for Thursday, Dec. 31, 2026 and shuts at 5 p.m."
+  - q: "Is Staples open on New Year's Day?"
+    a: "It depends on the province and store. On Friday, Jan. 1, 2027, the 22 checked east of Manitoba are closed, while 11 of 16 checked in the four western provinces are open."
   - q: "Is Bureau en Gros open on Jan. 1, 2027?"
     a: "No at the five checked. Bureau en Gros is Staples' Quebec banner, and its stores in Montreal, Laval, Quebec City, Gatineau and Sherbrooke are marked closed."
   - q: "What time does Staples open on New Year's Eve?"
@@ -273,7 +277,7 @@ downloads:
 draft: false
 ---
 
-**Staples stores checked east of Manitoba are closed on New Year's Day, Friday, Jan. 1, 2027, according to their Staples Canada and Bureau en Gros store pages, read Dec. 30, 2026.** In the four western provinces it depends on the store: 11 of 16 checked open that day. All 38 close at 5 p.m. on Thursday, Dec. 31.
+**Yes, Staples is open on New Year's Eve, Thursday, Dec. 31, 2026, at all 38 Canadian stores checked, and each closes at 5 p.m.** On New Year's Day, Friday, Jan. 1, 2027, the stores checked east of Manitoba are closed, and 11 of 16 checked in the four western provinces are open, according to their Staples Canada and Bureau en Gros store pages, read Dec. 30, 2026.
 
 ## Staples Canada holiday hours by store and province
 
@@ -320,7 +324,7 @@ draft: false
 
 Each store name links to its own page, where the two dates appear under holiday or exception hours. A [free printable](#print-the-staples-new-years-hours-sheet) carries the same 38 rows.
 
-## Provinces where Staples opens on New Year's Day
+## Is Staples open on New Year's Day? Hours by province
 
 Of the 38 stores checked, 27 are closed on Jan. 1 and 11 are open. Nine of the open ones run from noon to 5 p.m., and two from 11 a.m. to 5 p.m.
 

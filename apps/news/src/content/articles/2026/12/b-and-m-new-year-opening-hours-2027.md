@@ -1,13 +1,13 @@
 ---
-title: "B&M New Year Opening Times 2027: 9am-6pm Jan. 1 at 677 Stores"
-description: "B&M New Year opening times 2027: 677 of 800 store pages list 9am to 6pm on Jan. 1 and 114 say closed. Hours store by store, plus a free printable."
+title: "Is B&M Open New Year's Day 2027? 9am-6pm at 677 of 800 Stores"
+description: "B&M New Year's Day opening times: 677 of 800 store pages list 9am to 6pm on Jan. 1 and 114 say closed. Plus New Year's Eve and Jan. 2, store by store."
 type: news
 publishedAt: "2026-12-30T18:55:00-05:00"
-updatedAt: "2026-12-30T18:55:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
-keywords: ["b&m new year opening times", "is b&m open on new year's day 2027", "b&m opening times new years eve", "b&m opening hours 1st january", "b&m new years day opening times scotland"]
+keywords: ["is b&m open new year's day 2027", "b&m new years opening times", "b&m opening times new years eve", "b&m opening times new year's day", "b&m new year's eve opening hours"]
 assets:
   overlay: true
   kicker: "B&M New Year hours, Jan. 1, 2027"
@@ -80,8 +80,8 @@ summary:
   - "On Thursday, Dec. 31, 772 stores list 8 a.m. to 6 p.m."
   - "On Saturday, Jan. 2, 798 stores list opening hours and two Glasgow stores are closed."
 faq:
-  - q: "What time does B&M close on New Year's Eve 2026?"
-    a: "Most close at 6 p.m. on Thursday, Dec. 31. 13 stores close earlier; the earliest is Halesowen, at 4 p.m."
+  - q: "Is B&M open on New Year's Eve 2026, and what time does it close?"
+    a: "Yes, all 800 store pages read list opening hours. Most close at 6 p.m. on Thursday, Dec. 31. 13 stores close earlier; the earliest is Halesowen, at 4 p.m."
   - q: "Is B&M open on New Year's Day in Scotland?"
     a: "No. All 88 Scottish store pages read say closed for Friday, Jan. 1, 2027. Berwick-upon-Tweed is in England, and its Castle Gate store lists 9 a.m. to 6 p.m."
   - q: "Is B&M open on Saturday, Jan. 2, 2027?"
@@ -206,7 +206,7 @@ downloads:
 draft: false
 ---
 
-**677 of 800 B&M store pages read on bmstores.co.uk on Dec. 30, 2026 list 9 a.m. to 6 p.m. for New Year's Day, Friday, Jan. 1, 2027.** Another 114 say closed, including all 88 in Scotland. Hours are listed store by store, so find yours in the [full list](#bm-stores-in-england).
+**Yes, most B&M stores are open on New Year's Day, Friday, Jan. 1, 2027: 677 of 800 store pages read on bmstores.co.uk on Dec. 30, 2026 list 9 a.m. to 6 p.m.** Another 114 say closed, including all 88 in Scotland. On New Year's Eve, 772 stores list 8 a.m. to 6 p.m. Hours are listed store by store, so find yours in the [full list](#bm-stores-in-england).
 
 ## B&M New Year hours in numbers
 
@@ -218,7 +218,7 @@ draft: false
 
 The counts cover 800 of the 809 B&M store pages; the other nine could not be read. A [free printable](#bm-new-year-hours-sheet) carries the most common patterns.
 
-## B&M New Year's Eve closing times
+## B&M New Year's Eve opening times and closing time
 
 On Thursday, Dec. 31, 772 stores list 8 a.m. to 6 p.m. Another 15 also close at 6 p.m. but open at 8:30 or 9 a.m. The remaining 13 close before 6 p.m.: [Halesowen](https://www.bmstores.co.uk/stores/halesowen-20) at 4 p.m., [Oldham Spindles](https://www.bmstores.co.uk/stores/oldham-spindles-shopping-centre-822) at 4:30 p.m., and the others at 5 or 5:30 p.m. The date is on our [New Year's Eve page](/when-is/new-years-eve/).
 
