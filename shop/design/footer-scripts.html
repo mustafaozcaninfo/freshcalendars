@@ -252,7 +252,7 @@
   var chips=document.querySelector('.cr-band--head~div .cr-chips'), n=chips?chips.children.length:0;
   if(n>(matchMedia('(min-width:768px)').matches?12:3)) toggle('fc-types',chips.closest('.flow-root'),chips,'Show all '+n+' types','Show fewer types');
   var intro=document.querySelector('.fs-category-intro'), prose=intro&&intro.querySelector('.prose');
-  if(prose && !intro.querySelector('.fs-intro__more') && prose.scrollHeight>prose.clientHeight+4) toggle('fc-more',prose.parentNode,intro,'Read more','Read less');
+  if(prose && !intro.querySelector('.fs-intro__more') && prose.scrollHeight>prose.clientHeight+4) toggle('fc-intro-more',prose.parentNode,intro,'Read more','Read less');
   document.querySelectorAll('a[href*="facebook.com/freshcalendars"],a[href*="pinterest.com/freshcalendarscom"]').forEach(function(a){ if(!a.textContent.trim() && !a.getAttribute('aria-label')) a.setAttribute('aria-label','Fresh Calendars on '+(/facebook/.test(a.href)?'Facebook':'Pinterest')); });
 })();
 </script>
