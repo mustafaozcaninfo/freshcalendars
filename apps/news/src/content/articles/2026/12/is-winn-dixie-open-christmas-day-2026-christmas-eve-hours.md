@@ -1,12 +1,12 @@
 ---
-title: "Is Winn-Dixie Open on Christmas Day 2026? Closed in 2025, 9 p.m. Eve"
-description: "Winn-Dixie has not posted Dec. 24-26, 2026 hours. In 2025 it was closed Dec. 25 and open to 9 p.m. Dec. 24. A day-by-day table and a printable card."
+title: "Is Winn-Dixie Open on New Year's Day 2027? Yes, Normal Hours"
+description: "Winn-Dixie is open Jan. 1, 2027 with normal business hours, Today.com reports. Hours vary by store; Christmas-week reports are below."
 type: news
 publishedAt: "2026-12-01T20:42:00-05:00"
-updatedAt: "2026-12-01T20:42:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is winn-dixie open on christmas day 2026", "winn dixie christmas eve hours 2026", "what time does winn-dixie close on christmas eve", "is winn dixie open christmas"]
+keywords: ["is winn-dixie open on new year's day 2027", "winn dixie new years day hours", "is winn-dixie open on christmas day 2026", "winn dixie christmas eve hours 2026", "what time does winn-dixie close on christmas eve"]
 assets:
   overlay: true
   kicker: "Winn-Dixie, Christmas 2026"
@@ -52,11 +52,12 @@ hero:
     author: "The Bushranger"
     authorUrl: "https://commons.wikimedia.org/wiki/User:The_Bushranger"
 summary:
-  - "Winn-Dixie had not posted Christmas 2026 hours on winndixie.com as of Dec. 1, 2026, so Dec. 24, 25 and 26 are not yet announced."
-  - "In 2025, the Miami Herald and FOX 13 Tampa Bay both reported Winn-Dixie closed on Christmas Day."
-  - "The Miami Herald reported stores open until 9 p.m. on Christmas Eve 2025; it is the only report found for that closing time."
+  - "Today.com reported that Winn-Dixie will be open during normal business hours on New Year's Day, Friday, Jan. 1, 2027; hours can vary by store."
+  - "In 2025, the Miami Herald and FOX 13 Tampa Bay reported Winn-Dixie closed on Christmas Day; the Miami Herald reported stores open until 9 p.m. on Christmas Eve."
   - "Some former Winn-Dixie stores are now Aldi stores, so check the store's name and page before you go."
 faq:
+  - q: "Is Winn-Dixie open on New Year's Day 2027?"
+    a: "Yes, according to Today.com, which reported that stores will keep normal business hours on Friday, Jan. 1. Hours can vary by store, so check your location."
   - q: "Is Winn-Dixie open on Christmas Day 2026?"
     a: "Winn-Dixie has not announced it. In 2025 the Miami Herald and FOX 13 Tampa Bay reported stores closed on Christmas Day, which is last year's pattern, not a 2026 confirmation."
   - q: "What time does Winn-Dixie close on Christmas Eve?"
@@ -66,6 +67,10 @@ faq:
   - q: "Are Winn-Dixie pharmacies and liquor stores open on Christmas?"
     a: "No pharmacy or liquor store holiday hours are confirmed for 2026 or 2025. Check the page of the specific location."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "What's closing for Christmas around Tampa Bay? Here's a list"
     url: "https://www.yahoo.com/news/articles/closing-christmas-around-tampa-bay-140000324.html"
     publisher: "Miami Herald via Yahoo"
@@ -102,9 +107,19 @@ downloads:
 draft: false
 ---
 
-**Winn-Dixie had not posted Christmas 2026 hours on winndixie.com as of Dec. 1, 2026, so Dec. 24, 25 and 26 are not yet announced.** In 2025, the Miami Herald and FOX 13 Tampa Bay both reported that Winn-Dixie was closed on Christmas Day. Treat that as last year's schedule, not a 2026 promise.
+**Winn-Dixie is open on New Year's Day 2027, Friday, Jan. 1, with normal business hours, [Today.com reported](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) on Dec. 31, 2026.** Hours can vary by store.
+
+## Winn-Dixie New Year's Day 2027 hours
+
+| Date | Winn-Dixie stores |
+|---|---|
+| Fri., Jan. 1, 2027, New Year's Day | Open, normal business hours (Today.com) |
+
+Confirm your location's hours with the store locator on [winndixie.com](https://www.winndixie.com/) before you go.
 
 ## Winn-Dixie Christmas hours by day, 2026 and 2025
+
+Winn-Dixie had not posted Christmas 2026 hours on winndixie.com as of Dec. 1, 2026, so Dec. 24, 25 and 26 are not yet announced. In 2025, the Miami Herald and FOX 13 Tampa Bay both reported that Winn-Dixie was closed on Christmas Day. Treat that as last year's schedule, not a 2026 promise.
 
 | Date | Winn-Dixie 2026 | Winn-Dixie 2025 (last year) |
 |---|---|---|

@@ -1,12 +1,12 @@
 ---
-title: "Is Market Basket Open on Christmas Day 2026? Eve Closed at 5 Last Year"
-description: "Market Basket has not posted 2026 Christmas hours. In 2025 most stores closed at 5 p.m. on Christmas Eve. A day-by-day table and a printable hours card."
+title: "Is Market Basket Open on New Year's Day 2027? Yes, Hours Vary"
+description: "Market Basket is open on New Year's Day, Jan. 1, 2027, Today.com reports. Hours may vary by store. Christmas Eve and Christmas Day details are below."
 type: news
 publishedAt: "2026-12-03T14:40:00-05:00"
-updatedAt: "2026-12-03T14:40:00-05:00"
+updatedAt: "2026-12-31T15:28:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is market basket open on christmas day 2026", "market basket christmas eve hours 2026", "market basket holiday hours", "market basket hours new year's eve"]
+keywords: ["is market basket open on new year's day 2027", "market basket new year's day hours", "is market basket open on christmas day 2026", "market basket christmas eve hours 2026", "market basket holiday hours"]
 assets:
   overlay: true
   kicker: "Market Basket, Christmas 2026"
@@ -59,11 +59,13 @@ hero:
     author: "Cybah"
     authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Cybah&action=edit&redlink=1"
 summary:
-  - "Market Basket had not posted Christmas 2026 hours as of Dec. 3, 2026, so Dec. 24, 25, 26 and 31 and Jan. 1 are not yet announced."
+  - "Today.com reported on Dec. 31, 2026, that Market Basket stores are open on New Year's Day, Jan. 1, 2027, and hours may vary."
   - "On Dec. 24, 2025, 7News Boston reported most Market Basket stores open 7 a.m. to 5 p.m. on Christmas Eve."
   - "The Cape Cod Times reported Market Basket closed on Christmas Day 2025; no second newsroom confirmation was found."
   - "Market Basket's website lists Monday to Saturday hours of 7 a.m. to 9 p.m. and Sunday hours of 7 a.m. to 8 p.m."
 faq:
+  - q: "Is Market Basket open on New Year's Day 2027?"
+    a: "Yes. Today.com reported on Dec. 31, 2026: 'Stores are open. Hours may vary.' Confirm your location's hours with the store locator."
   - q: "Is Market Basket open on Christmas Day 2026?"
     a: "Not announced. The Cape Cod Times reported the stores closed on Christmas Day 2025, which is last year's report, not a 2026 confirmation."
   - q: "What time does Market Basket close on Christmas Eve 2026?"
@@ -91,6 +93,10 @@ sources:
   - title: "Market Basket store locations"
     url: "https://www.shopmarketbasket.com/store-locations/"
     publisher: "Market Basket"
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -111,6 +117,16 @@ downloads:
 draft: false
 ---
 
+**Market Basket stores are open on New Year's Day, Friday, Jan. 1, 2027, and hours may vary by store, Today.com reported on Dec. 31, 2026.**
+
+## Market Basket New Year's Day 2027 hours
+
+| Date | Market Basket stores (Today.com) |
+|---|---|
+| Fri., Jan. 1, 2027, New Year's Day | Open; hours may vary |
+
+Confirm your location's hours with the [Market Basket store locator](https://www.shopmarketbasket.com/store-locations/) before you go.
+
 **Market Basket has not posted its 2026 Christmas hours as of Dec. 3, 2026; last year, 7News Boston reported most stores open 7 a.m. to 5 p.m. on Christmas Eve.** Those are 2025 reports, not a 2026 schedule.
 
 ## Market Basket Christmas and New Year's hours, 2026 and 2025
@@ -121,7 +137,7 @@ draft: false
 | Fri., Dec. 25, Christmas Day | Not yet announced | Closed (Cape Cod Times) |
 | Sat., Dec. 26 | Not yet announced | No report |
 | Thu., Dec. 31, New Year's Eve | Not yet announced | Not found |
-| Fri., Jan. 1, 2027, New Year's Day | Not yet announced | Not found |
+| Fri., Jan. 1, 2027, New Year's Day | Open, hours may vary (Today.com) | Not found |
 
 The weekdays are computed. The date pages cover [Christmas Eve](/when-is/christmas-eve/) and [Christmas Day](/when-is/christmas-day/).
 
@@ -133,9 +149,9 @@ Market Basket has not said. Its [store locations page](https://www.shopmarketbas
 
 No 2026 time is posted for Thursday, Dec. 24. Two newsrooms gave the same answer for 2025. [7News Boston](https://whdh.com/news/last-minute-shopping-see-whats-open-christmas-eve-and-when-stores-close/) wrote on Dec. 24, 2025: "Most Market Basket stores will be open from 7 a.m. to 5 p.m." The [Patriot Ledger](https://www.yahoo.com/news/articles/massachusetts-grocery-stores-open-christmas-101110925.html), via Yahoo, wrote that "Most Market Basket stores, including the ones in Somerville, Burlington, and Brockton, will be open until 5 p.m. on Christmas Eve." Both say "most," so a store may differ.
 
-## What are Market Basket's hours on New Year's Eve and New Year's Day?
+## What are Market Basket's hours on New Year's Eve?
 
-No 2026 hours are posted for Thursday, Dec. 31 or Friday, Jan. 1, 2027, and no 2025 report for those days was confirmed, so the table says "Not found."
+No 2026 hours were posted for Thursday, Dec. 31 as of Dec. 3, and no 2025 report for that day was confirmed, so the table says "Not found."
 
 ## Is Market Basket open on Dec. 26, 2026?
 
@@ -153,7 +169,8 @@ Dec. 26, 2026 is a Saturday. The [Market Basket website](https://www.shopmarketb
 - Christmas Eve closing time
 - Christmas Day status
 - Saturday, Dec. 26 hours
-- New Year's Eve and New Year's Day hours
+- New Year's Eve hours
+- New Year's Day opening and closing times
 
 ## Print the Market Basket Christmas hours card
 

@@ -1,12 +1,12 @@
 ---
-title: "Is Barnes & Noble Open on Christmas Day 2026? Returns to Jan. 31"
-description: "Barnes & Noble has not posted 2026 Christmas hours; stores were closed Dec. 25, 2025. Holiday purchases can be returned through Jan. 31, 2027."
+title: "Is Barnes & Noble Open on New Year's Day 2027? Yes, Most at 11 a.m."
+description: "Most Barnes & Noble stores open at 11 a.m. on Jan. 1, 2027, per Today.com and Reader's Digest. Hours vary by store; Christmas details are below."
 type: news
 publishedAt: "2026-12-05T06:20:00-05:00"
-updatedAt: "2026-12-05T06:20:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is barnes & noble open on christmas day 2026", "barnes and noble christmas eve hours 2026", "barnes and noble holiday return policy 2026", "is barnes and noble open dec 26"]
+keywords: ["is barnes & noble open on new year's day 2027", "barnes and noble new year's eve hours 2026", "is barnes & noble open on christmas day 2026", "barnes and noble christmas eve hours 2026", "barnes and noble holiday return policy 2026"]
 assets:
   overlay: true
   kicker: "Barnes & Noble, Christmas 2026"
@@ -55,11 +55,13 @@ hero:
     author: "deathpallie325"
     authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Deathpallie325&action=edit&redlink=1"
 summary:
+  - "Most Barnes & Noble stores open at 11 a.m. on New Year's Day, Jan. 1, 2027, Today.com and Reader's Digest reported; hours vary by store."
   - "Barnes & Noble had not posted 2026 Christmas Eve, Christmas Day or Dec. 26 store hours as of Dec. 5, 2026."
   - "In 2025, NJ.com and USA Today both listed Barnes & Noble as closed on Christmas Day."
   - "Purchases made Nov. 1 to Dec. 31, 2026 can be returned or exchanged through Jan. 31, 2027, per the Barnes & Noble help center."
-  - "Orders placed before Nov. 1 and delivered Nov. 1 to Dec. 31 fall under the standard 30-day return policy."
 faq:
+  - q: "Is Barnes & Noble open on New Year's Day 2027?"
+    a: "Yes, according to newsroom reports. Reader's Digest and Today.com said most stores open at 11 a.m. on Friday, Jan. 1. Confirm your branch with the store locator."
   - q: "Is Barnes & Noble open on Christmas Day 2026?"
     a: "Barnes & Noble has not said. Stores were closed on Christmas Day 2025, according to NJ.com and USA Today, but that does not confirm 2026."
   - q: "Is Barnes & Noble open on Dec. 26, 2026?"
@@ -85,6 +87,14 @@ sources:
     url: "https://help.barnesandnoble.com/hc/en-us/articles/19731412245019"
     publisher: "Barnes & Noble"
     date: "2026-12-01"
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.rd.com/article/stores-open-on-new-years-day/"
+    publisher: "Reader's Digest"
+    date: "2026-12-25"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -105,7 +115,20 @@ downloads:
 draft: false
 ---
 
-**Barnes & Noble has not posted 2026 Christmas Eve, Christmas Day or Dec. 26 hours as of Dec. 5, 2026; its stores were closed on Christmas Day 2025, per NJ.com and USA Today.** Its help center does set one date: holiday purchases can be returned through Jan. 31, 2027.
+**Most Barnes & Noble stores open at 11 a.m. on New Year's Day, Friday, Jan. 1, 2027, [Today.com](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) reported, and hours can vary by store.**
+
+## Barnes & Noble New Year's Day 2027 hours
+
+| Date | Reported hours, most stores | Reported by |
+|---|---|---|
+| New Year's Eve (Thu., Dec. 31, 2026) | Close at 6 p.m. | Today.com, Dec. 31, 2026 |
+| New Year's Day (Fri., Jan. 1, 2027) | Open at 11 a.m. | Today.com, Dec. 31, 2026; [Reader's Digest](https://www.rd.com/article/stores-open-on-new-years-day/), Dec. 25, 2026 |
+
+Confirm your branch's hours with the Barnes & Noble store locator before you go.
+
+## Barnes & Noble Christmas 2026 hours and holiday returns
+
+Barnes & Noble has not posted 2026 Christmas Eve, Christmas Day or Dec. 26 hours as of Dec. 5, 2026; its stores were closed on Christmas Day 2025, per NJ.com and USA Today. Its help center does set one date: holiday purchases can be returned through Jan. 31, 2027.
 
 ## Barnes & Noble hours and return dates, Dec. 24 to Jan. 31
 

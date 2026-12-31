@@ -1,11 +1,12 @@
 ---
-title: "Is Dunkin' Open on Christmas Day 2026? Hours Not Yet Announced"
-description: "Dunkin' has not posted Christmas Day 2026 hours. See what newsrooms reported for 2025, the Dec. 24-26 table, steps to check your store and a printable."
+title: "Is Dunkin' Open on New Year's Day 2027? Many Locations Will Be"
+description: "Many Dunkin' locations will be open on New Year's Day, Jan. 1, 2027, Today.com reported. Hours vary by store. Christmas-week details are below."
 type: news
 publishedAt: "2026-12-01T06:20:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is dunkin open on christmas day 2026", "dunkin christmas eve hours", "dunkin hours christmas 2026", "dunkin holiday menu 2026"]
+keywords: ["is dunkin open on new year's day 2027", "dunkin new year's day hours", "is dunkin open on christmas day 2026", "dunkin christmas eve hours", "dunkin holiday menu 2026"]
 assets:
   overlay: true
   kicker: "Dunkin' Christmas hours 2026"
@@ -46,11 +47,13 @@ hero:
     author: "City Foodsters"
     authorUrl: "https://www.flickr.com/people/89060048@N03"
 summary:
+  - "Today.com reported that many Dunkin' locations will be open on New Year's Day, Friday, Jan. 1, 2027; hours can vary by store."
   - "Dunkin' has not announced Christmas Eve (Thursday, Dec. 24) or Christmas Day (Friday, Dec. 25) 2026 hours as of Dec. 1, 2026."
   - "In 2025, CBS News reported that many Dunkin' locations would be open on Christmas Day, and KTVU said hours vary by location."
-  - "Dunkin' lists store hours in its store locator; its frequently asked questions page has no holiday-hours statement."
   - "The 2026 holiday menu began Nov. 4 and, per Food Network, runs through the holiday season."
 faq:
+  - q: "Is Dunkin' open on New Year's Day 2027?"
+    a: "Many locations will be, Today.com reported on Dec. 31, 2026. Hours can vary by store, so check yours in the Dunkin' store locator before you go."
   - q: "Is Dunkin' open on Christmas Day 2026?"
     a: "Unknown. Dunkin' has not announced 2026 hours as of Dec. 1. In 2025, CBS News said many locations were open and that hours may vary by location."
   - q: "What are Dunkin' Christmas Eve hours?"
@@ -85,6 +88,14 @@ sources:
     url: "https://attractionsmagazine.com/holiday-drinks-starbucks-dunkin-mcdonalds-2026/"
     publisher: "Attractions Magazine"
     date: "2026-11-20"
+  - title: "61 Restaurants Open on New Year's Day Because You Probably Won't Feel Like Cooking"
+    url: "https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.rd.com/article/stores-open-on-new-years-day/"
+    publisher: "Reader's Digest"
+    date: "2026-12-25"
 internalLinks:
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day 2026?"
@@ -103,7 +114,20 @@ downloads:
 draft: false
 ---
 
-**Dunkin' has not announced hours for Christmas Eve (Thursday, Dec. 24, 2026) or Christmas Day (Friday, Dec. 25), as of Dec. 1.** Its [store locator](https://www.dunkindonuts.com/en/locations) lists hours for each restaurant, and its [frequently asked questions page](https://www.dunkindonuts.com/en/faq) has no holiday-hours statement. Last year, CBS News reported many Dunkin' stores open on Christmas Day.
+**Many Dunkin' locations will be open on New Year's Day, Friday, Jan. 1, 2027, Today.com reported on Dec. 31, 2026.**
+
+## Dunkin' New Year's Day 2027 hours
+
+| Date | Day | What was reported |
+|---|---|---|
+| Dec. 31, 2026 | Thursday | Check your store in the locator |
+| Jan. 1, 2027 | Friday | Today.com: "Many Dunkin' locations will be open on New Year's Day." |
+
+Reader's Digest noted on Dec. 25, 2026, that "hours may vary by location," so confirm yours with the [Dunkin' store locator](https://www.dunkindonuts.com/en/locations) before you go.
+
+## Dunkin' Christmas 2026 hours
+
+Dunkin' has not announced hours for Christmas Eve (Thursday, Dec. 24, 2026) or Christmas Day (Friday, Dec. 25), as of Dec. 1. Its [store locator](https://www.dunkindonuts.com/en/locations) lists hours for each restaurant, and its [frequently asked questions page](https://www.dunkindonuts.com/en/faq) has no holiday-hours statement. Last year, CBS News reported many Dunkin' stores open on Christmas Day.
 
 ## Dunkin' hours Dec. 24-26, 2026
 

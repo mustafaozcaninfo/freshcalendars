@@ -1,12 +1,12 @@
 ---
-title: "Is Burger King Open Christmas Day 2026? Hours Vary by Location"
-description: "Burger King has not posted 2026 Christmas hours. In 2025, Today.com and Newsweek said hours vary by location. Dec. 24-26 table, how to check, Peanuts menu."
+title: "Is Burger King Open New Year's Day 2027? Hours Vary by Location"
+description: "Jan. 1, 2027: Burger King hours vary by location, Today.com reported, so confirm your restaurant before you go. Christmas 2026 notes are also here."
 type: news
 publishedAt: "2026-12-02T06:46:00-05:00"
-updatedAt: "2026-12-02T06:46:00-05:00"
+updatedAt: "2026-12-31T15:28:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is burger king open on christmas day 2026", "burger king christmas eve hours", "burger king christmas hours 2026"]
+keywords: ["is burger king open on new year's day 2027", "burger king new year's day hours", "is burger king open on christmas day 2026", "burger king christmas eve hours", "burger king christmas hours 2026"]
 assets:
   overlay: true
   kicker: "Burger King, Christmas Day, Fri., Dec. 25"
@@ -46,11 +46,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Burger_King_in_Eufaula,_AL.jpg"
     author: "FLGALine1999"
 summary:
+  - "Today.com reported on Dec. 31, 2026 that Burger King holiday hours vary by location, so confirm your restaurant for New Year's Day, Friday, Jan. 1, 2027."
   - "Burger King had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 2; those days are Thursday, Dec. 24 and Friday, Dec. 25."
   - "In 2025, Today.com and Newsweek reported that Burger King holiday hours vary by location, so some restaurants open and others close."
-  - "Restaurant Brands International (RBI) reported 7,025 Burger King restaurants in the U.S. and Canada combined at Dec. 31, 2025."
   - "Burger King's Peanuts holiday menu is offered for a limited time, with no end date in the Nov. 19, 2026 release."
 faq:
+  - q: "Is Burger King open on New Year's Day 2027?"
+    a: "Hours depend on the restaurant. Today.com wrote on Dec. 31, 2026 that Burger King holiday hours vary by location and that customers should confirm with their own location."
   - q: "Is Burger King open on Christmas Day 2026?"
     a: "Burger King had not announced 2026 hours as of Dec. 2. In 2025, Today.com reported that some restaurants were open and others closed. Check your restaurant in the BK app."
   - q: "What are Burger King Christmas Eve hours 2026?"
@@ -60,6 +62,10 @@ faq:
   - q: "Is the Burger King Peanuts menu available on Christmas?"
     a: "Burger King's Nov. 19, 2026 release says the meals are offered for a limited time and gives no end date. Confirm that your restaurant takes part."
 sources:
+  - title: "61 Restaurants Open on New Year's Day Because You Probably Won't Feel Like Cooking"
+    url: "https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "Is McDonald's Open on Christmas? What to Know About Its 2025 Hours"
     url: "https://www.today.com/food/holidays/is-mcdonalds-open-on-christmas-2025-holiday-hours-rcna250925"
     publisher: "Today.com"
@@ -100,9 +106,20 @@ downloads:
 draft: false
 ---
 
-**Burger King had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 2, 2026, and its newsroom (news.bk.com) had nothing posted.** Last year's reports are the only guide: in 2025, Today.com and Newsweek both said Burger King holiday hours vary by location.
+**Burger King hours on New Year's Day, Friday, Jan. 1, 2027, vary by location, Today.com reported on Dec. 31, 2026, so confirm your restaurant before you go.**
+
+## Burger King New Year's Day 2027 hours
+
+| Date | What Today.com reported |
+|---|---|
+| Thu., Dec. 31, 2026 (New Year's Eve) | Holiday hours vary by location; no hour given |
+| Fri., Jan. 1, 2027 (New Year's Day) | Holiday hours vary by location; no hour given |
+
+Today.com wrote: "Since Burger King's holiday hours vary by location, customers should confirm their location's hours." Look up your restaurant in the store locator at bk.com before you leave.
 
 ## Burger King Christmas hours, Dec. 24 to 26, 2026
+
+**Burger King had not announced Christmas Eve or Christmas Day 2026 hours as of Dec. 2, 2026, and its newsroom (news.bk.com) had nothing posted.** Last year's reports are the only guide: in 2025, Today.com and Newsweek both said Burger King holiday hours vary by location.
 
 | Date | 2026 status | 2025 as reported | How to check |
 |---|---|---|---|

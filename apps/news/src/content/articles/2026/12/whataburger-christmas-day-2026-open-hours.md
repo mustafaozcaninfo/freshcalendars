@@ -1,11 +1,12 @@
 ---
-title: "Is Whataburger Open on Christmas Day 2026? Its Rule: Closed Dec. 25"
-description: "Whataburger's press kit says it is closed on Christmas Day; 2026 hours are not announced. Dec. 24-26 table with 2022 and 2025 times, plus a printable."
+title: "Is Whataburger Open on New Year's Day 2027? Yes, Report Says"
+description: "Yes, Today.com reported Whataburger will be open Jan. 1, 2027, New Year's Day. Hours can vary by store; Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-01T18:36:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is whataburger open on christmas day 2026", "whataburger christmas eve hours 2026", "whataburger holiday hours", "is whataburger open 24 hours on christmas eve"]
+keywords: ["is whataburger open on new year's day 2027", "is whataburger open on christmas day 2026", "whataburger christmas eve hours 2026", "whataburger holiday hours", "is whataburger open 24 hours on christmas eve"]
 assets:
   overlay: true
   kicker: "Whataburger, Christmas 2026"
@@ -44,11 +45,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Whataburger.jpg"
     author: "Kurt Kaiser"
 summary:
+  - "Today.com reported on Dec. 31, 2026 that Whataburger restaurants will be open on New Year's Day, Friday, Jan. 1, 2027."
   - "Whataburger's press kit says most restaurants are open 24/7, 364 days a year, closed on Christmas Day; it has not announced 2026 hours."
   - "The last holiday schedule Whataburger posted, for 2022, had restaurants open until 6 p.m. on Dec. 24 and reopening at 6 a.m. on Dec. 26."
   - "In 2025, USA Today reported Whataburger open on Dec. 24 and Parade reported it closed on Christmas Day."
-  - "Dec. 24, 2026 is a Thursday, Dec. 25 a Friday and Dec. 26 a Saturday."
 faq:
+  - q: "Is Whataburger open on New Year's Day 2027?"
+    a: "Yes, according to Today.com, which did not give opening or closing times. Hours can vary by store, so check your restaurant before you go."
   - q: "Is Whataburger open 24 hours on Christmas Eve?"
     a: "Not all day in the last schedule it posted. For 2022, Whataburger said restaurants would be open until 6 p.m. on Dec. 24. A 2026 time is not announced."
   - q: "When does Whataburger reopen after Christmas?"
@@ -56,6 +59,10 @@ faq:
   - q: "Do all Whataburger restaurants follow the same hours?"
     a: "No. Whataburger's 2022 page excepted locations in venues with limited hours from the 24/7 rule."
 sources:
+  - title: "61 Restaurants Open on New Year's Day Because You Probably Won't Feel Like Cooking"
+    url: "https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "Whataburger Press Kit"
     url: "https://stories.whataburger.com/press-kit/"
     publisher: "Whataburger"
@@ -93,9 +100,19 @@ downloads:
 draft: false
 ---
 
-**Whataburger has not announced Christmas 2026 hours as of Dec. 1, 2026, but its own press kit says "Most restaurants are open 24/7, 364 days a year (closed on Christmas Day)."** Parade reported the chain closed on Christmas Day 2025 as well; the Christmas Eve closing time and the Dec. 26 reopening for 2026 are not yet announced.
+**Yes, Whataburger is open on New Year's Day 2027: Today.com reported on Dec. 31, 2026 that "Whataburger restaurants will be open on New Year's Day."**
+
+## Whataburger New Year's Day 2027 hours
+
+| Date | Day | What Today.com reported | Times |
+|---|---|---|---|
+| Jan. 1, 2027 | Friday (New Year's Day) | [Restaurants will be open](https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260) | Not given |
+
+Hours can vary by store, so confirm yours with Whataburger's store locator or app before you go.
 
 ## Whataburger hours for Dec. 24, 25 and 26, 2026
+
+Whataburger has not announced Christmas 2026 hours as of Dec. 1, 2026, but its own press kit says "Most restaurants are open 24/7, 364 days a year (closed on Christmas Day)." Parade reported the chain closed on Christmas Day 2025 as well; the Christmas Eve closing time and the Dec. 26 reopening for 2026 are not yet announced.
 
 | Date | Day | 2026 hours | What Whataburger and earlier reports say |
 |---|---|---|---|

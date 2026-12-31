@@ -1,12 +1,12 @@
 ---
-title: "Is Stop & Shop Open on Christmas Day 2026? Closed in 2025"
-description: "Stop & Shop has not posted 2026 hours; in 2025 it closed Dec. 25 and stores shut at 6 p.m. Dec. 24. Store counts for five states and a printable card."
+title: "Is Stop & Shop Open on New Year's Day 2027? Yes, Check Hours"
+description: "Stop & Shop opens Jan. 1, 2027 with normal hours, Today.com reports; Reader's Digest says commonly shorter. Hours vary by store; Christmas notes below."
 type: news
 publishedAt: "2026-12-01T15:25:00-05:00"
-updatedAt: "2026-12-01T15:25:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is stop & shop open on christmas day 2026", "stop & shop christmas eve hours 2026", "what time does stop and shop close on christmas eve", "stop and shop hours dec 26"]
+keywords: ["is stop & shop open on new year's day 2027", "stop and shop new year's day hours", "is stop & shop open on christmas day 2026", "stop & shop christmas eve hours 2026"]
 assets:
   overlay: true
   kicker: "Stop & Shop, Christmas 2026"
@@ -55,11 +55,13 @@ hero:
     author: "Kenneth C. Zirkel"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Kzirkel"
 summary:
+  - "Stop & Shop is open on New Year's Day 2027, with normal business hours per Today.com; Reader's Digest says hours are commonly shortened, so check your store."
   - "Stop & Shop has not announced its 2026 Christmas hours: its site blocked automated checks on Dec. 1, 2026, and no 2026 report exists, so Dec. 24, 25 and 26 are not yet announced."
   - "In 2025, Patch, Parade, Fox 2 and CBS News reported Stop & Shop closed on Christmas Day."
   - "For Christmas Eve 2025, CBS News and Parade said stores closed at 6 p.m.; Patch said 7 a.m. to 6 p.m. in Rhode Island."
-  - "The store locator listed 359 stores in Connecticut, Massachusetts, New Jersey, New York and Rhode Island on Dec. 1, 2026 (our sum of the five state counts)."
 faq:
+  - q: "Is Stop & Shop open on New Year's Day 2027?"
+    a: "Yes, according to Today.com, which reported normal business hours. Reader's Digest reported that hours are commonly shortened. Hours can vary by store, so confirm with the store locator."
   - q: "Is Stop & Shop open on Christmas Day 2026?"
     a: "Stop & Shop has not announced it. In 2025 Patch, Parade, Fox 2 and CBS News reported stores closed on Christmas Day, so closure is last year's pattern but not a 2026 confirmation."
   - q: "What time does Stop & Shop close on Christmas Eve?"
@@ -69,6 +71,14 @@ faq:
   - q: "Do Stop & Shop stores in Connecticut, New Jersey and New York close at 6 p.m. on Christmas Eve?"
     a: "The 2025 reports in this check name Massachusetts and Rhode Island. CBS News gave 6 p.m. without a state, so confirm your own store."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "40 Stores That Are Open on New Year's Day in 2027"
+    url: "https://www.rd.com/article/stores-open-on-new-years-day/"
+    publisher: "Reader's Digest"
+    date: "2026-12-25"
   - title: "What's open on Christmas Eve 2025? Stores, fast-food places and more major chains you can visit"
     url: "https://www.cbsnews.com/news/open-christmas-eve-2025"
     publisher: "CBS News"
@@ -115,6 +125,16 @@ downloads:
     pages: 1
 draft: false
 ---
+
+**Stop & Shop is open on New Year's Day, Friday, Jan. 1, 2027, and [Today.com reported](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) that stores will keep normal business hours.**
+
+## Stop & Shop New Year's Day 2027 hours
+
+| Day | Today.com report | Reader's Digest report |
+|---|---|---|
+| Fri., Jan. 1, 2027, New Year's Day | Open, normal business hours | "commonly with shortened hours" ([Reader's Digest](https://www.rd.com/article/stores-open-on-new-years-day/)) |
+
+Hours can vary by store, so confirm yours with the [Stop & Shop store locator](https://stores.stopandshop.com/) before you go.
 
 **Stop & Shop has not announced its Christmas 2026 hours, but in 2025 it was closed on Christmas Day and stores closed at 6 p.m. on Christmas Eve, according to CBS News and Patch.** The chain's website returned a 403 error to our automated check on Dec. 1, 2026, so Dec. 24, 25 and 26 are not yet announced.
 

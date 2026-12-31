@@ -1,11 +1,12 @@
 ---
-title: "Is Denny's Open on Christmas Day 2026? Hours Not Yet Announced"
-description: "Denny's has not announced 2026 Christmas hours. In 2025, Parade and a TV station reported it open Dec. 25. Dec. 24-26 table and a printable."
+title: "Is Denny's Open on New Year's Day 2027? Most for 24 Hours"
+description: "Most Denny's restaurants will be open 24 hours on Jan. 1, 2027, Today.com reported. Hours can vary by store; Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-03T06:20:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is denny's open on christmas day 2026", "denny's christmas eve hours", "denny's christmas hours 2026", "is dennys open christmas"]
+keywords: ["is denny's open on new year's day 2027", "denny's new year's day hours", "is denny's open on christmas day 2026", "denny's christmas eve hours", "denny's christmas hours 2026"]
 assets:
   overlay: true
   kicker: "Denny's, Christmas 2026"
@@ -50,8 +51,10 @@ summary:
   - "Denny's has not announced its Christmas 2026 hours as of Dec. 3, 2026; Christmas Eve is Thursday, Dec. 24 and Christmas Day is Friday, Dec. 25."
   - "In 2025, Parade and KTVU FOX 2 both reported Denny's open on Christmas Day, and KTVU reported it open on Christmas Eve."
   - "Parade said hours vary by location, with some restaurants on reduced schedules such as 6 a.m. to 2 or 8 p.m."
-  - "FSR Magazine reported a $5 bonus card with a $25 gift card bought Dec. 1 to Dec. 26, 2026, usable on a future visit."
+  - "Today.com and NBC Miami reported that most Denny's restaurants will be open 24 hours on Friday, Jan. 1, 2027; hours can vary by store."
 faq:
+  - q: "Is Denny's open on New Year's Day 2027?"
+    a: "Yes, for most restaurants. Today.com reported that most Denny's restaurants will be open 24 hours on Jan. 1. Hours can vary by store, so confirm yours."
   - q: "Is Denny's open on Christmas Day 2026?"
     a: "Denny's has not announced 2026 hours. In 2025, Parade and KTVU FOX 2 both reported it open on Christmas Day. Check your restaurant before you go."
   - q: "Is Denny's open on Christmas Eve?"
@@ -77,6 +80,14 @@ sources:
     url: "https://www.sec.gov/Archives/edgar/data/852772/000085277225000070/denn-20241225.htm"
     publisher: "U.S. Securities and Exchange Commission"
     date: "2025-02-24"
+  - title: "61 Restaurants Open on New Year's Day Because You Probably Won't Feel Like Cooking"
+    url: "https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "61 restaurants open on New Year's Day because you probably won't feel like cooking"
+    url: "https://www.nbcmiami.com/news/national-international/restaurants-open-new-years-day/3905573/"
+    publisher: "NBC Miami"
+    date: "2026-12-30"
 internalLinks:
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day 2026?"
@@ -94,6 +105,17 @@ downloads:
     pages: 1
 draft: false
 ---
+
+**Most Denny's restaurants will be open 24 hours on New Year's Day, Friday, Jan. 1, 2027, Today.com reported on Dec. 31.**
+
+## Denny's New Year's Day 2027 hours
+
+| Date | Reported hours |
+|---|---|
+| Thu., Dec. 31, 2026 (New Year's Eve) | Not covered by these reports |
+| Fri., Jan. 1, 2027 (New Year's Day) | Most restaurants open 24 hours (Today.com, NBC Miami) |
+
+Hours can vary by store, so confirm yours with the restaurant locator on [dennys.com](https://www.dennys.com/) before you go.
 
 **Denny's has not announced its Christmas 2026 hours as of Dec. 3, 2026, but Parade and a television station in San Francisco (KTVU) both reported it open on Christmas Day in 2025.** Christmas Eve is Thursday, Dec. 24, and Christmas Day is Friday, Dec. 25. The company's site, dennys.com, blocked our automated check, so nothing here is a Denny's statement.
 

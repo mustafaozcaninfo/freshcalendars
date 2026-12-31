@@ -1,12 +1,12 @@
 ---
 title: "Is Lowe's Open on New Year's Day 2027? Last Year 9 a.m. to 6 p.m."
-description: "We found no Lowe's announcement of Dec. 31 or Jan. 1 hours as of Dec. 26, 2026. See last year's hours, a store check and a printable card."
+description: "Lowe's Jan. 1, 2027 hours: none announced as of Dec. 26. Last year: 9 a.m. to 6 p.m.; New Year's Eve 2025 close, 6 p.m. Store check and card."
 type: news
 publishedAt: "2026-12-15T06:20:00-05:00"
-updatedAt: "2026-12-26T19:27:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is lowe's open on new years day 2027", "lowe's new years eve hours", "lowes hours new years day", "is lowes open jan 1"]
+keywords: ["is lowes open new years day 2027", "lowes new year's day hours 2027", "is lowes open on new years eve", "lowes new years hours", "lowes christmas eve hours 2026"]
 assets:
   overlay: true
   kicker: "Lowe's, New Year's Day 2027"
@@ -63,6 +63,8 @@ faq:
     a: "Not confirmed. We found no Lowe's announcement of Jan. 1, 2027 hours as of Dec. 26, 2026. Last year, Fortune and USA Today reported 9 a.m. to 6 p.m."
   - q: "What time does Lowe's close on New Year's Eve 2026?"
     a: "We found no Lowe's announcement for Thursday, Dec. 31, as of Dec. 26, 2026. CNN reported a 6 p.m. close for New Year's Eve 2025."
+  - q: "What were Lowe's Christmas Eve and Christmas Day hours in 2026?"
+    a: "News4JAX and a Rockford newsroom story carried by Yahoo Shopping reported a 6 p.m. close on Christmas Eve, Dec. 24. Lowe's said stores would be closed on Christmas Day, Dec. 25."
   - q: "Are Lowe's hours the same at every store?"
     a: "Fortune wrote last year that Lowe's hours vary by location. Check your store's page in the Lowe's store locator."
 sources:
@@ -117,7 +119,7 @@ downloads:
 draft: false
 ---
 
-**We found no Lowe's announcement of hours for New Year's Eve, Thursday, Dec. 31, 2026, or New Year's Day, Friday, Jan. 1, 2027, as of Dec. 26, 2026.** Last year, Fortune and USA Today both reported 9 a.m. to 6 p.m. for Jan. 1, 2026. The company's Oct. 8, 2026 release and the Lowe's newsroom give none, and we could not read the holiday-hours page on lowes.com.
+**Lowe's New Year's Day 2027 hours are not confirmed as of Dec. 26, 2026; last year, on Jan. 1, 2026, Fortune and USA Today reported 9 a.m. to 6 p.m.** For New Year's Eve, Thursday, Dec. 31, 2026, we found no closing time; CNN reported a 6 p.m. close in 2025. The company's Oct. 8, 2026 release and the Lowe's newsroom give no New Year's hours, and we could not read the holiday-hours page on lowes.com.
 
 ## Lowe's holiday status, Dec. 24 to Jan. 1
 
@@ -144,7 +146,7 @@ One report differed: [NJ.com, in a Dec. 31, 2025 story carried by Yahoo](https:/
 
 That is last year's schedule. We found no Lowe's announcement for 2027 as of Dec. 26, 2026, so a store could open or close at different times this year.
 
-## What time does Lowe's close on New Year's Eve?
+## What time does Lowe's close today, New Year's Eve, Dec. 31?
 
 We found no Lowe's announcement of a closing time for Thursday, Dec. 31, 2026. For New Year's Eve 2025, one report, CNN's wire story carried by ABC7 on Dec. 30, 2025, said: "Lowe's will close at 6 p.m. on New Year's Eve and open from 9 a.m. to 6 p.m. on New Year's Day." Only that one outlet gave the Dec. 31 close, so treat it as a single report about last year, not a 2026 time.
 

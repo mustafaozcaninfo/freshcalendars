@@ -1,12 +1,12 @@
 ---
-title: "Is Burlington Open on Christmas Day 2026? Hours Not Yet Posted"
-description: "Burlington has not posted 2026 Christmas hours. Last year: Eve 7 a.m. to 9 p.m. Table of 2025 vs 2026 by day, the return deadline and a printable card."
+title: "Is Burlington Open on New Year's Day 2027? Yes, Hours Vary"
+description: "Burlington stores are open on New Year's Day, Jan. 1, 2027, Today.com reported. Hours vary by store; Christmas Eve and Christmas Day details are below."
 type: news
 publishedAt: "2026-12-04T08:49:00-05:00"
-updatedAt: "2026-12-04T08:49:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is burlington open on christmas day 2026", "burlington christmas eve hours 2026", "burlington hours christmas eve", "burlington open dec 26"]
+keywords: ["is burlington open on new year's day 2027", "burlington new year's day hours", "is burlington open on christmas day 2026", "burlington christmas eve hours 2026", "burlington hours christmas eve"]
 dateline: "New York"
 assets:
   overlay: true
@@ -53,11 +53,13 @@ hero:
     author: "Glenn Samonte - Own Work"
     authorUrl: "https://www.flickr.com/photos/201160655@N06/"
 summary:
+  - "Burlington stores are open on New Year's Day, Fri., Jan. 1, 2027, and hours vary by location, Today.com reported."
   - "Burlington had not posted 2026 holiday hours on its site as of Dec. 4, 2026, so Christmas Eve (Thu., Dec. 24), Christmas Day (Fri., Dec. 25) and Sat., Dec. 26 are not yet announced."
   - "In 2025, USA Today and a television station in Raleigh, N.C. (WRAL) both reported Burlington Christmas Eve hours of 7 a.m. to 9 p.m."
-  - "USA Today's 2025 Christmas Day list named Burlington among closed stores; no second newsroom confirmed it."
   - "Burlington's return policy says items must be returned within 30 days of purchase, so a Dec. 24, 2026 gift is due back by Jan. 23, 2027 by our count."
 faq:
+  - q: "Is Burlington open on New Year's Day 2027?"
+    a: "Yes. Today.com reported that stores are open and that hours vary by location. Check the store locator for your store's times."
   - q: "Is Burlington open on Christmas Day 2026?"
     a: "Not yet announced. USA Today's Christmas Day 2025 list named Burlington among closed stores."
   - q: "What time does Burlington close on Christmas Eve 2026?"
@@ -86,6 +88,10 @@ sources:
     url: "https://www.burlington.com/stores/"
     publisher: "Burlington"
     date: "2026-12-04"
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -106,9 +112,19 @@ downloads:
 draft: false
 ---
 
-**Burlington had not posted 2026 hours for Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26 as of Dec. 4, 2026; last year, USA Today and a television station in Raleigh, N.C. (WRAL) both reported 7 a.m. to 9 p.m. on Christmas Eve.** The store locator on burlington.com showed no holiday notice that day.
+**Burlington stores are open on New Year's Day, Friday, Jan. 1, 2027, and hours vary by location, Today.com reported on Dec. 31, 2026.**
+
+## Burlington New Year's Day 2027 hours
+
+| Day | Burlington stores |
+|---|---|
+| Fri., Jan. 1, 2027, New Year's Day | Open; hours vary by location (Today.com) |
+
+Confirm your store's opening and closing times with the [Burlington store locator](https://www.burlington.com/stores/) before you go.
 
 ## Burlington Christmas hours by day, 2025 and 2026
+
+Burlington had not posted 2026 hours for Christmas Eve (Thursday, Dec. 24), Christmas Day (Friday, Dec. 25) or Saturday, Dec. 26 as of Dec. 4, 2026; last year, USA Today and a television station in Raleigh, N.C. (WRAL) both reported 7 a.m. to 9 p.m. on Christmas Eve. The store locator on burlington.com showed no holiday notice that day.
 
 The 2025 column is last year's reporting, not a 2026 schedule. Weekdays are computed. Hours vary by location.
 

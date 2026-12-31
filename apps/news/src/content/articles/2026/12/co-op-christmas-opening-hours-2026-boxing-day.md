@@ -1,9 +1,9 @@
 ---
-title: "Co-op Christmas Opening Hours 2026: Boxing Day 9 a.m. to 7 p.m."
+title: "Is Co-op Open New Year's Day 2027? Yes, 9 a.m. to 8 p.m."
 description: "Co-op is closed Dec. 25 and open 9 a.m. to 7 p.m. on Boxing Day 2026, its Dec. 15 release says. Day-by-day table to Jan. 2 and a printable."
 type: news
 publishedAt: "2026-12-02T07:05:00-05:00"
-updatedAt: "2026-12-26T11:23:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
@@ -153,7 +153,9 @@ downloads:
 draft: false
 ---
 
-**Co-op's Dec. 15, 2026 news release lists its stores as closed on Christmas Day, Friday, Dec. 25, and open 9 a.m. to 7 p.m. on Boxing Day, Saturday, Dec. 26.** Last year Hello! magazine and Leading Britain's Conversation (LBC) reported Boxing Day hours of 8 a.m. to 9 p.m.
+**Co-op convenience stores are open 9 a.m. to 8 p.m. on New Year's Day, Friday, Jan. 1, 2027, according to Co-op's Dec. 15, 2026 news release.** Hours may vary locally and in larger store formats, so check your branch.
+
+The same release lists stores as closed on Christmas Day, Friday, Dec. 25, and open 9 a.m. to 7 p.m. on Boxing Day, Saturday, Dec. 26. Last year Hello! magazine and Leading Britain's Conversation (LBC) reported Boxing Day hours of 8 a.m. to 9 p.m.
 
 ## Co-op Christmas and New Year hours, Dec. 24 to Jan. 4
 

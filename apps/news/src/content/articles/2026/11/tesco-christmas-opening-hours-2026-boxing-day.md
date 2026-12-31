@@ -1,13 +1,13 @@
 ---
-title: "Tesco Christmas Opening Hours 2026: Closed Dec. 25, Open Dec. 26"
-description: "Tesco stores are closed Dec. 25, 2026; large stores open 9 a.m. to 6 p.m. on Boxing Day, per HuffPost UK and Heart. Table and PDF run to Jan. 4."
+title: "Is Tesco Open New Year's Day 2027? Large Stores 9 a.m. to 6 p.m."
+description: "Large Tesco stores open 9 a.m. to 6 p.m. on Jan. 1, 2027, local reports say. Jan. 2 hours are not confirmed. Christmas-week hours are below."
 type: news
 publishedAt: "2026-11-30T12:40:00-05:00"
-updatedAt: "2026-12-24T19:23:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
-keywords: ["tesco christmas opening times 2026", "tesco boxing day opening hours", "tesco new year's day opening hours", "is tesco open on christmas day"]
+keywords: ["is tesco open new year's day", "tesco new year's day opening hours", "tesco christmas opening times 2026", "tesco boxing day opening hours", "is tesco open on christmas day"]
 assets:
   overlay: true
   kicker: "Tesco, Christmas Day, Fri., Dec. 25"
@@ -70,11 +70,13 @@ hero:
     author: "David P Howard"
     authorUrl: "https://www.geograph.org.uk/profile/43368"
 summary:
+  - "Large Tesco stores open 9 a.m. to 6 p.m. on New Year's Day, Friday, Jan. 1, 2027, the Manchester Evening News and Surrey Extra report; hours vary by store."
   - "Tesco stores are closed on Christmas Day, Friday, Dec. 25, 2026, HuffPost UK and Heart report."
   - "Large Tesco stores open 9 a.m. to 6 p.m. on Boxing Day, Saturday, Dec. 26, per the same two newsrooms; Tesco's own pages could not be read."
-  - "Boxing Day has its bank holiday on Monday, Dec. 28, per GOV.UK; Scotland's New Year substitute day is Monday, Jan. 4, 2027."
   - "Large shops in England and Wales may open only six hours on Sunday, Dec. 27, within 10 a.m. to 6 p.m., under the Sunday Trading Act 1994."
 faq:
+  - q: "Is Tesco open on New Year's Day 2027?"
+    a: "Yes. Surrey Extra lists Extra and Superstores at 9 a.m. to 6 p.m. and many Express shops at 8 a.m. to 10 p.m. on Friday, Jan. 1. Individual branches can differ."
   - q: "Is Tesco open on Christmas Day 2026?"
     a: "No. HuffPost UK and Heart report every Tesco store closed on Friday, Dec. 25, and the law bars large shops in England, Wales and Scotland from opening that day."
   - q: "What time did Tesco close on Christmas Eve 2026?"
@@ -126,6 +128,21 @@ sources:
     url: "https://www.heart.co.uk/lifestyle/supermarket-christmas-opening-times-tesco-asda-sainsburys-aldi/"
     publisher: "Heart"
     date: "2026-12-23"
+  - title: "Supermarket opening times for New Year's 2027 including Tesco, Asda and Aldi"
+    url: "https://uk.news.yahoo.com/supermarket-opening-times-years-2027-183843181.html"
+    publisher: "Manchester Evening News (via Yahoo News UK)"
+    date: "2026-12-30"
+  - title: "Shops Open New Year's Day 2027: Tesco, Asda, Aldi, Lidl"
+    url: "https://www.surreyextra.uk/uk/shops-open-new-years-day-2027/"
+    publisher: "Surrey Extra"
+    date: "2026-12-21"
+  - title: "Tesco opening hours for New Year's 2026/7"
+    url: "https://www.newsbreak.com/the-independent-517119/5095006035492-tesco-opening-hours-for-new-year-s-2026-7"
+    publisher: "The Independent (via NewsBreak)"
+  - title: "Supermarket opening times for bank holiday Monday, New Year's Eve and New Year's Day"
+    url: "https://www.thepinknews.com/2026/12/28/supermarket-opening-times-new-year-2027/"
+    publisher: "PinkNews"
+    date: "2026-12-28"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -154,6 +171,18 @@ downloads:
 draft: false
 ---
 
+**Large Tesco stores open 9 a.m. to 6 p.m. on New Year's Day, Friday, Jan. 1, 2027, according to the Manchester Evening News and Surrey Extra.**
+
+## Tesco New Year's Day 2027 opening times
+
+| Date | Extra and Superstores | Express |
+|---|---|---|
+| Thu., Dec. 31, 2026, New Year's Eve | 6 a.m. to 7 p.m. | Many until 10 p.m. |
+| Fri., Jan. 1, 2027, New Year's Day | 9 a.m. to 6 p.m. | Many 8 a.m. to 10 p.m. |
+| Sat., Jan. 2, 2027 | Not yet confirmed | Not yet confirmed |
+
+Tesco's own page could not be checked; hours follow local reports of Tesco store listings. The Independent reported the same New Year's Day times. Hours vary by store: PinkNews listed Tesco Yardley Extra at 10 a.m. to 5 p.m. on Jan. 1. Check your branch on Tesco's [store locator](https://www.tesco.com/store-locator/), including for Saturday, Jan. 2.
+
 **Tesco stores are closed on Christmas Day, Friday, Dec. 25, 2026, and large stores open 9 a.m. to 6 p.m. on Boxing Day, Saturday, Dec. 26, according to HuffPost UK and Heart.** Heart gives the Boxing Day hours for most Extra and superstores. Tesco's own store locator could not be read, so check your branch before you go.
 
 ## Tesco Christmas and New Year hours, Dec. 24 to Jan. 4
@@ -167,15 +196,15 @@ The table adds the bank holiday shift (Boxing Day falls on a Saturday) and the S
 | Sat., Dec. 26, Boxing Day | Large stores 9 a.m. to 6 p.m. | 9 a.m. to 6 p.m. | Reports differ | 10 a.m. to 6 p.m. |
 | Sun., Dec. 27 | Not confirmed; large stores in England and Wales limited to six hours | No 2025 match | No 2025 match | Not given |
 | Mon., Dec. 28 | Bank holiday (Boxing Day substitute); not confirmed | No 2025 match | No 2025 match | Not given |
-| Thu., Dec. 31, New Year's Eve | Not confirmed | 6 a.m. to 7 p.m. (most reports) | 7 a.m. to 10 p.m. | Not given |
-| Fri., Jan. 1, 2027, New Year's Day | Bank holiday; not confirmed | 10 a.m. to 5 p.m. | Reports differ | 11 a.m. to 6 p.m. |
+| Thu., Dec. 31, New Year's Eve | Large stores 6 a.m. to 7 p.m.; many Express until 10 p.m. | 6 a.m. to 7 p.m. (most reports) | 7 a.m. to 10 p.m. | Not given |
+| Fri., Jan. 1, 2027, New Year's Day | Bank holiday; large stores 9 a.m. to 6 p.m.; many Express 8 a.m. to 10 p.m. | 10 a.m. to 5 p.m. | Reports differ | 11 a.m. to 6 p.m. |
 | Mon., Jan. 4, 2027 | Scotland only: 2nd January substitute day; not confirmed | No 2025 match | No 2025 match | Not given |
 
 "No 2025 match" means the 2025 calendar fell differently and the newsrooms' lists have no row for that day. A [free printable](#print-the-tesco-christmas-hours-sheet) carries the same rows.
 
 ## Tesco Christmas Eve and Boxing Day hours for 2026
 
-For Christmas Eve, Dec. 24, the two reports differed: HuffPost UK gave 6 a.m. to 7 p.m. for Tesco's main stores, and Heart gave 7 a.m. to 7 p.m. for most Extra and superstores. Both give 9 a.m. to 6 p.m. on Boxing Day. Express hours and Scotland's 2026 hours are not confirmed.
+For Christmas Eve, Dec. 24, the two reports differed: HuffPost UK gave 6 a.m. to 7 p.m. for Tesco's main stores, and Heart gave 7 a.m. to 7 p.m. for most Extra and superstores. Both give 9 a.m. to 6 p.m. on Boxing Day. Express hours and Scotland's 2026 hours for those two days are not confirmed.
 
 ## Tesco Extra, Superstore and Express hours last year
 
@@ -211,4 +240,4 @@ Tesco's [store locator](https://www.tesco.com/store-locator/) shows each branch'
 
 ## Print the Tesco Christmas hours sheet
 
-The free printable covers Dec. 24 to Jan. 4 with the confirmed 2026 hours, the legal rules and Tesco's 2025 hours, and a line to write your store's posted times.
+The free printable covers Dec. 24 to Jan. 4 with the Christmas 2026 hours, the legal rules and Tesco's 2025 hours, and a line to write your store's posted times.

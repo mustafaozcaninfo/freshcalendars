@@ -1,12 +1,12 @@
 ---
-title: "Yorkdale Holiday Hours 2026: Boxing Day 8 a.m. to 9 p.m."
-description: "Yorkdale opens 8 a.m. to 9 p.m. on Boxing Day, Dec. 26, 2026, and closes Dec. 25 and Jan. 1. Hours against a regular day, Santa times and a free printable."
+title: "Is Yorkdale Open New Year's Day 2027? No, Closed Jan. 1"
+description: "Yorkdale is closed on New Year's Day, Friday, Jan. 1, 2027, according to the mall. Store hours may vary, so check ahead. Christmas week hours are below."
 type: news
 publishedAt: "2026-12-06T19:25:00-05:00"
-updatedAt: "2026-12-27T15:27:02-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
-keywords: ["yorkdale holiday hours 2026", "yorkdale boxing day hours", "is yorkdale open on new year's day", "yorkdale christmas eve hours"]
+keywords: ["is yorkdale open on new year's day", "yorkdale new year's day 2027", "yorkdale holiday hours 2026", "yorkdale boxing day hours", "yorkdale christmas eve hours"]
 dateline: "Toronto"
 assets:
   overlay: true
@@ -55,11 +55,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Yorkdale_Shopping_Mall_Expansion_Area_2021.jpg"
     author: "Canmenwalker"
 summary:
+  - "Yorkdale is closed on New Year's Day 2027; CP24 reported on Dec. 30 that Yorkdale, CF Fairview Mall, CF Sherway Gardens and Dufferin Mall will all be closed."
   - "Yorkdale Shopping Centre in Toronto is open 8 a.m. to 9 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and closed on Christmas Day, Friday, Dec. 25."
   - "Christmas Eve hours are 9:30 a.m. to 5 p.m. and New Year's Eve hours are 10 a.m. to 6 p.m.; Yorkdale is closed on New Year's Day, Friday, Jan. 1, 2027."
   - "Boxing Day opens 90 minutes before a regular Saturday at 9:30 a.m.; Christmas Eve closes 4.5 hours before the regular 9:30 p.m."
-  - "Journey to the North Pole, the Santa visit, runs to 3 p.m. on Dec. 24."
 faq:
+  - q: "Is Yorkdale open on New Year's Day 2027?"
+    a: "No. The mall lists Jan. 1 under its 2026 holiday closures. It also says store and restaurant hours may vary and to please check ahead."
   - q: "Is Yorkdale open on Sunday, Dec. 27, 2026?"
     a: "Yes. It is open 11 a.m. to 7 p.m., the regular Sunday hours the mall's site shows for that day. No holiday row is listed for Dec. 27."
   - q: "Can Toronto stores open on Christmas Day?"
@@ -72,7 +74,7 @@ sources:
   - title: "Plan Your Visit | Yorkdale Shopping Centre"
     url: "https://yorkdale.com/plan-your-visit/"
     publisher: "Yorkdale Shopping Centre"
-    date: "2026-12-27"
+    date: "2026-12-31"
   - title: "Journey to the North Pole | Visit Santa at Yorkdale"
     url: "https://yorkdale.com/store/journey-to-the-north-pole"
     publisher: "Yorkdale Shopping Centre"
@@ -83,6 +85,10 @@ sources:
     url: "https://www.toronto.ca/city-government/public-notices-bylaws/bylaw-enforcement/holiday-shopping/"
     publisher: "City of Toronto"
     date: "2026-05-14"
+  - title: "Everything you need to know about New Year's Eve in Toronto this year"
+    url: "https://www.cp24.com/local/toronto/2026/12/31/everything-you-need-to-know-about-new-years-eve-in-toronto-this-year/"
+    publisher: "CP24"
+    date: "2026-12-30"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -112,7 +118,19 @@ downloads:
 draft: false
 ---
 
-**Yorkdale Shopping Centre in Toronto opens 8 a.m. to 9 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and is closed on Christmas Day and New Year's Day, according to the mall's Plan Your Visit page.** The page lists Christmas Eve and New Year's Eve hours too, and this story sets each against Yorkdale's regular hours.
+**Yorkdale Shopping Centre is closed on New Year's Day, Friday, Jan. 1, 2027, according to the mall's Plan Your Visit page.**
+
+## Yorkdale New Year's Day 2027 hours
+
+| Date | Yorkdale mall hours |
+|---|---|
+| Thursday, Dec. 31, 2026 | 10 a.m. to 6 p.m. |
+| Friday, Jan. 1, 2027 | Closed |
+| Saturday, Jan. 2, 2027 | No holiday hours posted |
+
+The mall's page says: "Store and restaurant hours may vary; please check ahead." CP24 reported on Dec. 30 that Yorkdale, CF Fairview Mall, CF Sherway Gardens and Dufferin Mall "will all be closed on New Year's Day."
+
+Yorkdale Shopping Centre in Toronto opens 8 a.m. to 9 p.m. on Boxing Day, Saturday, Dec. 26, 2026, and is closed on Christmas Day and New Year's Day, according to the mall's Plan Your Visit page. The page lists Christmas Eve and New Year's Eve hours too, and this story sets each against Yorkdale's regular hours.
 
 ## Yorkdale hours from Christmas Eve to New Year's Day
 

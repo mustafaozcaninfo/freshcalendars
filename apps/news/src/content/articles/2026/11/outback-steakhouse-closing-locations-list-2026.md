@@ -1,12 +1,12 @@
 ---
-title: "Outback Steakhouse Closing Locations 2026: Five Named Closures"
-description: "Outback Steakhouse closing stores: 657 U.S. restaurants counted Sept. 27, 2026, five closures named by newsrooms and the Out West court dates."
+title: "Outback Steakhouse Closing Stores 2026: Five Named, No Full List"
+description: "Outback Steakhouse closing stores: five named in Pennsylvania, New York, Wyoming and Maryland. No full list; 657 U.S. restaurants counted Sept. 27."
 type: news
 publishedAt: "2026-11-05T02:10:00-05:00"
-updatedAt: "2026-12-28T03:28:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["outback steakhouse closing locations 2026", "outback steakhouse closures list", "is outback steakhouse closing", "outback steakhouse bankruptcy", "out west restaurant group bankruptcy"]
+keywords: ["outback steakhouse closing stores", "outback steakhouse closing locations 2026", "outback steakhouse closures list", "is outback steakhouse closing", "outback steakhouse bankruptcy"]
 assets:
   overlay: true
   kicker: "Outback closures · Nov. 5, 2026"
@@ -190,7 +190,7 @@ downloads:
 draft: false
 ---
 
-**Bloomin' Brands, the parent of Outback Steakhouse, counted 657 U.S. Outback restaurants on Sept. 27, 2026, and has not published a list of the ones it has closed, so no complete list exists.** That count, down from 666 on Dec. 28, 2025, is from its Nov. 6 third-quarter release, filed with the Securities and Exchange Commission (SEC), and is the newest official figure we found. On Nov. 2, Out West Restaurant Group, an independent Outback franchisee, filed for Chapter 11 with 61 restaurants left after closing 13 this year. A hearing on the sale of its restaurants to Bloomin' Brands was scheduled for Dec. 17, and we have not confirmed the outcome. Below are the closures that a named newsroom or the company has reported, the official counts and the court dates.
+**Outback Steakhouse closing stores with a named source for 2026 are in Washington, Pa., East Setauket and Staten Island, N.Y., and Evansville, Wyo., with a closing also planned in Baltimore, and no complete list exists.** Bloomin' Brands, the parent of Outback, has not published one. It counted 657 U.S. Outback restaurants on Sept. 27, 2026, down from 666 on Dec. 28, 2025. That count is from its Nov. 6 third-quarter release, filed with the Securities and Exchange Commission (SEC), and is the newest official figure we found. On Nov. 2, Out West Restaurant Group, an independent Outback franchisee, filed for Chapter 11 with 61 restaurants left after closing 13 this year. A hearing on the sale of its restaurants to Bloomin' Brands was scheduled for Dec. 17, and we have not confirmed the outcome. Below are the closures that a named newsroom or the company has reported, the official counts and the court dates.
 
 ## Outback Steakhouse stores reported closed in 2026
 
