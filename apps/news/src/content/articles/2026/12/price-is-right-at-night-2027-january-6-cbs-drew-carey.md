@@ -124,7 +124,7 @@ A new game show follows at 9 p.m. ET and PT. [Stacks of Cash](https://www.paramo
 | Wed., Jan. 6 (ET and PT) | CBS show |
 |---|---|
 | 8 p.m. | The Price Is Right at Night: Drew-Tastic |
-| 9 p.m. | Stacks of Cash, series premiere |
+| 9 p.m. | [Stacks of Cash, series premiere](/news/stacks-of-cash-cbs-premiere-january-6-2027/) |
 
 TVLine and Programming Insider reported the same two-show order on Nov. 16. Check local listings for 10 p.m.
 

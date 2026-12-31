@@ -62,7 +62,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-netflix-january-2027-release-dates, midseason-tv-premiere-dates-2027-every-network-show, the-wanted-man-apple-tv-premiere-january-6-2027]
+related: [new-on-netflix-january-2027-release-dates, fallout-shelter-the-experiment-prime-video-january-13-2027, the-wanted-man-apple-tv-premiere-january-6-2027]
 downloads:
   - group: "Schooled Netflix Episode Schedule 2027 printables"
     title: "Schooled Netflix Episode Schedule 2027"
