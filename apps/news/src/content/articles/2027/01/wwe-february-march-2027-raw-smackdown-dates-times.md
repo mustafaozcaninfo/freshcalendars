@@ -2,7 +2,7 @@
 title: "WWE February 2027 Schedule: Royal Rumble Feb. 6, Chamber Feb. 27"
 description: "World Wrestling Entertainment (WWE) lists Royal Rumble on Feb. 6 and Elimination Chamber on Feb. 27, 2027. Dates and times to March 25, plus a PDF."
 type: news
-publishedAt: "2027-01-22T18:10:00-05:00"
+publishedAt: "2027-01-07T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["wwe schedule february 2027", "wwe raw smackdown february 2027", "elimination chamber 2027 start time", "wwe schedule march 2027"]

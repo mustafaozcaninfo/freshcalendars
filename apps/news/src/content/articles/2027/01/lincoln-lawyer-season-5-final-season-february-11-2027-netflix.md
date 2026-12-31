@@ -2,7 +2,7 @@
 title: "Lincoln Lawyer Season 5 Release Date: Feb. 11, 2027 on Netflix"
 description: "The Lincoln Lawyer Season 5 release date on Netflix is Thursday, Feb. 11, 2027. The final season has 10 episodes. Print a free episode log."
 type: news
-publishedAt: "2027-01-06T16:10:00-05:00"
+publishedAt: "2027-01-02T11:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["lincoln lawyer season 5 release date netflix", "the lincoln lawyer season 5", "lincoln lawyer final season", "lincoln lawyer season 5 episodes"]

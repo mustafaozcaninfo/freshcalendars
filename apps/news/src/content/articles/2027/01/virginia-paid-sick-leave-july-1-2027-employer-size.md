@@ -2,7 +2,7 @@
 title: "Virginia Paid Sick Leave Starts July 1, 2027 at 50 Employees"
 description: "Virginia paid sick leave starts July 1, 2027 for employers with 50 or more employees. See dates for smaller firms, an hours table and a free PDF."
 type: explainer
-publishedAt: "2027-01-16T08:10:00-05:00"
+publishedAt: "2027-01-05T07:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["virginia paid sick leave july 1 2027", "virginia paid sick leave employer size", "virginia paid sick leave accrual", "virginia sick leave law 2027"]

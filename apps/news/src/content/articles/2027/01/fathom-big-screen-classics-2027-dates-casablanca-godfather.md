@@ -2,7 +2,7 @@
 title: "Fathom Big Screen Classics 2027 Dates: Casablanca Opens Feb. 13"
 description: "Fathom Big Screen Classics 2027 starts with Casablanca on Feb. 13. Eight phase one films, weekdays for all 27 screening dates and a free printable PDF."
 type: news
-publishedAt: "2027-01-06T12:10:00-05:00"
+publishedAt: "2027-01-02T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["fathom big screen classics 2027 dates", "godfather fathom 2027 theaters", "casablanca fathom 2027 tickets", "fathom 2027 schedule"]

@@ -2,7 +2,7 @@
 title: "Texas Turkey Season 2027 Dates by Zone: South Opens March 20"
 description: "Texas turkey season 2027 by zone: South March 20 to May 2, North April 3 to May 16, East April 22 to May 14. Youth weekend dates and a free PDF."
 type: explainer
-publishedAt: "2027-01-31T06:10:00-05:00"
+publishedAt: "2027-01-10T21:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["texas turkey season 2027 dates by zone", "texas spring turkey season 2027", "texas youth turkey season 2027", "south zone turkey season 2027", "north zone turkey season 2027"]

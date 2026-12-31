@@ -2,7 +2,7 @@
 title: "Survivor 52 Premiere: Wed., Feb. 24, 2027, 8 p.m. ET on CBS"
 description: "Survivor 52 premieres Wednesday, Feb. 24, 2027, at 8 p.m. ET on CBS with two-hour episodes. Paramount+ streaming rules and a free printable watch sheet."
 type: news
-publishedAt: "2027-01-08T14:10:00-05:00"
+publishedAt: "2027-01-02T18:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["survivor 52 premiere date", "survivor 52 premiere time", "survivor season 52", "survivor 2027"]

@@ -2,7 +2,7 @@
 title: "Metallica M72 tour 2027 dates: 12 stadium shows, May 8 to June 19"
 description: "Metallica's M72 tour has 12 North American dates in 2027, May 8 to June 19. City table with weekdays and days between shows, plus ticket sale dates."
 type: news
-publishedAt: "2027-01-14T10:10:00-05:00"
+publishedAt: "2027-01-04T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Metallica M72 tour 2027", "Metallica 2027 tour dates", "Metallica 2027 tickets", "Metallica presale"]

@@ -2,7 +2,7 @@
 title: "Oregon State Parks Parking Permit 2027: $60 Digital for Residents"
 description: "Oregon State Parks parking permits in 2027: digital 12-month stays $60 for residents, $75 non-residents. Hang tags cost $10 more. May 1 rates, free PDF."
 type: news
-publishedAt: "2027-01-26T18:10:00-05:00"
+publishedAt: "2027-01-09T08:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["oregon state parks parking permit 2027 price", "oregon state parks parking permit 2027", "oregon state parks hang tag", "oregon state parks day-use rates 2027"]

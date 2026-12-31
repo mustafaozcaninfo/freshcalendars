@@ -2,7 +2,7 @@
 title: "Philippines holidays 2027: 10 regular holidays and special days list"
 description: "Philippines holidays 2027: 10 regular holidays, from Jan. 1 to Dec. 30, plus special days, with weekdays, long weekends and a free printable calendar."
 type: news
-publishedAt: "2027-01-26T19:10:00-05:00"
+publishedAt: "2027-01-09T09:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["philippines holidays 2027 list", "philippines holidays 2027", "regular holidays 2027 philippines", "special non-working days 2027"]

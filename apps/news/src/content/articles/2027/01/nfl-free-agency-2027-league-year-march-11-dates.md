@@ -2,7 +2,7 @@
 title: "NFL Free Agency 2027 Starts March 11: League Year Dates"
 description: "NFL free agency 2027 opens Thursday, March 11, at 4 p.m. ET. Get the tag deadline, March 9 negotiation time, time zones and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-10T14:10:00-05:00"
+publishedAt: "2027-01-03T11:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nfl free agency 2027 dates", "when does nfl free agency start 2027", "2027 nfl league year", "nfl franchise tag deadline 2027"]

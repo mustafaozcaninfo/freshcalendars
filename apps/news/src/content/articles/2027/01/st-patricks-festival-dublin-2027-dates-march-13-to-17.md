@@ -2,7 +2,7 @@
 title: "St Patrick's Festival Dublin 2027 Dates: March 13 to 17"
 description: "St Patrick's Festival Dublin 2027 runs March 13 to 17, with the parade at midday on March 17. See the start in US and Canadian time and a five-day planner."
 type: explainer
-publishedAt: "2027-01-29T18:10:00-05:00"
+publishedAt: "2027-01-10T13:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["st patricks festival dublin 2027 dates", "dublin st patricks day parade 2027", "st patricks festival 2027"]

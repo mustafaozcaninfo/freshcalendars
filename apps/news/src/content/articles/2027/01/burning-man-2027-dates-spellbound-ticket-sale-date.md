@@ -2,7 +2,7 @@
 title: "Burning Man 2027 Dates: Aug. 29 to Sept. 6, 2026 Ticket Prices"
 description: "Burning Man 2027 runs Aug. 29 to Sept. 6 in the Nevada desert. Compare the 2026 ticket prices and sale steps, and print a one-page planner."
 type: news
-publishedAt: "2027-01-18T08:10:00-05:00"
+publishedAt: "2027-01-05T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["burning man 2027 dates", "burning man 2027 ticket sale", "burning man 2027 theme", "black rock city 2027"]

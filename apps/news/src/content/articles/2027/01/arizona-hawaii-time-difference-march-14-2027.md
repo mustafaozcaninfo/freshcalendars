@@ -2,7 +2,7 @@
 title: "Arizona Time Difference After March 14, 2027: Same as LA"
 description: "Arizona time matches Los Angeles from Sunday, March 14, 2027. Hawaii is then 3 hours behind LA. See the gaps with New York before and after Nov. 7."
 type: explainer
-publishedAt: "2027-01-09T11:10:00-05:00"
+publishedAt: "2027-01-03T06:40:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["Arizona time difference after March 14 2027", "Hawaii time difference March 2027", "Arizona vs California time 2027", "Phoenix vs New York time", "does Arizona change clocks 2027"]

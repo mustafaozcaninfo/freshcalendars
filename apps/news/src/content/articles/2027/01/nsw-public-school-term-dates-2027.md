@@ -2,7 +2,7 @@
 title: "NSW public school term dates 2027: Term 1 starts Feb. 3"
 description: "New South Wales (NSW) public schools start Term 1 on Wed., Feb. 3, 2027 in the Eastern division. All four terms and holidays, plus a free PDF."
 type: explainer
-publishedAt: "2027-01-22T13:10:00-05:00"
+publishedAt: "2027-01-07T10:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["nsw public school term dates 2027", "nsw school holidays 2027", "nsw term 1 2027 start date"]

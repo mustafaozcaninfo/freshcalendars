@@ -2,7 +2,7 @@
 title: "NCAA Men's Basketball Recruiting Calendar 2027: April 1-8 Dead Period"
 description: "National Collegiate Athletic Association (NCAA) men's basketball recruiting has a dead period April 1-8, 2027. See quiet dates and weekdays."
 type: explainer
-publishedAt: "2027-01-11T14:10:00-05:00"
+publishedAt: "2027-01-03T15:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ncaa men's basketball recruiting calendar 2027", "ncaa basketball dead period 2027", "ncaa basketball quiet period 2027", "di men's basketball recruiting calendar 2026-27", "ncaa dead period dates"]

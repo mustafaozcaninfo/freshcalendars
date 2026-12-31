@@ -2,7 +2,7 @@
 title: "Amtrak Silver Star Return Date: March 2, 2027, Miami-New York"
 description: "Amtrak's Silver Star returns Tuesday, March 2, 2027, from Miami and New York. See the reported Capitol Limited dates and a printable PDF of departures."
 type: news
-publishedAt: "2027-01-27T19:10:00-05:00"
+publishedAt: "2027-01-09T16:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["amtrak silver star return date 2027", "amtrak capitol limited return 2027", "silver star new york miami", "amtrak floridian replacement"]

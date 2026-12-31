@@ -2,7 +2,7 @@
 title: "Richardson ISD Calendar 2027-28: First Day Aug. 11, Last Day May 24"
 description: "Richardson Independent School District (ISD) starts Aug. 11, 2027 and ends May 24, 2028. Listed days off with weekdays, plus a free printable."
 type: news
-publishedAt: "2027-01-16T15:10:00-05:00"
+publishedAt: "2027-01-05T11:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["richardson isd calendar 2027-28", "richardson isd first day 2027", "risd calendar 27-28", "richardson isd last day 2028"]

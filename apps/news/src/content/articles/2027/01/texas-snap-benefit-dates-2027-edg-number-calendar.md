@@ -2,7 +2,7 @@
 title: "Texas SNAP Benefit Dates 2027: Find Your Day by EDG Number"
 description: "Supplemental Nutrition Assistance Program (SNAP) days in Texas run 1st to 28th by Eligibility Determination Group (EDG) digits. Free 2027 PDF."
 type: explainer
-publishedAt: "2027-01-23T19:10:00-05:00"
+publishedAt: "2027-01-07T20:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Texas SNAP benefit dates 2027 by EDG number", "Texas SNAP deposit dates 2027", "Texas SNAP schedule by EDG number"]

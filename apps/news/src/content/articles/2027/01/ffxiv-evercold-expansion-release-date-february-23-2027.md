@@ -2,7 +2,7 @@
 title: "Final Fantasy XIV Evercold release date: February 23, 2027"
 description: "Final Fantasy XIV: Evercold launches Tuesday, Feb. 23, 2027, with early access Feb. 19. Pre-order date, platforms, the delay and a printable tracker."
 type: news
-publishedAt: "2027-01-26T14:10:00-05:00"
+publishedAt: "2027-01-09T06:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["final fantasy xiv evercold release date", "ffxiv evercold release date 2027", "evercold early access", "ffxiv evercold delay"]

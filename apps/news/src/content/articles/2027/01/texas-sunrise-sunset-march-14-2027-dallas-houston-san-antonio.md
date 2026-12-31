@@ -2,7 +2,7 @@
 title: "Texas Sunset Time March 14, 2027: Dallas 7:34 p.m."
 description: "Dallas sunset on Sunday, March 14, 2027, is 7:34 p.m. after clocks jump ahead. Compare sunrise and sunset shifts for Houston and San Antonio too."
 type: explainer
-publishedAt: "2027-01-20T19:10:00-05:00"
+publishedAt: "2027-01-06T16:40:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["Texas sunset time March 14 2027", "Dallas sunset March 14 2027", "Houston sunset March 2027", "San Antonio sunrise March 2027", "Texas time change 2027"]

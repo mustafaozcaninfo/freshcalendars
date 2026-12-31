@@ -2,7 +2,7 @@
 title: "Count My Lies on Hulu: March 23, 2027 Premiere and Schedule"
 description: "Count My Lies premieres on Hulu Tuesday, March 23, 2027, with three episodes. See the April 27 finale date, each Tuesday between and a free printable."
 type: news
-publishedAt: "2027-01-31T11:10:00-05:00"
+publishedAt: "2027-01-11T07:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["count my lies hulu premiere date", "count my lies episode schedule", "count my lies finale date", "count my lies hulu 2027"]

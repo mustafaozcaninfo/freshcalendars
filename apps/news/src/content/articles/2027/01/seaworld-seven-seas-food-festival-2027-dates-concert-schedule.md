@@ -2,7 +2,7 @@
 title: "Seven Seas Food Festival 2027 at SeaWorld: Jan. 29 to May 16"
 description: "SeaWorld Orlando lists its Seven Seas Food Festival on select dates, Jan. 29 to May 16, 2027. Concert labels, a month count and a free PDF sheet."
 type: explainer
-publishedAt: "2027-01-21T13:10:00-05:00"
+publishedAt: "2027-01-06T20:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["seaworld seven seas food festival 2027 dates", "seven seas food festival 2027", "seaworld orlando concerts 2027", "seven seas food festival concert schedule"]

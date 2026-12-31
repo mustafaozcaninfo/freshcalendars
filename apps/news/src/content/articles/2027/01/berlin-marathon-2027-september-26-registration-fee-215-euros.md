@@ -2,7 +2,7 @@
 title: "Berlin Marathon 2027 Is September 26; Entry Fee 215 Euros"
 description: "Berlin Marathon 2027 is Sunday, Sept. 26, and the fee for runners is €215, per Berlin.de. Lottery dates, day counts and a free printable date sheet."
 type: news
-publishedAt: "2027-01-18T14:10:00-05:00"
+publishedAt: "2027-01-05T21:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["berlin marathon 2027", "berlin marathon 2027 date", "berlin marathon 2027 registration", "berlin marathon entry fee"]

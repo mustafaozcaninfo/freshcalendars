@@ -2,7 +2,7 @@
 title: "New York Empire Pass 2027 Costs $80, Valid Through Dec. 31, 2027"
 description: "New York Empire Pass 2027 costs $80, valid through Dec. 31, 2027. Multi-season and lifetime prices, cost per season and a free printable pass sheet."
 type: news
-publishedAt: "2027-01-24T07:10:00-05:00"
+publishedAt: "2027-01-07T21:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["new york empire pass 2027", "empire pass 2027 price", "empire pass valid through", "new york state parks pass 2027"]

@@ -2,7 +2,7 @@
 title: "Plato Launch Date 2027: ESA Planet Mission Planned for April"
 description: "Plato's launch is planned for April 2027 on Ariane 6, the European Space Agency (ESA) says, with no day yet. Earlier ESA wording, orbit and mission length."
 type: explainer
-publishedAt: "2027-01-26T13:10:00-05:00"
+publishedAt: "2027-01-09T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["plato launch date 2027", "plato launch date 2027 ariane 6", "esa plato mission", "plato ariane 6"]

@@ -2,7 +2,7 @@
 title: "Tigers 2027 Home Opener: Mar. 25 vs. White Sox, 1:10 p.m. ET"
 description: "The Tigers 2027 home opener is Thursday, Mar. 25, vs. the White Sox at 1:10 p.m. ET. All six first homestand starts in ET to PT, plus a printable PDF."
 type: explainer
-publishedAt: "2027-01-31T17:10:00-05:00"
+publishedAt: "2027-01-11T10:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["tigers 2027 home opener", "tigers 2027 home opener time", "tigers 2027 schedule first homestand", "detroit tigers opening day 2027"]

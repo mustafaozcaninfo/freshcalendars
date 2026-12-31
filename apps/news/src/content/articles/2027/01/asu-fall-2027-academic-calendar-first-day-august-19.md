@@ -2,7 +2,7 @@
 title: "ASU Fall 2027 Academic Calendar: Classes Start Aug. 19"
 description: "The Arizona State University (ASU) fall 2027 calendar starts classes Aug. 19. Session B, Labor Day, Thanksgiving and exam dates, plus a free printable PDF."
 type: news
-publishedAt: "2027-01-17T09:10:00-05:00"
+publishedAt: "2027-01-05T14:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["asu fall 2027 academic calendar", "asu fall 2027 start date", "asu thanksgiving break 2027", "asu session b fall 2027", "asu fall 2027 finals"]

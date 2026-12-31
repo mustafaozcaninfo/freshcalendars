@@ -2,7 +2,7 @@
 title: "Knott's Boysenberry Festival 2027 Dates: Daily March 12-April 11"
 description: "Knott's Boysenberry Festival 2027 runs daily March 12 to April 11. See the weekdays, a week-by-week table, 2026 tasting details and a free printable PDF."
 type: news
-publishedAt: "2027-01-20T14:10:00-05:00"
+publishedAt: "2027-01-06T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["knotts boysenberry festival 2027 dates", "knotts boysenberry festival 2027", "knott's berry farm boysenberry festival", "boysenberry festival 2027"]

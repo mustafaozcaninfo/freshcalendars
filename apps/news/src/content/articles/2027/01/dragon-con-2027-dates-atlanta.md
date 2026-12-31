@@ -2,7 +2,7 @@
 title: "Dragon Con 2027 Dates: September 2-6 in Downtown Atlanta"
 description: "Dragon Con 2027 runs Sept. 2-6 in downtown Atlanta over Labor Day weekend. See the weekday for each of the five days and print a one-page planner."
 type: explainer
-publishedAt: "2027-01-18T11:10:00-05:00"
+publishedAt: "2027-01-05T20:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["dragon con 2027 dates", "dragon con 2027", "dragon con atlanta 2027", "dragon con labor day weekend 2027"]

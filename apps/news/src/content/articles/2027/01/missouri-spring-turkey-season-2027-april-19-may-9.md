@@ -2,7 +2,7 @@
 title: "Missouri Spring Turkey Season 2027: Regular Season April 19 to May 9"
 description: "Missouri spring turkey season 2027 runs April 19 to May 9, with the youth portion April 10-11. Weekdays, fall deer dates and a free printable."
 type: explainer
-publishedAt: "2027-01-11T16:10:00-05:00"
+publishedAt: "2027-01-03T16:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["missouri spring turkey season 2027 dates", "missouri turkey season 2027", "missouri youth turkey season 2027", "missouri deer season 2027 dates"]

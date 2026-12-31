@@ -2,7 +2,7 @@
 title: "Michigan SNAP Benefit Dates 2027: Day 3 to 21 by Recipient ID"
 description: "Michigan Supplemental Nutrition Assistance Program (SNAP) days run 3rd to 21st by recipient ID. See 2027 weekdays and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-30T12:10:00-05:00"
+publishedAt: "2027-01-10T17:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Michigan SNAP benefit dates 2027", "Michigan SNAP schedule by recipient ID", "Michigan SNAP deposit dates", "Michigan Bridge card dates 2027"]

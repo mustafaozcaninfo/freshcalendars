@@ -2,7 +2,7 @@
 title: "Texas Election Dates 2027: Register by April 1 and Oct. 4"
 description: "Texas election dates 2027: register by April 1 for May 1 and by Oct. 4 for Nov. 2. Early voting, mail ballot and filing deadlines side by side."
 type: explainer
-publishedAt: "2027-01-12T06:10:00-05:00"
+publishedAt: "2027-01-03T17:40:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["Texas election dates 2027", "Texas voter registration deadline 2027", "Texas early voting 2027", "Texas May 1 2027 election", "Texas November 2027 election"]

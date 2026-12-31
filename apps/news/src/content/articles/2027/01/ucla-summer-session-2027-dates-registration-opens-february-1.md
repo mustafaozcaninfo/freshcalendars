@@ -2,7 +2,7 @@
 title: "UCLA Summer Session 2027 Dates: Classes Start Monday, June 21"
 description: "University of California, Los Angeles (UCLA) summer session 2027 starts June 21. Registration opens Feb. 1 for UCLA students, Feb. 15 for all."
 type: explainer
-publishedAt: "2027-01-05T10:10:00-05:00"
+publishedAt: "2027-01-01T19:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ucla summer session 2027 dates", "ucla summer 2027 registration", "ucla summer session start date"]

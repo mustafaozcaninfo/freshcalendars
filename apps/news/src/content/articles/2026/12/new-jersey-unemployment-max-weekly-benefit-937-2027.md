@@ -2,7 +2,7 @@
 title: "New Jersey Unemployment Max Weekly Benefit Rises to $937 in 2027"
 description: "New Jersey unemployment pays up to $937 a week from Jan. 1, 2027, up from $905. Compare the 2026 and 2027 wage bases in a table and free printable chart."
 type: news
-publishedAt: "2026-12-31T17:10:00-05:00"
+publishedAt: "2026-12-31T10:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["new jersey max unemployment benefit 2027", "nj unemployment 2027", "new jersey unemployment taxable wage base 2027"]

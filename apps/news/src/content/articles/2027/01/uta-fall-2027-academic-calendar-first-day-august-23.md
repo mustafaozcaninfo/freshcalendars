@@ -2,7 +2,7 @@
 title: "UTA Fall 2027 Academic Calendar: Classes Start Aug. 23"
 description: "University of Texas at Arlington (UTA) fall 2027 classes start Monday, Aug. 23. Census, drop, holiday and final exam dates, with a free printable PDF."
 type: explainer
-publishedAt: "2027-01-18T12:10:00-05:00"
+publishedAt: "2027-01-05T21:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["uta fall 2027 academic calendar", "uta first day of classes fall 2027", "ut arlington fall 2027", "uta finals fall 2027"]

@@ -2,7 +2,7 @@
 title: "San Antonio Trash Pickup Holiday Schedule 2027: MLK Week Slides"
 description: "San Antonio curbside pickup moves a day later in Martin Luther King, Jr. Week, Jan. 18-22, 2027. No changes Memorial Day to Labor Day. Printable PDF."
 type: news
-publishedAt: "2027-01-20T12:10:00-05:00"
+publishedAt: "2027-01-06T13:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["san antonio trash pickup holiday schedule 2027", "san antonio trash pickup 2027", "san antonio garbage pickup holidays", "san antonio curbside collection holidays"]

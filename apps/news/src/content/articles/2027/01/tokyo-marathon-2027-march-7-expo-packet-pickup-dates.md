@@ -2,7 +2,7 @@
 title: "Tokyo Marathon 2027 Is March 7; Expo Runs March 4 to 6"
 description: "Tokyo Marathon 2027 is Sunday, March 7. Expo and packet pick-up run March 4 to 6, with each Tokyo date converted to Eastern Time and a printable sheet."
 type: news
-publishedAt: "2027-01-10T08:10:00-05:00"
+publishedAt: "2027-01-03T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["tokyo marathon 2027 date", "tokyo marathon 2027 expo", "tokyo marathon 2027 packet pickup dates"]

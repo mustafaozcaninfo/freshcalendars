@@ -2,7 +2,7 @@
 title: "Texas State Employee Payroll Dates 2027: Jan. 15 to Aug. 16"
 description: "Texas state employee payroll dates for 2027: Friday, Jan. 15, then 14 more through Aug. 16. Monthly and twice-monthly paydays by period, with a free PDF."
 type: explainer
-publishedAt: "2027-01-03T10:10:00-05:00"
+publishedAt: "2027-01-01T07:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["texas state employee payroll dates 2027", "texas state payday calendar 2027", "texas comptroller payroll schedule 2027", "texas state employee paydays"]

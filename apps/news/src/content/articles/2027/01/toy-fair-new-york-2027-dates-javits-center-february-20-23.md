@@ -2,7 +2,7 @@
 title: "Toy Fair New York 2027: February 20-23 at the Javits Center"
 description: "Toy Fair New York 2027 runs Saturday, Feb. 20, to Tuesday, Feb. 23, at the Javits Center. Register in advance: there is no on-site registration."
 type: news
-publishedAt: "2027-01-26T09:10:00-05:00"
+publishedAt: "2027-01-08T20:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["toy fair new york 2027 dates", "toy fair 2027", "toy fair javits center", "toy fair 2027 registration"]

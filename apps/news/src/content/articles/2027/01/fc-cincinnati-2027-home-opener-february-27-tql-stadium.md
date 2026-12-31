@@ -2,7 +2,7 @@
 title: "FC Cincinnati 2027 Home Opener: Saturday, Feb. 27, 3 p.m. ET"
 description: "FC Cincinnati hosts New York City FC Feb. 27, 2027, at 3 p.m. ET. Get kickoff times in four U.S. time zones and a free PDF of four home dates."
 type: news
-publishedAt: "2027-01-27T13:10:00-05:00"
+publishedAt: "2027-01-09T13:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["fc cincinnati 2027 home opener", "fc cincinnati home opener date time", "fc cincinnati 2027 schedule"]

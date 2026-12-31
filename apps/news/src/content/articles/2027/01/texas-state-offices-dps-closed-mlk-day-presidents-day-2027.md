@@ -2,7 +2,7 @@
 title: "Texas State Offices Closed MLK Day and Presidents Day 2027"
 description: "Texas state offices close Monday, Jan. 18 and Monday, Feb. 15, 2027, per the state Comptroller. Jan. 19 needs a skeleton crew. Free printable list."
 type: explainer
-publishedAt: "2027-01-03T16:10:00-05:00"
+publishedAt: "2027-01-01T10:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["is texas dps open presidents day 2027", "texas state holidays 2027", "texas state offices closed mlk day 2027", "texas state offices closed presidents day 2027"]

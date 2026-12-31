@@ -2,7 +2,7 @@
 title: "Colorado PERA Benefit Payment Dates 2027: Jan. 29 to Dec. 31"
 description: "The Colorado Public Employees' Retirement Association (PERA) lists Jan. 29 as the first 2027 benefit payment. Monthly dates, weekdays and a free PDF."
 type: explainer
-publishedAt: "2027-01-20T07:10:00-05:00"
+publishedAt: "2027-01-06T10:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["colorado pera benefit payment dates 2027", "colorado pera payment dates 2027", "pera monthly benefit payment dates"]

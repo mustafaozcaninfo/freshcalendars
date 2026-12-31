@@ -2,7 +2,7 @@
 title: "Chicago Marathon 2027 Lottery Results Were Due December 8"
 description: "Chicago Marathon 2027 lottery results were due by email Tuesday, Dec. 8, with fees due Dec. 15. Race date, both entry fees and deadlines in ET and PT."
 type: news
-publishedAt: "2027-01-19T08:10:00-05:00"
+publishedAt: "2027-01-06T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["chicago marathon 2027 lottery results", "chicago marathon 2027 lottery", "chicago marathon 2027 payment deadline", "chicago marathon 2027 date"]

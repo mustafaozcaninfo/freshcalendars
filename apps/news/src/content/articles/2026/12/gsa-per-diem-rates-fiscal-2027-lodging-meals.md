@@ -2,7 +2,7 @@
 title: "Per Diem Rates FY 2027: $113 Lodging and $68 Meals a Day"
 description: "Per diem rates for fiscal year (FY) 2027: $113 lodging and $68 meals a day in standard areas. Compare with FY 2026 and print a free rate sheet."
 type: explainer
-publishedAt: "2026-12-31T07:10:00-05:00"
+publishedAt: "2026-12-31T06:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["per diem rates fiscal 2027 lodging meals", "fy 2027 per diem rates", "gsa per diem rates 2027", "standard lodging rate 2027"]

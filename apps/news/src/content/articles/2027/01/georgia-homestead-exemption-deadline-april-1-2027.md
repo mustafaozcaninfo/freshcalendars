@@ -2,7 +2,7 @@
 title: "Georgia Homestead Exemption Deadline 2027: File by April 1"
 description: "Georgia homestead exemption applications for 2027 are due Thursday, April 1. The Jan. 1 ownership test, where to file and Henry County's 2026 exception."
 type: explainer
-publishedAt: "2027-01-11T12:10:00-05:00"
+publishedAt: "2027-01-03T15:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["georgia homestead exemption deadline 2027", "georgia homestead exemption deadline", "how to apply for homestead exemption georgia", "henry county homestead exemption"]

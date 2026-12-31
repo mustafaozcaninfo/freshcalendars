@@ -2,7 +2,7 @@
 title: "Champions League 2027 Knockout Dates: Feb. 16 to June 5 Final"
 description: "Champions League 2027 knockout dates: play-offs start Tue., Feb. 16; the final is Sat., June 5, in Madrid. Every round by weekday, with a printable PDF."
 type: news
-publishedAt: "2027-01-07T07:10:00-05:00"
+publishedAt: "2027-01-02T12:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["champions league 2027 knockout dates", "champions league 2027 final date", "champions league final 2027 madrid", "champions league 2027 round of 16 dates", "champions league knockout play-off draw 2027"]

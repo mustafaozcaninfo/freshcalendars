@@ -2,7 +2,7 @@
 title: "Australia Daylight Saving Ends April 4, 2027: Which States Change"
 description: "Australia's daylight saving ends Sunday, April 4, 2027, in five states and territories. See which clocks stay put and the new gaps with US cities."
 type: explainer
-publishedAt: "2027-01-12T10:10:00-05:00"
+publishedAt: "2027-01-03T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["daylight saving australia april 2027", "which states have daylight saving in australia", "australia clocks go back 2027", "sydney time difference april 2027"]

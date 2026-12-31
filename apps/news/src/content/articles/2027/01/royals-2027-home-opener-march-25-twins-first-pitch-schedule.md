@@ -2,7 +2,7 @@
 title: "Royals 2027 Home Opener March 25 vs Twins, 3:10 p.m. CT"
 description: "The Royals open 2027 at home Thursday, March 25, vs the Twins at 3:10 p.m. CT. All six homestand games in four US time zones, plus a free PDF."
 type: explainer
-publishedAt: "2027-01-31T16:10:00-05:00"
+publishedAt: "2027-01-11T10:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["royals 2027 home opener time", "royals 2027 schedule first homestand", "royals home opener 2027", "royals vs twins march 25 2027"]

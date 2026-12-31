@@ -2,7 +2,7 @@
 title: "Miami Open 2027 Dates: March 14-28 at Hard Rock Stadium"
 description: "Miami Open 2027 dates: Sunday, March 14, to Sunday, March 28, at Hard Rock Stadium. See every weekday in a table, ticket status and a free PDF."
 type: explainer
-publishedAt: "2027-01-30T09:10:00-05:00"
+publishedAt: "2027-01-10T15:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["miami open 2027 dates", "miami open 2027", "miami open tickets", "miami open hard rock stadium"]

@@ -2,7 +2,7 @@
 title: "Saskatchewan public holidays 2027: 10 days, Saskatchewan Day Aug. 2"
 description: "Saskatchewan public holidays 2027: 10 days from Jan. 1 to Dec. 25, with weekdays, the gap between each one and a free printable year calendar."
 type: explainer
-publishedAt: "2027-01-20T11:10:00-05:00"
+publishedAt: "2027-01-06T12:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["Saskatchewan public holidays 2027", "Saskatchewan stat holidays 2027", "Saskatchewan Day 2027", "Family Day 2027 Saskatchewan"]

@@ -2,7 +2,7 @@
 title: "Devon school term dates 2026-27 and 2027-28: 15 February half term"
 description: "Devon's spring half term is 15 to 19 February 2027. See Easter, summer and 2027-28 term dates from the county council, with a free printable PDF."
 type: explainer
-publishedAt: "2027-01-24T13:10:00-05:00"
+publishedAt: "2027-01-08T08:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["devon school term dates 2026-27 and 2027-28", "devon half term february 2027", "devon school holidays 2027", "devon easter holidays 2027", "devon school term dates 2027-28"]

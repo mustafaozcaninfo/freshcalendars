@@ -2,7 +2,7 @@
 title: "UFL 2027 Kickoff Is Friday, March 26 at 8 p.m. ET"
 description: "United Football League (UFL) 2027 kickoff: Friday, March 26, 8 p.m. ET at Lynn Family Field in Louisville. Four time zones and a free printable PDF."
 type: news
-publishedAt: "2027-01-10T11:10:00-05:00"
+publishedAt: "2027-01-03T10:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ufl 2027 kickoff", "ufl 2027 kickoff date and time", "ufl 2027 season start", "lynn family field ufl"]

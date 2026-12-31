@@ -2,7 +2,7 @@
 title: "Spartan Race 2027 US Schedule: 63 Events Starting Jan. 23"
 description: "Spartan Race 2027 opens its US season Jan. 23 and 24. See how the 63 listed events fall by month, dates for key cities and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-04T17:10:00-05:00"
+publishedAt: "2027-01-01T16:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["spartan race 2027 us schedule", "spartan race 2027 dates", "spartan race 2027 dates near me", "spartan race 2027 schedule"]

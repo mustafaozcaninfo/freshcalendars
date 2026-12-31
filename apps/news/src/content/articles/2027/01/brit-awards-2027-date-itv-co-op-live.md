@@ -2,7 +2,7 @@
 title: "Brit Awards 2027: February 27 at Co-op Live, on ITV1"
 description: "The Brit Awards 2027 are on Saturday, Feb. 27, at Manchester's Co-op Live, on ITV1. Includes a February date table and a free printable PDF."
 type: news
-publishedAt: "2027-01-27T12:10:00-05:00"
+publishedAt: "2027-01-09T12:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Brit Awards 2027", "Brit Awards 2027 date", "Brit Awards 2027 channel", "Brit Awards Co-op Live"]

@@ -2,7 +2,7 @@
 title: "Mississippi Income Tax Rate 2027: 3.75%, Down From 4%"
 description: "The Mississippi income tax rate is 3.75% for 2027, down from 4% in 2026, on income above $10,000. See rates to 2030 and the saving at three income levels."
 type: news
-publishedAt: "2026-12-31T13:10:00-05:00"
+publishedAt: "2026-12-31T08:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["mississippi income tax rate 2027", "mississippi income tax 2027", "mississippi tax rate change 2027", "mississippi House Bill 1 income tax"]

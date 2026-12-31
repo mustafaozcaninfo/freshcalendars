@@ -2,7 +2,7 @@
 title: "Busch Gardens Williamsburg 2027 Event Dates: Mardi Gras Feb. 12"
 description: "Busch Gardens Williamsburg lists Mardi Gras from Feb. 12 to March 7, 2027. Dates for Food & Wine and Howl-O-Scream, plus a free PDF calendar."
 type: explainer
-publishedAt: "2027-01-20T08:10:00-05:00"
+publishedAt: "2027-01-06T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["busch gardens williamsburg 2027 event dates", "busch gardens williamsburg mardi gras 2027", "busch gardens williamsburg food and wine 2027", "howl-o-scream 2027 williamsburg"]

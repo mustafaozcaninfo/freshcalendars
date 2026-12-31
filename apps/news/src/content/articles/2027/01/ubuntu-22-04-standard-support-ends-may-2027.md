@@ -2,7 +2,7 @@
 title: "Ubuntu 22.04 End of Support: Standard Maintenance Ends May 2027"
 description: "Ubuntu 22.04 standard security maintenance ends in May 2027, per Canonical. Expanded and legacy add-on dates, and how 26.04 compares."
 type: explainer
-publishedAt: "2027-01-27T09:10:00-05:00"
+publishedAt: "2027-01-09T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["ubuntu 22.04 end of support date", "ubuntu 22.04 end of life", "ubuntu 22.04 expanded security maintenance", "ubuntu 26.04 support date"]

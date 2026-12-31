@@ -2,7 +2,7 @@
 title: "Israel Clock Change 2027: Forward on Friday, March 26"
 description: "Israel clocks go forward on Friday, March 26, 2027, as summer time returns. The hour it gains, the last-Sunday rule it follows and the Shabbat timing."
 type: news
-publishedAt: "2027-01-31T18:10:00-05:00"
+publishedAt: "2027-01-11T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["israel clock change 2027", "israel summer time 2027", "israel clocks march 2027", "israel daylight saving time date"]

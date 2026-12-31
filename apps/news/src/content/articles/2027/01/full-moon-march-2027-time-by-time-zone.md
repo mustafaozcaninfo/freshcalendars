@@ -2,7 +2,7 @@
 title: "Full moon March 2027: March 22 at 6:44 a.m. ET"
 description: "The full moon in March 2027 is Monday, March 22, at 6:44 a.m. ET. Clock times from Eastern to Hawaii, plus the other Moon phases around it."
 type: news
-publishedAt: "2027-01-31T09:10:00-05:00"
+publishedAt: "2027-01-11T06:40:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["full moon march 2027 time", "full moon march 2027", "march 2027 full moon"]

@@ -2,7 +2,7 @@
 title: "Tampa RV Show 2027: January 13-17 Hours and $15 Tickets"
 description: "Tampa RV Show 2027 is open to the public Jan. 13-17 at the Florida State Fairgrounds. See hours by day, $15 tickets, parking fees and a free planner PDF."
 type: news
-publishedAt: "2027-01-03T17:10:00-05:00"
+publishedAt: "2027-01-01T10:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["tampa rv show 2027 dates and hours", "tampa rv show 2027", "florida rv supershow 2027", "florida rv supershow tickets"]

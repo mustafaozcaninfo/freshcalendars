@@ -2,7 +2,7 @@
 title: "IRS IP PIN 2027: Online Tool Due Back in Mid-January"
 description: "IRS identity protection personal identification number (PIN) tool: offline Nov. 16, 2026, to mid-January 2027. Form 15227 limits, free PDF."
 type: explainer
-publishedAt: "2027-01-22T11:10:00-05:00"
+publishedAt: "2027-01-07T09:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["irs ip pin 2027", "irs ip pin online tool", "identity protection pin 2027", "form 15227 income limit"]

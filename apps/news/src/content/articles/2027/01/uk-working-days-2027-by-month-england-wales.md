@@ -2,7 +2,7 @@
 title: "UK working days 2027: 253 in England and Wales, by month"
 description: "England and Wales have 253 working days in 2027, by our count from GOV.UK holidays. Month and quarter tables, running totals and a printable calendar."
 type: explainer
-publishedAt: "2027-01-27T06:10:00-05:00"
+publishedAt: "2027-01-09T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["working days in 2027 uk by month", "UK working days 2027", "working days 2027 England and Wales"]

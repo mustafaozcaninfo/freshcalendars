@@ -2,7 +2,7 @@
 title: "Pokémon GO Community Day Dates 2027: Jan. 2, Jan. 16, Feb. 6"
 description: "Pokémon GO Community Day dates 2027: Jan. 2 Classic, Jan. 16 Charcadet and Feb. 6, all Saturdays. Day gaps, Jan. 16 hours and a printable PDF."
 type: explainer
-publishedAt: "2027-01-23T17:10:00-05:00"
+publishedAt: "2027-01-07T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["pokemon go community day dates 2027", "pokemon go community day 2027", "pokemon go community day february 2027", "pokemon go community day classic january 2027"]

@@ -2,7 +2,7 @@
 title: "Boston Marathon 2027 Qualifying Times and Dates: Race Is April 19"
 description: "The 2027 Boston Marathon is Monday, April 19. Qualifying times for 11 age groups, the 5:17 cut-off, registration dates and a free printable chart."
 type: explainer
-publishedAt: "2027-01-13T06:10:00-05:00"
+publishedAt: "2027-01-04T06:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Boston Marathon 2027 qualifying times", "Boston Marathon 2027 registration dates", "Boston Marathon 2027 date", "Boston Marathon qualifying standards by age"]

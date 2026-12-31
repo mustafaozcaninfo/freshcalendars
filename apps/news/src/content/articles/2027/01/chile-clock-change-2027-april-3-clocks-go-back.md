@@ -2,7 +2,7 @@
 title: "Chile clock change 2027: clocks go back Saturday, April 3"
 description: "Chile clock change 2027: clocks go back one hour at the end of Saturday, April 3. Magallanes and Aysén stay put. See what each region does."
 type: news
-publishedAt: "2027-01-11T15:10:00-05:00"
+publishedAt: "2027-01-03T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["chile clock change 2027", "chile daylight saving 2027", "chile clocks go back april 2027", "cambio de hora chile 2027"]

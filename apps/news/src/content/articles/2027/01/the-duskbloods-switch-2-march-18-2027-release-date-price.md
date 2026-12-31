@@ -2,7 +2,7 @@
 title: "The Duskbloods Release Date: March 18, 2027 on Switch 2"
 description: "The Duskbloods arrives Thursday, March 18, 2027, only on Nintendo Switch 2. Edition prices one outlet reported, days to launch and a printable tracker."
 type: news
-publishedAt: "2027-01-30T18:10:00-05:00"
+publishedAt: "2027-01-10T20:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["the duskbloods release date", "the duskbloods switch 2", "the duskbloods price", "the duskbloods collector's edition", "duskbloods limited edition switch 2"]

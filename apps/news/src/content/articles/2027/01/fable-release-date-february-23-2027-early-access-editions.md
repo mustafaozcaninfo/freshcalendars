@@ -2,7 +2,7 @@
 title: "Fable Release Date: February 23, 2027, Early Access Up to 5 Days"
 description: "Fable comes out Tuesday, Feb. 23, 2027, on Xbox Series X|S and Windows, Xbox says. Premium Edition early access, Game Pass and a printable tracker."
 type: news
-publishedAt: "2027-01-08T12:10:00-05:00"
+publishedAt: "2027-01-02T17:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["fable release date", "fable release date 2027", "fable early access", "fable premium edition", "fable game pass"]

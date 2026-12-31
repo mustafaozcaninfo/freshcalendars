@@ -2,7 +2,7 @@
 title: "Prince William County Schools 2027-28 First Day: Aug. 23"
 description: "Prince William County schools start 2027-28 on Aug. 23, 2027. Thanksgiving, winter and spring break, the June 15, 2028 last day and a free PDF calendar."
 type: news
-publishedAt: "2027-01-18T10:10:00-05:00"
+publishedAt: "2027-01-05T20:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["prince william county schools calendar 2027-28", "pwcs calendar 2027-28", "pwcs first day of school 2027", "pwcs winter break 2027", "pwcs spring break 2028"]

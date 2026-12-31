@@ -2,7 +2,7 @@
 title: "Wo Long 2 release date: March 4, 2027, day one on Game Pass"
 description: "Wo Long 2: Wings of Ember launches Thursday, March 4, 2027, and Xbox says it is on Game Pass day one. Platform table and free printable PDF."
 type: news
-publishedAt: "2027-01-28T16:10:00-05:00"
+publishedAt: "2027-01-09T21:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["wo long 2 release date game pass", "wo long 2 release date", "wo long 2 wings of ember", "wo long 2 platforms"]

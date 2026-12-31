@@ -2,7 +2,7 @@
 title: "Telus 3G Shutdown March 1, 2027: Which Phones Stop Working"
 description: "Telus retires 3G on Monday, March 1, 2027. See which phones lose calls, texts and data, the setting to check, and Manitoba and Saskatchewan dates."
 type: explainer
-publishedAt: "2027-01-08T07:10:00-05:00"
+publishedAt: "2027-01-02T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["Telus 3G shutdown 2027", "Telus 3G shutdown which phones", "Canada 3G shutdown March 1 2027", "Telus 3G shutdown Saskatchewan", "VoLTE Telus 3G"]

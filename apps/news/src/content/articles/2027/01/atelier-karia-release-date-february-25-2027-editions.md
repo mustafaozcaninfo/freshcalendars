@@ -2,7 +2,7 @@
 title: "Atelier Karia Release Date: Feb. 25, 2027 on PS5, Switch 2, Xbox"
 description: "Atelier Karia is scheduled for Thursday, Feb. 25, 2027, per Koei Tecmo America. Four platforms, the Premium Box contents and a March 10 bonus cutoff."
 type: news
-publishedAt: "2027-01-07T10:10:00-05:00"
+publishedAt: "2027-01-02T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["atelier karia release date", "atelier karia editions", "atelier karia premium box", "atelier karia platforms", "atelier karia early purchase bonus"]

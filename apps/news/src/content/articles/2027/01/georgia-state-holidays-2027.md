@@ -2,7 +2,7 @@
 title: "Georgia State Holidays 2027: 13 Dates, Christmas Is Dec. 24"
 description: "Georgia state holidays 2027: 13 dates on the Team Georgia schedule, from Jan. 1 to Dec. 24, with weekdays, long weekends and a free calendar PDF."
 type: explainer
-publishedAt: "2027-01-29T14:10:00-05:00"
+publishedAt: "2027-01-10T11:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["georgia state holidays 2027", "state of georgia holiday schedule 2027", "georgia state employee holidays 2027", "georgia holidays 2027 calendar"]

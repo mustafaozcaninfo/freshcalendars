@@ -2,7 +2,7 @@
 title: "Dine LA Restaurant Week 2027: January 15-29 and Price Tiers"
 description: "Dine LA Restaurant Week 2027 runs Friday, Jan. 15 to Friday, Jan. 29. Lunch and dinner price points start at $15, with a free printable booking planner."
 type: news
-publishedAt: "2027-01-03T08:10:00-05:00"
+publishedAt: "2027-01-01T06:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["dine la restaurant week winter 2027", "dine la restaurant week 2027 dates", "dine la restaurant week prices", "dine la 2027"]

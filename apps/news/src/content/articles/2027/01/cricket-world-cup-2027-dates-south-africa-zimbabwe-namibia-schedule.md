@@ -2,7 +2,7 @@
 title: "Cricket World Cup 2027 Dates: October 2 to November 21"
 description: "Cricket World Cup 2027 runs Oct. 2 to Nov. 21, the International Cricket Council says. See host cities, semifinal weekdays and a printable date sheet."
 type: explainer
-publishedAt: "2027-01-19T06:10:00-05:00"
+publishedAt: "2027-01-06T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["cricket world cup 2027 dates", "cricket world cup 2027 schedule", "cricket world cup 2027 venues", "icc world cup 2027 final date"]

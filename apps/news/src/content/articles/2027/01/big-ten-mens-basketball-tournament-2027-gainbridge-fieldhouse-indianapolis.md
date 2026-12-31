@@ -2,7 +2,7 @@
 title: "Big Ten Men's Basketball Tournament 2027: March 9-14 in Indianapolis"
 description: "The Big Ten men's basketball tournament runs March 9-14, 2027, at Gainbridge Fieldhouse in Indianapolis. A six-day calendar and a free printable PDF."
 type: news
-publishedAt: "2027-01-10T10:10:00-05:00"
+publishedAt: "2027-01-03T10:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["big ten men's basketball tournament 2027", "big ten tournament 2027 dates", "big ten tournament 2027 indianapolis"]

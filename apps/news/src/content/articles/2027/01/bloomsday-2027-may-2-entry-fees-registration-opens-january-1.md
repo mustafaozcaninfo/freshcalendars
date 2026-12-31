@@ -2,7 +2,7 @@
 title: "Bloomsday 2027 Entry Fee: $30 Until April 1, Race Is May 2"
 description: "Bloomsday 2027 entry is $30 plus fees before April 1 for the Sunday, May 2 race in Spokane. See later prices, virtual entry and the 9 a.m. first start."
 type: news
-publishedAt: "2027-01-24T19:10:00-05:00"
+publishedAt: "2027-01-08T11:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Bloomsday 2027 entry fee", "Bloomsday 2027 registration", "Bloomsday 2027 date", "Lilac Bloomsday Run 2027"]

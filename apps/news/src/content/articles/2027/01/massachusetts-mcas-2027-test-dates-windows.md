@@ -2,7 +2,7 @@
 title: "MCAS 2027 Test Dates: ELA March 22 to April 16 Window"
 description: "Massachusetts Comprehensive Assessment System (MCAS) 2027: grades 3-8 English language arts (ELA) runs March 22-April 16. Free window PDF."
 type: news
-publishedAt: "2027-01-31T10:10:00-05:00"
+publishedAt: "2027-01-11T07:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["MCAS 2027 test dates", "Massachusetts MCAS 2027 schedule", "MCAS testing window 2027", "MCAS 2027 ELA dates", "MCAS 2027 math dates"]

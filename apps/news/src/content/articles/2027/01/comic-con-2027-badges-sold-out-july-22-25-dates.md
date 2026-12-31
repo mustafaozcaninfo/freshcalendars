@@ -2,7 +2,7 @@
 title: "Comic-Con 2027 Badges Are Sold Out; Show Runs July 22-25"
 description: "Comic-Con 2027 attendee badges are sold out for the July 22-25 show in San Diego. See the registration dates, 2028 sale timing and a printable planner."
 type: news
-publishedAt: "2027-01-17T08:10:00-05:00"
+publishedAt: "2027-01-05T13:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["comic con 2027 badges sold out", "comic con 2027 dates", "san diego comic con 2027", "comic con 2028 badge sale"]

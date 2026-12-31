@@ -2,7 +2,7 @@
 title: "Metro 2039 Release Date: February 4, 2027 on PS5, Xbox and PC"
 description: "Metro 2039 launches Thursday, Feb. 4, 2027 on PS5, Xbox Series X and PC. Asia, Australia and New Zealand are footnoted for Feb. 5. Free printable sheet."
 type: news
-publishedAt: "2027-01-06T11:10:00-05:00"
+publishedAt: "2027-01-02T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["metro 2039 release date", "metro 2039 platforms", "metro 2039 ps5", "metro 2039 xbox series x", "metro 2039 collector's edition"]

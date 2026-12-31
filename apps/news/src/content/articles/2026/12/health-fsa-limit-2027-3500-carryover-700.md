@@ -2,7 +2,7 @@
 title: "Health FSA Limit 2027: $3,500 Contribution, $700 Carryover"
 description: "The health flexible spending arrangement (FSA) limit for 2027 is $3,500, with $700 carryover. Per-paycheck amounts next to 2026, plus a free PDF."
 type: explainer
-publishedAt: "2026-12-31T10:10:00-05:00"
+publishedAt: "2026-12-31T07:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["health fsa limit 2027", "fsa carryover 2027", "fsa contribution limit 2027", "health fsa limit 2026"]

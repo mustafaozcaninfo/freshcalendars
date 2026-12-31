@@ -2,7 +2,7 @@
 title: "Grave Seasons Release Date: March 9, 2027, Physical May 14"
 description: "Grave Seasons launches digitally Tuesday, March 9, 2027, on PC, PlayStation, Xbox and Nintendo Switch. The $34.99 physical edition is dated May 14."
 type: news
-publishedAt: "2027-01-20T13:10:00-05:00"
+publishedAt: "2027-01-06T13:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["grave seasons release date march 9 2027", "grave seasons release date", "grave seasons physical edition", "grave seasons platforms"]

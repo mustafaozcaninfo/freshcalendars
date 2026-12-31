@@ -2,7 +2,7 @@
 title: "Parks Canada 2027 Reservation Dates by Park: First Opens Jan. 13"
 description: "Parks Canada 2027 reservations start opening Wednesday, Jan. 13. Dates and times by park through Feb. 11, including Banff and Jasper, plus a printable."
 type: explainer
-publishedAt: "2027-01-03T15:10:00-05:00"
+publishedAt: "2027-01-01T09:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["Parks Canada 2027 reservation dates by park", "Parks Canada reservations 2027", "Banff camping reservations 2027", "Jasper camping reservations 2027"]

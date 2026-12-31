@@ -2,7 +2,7 @@
 title: "French Open 2027 Dates: May 17 to June 6 at Roland-Garros"
 description: "French Open 2027 runs May 17 to June 6 at Roland-Garros. See opening week, first round and finals dates with weekdays, plus first-round offer prices."
 type: explainer
-publishedAt: "2027-01-14T12:10:00-05:00"
+publishedAt: "2027-01-04T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["french open 2027 dates", "roland garros 2027 schedule", "french open 2027 tickets", "roland garros 2027"]

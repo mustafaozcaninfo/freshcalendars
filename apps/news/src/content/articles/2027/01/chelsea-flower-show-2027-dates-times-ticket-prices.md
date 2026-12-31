@@ -2,7 +2,7 @@
 title: "Chelsea Flower Show 2027 Dates: May 18-22, Times and Tickets"
 description: "Chelsea Flower Show 2027 runs Tuesday, May 18 to Saturday, May 22. Public days start May 20, public tickets from £61, hours in ET and PT."
 type: explainer
-publishedAt: "2027-01-14T14:10:00-05:00"
+publishedAt: "2027-01-04T16:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["chelsea flower show 2027 dates and tickets", "chelsea flower show 2027", "rhs chelsea flower show 2027 opening times"]

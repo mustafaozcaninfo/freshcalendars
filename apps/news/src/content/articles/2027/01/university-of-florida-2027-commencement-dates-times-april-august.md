@@ -2,7 +2,7 @@
 title: "UF Commencement 2027: University Wide Ceremony April 30, 7 p.m."
 description: "UF commencement 2027 has its University Wide Ceremony April 30 at 7 p.m. See the April 29 doctoral time, August 6-7 ceremonies and a printable PDF."
 type: news
-publishedAt: "2027-01-23T14:10:00-05:00"
+publishedAt: "2027-01-07T18:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["university of florida commencement 2027 dates times", "uf commencement 2027", "uf graduation april 2027", "uf august 2027 commencement"]

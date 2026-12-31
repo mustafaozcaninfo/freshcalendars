@@ -2,7 +2,7 @@
 title: "California Rent Cap by Region 2026-2027: 8.1% to 8.8%"
 description: "California rent cap by region: 8.1% to 8.8% for increases starting Aug. 1, 2026 to July 31, 2027. Five areas beside 2025-26, with a free PDF."
 type: explainer
-publishedAt: "2027-01-23T06:10:00-05:00"
+publishedAt: "2027-01-07T14:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["california rent cap by region 2026 2027", "california rent cap 2027", "california rent increase limit", "los angeles area rent cap", "san francisco area rent cap"]

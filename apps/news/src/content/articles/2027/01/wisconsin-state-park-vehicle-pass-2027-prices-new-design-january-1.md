@@ -2,7 +2,7 @@
 title: "Wisconsin State Park Pass 2027: $28 Residents, $50 Nonresidents"
 description: "Wisconsin state park pass 2027: $28 for residents, $50 for nonresidents. Senior price, the December 2026 expiry rule and a free printable pass sheet."
 type: news
-publishedAt: "2027-01-22T07:10:00-05:00"
+publishedAt: "2027-01-07T08:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["wisconsin state park pass 2027", "wisconsin state park sticker 2027 price", "wisconsin vehicle admission pass", "wisconsin senior state park pass"]

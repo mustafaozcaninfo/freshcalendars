@@ -2,7 +2,7 @@
 title: "San Antonio Stock Show Rodeo 2027 Starts Feb. 11, 19 Shows"
 description: "San Antonio Stock Show Rodeo 2027 starts Thursday, Feb. 11, with 19 performances. See season ticket prices, special event times and a printable date PDF."
 type: explainer
-publishedAt: "2027-01-23T18:10:00-05:00"
+publishedAt: "2027-01-07T20:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["san antonio stock show rodeo 2027", "san antonio rodeo 2027 schedule", "san antonio rodeo 2027 tickets", "san antonio rodeo 2027 ticket prices"]

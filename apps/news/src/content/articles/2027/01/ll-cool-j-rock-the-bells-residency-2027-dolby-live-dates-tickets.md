@@ -2,7 +2,7 @@
 title: "LL Cool J Las Vegas Residency 2027: Opens May 15 at Dolby Live"
 description: "LL Cool J's Las Vegas residency 2027 opens Saturday, May 15, at Dolby Live. See the five listed dates with weekdays and the gaps between the shows."
 type: news
-publishedAt: "2027-01-25T19:10:00-05:00"
+publishedAt: "2027-01-08T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["LL Cool J Las Vegas residency 2027", "LL Cool J 2027 dates", "LL Cool J Dolby Live", "LL Cool J tickets 2027"]

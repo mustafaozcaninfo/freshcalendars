@@ -2,7 +2,7 @@
 title: "2027 Atlantic Hurricane Names: Ana, Bill, Claudette and the Full List"
 description: "2027 Atlantic hurricane names run from Ana to Wanda, 21 in all. The season is June 1 to November 30. Free PDF checklist to tick off each name."
 type: explainer
-publishedAt: "2027-01-14T13:10:00-05:00"
+publishedAt: "2027-01-04T15:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["2027 atlantic hurricane names list", "2027 hurricane names", "atlantic hurricane season 2027", "hurricane names 2027 pdf"]

@@ -2,7 +2,7 @@
 title: "Invictus Games 2027 Dates: July 10 to 17 at the NEC Birmingham"
 description: "Invictus Games Birmingham 2027 runs July 10 to 17, centered at the NEC in Birmingham. Weekdays for all 8 days and the 3 new sports."
 type: explainer
-publishedAt: "2027-01-16T14:10:00-05:00"
+publishedAt: "2027-01-05T10:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["invictus games 2027 dates", "invictus games birmingham 2027", "invictus games 2027 venue", "invictus games 2027 sports"]

@@ -2,7 +2,7 @@
 title: "Canada Working Days 2027 by Month: 249 on the CRA List"
 description: "Canada has 249 working days in 2027, by our count from the Canada Revenue Agency holiday list. Month and quarter tables, plus a printable calendar."
 type: explainer
-publishedAt: "2027-01-28T07:10:00-05:00"
+publishedAt: "2027-01-09T16:40:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["working days in 2027 canada by month", "Canada working days 2027", "business days Canada 2027"]

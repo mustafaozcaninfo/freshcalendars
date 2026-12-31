@@ -2,7 +2,7 @@
 title: "Alberta, Manitoba Provincial Election 2027: Oct. 18 and Oct. 5"
 description: "Manitoba's set-date election is Oct. 5, 2027, and Alberta's is Oct. 18. See the legal rules, computed advance voting dates and a free printable."
 type: explainer
-publishedAt: "2027-01-19T09:10:00-05:00"
+publishedAt: "2027-01-06T07:40:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["alberta provincial election 2027 date", "manitoba provincial election 2027 date", "alberta manitoba provincial election 2027"]

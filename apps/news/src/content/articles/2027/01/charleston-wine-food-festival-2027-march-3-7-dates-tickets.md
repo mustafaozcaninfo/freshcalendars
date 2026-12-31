@@ -2,7 +2,7 @@
 title: "Charleston Wine + Food 2027: March 3-7 Dates and Ticket Rules"
 description: "Charleston Wine + Food 2027 runs March 3 to 7. See the Culinary Village days, the Feb. 15 waitlist return cutoff, refund rules and a printable date sheet."
 type: explainer
-publishedAt: "2027-01-08T11:10:00-05:00"
+publishedAt: "2027-01-02T17:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["charleston wine and food festival 2027", "charleston wine and food festival 2027 dates", "charleston wine and food festival 2027 tickets", "culinary village 2027"]
