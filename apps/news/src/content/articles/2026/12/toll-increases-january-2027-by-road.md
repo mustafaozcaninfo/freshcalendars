@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [minimum-wage-increases-january-1-2027-by-state, transit-fare-increases-january-2027-muni-caltrain-capmetro, gas-tax-increase-january-1-2027-by-state]
+related: [illinois-sales-tax-rate-changes-january-1-2027, transit-fare-increases-january-2027-muni-caltrain-capmetro, gas-tax-increase-january-1-2027-by-state]
 downloads:
   - group: "Toll Increases January 2027 printables"
     title: "Toll Increases January 2027: Turnpike Rate Card"
