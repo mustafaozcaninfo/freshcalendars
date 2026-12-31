@@ -3,7 +3,7 @@ title: "Sports on TV Today, Jan. 28, 2027: Hawks at Knicks on Prime Video at 7"
 description: "Sports on TV Jan. 28, 2027: Hawks at Knicks is 7 p.m. ET on Prime Video, plus 12 NHL games. Free printable with times in four zones."
 type: news
 publishedAt: "2026-12-25T06:10:00-05:00"
-updatedAt: "2026-12-25T06:10:00-05:00"
+updatedAt: "2026-12-31T07:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 dateline: "New York"
@@ -19,7 +19,7 @@ assets:
     group: sports-tv-2027
     title: "Sports on TV Thursday, Jan. 28, 2027"
     subtitle: "NBA on Prime Video and 12 NHL games in ET, CT, MT and PT"
-    note: "Sources: NBA.com Prime Video game list (updated Sept. 22, 2026) and schedule by date (Aug. 13, 2026); NHL schedule feed (read Dec. 25, 2026). Time-zone conversions are ours. Times can change."
+    note: "Sources: NBA.com Prime Video game list (updated Sept. 22, 2026) and schedule by date (Aug. 13, 2026); NHL schedule feed (read Dec. 31, 2026). Time-zone conversions are ours. Times can change."
     description: "A sports on TV sheet for Thursday, Jan. 28, 2027: two NBA games on Prime Video and 12 NHL games with ET, CT, MT and PT times, channels and picks."
     alt: "Printable sports on TV sheet for Thursday, Jan. 28, 2027, listing basketball and hockey games with times in four zones and channels"
     data:
@@ -32,9 +32,9 @@ assets:
         - { start: "2027-01-29T00:30+00:00", title: "NHL: Kings at Flyers", detail: "Xfinity Mobile Arena", channel: "ESPN+, Hulu, Disney+; SN+ (Canada)", airing: live, src: 2, quote: "LAK @ PHI startTimeUTC 2027-01-29 00:30:00Z ESPN+; HULU; Disney+; SN+" }
         - { start: "2027-01-29T01:00+00:00", title: "NHL: Avalanche at Blues", detail: "Enterprise Center", channel: "ABC32, BN+, STLNHL, ALT", airing: live, src: 2, quote: "COL @ STL startTimeUTC 2027-01-29 01:00:00Z ABC32; BN+; ALT; STLNHL" }
         - { start: "2027-01-29T01:00+00:00", title: "NHL: Canucks at Stars", detail: "American Airlines Center", channel: "KDFW 4, Prime Video (Stars' market); SNP (Canada)", airing: live, src: 2, quote: "VAN @ DAL startTimeUTC 2027-01-29 01:00:00Z SNP; KDFW 4; Prime Video" }
-        - { start: "2027-01-29T01:00+00:00", title: "NHL: Canadiens at Flames", detail: "Scotiabank Saddledome", channel: "SNW, TSN2, RDS (Canada)", airing: live, src: 2, quote: "MTL @ CGY startTimeUTC 2027-01-29 01:00:00Z SNW; TSN2; RDS" }
+        - { start: "2027-01-29T01:00+00:00", title: "NHL: Canadiens at Flames", detail: "Scotiabank Saddledome, 7 p.m. in Calgary", channel: "SNW, TSN2, RDS (Canada)", airing: live, src: 2, quote: "MTL @ CGY startTimeUTC 2027-01-29 01:00:00Z SNW; TSN2; RDS" }
         - { start: "2027-01-29T01:00+00:00", title: "NHL: Kraken at Wild", detail: "Grand Casino Arena", channel: "Wild+, MINNHL; Prime Video (Kraken's market)", airing: live, src: 2, quote: "SEA @ MIN startTimeUTC 2027-01-29 01:00:00Z Wild+; Prime Video; MINNHL" }
-        - { start: "2027-01-29T02:00+00:00", title: "NHL: Devils at Oilers", detail: "Rogers Place", channel: "TNT, truTV, HBO Max; SN, SN1 (Canada)", airing: live, src: 2, quote: "NJD @ EDM startTimeUTC 2027-01-29 02:00:00Z TNT; truTV; HBO MAX; SN; SN1" }
+        - { start: "2027-01-29T02:00+00:00", title: "NHL: Devils at Oilers", detail: "Rogers Place, 8 p.m. in Edmonton", channel: "TNT, truTV, HBO Max; SN, SN1 (Canada)", airing: live, src: 2, quote: "NJD @ EDM startTimeUTC 2027-01-29 02:00:00Z TNT; truTV; HBO MAX; SN; SN1" }
         - { start: "2027-01-28T21:30-05:00", title: "NBA: Heat at Bucks", detail: "Fiserv Forum", channel: "Prime Video", airing: live, src: 1, quote: "Jan. 28: Miami vs. Milwaukee — 9:30 p.m. ET" }
         - { start: "2027-01-29T03:00+00:00", title: "NHL: Sabres at Golden Knights", detail: "T-Mobile Arena", channel: "MSG-B, SCRIPPS", airing: live, src: 2, quote: "BUF @ VGK startTimeUTC 2027-01-29 03:00:00Z MSG-B; SCRIPPS" }
         - { start: "2027-01-29T03:00+00:00", title: "NHL: Blackhawks at Ducks", detail: "Honda Center", channel: "ESPN+, Hulu, Disney+; SN+ (Canada)", airing: live, src: 2, quote: "CHI @ ANA startTimeUTC 2027-01-29 03:00:00Z ESPN+; HULU; Disney+; SN+" }
@@ -71,7 +71,7 @@ sources:
   - title: "NHL schedule, Jan. 28, 2027 (NHL schedule feed)"
     url: "https://api-web.nhle.com/v1/schedule/2027-01-28"
     publisher: "NHL"
-    date: "2026-12-25"
+    date: "2026-12-31"
   - title: "2026-27 NBA Regular Season Schedule by date"
     url: "https://cdn.nba.com/manage/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf"
     publisher: "NBA"
@@ -84,6 +84,10 @@ sources:
     url: "https://www.nbcsports.com/pressbox/press-releases/nbc-sports-announces-its-complete-2026-27-nba-regular-season-schedule-featuring-100-games-across-nbc-peacock-and-nbcsn"
     publisher: "NBC Sports"
     date: "2026-08-13"
+  - title: "Alberta's new time system (ABT)"
+    url: "https://www.alberta.ca/albertas-new-time-system"
+    publisher: "Government of Alberta"
+    date: "2026-12-31"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -121,7 +125,7 @@ downloads:
 | 10:00 p.m. | 9:00 p.m. | 8:00 p.m. | 7:00 p.m. | [NHL: Blackhawks at Ducks, Honda Center](https://api-web.nhle.com/v1/schedule/2027-01-28) | ESPN+, Hulu, Disney+; (SN+) in Canada |
 | 10:00 p.m. | 9:00 p.m. | 8:00 p.m. | 7:00 p.m. | [NHL: Predators at Sharks, SAP Center at San Jose](https://api-web.nhle.com/v1/schedule/2027-01-28) | Local TV: (NBCSCA), (SCRIPPS) |
 
-Central Time (CT), Mountain Time (MT) and Pacific Time (PT) are our conversions from the published Eastern or UTC start times. Times can change.
+Central Time (CT), Mountain Time (MT) and Pacific Time (PT) are our conversions from the published Eastern or UTC start times. Times can change. The MT column is U.S. Mountain Time, as used in Utah. Edmonton and Calgary are an hour ahead of it, so Devils at Oilers starts at 8 p.m. in Edmonton and Canadiens at Flames at 7 p.m. in Calgary.
 
 ## Hawks at Knicks and Heat at Bucks on Prime Video
 
@@ -133,7 +137,7 @@ Each team's month is in our January 2027 schedules for the [Hawks](/news/atlanta
 
 ## TNT's NHL doubleheader: Raleigh, then Edmonton
 
-The National Hockey League (NHL) schedule feed, read Dec. 25, 2026, lists TNT, truTV and HBO Max for two games. The New York Islanders visit Carolina at Lenovo Center at 6:30 p.m. ET. New Jersey plays at Edmonton's Rogers Place at 9 p.m. ET, which is 7 p.m. Mountain Time. In Canada, the late game is listed on SN and SN1.
+The National Hockey League (NHL) schedule feed, read Dec. 31, 2026, lists TNT, truTV and HBO Max for two games. The New York Islanders visit Carolina at Lenovo Center at 6:30 p.m. ET. New Jersey plays at Edmonton's Rogers Place at 9 p.m. ET, which is 8 p.m. in Edmonton. In Canada, the late game is listed on SN and SN1.
 
 ## Kings at Flyers and Blackhawks at Ducks on ESPN+
 
