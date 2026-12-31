@@ -7,6 +7,20 @@ authors: [christina-gerland]
 category: planning
 keywords: ["alternate side parking january 1 2027", "alternate side parking january 2 2027", "nyc asp calendar 2027", "nyc parking meters new year's day 2027"]
 dateline: "New York"
+hero:
+  src: ../../../../assets/news/nyc-alternate-side-parking-january-1-2027-january-2-suspension-calendar/nyc-alternate-side-parking-january-1-2027-january-2-suspension-calendar.jpg
+  alt: "NYC: meters off Jan. 1, 2027: a timeline card with Jan. 1 New Year's Day, Jan. 6 Three Kings' Day, Jan. 18 King, Jr.'s Birthday"
+  title: "NYC parking · New Year 2027"
+  caption: "Alternate side parking is suspended on New Year's Day."
+downloads:
+  - group: "NYC Alternate Side Parking Suspensions printables"
+    title: "NYC Alternate Side Parking Suspensions, January 2027"
+    description: "A one-page grid of the January 2027 New York City alternate side parking suspension dates, with what the city says about parking meters."
+    preview: ../../../../assets/news/nyc-alternate-side-parking-2027/nyc-alternate-side-parking-january-2027.png
+    alt: "Printable grid of New York City alternate side parking suspensions on Jan. 1, Jan. 6 and Jan. 18, 2027, with parking meter notes."
+    pdf: "/news/downloads/nyc-alternate-side-parking-2027/nyc-alternate-side-parking-january-2027.pdf"
+    png: "/news/downloads/nyc-alternate-side-parking-2027/nyc-alternate-side-parking-january-2027.png"
+    pages: 1
 summary:
   - "Alternate side parking is suspended in New York City on Friday, Jan. 1, 2027, New Year's Day, and parking meters are off."
   - "The city's 2027 suspension calendar has no entry for Saturday, Jan. 2."
@@ -30,7 +44,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/martin-luther-king-jr-day/"
     label: "When is Martin Luther King Jr. Day?"
-related: [nyc-alternate-side-parking-holidays-2026, nyc-trash-pickup-new-years-day-2027-no-collection-friday-january-1, free-parking-holidays-2026-meters-thanksgiving-christmas-by-city]
+related: [quadrantid-meteor-shower-2027-viewing-times-moonset-by-city, trash-pickup-january-1-2-2027-by-city, nyc-alternate-side-parking-holidays-2026]
 draft: false
 assets:
   overlay: false

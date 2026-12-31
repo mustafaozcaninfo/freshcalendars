@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T11:02:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["first saturday january 2 2027", "first saturday devotion", "five first saturdays 2027", "first friday january 2027"]
+hero:
+  src: ../../../../assets/news/first-saturday-devotion-january-2-2027-five-first-saturdays/first-saturday-devotion-january-2-2027-five-first-saturdays.jpg
+  alt: "First Saturdays: Jan. 2 to May 1: a timeline card with Jan. 2 First Saturday, Feb. 6 Second, March 6 Third, May 1 Fifth"
+  title: "First Saturday, Jan. 2, 2027"
+  caption: "Five consecutive first Saturdays, starting on New Year's weekend."
+downloads:
+  - group: "First Saturday Devotion 2027 printables"
+    title: "First Saturday Devotion 2027: Five-Month Checklist"
+    description: "One-page 2027 checklist for the five first Saturdays from Jan. 2 to May 1, with the acts of the devotion as tick boxes."
+    preview: ../../../../assets/news/first-saturdays-2027/five-first-saturdays-checklist-2027.png
+    alt: "Printable First Saturday devotion 2027 checklist with tick boxes for Jan. 2 through May 1"
+    pdf: "/news/downloads/first-saturdays-2027/five-first-saturdays-checklist-2027.pdf"
+    png: "/news/downloads/first-saturdays-2027/five-first-saturdays-checklist-2027.png"
+    pages: 1
 summary:
   - "The first Saturday of 2027 is Jan. 2, and a run of five consecutive first Saturdays that starts then ends May 1."
   - "The Shrine of Fatima quotes four acts: confession, Holy Communion, five decades of the Rosary and fifteen minutes of meditation, with the intention of making reparation."
@@ -34,7 +48,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [first-monday-first-friday-of-every-month-2027-dates, holy-days-of-obligation-2027-us-dates, catholic-liturgical-calendar-2027-year-b]
+related: [epiphany-sunday-2027-january-3-mass-readings-chalking-blessing, first-monday-first-friday-of-every-month-2027-dates, holy-days-of-obligation-2027-us-dates]
 assets:
   overlay: false
   kicker: "First Saturday, Jan. 2, 2027"

@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T11:01:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["epiphany sunday january 3 2027 mass", "epiphany 2027 mass readings", "epiphany door chalking 2027", "20 C M B 27"]
+hero:
+  src: ../../../../assets/news/epiphany-sunday-2027-january-3-mass-readings-chalking-blessing/epiphany-sunday-2027-january-3-mass-readings-chalking-blessing.jpg
+  alt: "Epiphany Mass: January 3: a list card with Matthew 2:1-12 Gospel, Isaiah 60:1-6 First reading, Psalm 72 Responsorial Psalm, Ephesians 3 Second reading"
+  title: "Epiphany Sunday 2027"
+  caption: "The Sunday readings and the 2027 chalk formula for the door."
+downloads:
+  - group: "Epiphany 2027 printables"
+    title: "Epiphany 2027: Mass Readings and Door Chalking Card"
+    description: "One-page Epiphany 2027 card with the Mass readings for January 3, the 20 + C + M + B + 27 chalk formula and a short door blessing checklist."
+    preview: ../../../../assets/news/epiphany-2027/epiphany-2027-mass-readings-chalking-card.png
+    alt: "Printable Epiphany 2027 card listing the January 3 Mass readings, the chalk door formula and a checklist"
+    pdf: "/news/downloads/epiphany-2027/epiphany-2027-mass-readings-chalking-card.pdf"
+    png: "/news/downloads/epiphany-2027/epiphany-2027-mass-readings-chalking-card.png"
+    pages: 1
 summary:
   - "The Epiphany of the Lord is Sunday, January 3, 2027, on the daily readings page of the United States Conference of Catholic Bishops (USCCB)."
   - "The Gospel is Matthew 2:1-12; the first reading is Isaiah 60:1-6 and the second is Ephesians 3:2-3a, 5-6."
@@ -32,7 +46,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [twelve-days-of-christmas-2026-dates-epiphany-printable, when-to-take-down-christmas-decorations-2027-twelfth-night, pope-leo-new-years-mass-2027-time-vespers-te-deum-us-times]
+related: [zoos-open-new-years-day-2027-hours, twelve-days-of-christmas-2026-dates-epiphany-printable, when-to-take-down-christmas-decorations-2027-twelfth-night]
 draft: false
 assets:
   overlay: false

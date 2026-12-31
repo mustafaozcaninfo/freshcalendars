@@ -28,13 +28,27 @@ assets:
     data:
       pick: "Watched"
       events:
-        - { date: "2027-01-06", time: TBA, title: "The Wanted Man", detail: "2 episodes, then Wednesdays to Feb. 17", stream: "Apple TV", src: 1, quote: "the riveting eight-episode series will premiere globally on Wednesday, January 6, 2027" }
-        - { date: "2027-01-22", time: TBA, title: "Neuromancer", detail: "2 episodes, then Fridays to March 19", stream: "Apple TV", src: 2, quote: "premieres globally on Apple TV on Friday, January 22, 2027, with two episodes," }
-        - { date: "2027-01-27", time: TBA, title: "She's Fine", detail: "2 episodes, then Wednesdays to March 24", stream: "Apple TV", src: 3, quote: "The 10-episode season premieres globally on Apple TV on Wednesday, January 27, 2027 with the first two episodes," }
+        - { date: "2027-01-06", time: TBA, title: "The Wanted Man", detail: "2 episodes, then weekly to Feb. 17", stream: "Apple TV", src: 1, quote: "the riveting eight-episode series will premiere globally on Wednesday, January 6, 2027" }
+        - { date: "2027-01-22", time: TBA, title: "Neuromancer", detail: "2 episodes, then weekly to March 19", stream: "Apple TV", src: 2, quote: "premieres globally on Apple TV on Friday, January 22, 2027, with two episodes," }
+        - { date: "2027-01-27", time: TBA, title: "She's Fine", detail: "2 episodes, then weekly to March 24", stream: "Apple TV", src: 3, quote: "The 10-episode season premieres globally on Apple TV on Wednesday, January 27, 2027 with the first two episodes," }
         - { date: "2027-01-29", time: TBA, title: "Fleetwood Mac: The Chain", detail: "Documentary film", stream: "Apple TV", src: 4, quote: "which will make its global debut on Apple TV on Friday, January 29, 2027." }
       fill:
         title: "Tick list: later January episodes"
         labels: ["The Wanted Man, Wed., Jan. 13", "The Wanted Man, Wed., Jan. 20", "The Wanted Man, Wed., Jan. 27", "Neuromancer, Fri., Jan. 29"]
+hero:
+  src: ../../../../assets/news/new-on-apple-tv-january-2027-release-dates/new-on-apple-tv-january-2027-release-dates.jpg
+  alt: "Apple TV in January 2027: a timeline card with Jan. 6 The Wanted Man, Jan. 22 Neuromancer, Jan. 27 She's Fine, Jan. 29 Fleetwood Mac: The Chain"
+  title: "Apple TV, January 2027"
+  caption: "Three series and one film, from Jan. 6 to Jan. 29."
+downloads:
+  - group: "Apple TV January 2027 Watch Guide printables"
+    title: "Apple TV January 2027 Watch Guide"
+    description: "One-page Apple TV January 2027 watch guide: The Wanted Man, Neuromancer, She's Fine and Fleetwood Mac: The Chain, plus later January episode days."
+    preview: ../../../../assets/news/apple-tv-january-2027/apple-tv-january-2027-watch-guide.png
+    alt: "Printable Apple TV January 2027 watch guide with four premiere dates and a tick list of episode days"
+    pdf: "/news/downloads/apple-tv-january-2027/apple-tv-january-2027-watch-guide.pdf"
+    png: "/news/downloads/apple-tv-january-2027/apple-tv-january-2027-watch-guide.png"
+    pages: 1
 summary:
   - "The Wanted Man, starring Hugh Laurie, opens Apple TV's January on Wednesday, Jan. 6, 2027, with two episodes."
   - "Neuromancer follows on Friday, Jan. 22, and She's Fine on Wednesday, Jan. 27, each with two episodes."
@@ -69,7 +83,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [the-wanted-man-apple-tv-premiere-january-6-2027, new-on-apple-tv-december-2026-release-dates, new-on-netflix-january-2027-release-dates]
+related: [new-movies-in-theaters-january-2027-release-dates-pendulum-beekeeper-2, the-wanted-man-apple-tv-premiere-january-6-2027, new-on-apple-tv-december-2026-release-dates]
 draft: false
 ---
 

@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T11:04:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["what holidays are on january 1 2027 around the world", "january 1 2027 holidays", "january 1 observances", "World Day of Peace 2027"]
+hero:
+  src: ../../../../assets/news/holidays-january-1-2027-around-the-world/holidays-january-1-2027-around-the-world.jpg
+  alt: "What Jan. 1, 2027 marks: a list card with Jan. 1 Solemnity of Mary, Jan. 1 World Day of Peace, Cuba Revolution anniversary, 1863 Emancipation issued"
+  title: "Friday, January 1, 2027"
+  caption: "A Catholic solemnity, a day of peace and two anniversaries"
+downloads:
+  - group: "January 2027 Calendar printables"
+    title: "January 2027 Calendar: Jan. 1 Observances"
+    description: "A one-page January 2027 calendar with the day of the year and marks for the Jan. 1 and Jan. 2 observances."
+    preview: ../../../../assets/news/january-1-2027/january-2027-calendar-january-1-observances.png
+    alt: "Printable January 2027 calendar marking the World Day of Peace on Jan. 1 and a Cuba declared holiday on Jan. 2"
+    pdf: "/news/downloads/january-1-2027/january-2027-calendar-january-1-observances.pdf"
+    png: "/news/downloads/january-1-2027/january-2027-calendar-january-1-observances.png"
+    pages: 1
 summary:
   - "The U.S. Conference of Catholic Bishops lists January 1 as the Solemnity of Mary, the Holy Mother of God."
   - "The Vatican's message for the 60th World Day of Peace names January 1, 2027 as the day."
@@ -34,7 +48,7 @@ internalLinks:
     label: "January printable calendars"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [why-is-january-1-new-years-day-2027, whats-open-new-years-day-2027-uk, haiti-independence-day-soup-joumou-january-1-2027]
+related: [what-national-day-is-january-2-2027, why-is-january-1-new-years-day-2027, whats-open-new-years-day-2027-uk]
 draft: false
 assets:
   overlay: false

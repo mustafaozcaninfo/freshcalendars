@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T11:05:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["is january 2 a holiday 2027", "what is open january 2 2027", "is jan 2 2027 a federal holiday", "2 january 2027 bank holiday"]
+hero:
+  src: ../../../../assets/news/is-january-2-2027-a-holiday-what-is-open/is-january-2-2027-a-holiday-what-is-open.jpg
+  alt: "Jan. 2, 2027: Not Federal: a timeline card with Jan. 1 New Year's Day, Jan. 2 New Zealand holiday, Jan. 4 Scotland substitute day"
+  title: "January 2, 2027"
+  caption: "New Zealand lists a holiday. Scotland's substitute day is Jan. 4."
+downloads:
+  - group: "January 2027 Holiday Calendar printables"
+    title: "January 2027 Holiday Calendar: Is January 2 a Holiday?"
+    description: "One-page January 2027 calendar marking New Year's Day, the New Zealand and Scotland holidays and Martin Luther King Jr. Day."
+    preview: ../../../../assets/news/january-2-holiday-2027/january-2027-holiday-calendar-january-2.png
+    alt: "Printable January 2027 calendar marking Jan. 1, Jan. 2, Jan. 4 and Jan. 18 holidays with day-of-year numbers"
+    pdf: "/news/downloads/january-2-holiday-2027/january-2027-holiday-calendar-january-2.pdf"
+    png: "/news/downloads/january-2-holiday-2027/january-2027-holiday-calendar-january-2.png"
+    pages: 1
 summary:
   - "Saturday, Jan. 2, 2027 is not on the Office of Personnel Management's list of U.S. federal holidays."
   - "The U.S. Postal Service, Federal Reserve and New York Stock Exchange holiday pages have no Jan. 2 entry."
@@ -44,7 +58,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [whats-open-new-years-eve-new-years-day-2027, federal-holidays-2027-observed-dates-list, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
+related: [mall-hours-new-years-eve-day-2027-largest-malls, first-saturday-devotion-january-2-2027-five-first-saturdays, whats-open-new-years-eve-new-years-day-2027]
 draft: false
 assets:
   overlay: false

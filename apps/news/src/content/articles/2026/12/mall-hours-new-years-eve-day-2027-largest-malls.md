@@ -12,7 +12,8 @@ assets:
   date: "2027-01-01"
   card: { top: "Six malls on Fri., Jan. 1", big: "Open", bottom: "Close 6 to 9:30 p.m." }
   art:
-    kind: list
+    kind: tiles
+    palette: 4
     title: "Mall hours New Year's Day 2027"
     dek: "Six malls close from 6 to 9:30 p.m. on Friday, Jan. 1"
     items:
@@ -57,6 +58,20 @@ assets:
       unconfirmed:
         - { label: "South Coast Plaza", why: "Its holiday-hours pages did not load" }
         - { label: "American Dream", why: "Its pages showed no hours" }
+downloads:
+  - group: "Mall New Year's Hours 2027 printables"
+    title: "Mall New Year's Hours 2027"
+    description: "One-page card of New Year's Eve and New Year's Day 2027 hours at six malls, with room to write in your own mall."
+    preview: ../../../../assets/news/mall-hours-2027/mall-new-years-hours-2027.png
+    alt: "Printable New Year's 2027 mall hours card listing six malls with opening and closing times on Dec. 31 and Jan. 1"
+    pdf: "/news/downloads/mall-hours-2027/mall-new-years-hours-2027.pdf"
+    png: "/news/downloads/mall-hours-2027/mall-new-years-hours-2027.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/mall-hours-new-years-eve-day-2027-largest-malls/mall-hours-new-years-eve-day-2027-largest-malls.jpg
+  alt: "Mall hours New Year's Day 2027: tiles reading 9:30 p.m. Aventura, Jan. 1, 8 p.m. Galleria Houston, Jan. 1, 7 p.m. Millenia, Jan. 1, 6 p.m. Mall of America"
+  title: "Mall hours, New Year's 2027"
+  caption: "Six malls close from 6 to 9:30 p.m. on Friday, Jan. 1"
 summary:
   - "All six malls with confirmed hours are open on Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027."
   - "New Year's Day closing times run from 6 p.m. at King of Prussia and Mall of America to 9:30 p.m. at Aventura Mall."

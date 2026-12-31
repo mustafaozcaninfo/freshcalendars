@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T11:19:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["is there trash pickup january 1 2027", "trash pickup january 2 2027", "new year's day trash pickup 2027", "garbage pickup new year's 2027"]
+hero:
+  src: ../../../../assets/news/trash-pickup-january-1-2-2027-by-city/trash-pickup-january-1-2-2027-by-city.jpg
+  alt: "Friday trash moves to Jan. 2: a list card with Phoenix Saturday, Jan. 2, Oklahoma City Saturday, Jan. 2, San Antonio Friday to Saturday, Denver Notices conflict"
+  title: "Trash pickup · New Year's 2027"
+  caption: "Phoenix, Oklahoma City and San Antonio posted the Saturday move."
+downloads:
+  - group: "Trash Pickup by City printables"
+    title: "Trash Pickup by City, Jan. 1 and 2, 2027"
+    description: "A one-page chart of New Year's 2027 trash pickup in Phoenix, Oklahoma City and San Antonio, with the cities still unconfirmed."
+    preview: ../../../../assets/news/city-trash-pickup-new-years-2027/trash-pickup-new-years-2027-by-city.png
+    alt: "Printable chart of Jan. 1 and Jan. 2, 2027 trash pickup in Phoenix, Oklahoma City and San Antonio."
+    pdf: "/news/downloads/city-trash-pickup-new-years-2027/trash-pickup-new-years-2027-by-city.pdf"
+    png: "/news/downloads/city-trash-pickup-new-years-2027/trash-pickup-new-years-2027-by-city.png"
+    pages: 1
 summary:
   - "Phoenix has no solid waste collection on Friday, Jan. 1, 2027, and collects Friday routes on Saturday, Jan. 2."
   - "Oklahoma City lists Saturday, Jan. 2 as the makeup day, and San Antonio says Friday collection slides to Saturday."
@@ -53,7 +67,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [christmas-new-year-trash-pickup-2026-by-city, nyc-trash-pickup-new-years-day-2027-no-collection-friday-january-1, christmas-tree-recycling-2027-by-city]
+related: [nyc-alternate-side-parking-january-1-2027-january-2-suspension-calendar, christmas-new-year-trash-pickup-2026-by-city, nyc-trash-pickup-new-years-day-2027-no-collection-friday-january-1]
 draft: false
 assets:
   overlay: false

@@ -35,6 +35,20 @@ assets:
       marks:
         - { date: "2027-01-02", label: "Introvert, Ancestors' and Berchtold's days", src: 1, quote: "January 2 is World Introvert Day!" }
         - { date: "2027-01-04", label: "2nd January substitute, Scotland", src: 2, quote: "4 January | Monday | 2nd January (substitute day)" }
+hero:
+  src: ../../../../assets/news/what-national-day-is-january-2-2027/what-national-day-is-january-2-2027.jpg
+  alt: "Jan. 2: World Introvert Day: a calendar page reading Saturday 2, January 2027 World Introvert Day"
+  title: "Saturday, Jan. 2, 2027"
+  caption: "Scotland moves its 2nd January holiday to Monday, Jan. 4."
+downloads:
+  - group: "January 2027 Calendar printables"
+    title: "January 2027 Calendar: Jan. 2 Observances"
+    description: "One-page January 2027 calendar with Jan. 2 and Scotland's Jan. 4 substitute holiday marked, and each day of the year numbered."
+    preview: ../../../../assets/news/january-2-2027/january-2-2027-observances-calendar.png
+    alt: "Printable January 2027 calendar marking Saturday, Jan. 2 and Monday, Jan. 4"
+    pdf: "/news/downloads/january-2-2027/january-2-2027-observances-calendar.pdf"
+    png: "/news/downloads/january-2-2027/january-2-2027-observances-calendar.png"
+    pages: 1
 summary:
   - "Saturday, January 2, 2027 is World Introvert Day, according to the day's official website."
   - "Scotland's 2nd January holiday is observed on Monday, Jan. 4, 2027, per GOV.UK."
@@ -65,7 +79,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [national-days-this-week-december-28-2026-january-3-2027, uk-bank-holidays-2027-dates-england-scotland-northern-ireland, haiti-independence-day-soup-joumou-january-1-2027]
+related: [holidays-january-1-2027-around-the-world, national-days-this-week-december-28-2026-january-3-2027, uk-bank-holidays-2027-dates-england-scotland-northern-ireland]
 draft: false
 ---
 

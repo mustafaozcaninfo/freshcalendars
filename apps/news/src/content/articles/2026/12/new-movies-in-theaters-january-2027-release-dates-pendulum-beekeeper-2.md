@@ -49,6 +49,20 @@ assets:
         - { date: "2027-01-29", title: "Visitation", platforms: ["Wide"], note: "No studio page checked", src: 1, quote: "January 29" }
         - { date: "2027-01-29", title: "Witch on the Holy Night", platforms: ["Wide"], note: "No studio page checked", src: 1, quote: "January 29" }
         - { date: "2027-01-29", title: "The Prestige", platforms: ["Re-release"], note: "No studio page checked", src: 1, quote: "January 29" }
+hero:
+  src: ../../../../assets/news/new-movies-in-theaters-january-2027-release-dates-pendulum-beekeeper-2/new-movies-in-theaters-january-2027-release-dates-pendulum-beekeeper-2.jpg
+  alt: "Pendulum opens Jan. 1: a list card with Jan. 1 Pendulum, Jan. 8 Cloud Girl, Jan. 15 The Beekeeper 2, Jan. 22 Air Bud Returns, Jan. 29 The Rescue"
+  title: "Movies in theaters, January 2027"
+  caption: "New movies in theaters in January 2027, Friday by Friday."
+downloads:
+  - group: "January 2027 Movie Release Calendar printables"
+    title: "January 2027 Movie Release Calendar"
+    description: "Printable January 2027 movie release calendar with 21 wide openings, expansions and one re-release by date, with boxes to tick."
+    preview: ../../../../assets/news/movies-january-2027/january-2027-movie-release-calendar.png
+    alt: "Printable January 2027 movie release calendar listing films by Friday with tick boxes"
+    pdf: "/news/downloads/movies-january-2027/january-2027-movie-release-calendar.pdf"
+    png: "/news/downloads/movies-january-2027/january-2027-movie-release-calendar.png"
+    pages: 2
 summary:
   - "Pendulum, from Vertical Entertainment, opens wide on Friday, Jan. 1, 2027."
   - "The Beekeeper 2, River and Children of Blood and Bone are dated Friday, Jan. 15."
@@ -85,7 +99,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [2027-movies-release-dates-calendar, new-movies-in-theaters-december-2026-release-dates-avengers-doomsday-dune, new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed]
+related: [new-on-peacock-january-2027-release-dates, 2027-movies-release-dates-calendar, new-movies-in-theaters-december-2026-release-dates-avengers-doomsday-dune]
 draft: false
 ---
 

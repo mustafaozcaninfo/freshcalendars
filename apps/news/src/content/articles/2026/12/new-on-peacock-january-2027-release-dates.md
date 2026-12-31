@@ -62,6 +62,20 @@ sources:
     url: "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-peacock-january-2027/"
     publisher: "TheWrap"
     date: "2026-12-30"
+hero:
+  src: ../../../../assets/news/new-on-peacock-january-2027-release-dates/new-on-peacock-january-2027-release-dates.jpg
+  alt: "Peacock dates from Jan. 1: a timeline card with Jan. 1 Forgotten Island, Jan. 3 The Rockford Files, Jan. 14 The Traitors, Jan. 21 The Bad Guys 2"
+  title: "Peacock, January 2027"
+  caption: "Films and shows dated for January 2027"
+downloads:
+  - group: "Peacock Release Dates printables"
+    title: "Peacock Release Dates, January 2027"
+    description: "Peacock January 2027 checklist with dated films and shows, from Forgotten Island on Jan. 1 to Anemone on Jan. 28. Free to print."
+    preview: ../../../../assets/news/peacock-january-2027/peacock-january-2027-release-dates.png
+    alt: "Printable Peacock checklist for January 2027 with release dates and tick boxes"
+    pdf: "/news/downloads/peacock-january-2027/peacock-january-2027-release-dates.pdf"
+    png: "/news/downloads/peacock-january-2027/peacock-january-2027-release-dates.png"
+    pages: 2
 summary:
   - "Forgotten Island, an animated fantasy film, premieres on Peacock on Friday, Jan. 1, 2027."
   - "The Rockford Files reboot starts streaming on Sunday, Jan. 3."
@@ -78,7 +92,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [the-traitors-us-season-5-peacock-january-14-2027, new-on-peacock-december-2026-release-dates, new-on-prime-video-january-2027-release-dates]
+related: [new-on-paramount-plus-january-2027-release-dates, the-traitors-us-season-5-peacock-january-14-2027, new-on-peacock-december-2026-release-dates]
 draft: false
 ---
 

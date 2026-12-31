@@ -49,6 +49,20 @@ assets:
         - { label: "Landman Season 3", why: "Returning early 2027, with no January date" }
     description: "Printable January 2027 Paramount+ watch list with dated shows from Ponyboi on Jan. 1 to Frisco King on Jan. 29, with tick boxes."
     alt: "Printable Paramount+ January 2027 watch list with release dates, CBS marks and boxes to tick"
+hero:
+  src: ../../../../assets/news/new-on-paramount-plus-january-2027-release-dates/new-on-paramount-plus-january-2027-release-dates.jpg
+  alt: "Mayor of Kingstown returns Jan. 15: a timeline card with Jan. 1 Ponyboi premiere, Jan. 8 Fire Country Season 5, Jan. 15 Mayor of Kingstown"
+  title: "Paramount+, January 2027"
+  caption: "Ponyboi opens Jan. 1 and Yellowjackets ends Jan. 22 on Paramount+."
+downloads:
+  - group: "New on Paramount+ printables"
+    title: "New on Paramount+, January 2027: Watch List"
+    description: "Printable January 2027 Paramount+ watch list with dated shows from Ponyboi on Jan. 1 to Frisco King on Jan. 29, with tick boxes."
+    preview: ../../../../assets/news/paramount-plus-2027/paramount-plus-january-2027-watch-list.png
+    alt: "Printable Paramount+ January 2027 watch list with release dates, CBS marks and boxes to tick"
+    pdf: "/news/downloads/paramount-plus-2027/paramount-plus-january-2027-watch-list.pdf"
+    png: "/news/downloads/paramount-plus-2027/paramount-plus-january-2027-watch-list.png"
+    pages: 2
 summary:
   - "Mayor of Kingstown Season 5, the final season, premieres on Paramount+ on Friday, Jan. 15, 2027."
   - "Ponyboi begins streaming on Friday, Jan. 1, for Paramount+ Premium subscribers."
@@ -74,7 +88,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-paramount-plus-december-2026-release-dates, new-on-paramount-plus-november-2026-yellowjackets-final-season, new-on-disney-plus-and-hulu-january-2027-release-dates]
+related: [new-on-apple-tv-january-2027-release-dates, new-on-paramount-plus-december-2026-release-dates, new-on-paramount-plus-november-2026-yellowjackets-final-season]
 draft: false
 ---
 

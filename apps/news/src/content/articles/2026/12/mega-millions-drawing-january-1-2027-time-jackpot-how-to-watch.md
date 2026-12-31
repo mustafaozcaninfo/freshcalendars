@@ -46,6 +46,20 @@ assets:
       unconfirmed:
         - { label: "Mega Millions jackpot for Jan. 1", why: "no figure confirmed" }
         - { label: "Ticket cutoff times", why: "they vary by state" }
+hero:
+  src: ../../../../assets/news/mega-millions-drawing-january-1-2027-time-jackpot-how-to-watch/mega-millions-drawing-january-1-2027-time-jackpot-how-to-watch.jpg
+  alt: "Mega Millions: Fri. 11 p.m. ET: tiles reading Eastern 11 p.m., Central 10 p.m., Mountain 9 p.m., Pacific 8 p.m."
+  title: "Mega Millions, Jan. 1, 2027"
+  caption: "Jan. 1, 2027 drawing. Ticket cutoffs vary by state."
+downloads:
+  - group: "Mega Millions and Powerball Times printables"
+    title: "Mega Millions and Powerball Times, Jan. 1-2, 2027"
+    description: "One-page sheet with the Mega Millions drawing time on Jan. 1, 2027, and the Powerball time on Jan. 2 in four U.S. time zones."
+    preview: ../../../../assets/news/mega-millions-2027/mega-millions-powerball-drawing-times-january-2027.png
+    alt: "Printable table of Mega Millions and Powerball drawing times for Jan. 1 and 2, 2027, in ET, CT, MT and PT"
+    pdf: "/news/downloads/mega-millions-2027/mega-millions-powerball-drawing-times-january-2027.pdf"
+    png: "/news/downloads/mega-millions-2027/mega-millions-powerball-drawing-times-january-2027.png"
+    pages: 1
 summary:
   - "The Mega Millions drawing on Friday, Jan. 1, 2027, is at 11 p.m. ET: 10 p.m. Central, 9 p.m. Mountain and 8 p.m. Pacific."
   - "Ticket cutoff times vary by state, and Mega Millions says to check with your state lottery."
@@ -75,7 +89,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [mega-millions-drawing-tuesday-november-3-2026-time-jackpot-482-million, powerball-drawing-tonight-monday-november-2-2026-time-jackpot-793-million]
+related: [nba-games-january-1-and-2-2027-tip-times-tv, first-trading-day-2027-nyse-nasdaq-reopen-monday-january-4, mega-millions-drawing-tuesday-november-3-2026-time-jackpot-482-million]
 draft: false
 ---
 

@@ -6,6 +6,20 @@ publishedAt: "2026-12-31T11:03:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["first trading day 2027", "is the stock market open January 4 2027", "stock market open Jan 2 2027"]
+hero:
+  src: ../../../../assets/news/first-trading-day-2027-nyse-nasdaq-reopen-monday-january-4/first-trading-day-2027-nyse-nasdaq-reopen-monday-january-4.jpg
+  alt: "Stocks open Monday, Jan. 4: a calendar page reading Monday 4, January 2027 Opens 9:30 a.m. ET"
+  title: "First trading day of 2027"
+  caption: "The NYSE is closed Jan. 1 for New Year's Day, then opens Monday."
+downloads:
+  - group: "First Trading Day of 2027 printables"
+    title: "First Trading Day of 2027: Monday, Jan. 4 Market Hours"
+    description: "One-page chart of New York Stock Exchange open and close times on Monday, Jan. 4, 2027, in five time zones."
+    preview: ../../../../assets/news/stock-market-first-trading-day-2027/first-trading-day-2027-stock-market-hours.png
+    alt: "Printable chart of stock market hours on Monday, Jan. 4, 2027, by time zone"
+    pdf: "/news/downloads/stock-market-first-trading-day-2027/first-trading-day-2027-stock-market-hours.pdf"
+    png: "/news/downloads/stock-market-first-trading-day-2027/first-trading-day-2027-stock-market-hours.png"
+    pages: 1
 summary:
   - "The first New York Stock Exchange session of 2027 is Monday, Jan. 4, from 9:30 a.m. to 4:00 p.m. ET."
   - "The exchange is closed Friday, Jan. 1, 2027, for New Year's Day."
@@ -33,7 +47,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"
-related: [stock-market-holidays-2027-nyse-closed-dates, working-days-2027-business-days-by-month-federal-nyse, black-friday-2026-post-office-banks-stock-market-open]
+related: [mega-millions-drawing-january-1-2027-time-jackpot-how-to-watch, stock-market-holidays-2027-nyse-closed-dates, working-days-2027-business-days-by-month-federal-nyse]
 assets:
   overlay: false
   kicker: "First trading day of 2027"

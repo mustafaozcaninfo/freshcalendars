@@ -47,6 +47,20 @@ assets:
         - { start: "2027-01-02T22:00-05:00", title: "Celtics at Trail Blazers", channel: "NBA TV", airing: live, src: 2, quote: ["2027-01-02", "10:00 pm ET"] }
       unconfirmed:
         - { label: "Local TV channels", why: "Not confirmed for these games" }
+hero:
+  src: ../../../../assets/news/nba-games-january-1-and-2-2027-tip-times-tv/nba-games-january-1-and-2-2027-tip-times-tv.jpg
+  alt: "16 NBA Games on Jan. 1 and 2: tiles reading Sat., Jan. 2 10 games, Fri., Jan. 1 6 games"
+  title: "NBA, Jan. 1 and 2, 2027"
+  caption: "Six games on Friday and ten on Saturday, with tip times and TV."
+downloads:
+  - group: "NBA Games Watch Sheet printables"
+    title: "NBA Games Watch Sheet, Jan. 1 and 2, 2027"
+    description: "Printable of the 16 NBA games on Jan. 1 and 2, 2027, with tip times in four U.S. time zones, NBA TV and League Pass labels and a My pick column."
+    preview: ../../../../assets/news/nba-2026-27/nba-games-january-1-2-2027-watch-sheet.png
+    alt: "Printable watch sheet of the NBA games on Jan. 1 and 2, 2027, with tip times in four U.S. time zones, TV labels and a pick column"
+    pdf: "/news/downloads/nba-2026-27/nba-games-january-1-2-2027-watch-sheet.pdf"
+    png: "/news/downloads/nba-2026-27/nba-games-january-1-2-2027-watch-sheet.png"
+    pages: 1
 summary:
   - "NBA.com lists six games on Friday, Jan. 1, 2027, from 5 p.m. to 9:30 p.m. ET."
   - "Ten games follow on Saturday, Jan. 2, starting at 1 p.m. ET with the Cavaliers at the Hornets."

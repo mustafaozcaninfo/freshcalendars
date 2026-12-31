@@ -6,6 +6,11 @@ publishedAt: "2026-12-31T11:16:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["quadrantid meteor shower 2027 viewing times", "quadrantids 2027 by city", "meteor shower january 2 2027", "quadrantids moonset 2027"]
+hero:
+  src: ../../../../assets/news/quadrantid-meteor-shower-2027-viewing-times-moonset-by-city/quadrantid-meteor-shower-2027-viewing-times-moonset-by-city.jpg
+  alt: "Moon down at Quadrantid peak: a list card with 4:57 a.m. New York, 4:59 a.m. Chicago, 5:02 a.m. Denver, 4:37 a.m. Los Angeles"
+  title: "Quadrantids, Jan. 2-4, 2027"
+  caption: "Local moonrise on Monday, Jan. 4, after the predicted peak."
 summary:
   - "The American Meteor Society (AMS) predicts the 2027 Quadrantid peak near 3:30 Universal Time (UT) on Jan. 4, which is 10:30 p.m. EST on Sunday, Jan. 3."
   - "In 10 U.S. cities the Moon sets before dark on Jan. 2 and Jan. 3, per the U.S. Naval Observatory (USNO)."

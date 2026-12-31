@@ -12,7 +12,8 @@ assets:
   date: "2027-01-01"
   card: { top: "Bronx Zoo on Jan. 1", big: "Closed", bottom: "Friday, Jan. 1, 2027" }
   art:
-    kind: list
+    kind: timeline
+    palette: 6
     title: "Bronx Zoo Closed Jan. 1"
     dek: "Hours at four other zoos and aquariums, from their own pages."
     items:
@@ -43,6 +44,20 @@ assets:
         - { label: "San Diego Zoo Jan. 1 hours", why: "not confirmed from an official page" }
         - { label: "Shedd Aquarium Jan. 1 hours", why: "not confirmed from an official page" }
         - { label: "Monterey Bay Aquarium Jan. 1 hours", why: "not confirmed from an official page" }
+downloads:
+  - group: "Zoo Visit Sheet printables"
+    title: "Zoo Visit Sheet, New Year's Day 2027"
+    description: "One-page New Year's Day 2027 zoo sheet with hours for five zoos and aquariums, what is not confirmed and blank lines for your visit."
+    preview: ../../../../assets/news/zoos-new-years-day-2027/zoo-new-years-day-2027-visit-sheet.png
+    alt: "Printable zoo visit sheet for New Year's Day 2027 with Bronx Zoo closed, Georgia Aquarium, Lincoln Park, National and Houston zoo hours"
+    pdf: "/news/downloads/zoos-new-years-day-2027/zoo-new-years-day-2027-visit-sheet.pdf"
+    png: "/news/downloads/zoos-new-years-day-2027/zoo-new-years-day-2027-visit-sheet.png"
+    pages: 1
+hero:
+  src: ../../../../assets/news/zoos-open-new-years-day-2027-hours/zoos-open-new-years-day-2027-hours.jpg
+  alt: "Bronx Zoo Closed Jan. 1: a timeline card with Closed Bronx Zoo, 10 to 8 Georgia Aquarium, 8 to 4 National Zoo grounds, 10 to 3:30 Lincoln Park Zoo"
+  title: "Zoo hours, New Year's Day 2027"
+  caption: "Hours at four other zoos and aquariums, from their own pages."
 summary:
   - "The Bronx Zoo lists New Year's Day, Friday, Jan. 1, 2027, among its closed holidays."
   - "Georgia Aquarium lists 10 a.m. to 8 p.m. for Jan. 1, and Lincoln Park Zoo says it is open 365 days a year."
@@ -73,7 +88,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [zoo-lights-2026-dates-national-zoo-bronx-lincoln-park-la-denver-houston, whats-open-new-years-eve-new-years-day-2027, grocery-stores-open-new-years-day-2027-by-chain]
+related: [is-january-2-2027-a-holiday-what-is-open, zoo-lights-2026-dates-national-zoo-bronx-lincoln-park-la-denver-houston, whats-open-new-years-eve-new-years-day-2027]
 draft: false
 ---
 
