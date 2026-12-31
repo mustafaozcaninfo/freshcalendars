@@ -2,7 +2,7 @@
 title: "US Open Golf 2027 at Pebble Beach: June 17 to June 20"
 description: "US Open golf 2027 is June 17 to June 20 at Pebble Beach Golf Links. Get the weekday for each date, the ticket status and a free one-page PDF calendar."
 type: news
-publishedAt: "2027-01-15T11:10:00-05:00"
+publishedAt: "2027-01-04T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us open golf 2027", "us open golf 2027 pebble beach dates", "2027 us open pebble beach", "127th us open"]

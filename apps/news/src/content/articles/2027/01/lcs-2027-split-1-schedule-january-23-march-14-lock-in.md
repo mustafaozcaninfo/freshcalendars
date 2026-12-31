@@ -2,7 +2,7 @@
 title: "LCS 2027 Split 1 Schedule: Lock-In Runs Jan. 23 to March 14"
 description: "League of Legends Championship Series (LCS) Split 1 opens Sat., Jan. 23, 2027, with Lock-In. All eight weekends to the March 13-14 finals, plus a PDF."
 type: news
-publishedAt: "2027-01-04T08:10:00-05:00"
+publishedAt: "2027-01-01T12:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["lcs 2027 split 1 schedule", "lcs 2027 schedule dates", "lcs lock-in 2027", "lcs 2027 start date"]

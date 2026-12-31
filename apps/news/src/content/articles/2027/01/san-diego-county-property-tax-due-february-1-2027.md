@@ -2,7 +2,7 @@
 title: "San Diego County Property Tax 2027: Second Installment Feb. 1"
 description: "San Diego County's second property tax installment is due Monday, Feb. 1, 2027. The last penalty-free day is April 12. Dates table and free PDF."
 type: news
-publishedAt: "2027-01-21T19:10:00-05:00"
+publishedAt: "2027-01-07T07:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["san diego county property tax due dates 2027", "san diego county property tax february 1", "san diego county second installment 2027", "san diego property tax april 12 2027"]

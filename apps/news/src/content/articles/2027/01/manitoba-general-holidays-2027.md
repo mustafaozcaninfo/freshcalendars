@@ -2,7 +2,7 @@
 title: "Manitoba general holidays 2027: Louis Riel Day is Feb. 15"
 description: "Manitoba's Louis Riel Day is Monday, Feb. 15, 2027. All nine general holidays with weekdays, the days between them and a printable year calendar."
 type: explainer
-publishedAt: "2027-01-26T11:10:00-05:00"
+publishedAt: "2027-01-08T21:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["manitoba general holidays 2027 list", "manitoba general holidays 2027", "Louis Riel Day 2027", "manitoba stat holidays 2027"]

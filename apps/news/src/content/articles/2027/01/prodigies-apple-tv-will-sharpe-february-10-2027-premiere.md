@@ -2,7 +2,7 @@
 title: "Prodigies on Apple TV Premieres February 10, 2027, Two Episodes"
 description: "Prodigies premieres on Apple TV Wednesday, Feb. 10, 2027, with two episodes. See each weekly date through March 17 and a free printable watch schedule."
 type: news
-publishedAt: "2027-01-06T15:10:00-05:00"
+publishedAt: "2027-01-02T11:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["prodigies apple tv premiere date", "prodigies episodes", "prodigies release schedule", "will sharpe prodigies"]

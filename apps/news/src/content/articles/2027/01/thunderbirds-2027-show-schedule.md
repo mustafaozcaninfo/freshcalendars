@@ -2,7 +2,7 @@
 title: "Thunderbirds 2027 Show Schedule: First Show March 20 in Arizona"
 description: "The Thunderbirds 2027 show schedule starts March 20-21 at Davis-Monthan, Arizona. Weekdays for selected stops through Oct. 31, plus a printable planner."
 type: news
-publishedAt: "2027-01-31T07:10:00-05:00"
+publishedAt: "2027-01-10T21:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["thunderbirds 2027 show schedule", "thunderbirds 2027 dates", "thunderbirds 2027 locations", "air force thunderbirds 2027"]

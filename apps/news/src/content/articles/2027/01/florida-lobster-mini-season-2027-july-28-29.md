@@ -2,7 +2,7 @@
 title: "Florida Lobster Mini Season 2027 Dates: July 28-29"
 description: "The Florida lobster mini season 2027 is Wednesday and Thursday, July 28-29. Bag limits by area, license and permit rules, and a free printable checklist."
 type: explainer
-publishedAt: "2027-01-16T07:10:00-05:00"
+publishedAt: "2027-01-05T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["florida lobster mini season 2027 dates", "florida lobster mini season 2027", "lobster sport season 2027", "florida spiny lobster bag limit"]

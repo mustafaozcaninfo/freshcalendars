@@ -2,7 +2,7 @@
 title: "NWSL 2027 Schedule: Season Opens February 11 in Los Angeles"
 description: "The National Women's Soccer League (NWSL) opens 2027 on Thursday, Feb. 11, in Los Angeles. Get every key date to the Nov. 20 final in a free PDF."
 type: explainer
-publishedAt: "2027-01-06T08:10:00-05:00"
+publishedAt: "2027-01-02T07:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["nwsl 2027 schedule dates", "nwsl 2027 schedule", "nwsl decision day 2027", "nwsl championship 2027 date"]

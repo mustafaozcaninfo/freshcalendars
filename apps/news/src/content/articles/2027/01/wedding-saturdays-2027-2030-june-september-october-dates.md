@@ -2,7 +2,7 @@
 title: "Wedding Saturdays 2027: June, September and October Dates"
 description: "Wedding Saturdays in 2027: four in June, four in September, five in October. See 2028 to 2030 dates, holiday weekends and a free printable list."
 type: explainer
-publishedAt: "2027-01-09T13:10:00-05:00"
+publishedAt: "2027-01-03T07:10:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["wedding saturdays 2027 dates", "june saturdays 2027", "september saturdays 2027", "october saturdays 2027", "wedding dates 2028"]

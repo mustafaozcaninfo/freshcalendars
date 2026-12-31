@@ -2,7 +2,7 @@
 title: "AAdvantage Changes 2027: Platinum Needs 80,000 From March 1"
 description: "AAdvantage changes 2027: Platinum takes 80,000 Loyalty Points from March 1, up from 75,000. See Executive Platinum, Silverbird and a free PDF."
 type: news
-publishedAt: "2027-01-27T18:10:00-05:00"
+publishedAt: "2027-01-09T15:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["american airlines aadvantage changes 2027", "aadvantage platinum points 2027", "aadvantage executive platinum 225,000", "aadvantage silverbird"]

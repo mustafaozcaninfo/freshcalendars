@@ -2,7 +2,7 @@
 title: "BC statutory holidays 2027: 11 days, Family Day is Feb. 15"
 description: "British Columbia (BC) statutory holidays 2027: 11 days from Jan. 1 to Dec. 25, with weekdays, the gaps between them and a one-page calendar."
 type: explainer
-publishedAt: "2027-01-24T08:10:00-05:00"
+publishedAt: "2027-01-08T06:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["BC statutory holidays 2027", "BC stat holidays 2027", "British Columbia statutory holidays 2027 dates", "Family Day 2027 BC"]

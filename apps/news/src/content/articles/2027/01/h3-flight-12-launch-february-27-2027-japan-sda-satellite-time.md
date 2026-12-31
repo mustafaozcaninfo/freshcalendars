@@ -2,7 +2,7 @@
 title: "H3 Rocket Launch February 27, 2027: Window Opens 1:50 a.m. ET"
 description: "Japan's H3 rocket is set to launch Saturday, February 27, 2027, from 3:50 p.m. Japan time. See the window by U.S. and UK time zone, plus backup dates."
 type: news
-publishedAt: "2027-01-27T14:10:00-05:00"
+publishedAt: "2027-01-09T13:40:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["h3 rocket launch february 27 2027 time", "h3 flight 12 launch", "japan h3 launch 2027", "tanegashima launch february 2027"]

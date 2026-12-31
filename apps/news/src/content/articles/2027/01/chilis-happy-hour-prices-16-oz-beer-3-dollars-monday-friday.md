@@ -2,7 +2,7 @@
 title: "Chili's happy hour prices: 16 oz beer $3, 3 to 6 PM in Fresno"
 description: "Chili's happy hour lists 16 oz Bud Light for $3 at participating locations. Fresno tiers run to $7, Monday to Friday, 3 to 6 PM."
 type: explainer
-publishedAt: "2027-01-26T06:10:00-05:00"
+publishedAt: "2027-01-08T18:40:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["chilis happy hour prices", "chilis happy hour hours", "chilis happy hour", "chili's $3 beer"]

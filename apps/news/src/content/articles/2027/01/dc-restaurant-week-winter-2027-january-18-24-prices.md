@@ -2,7 +2,7 @@
 title: "DC Winter Restaurant Week 2027: Jan. 18-24, $25-$65 Menus"
 description: "DC Winter Restaurant Week 2027 runs Jan. 18-24, with lunch at $25 or $35 and dinner at $40 to $65. See costs for two and four, plus a free PDF price sheet."
 type: news
-publishedAt: "2027-01-03T12:10:00-05:00"
+publishedAt: "2027-01-01T08:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["dc restaurant week winter 2027", "dc restaurant week 2027 dates", "dc restaurant week prices", "metropolitan washington restaurant week"]

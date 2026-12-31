@@ -2,7 +2,7 @@
 title: "Connecticut SNAP Benefit Dates 2027: Find Your Day by Client ID"
 description: "Connecticut Supplemental Nutrition Assistance Program (SNAP) days run 1st to 8th by Client ID. See 2027 weekdays and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-22T08:10:00-05:00"
+publishedAt: "2027-01-07T08:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Connecticut SNAP benefit dates 2027", "CT SNAP schedule by Client ID", "Connecticut SNAP deposit dates", "DSS SNAP issuance days 2027"]

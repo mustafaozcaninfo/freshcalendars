@@ -176,7 +176,7 @@ draft: false
 | Wed., Jan. 6 | 8 p.m. | [The Price Is Right at Night](/news/price-is-right-at-night-2027-january-6-cbs-drew-carey/) | CBS | Returning |
 | Wed., Jan. 6 | 9 p.m. | Baywatch | Fox | New (early airing Sun., Jan. 3) |
 | Wed., Jan. 6 | 9 p.m. | The Rookie | ABC | Returning |
-| Wed., Jan. 6 | 9 p.m. | Stacks of Cash | CBS | New |
+| Wed., Jan. 6 | 9 p.m. | [Stacks of Cash](/news/stacks-of-cash-cbs-premiere-january-6-2027/) | CBS | New |
 | Wed., Jan. 6 | 10 p.m. | The Rookie: North | ABC | New |
 | Thu., Jan. 7 | 8 p.m. | [Extracted](/news/extracted-season-3-premiere-january-7-8pm-et-fox/) | Fox | Returning |
 | Thu., Jan. 7 | 8 p.m. | [9-1-1](/news/9-1-1-return-date-january-7-2027-abc/) | ABC | Returning |
@@ -236,6 +236,10 @@ The Rockford Files premieres at 8 p.m. ET on Saturday, Jan. 2, after NBC's NFL g
 ## The Pitt Season 3 on HBO Max
 
 The one streaming entry: The Pitt returns on HBO Max on Thursday, Jan. 7, at 9 p.m. ET, according to TVLine and Complex. Our [season 3 episode schedule](/news/the-pitt-season-3-premiere-january-7-9pm-et-hbo-max/) lists all 15 Thursdays to the April 15 finale.
+
+Off the list, Disney+ streams all episodes of the Doctor Who spinoff [The War Between the Land and the Sea](/news/war-between-the-land-and-the-sea-disney-plus-january-6-2027/) on Wednesday, Jan. 6.
+
+Prime Video's reality competition has its own page: [Fallout Shelter: The Experiment release date and episode schedule](/news/fallout-shelter-the-experiment-prime-video-january-13-2027/), starting Wednesday, Jan. 13.
 
 ## Printable 2027 TV premiere calendar PDF
 

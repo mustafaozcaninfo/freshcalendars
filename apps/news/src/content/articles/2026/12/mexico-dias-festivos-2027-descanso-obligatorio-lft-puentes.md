@@ -2,7 +2,7 @@
 title: "Mexico Días Festivos 2027: 8 Mandatory Rest Days Under the LFT"
 description: "Mexico has eight mandatory rest days in 2027 under the Ley Federal del Trabajo (LFT), Jan. 1 to Dec. 25. Dates, weekdays and three Monday holidays."
 type: explainer
-publishedAt: "2026-12-31T14:10:00-05:00"
+publishedAt: "2026-12-31T09:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["dias festivos 2027 mexico descanso obligatorio", "días festivos 2027 México", "Mexico holidays 2027", "puentes 2027 México", "Ley Federal del Trabajo 2027"]

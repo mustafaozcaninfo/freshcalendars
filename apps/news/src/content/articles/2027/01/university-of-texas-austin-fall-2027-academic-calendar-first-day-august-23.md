@@ -2,7 +2,7 @@
 title: "UT Austin Fall 2027 Calendar: Classes Start Aug. 23, Finals Dec. 9"
 description: "University of Texas at Austin fall 2027 classes start Monday, Aug. 23. Fall break, last class day and final exam dates, with a free printable PDF."
 type: news
-publishedAt: "2027-01-17T13:10:00-05:00"
+publishedAt: "2027-01-05T16:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ut austin fall 2027 academic calendar", "ut austin first day of classes fall 2027", "ut austin finals fall 2027", "ut austin fall break 2027"]

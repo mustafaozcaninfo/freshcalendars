@@ -2,7 +2,7 @@
 title: "Dollywood 2027 Season Opens March 11: Dates and Passes"
 description: "Dollywood opens its 2027 season Thursday, March 11, with a passholder preview March 10. See festival dates with weekdays and print the free PDF."
 type: news
-publishedAt: "2027-01-29T12:10:00-05:00"
+publishedAt: "2027-01-10T10:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["dollywood 2027 season opening date", "dollywood 2027 opening day", "dollywood season pass 2027", "dollywood 2027 festival dates"]

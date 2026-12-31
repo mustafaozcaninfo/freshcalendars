@@ -2,7 +2,7 @@
 title: "Harris County Property Tax Due Date 2027: Jan. 31, a Sunday"
 description: "Harris County property tax for 2026 is due Jan. 31, 2027, a Sunday. See the February penalty, the July 1 collection fee and a free printable."
 type: explainer
-publishedAt: "2027-01-04T14:10:00-05:00"
+publishedAt: "2027-01-01T15:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["harris county property tax due date 2027", "harris county property taxes due january 31", "harris county property tax penalty"]

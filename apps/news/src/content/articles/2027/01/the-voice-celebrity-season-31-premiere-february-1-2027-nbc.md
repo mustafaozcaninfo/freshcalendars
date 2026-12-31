@@ -2,7 +2,7 @@
 title: "The Voice Season 31 Premiere: Mon., Feb. 1, 8 p.m. ET on NBC"
 description: "The Voice: Celebrity premieres Monday, Feb. 1, 2027, at 8 p.m. ET on NBC. Keke Palmer hosts. Coaches, Peacock next-day streaming and a free PDF."
 type: news
-publishedAt: "2027-01-05T08:10:00-05:00"
+publishedAt: "2027-01-01T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["the voice season 31 premiere date", "the voice season 31 premiere time", "the voice celebrity 2027", "the voice coaches 2027"]

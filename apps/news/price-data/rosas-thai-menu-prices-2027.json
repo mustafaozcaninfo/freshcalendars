@@ -1,0 +1,1384 @@
+{
+ "chain": "Rosa's Thai",
+ "currency": "GBP",
+ "note": "Read in a browser from rosasthai.com: the London, nationwide and Westfield all day menus. No calorie figures appeared in the page text. A null price means the menu shows the dish without a price.",
+ "readings": [
+  {
+   "date": "2026-12-31",
+   "restaurant": "Rosa's Thai London menu",
+   "source": "https://rosasthai.com/menus",
+   "items": [
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Classic Platter for 2",
+     "price": 19.95,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Veggie Platter for 2",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Prawn Crackers",
+     "price": 4.25,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Pumpkin Crackers",
+     "price": 4.25,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Chicken Satay",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Thai Fried Chicken (TFC)",
+     "price": 6.75,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Thai Calamari",
+     "price": 9.15,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Kale Tempura",
+     "price": 5.1,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Sweetcorn Fritter Bites",
+     "price": 7.1,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Crispy Pad Cha Aubergine",
+     "price": 7.45,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Crispy Prawn Doughnuts",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Summer Rolls",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Summer Rolls Prawns",
+     "price": 8.9,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Chargrilled Pork Skewers",
+     "price": 8.7,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Veggie Spring Rolls",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Tom Yum Soup",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Papaya Salad",
+     "price": 13.25,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Small Papaya Salad",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Minced Chicken Salad",
+     "price": 13,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Small Minced Chicken Salad",
+     "price": 6.6,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Waterfall Beef",
+     "price": 21.5,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Chilli & Basil Stir-Fry - Veg & Tofu",
+     "price": 16.2,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Chilli & Basil Stir-Fry - Minced Chicken",
+     "price": 17.2,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Chilli & Basil Stir-Fry - Pork Belly",
+     "price": 17.9,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Khao Mun Gai - Steamed Chicken",
+     "price": 16.4,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Khao Mun Gai - Crispy Breadcrumbed Chicken",
+     "price": 17.4,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Thai-Spiced Pork Ribs",
+     "price": 26,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Duck Pineapple Curry",
+     "price": 20,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Massaman Beef Curry",
+     "price": 19,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Chu Chi Pla",
+     "price": 19,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Veg & Tofu",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Chicken",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Slow-Cooked Beef",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Pork Belly",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Prawns",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Veg & Tofu",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Chicken",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Slow-Cooked Beef",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Pork Belly",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Prawns",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Veg & Tofu",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Chicken",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Slow-Cooked Beef",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Pork Belly",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Prawns",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Seafood Hot Pot",
+     "price": 27,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Veg & Tofu",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Chicken",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Prawns",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Veg",
+     "price": 14.65,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Chicken",
+     "price": 15.65,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Beef",
+     "price": 19.25,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Stir-Fried Aubergine",
+     "price": 13.2,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - Veg & Tofu",
+     "price": 14.45,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - Chicken",
+     "price": 15.45,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - King Prawns",
+     "price": 17.05,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Rosa's Fried Rice - Veg & Tofu",
+     "price": 14.15,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Rosa's Fried Rice - Chicken",
+     "price": 15.15,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Rosa's Fried Rice - King Prawns",
+     "price": 16.75,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Veg & Tofu",
+     "price": 14.35,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Chicken",
+     "price": 15.35,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Prawns",
+     "price": 15.85,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Veg & Tofu",
+     "price": 13.6,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Chicken",
+     "price": 14.6,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Pork Belly",
+     "price": 15.1,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Prawns",
+     "price": 15.8,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Veg & Tofu",
+     "price": 14.45,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Minced Chicken",
+     "price": 15.45,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Pork Belly",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Prawns",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Steamed Jasmine Rice",
+     "price": 4.1,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Coconut Rice",
+     "price": 4.9,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Brown Rice",
+     "price": 4.5,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Sticky Rice",
+     "price": 4.4,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Egg Fried Rice",
+     "price": 4.9,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Stir-Fried Vegetables",
+     "price": 5.8,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Stir-Fried Broccoli",
+     "price": 5.8,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Morning Glory",
+     "price": 7.05,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Roti Bread",
+     "price": 3.95,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "restaurant": "Rosa's Thai nationwide menu",
+   "source": "https://rosasthai.com/menus/nationwide",
+   "items": [
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Classic Platter for 2",
+     "price": 19.95,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Veggie Platter for 2",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Prawn Crackers",
+     "price": 4.25,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Pumpkin Crackers",
+     "price": 4.25,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Chicken Satay",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Thai Fried Chicken (TFC)",
+     "price": 6.75,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Thai Calamari",
+     "price": 8.85,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Kale Tempura",
+     "price": 5.1,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Sweetcorn Fritter Bites",
+     "price": 6.9,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Crispy Pad Cha Aubergine",
+     "price": 7.2,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Crispy Prawn Doughnuts",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Summer Rolls",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Summer Rolls Prawns",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Chargrilled Pork Skewers",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Veggie Spring Rolls",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Tom Yum Soup",
+     "price": 4.5,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Papaya Salad",
+     "price": 12.75,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Small Papaya Salad",
+     "price": 7.75,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Minced Chicken Salad",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Small Minced Chicken Salad",
+     "price": 6.35,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Waterfall Beef",
+     "price": 21,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Chilli & Basil Stir-Fry - Veg & Tofu",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Chilli & Basil Stir-Fry - Minced Chicken",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Chilli & Basil Stir-Fry - Pork Belly",
+     "price": 17,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Khao Mun Gai - Steamed Chicken",
+     "price": 15.7,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Khao Mun Gai - Crispy Breadcrumbed Chicken",
+     "price": 16.7,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Thai-Spiced Pork Ribs",
+     "price": 25.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Duck Pineapple Curry",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Massaman Beef Curry",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Chu Chi Pla",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Veg & Tofu",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Chicken",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Slow-Cooked Beef",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Pork Belly",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Prawns",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Veg & Tofu",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Chicken",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Slow-Cooked Beef",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Pork Belly",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Prawns",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Veg & Tofu",
+     "price": 14,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Chicken",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Slow-Cooked Beef",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Pork Belly",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Prawns",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Seafood Hot Pot",
+     "price": 26,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Veg & Tofu",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Chicken",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Prawns",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Veg",
+     "price": 14.15,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Chicken",
+     "price": 15.15,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Beef",
+     "price": 18.75,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Stir-Fried Aubergine",
+     "price": 12.95,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - Veg & Tofu",
+     "price": 13.95,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - Chicken",
+     "price": 14.95,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - King Prawns",
+     "price": 16.55,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Rosa's Fried Rice - Veg & Tofu",
+     "price": 13.8,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Rosa's Fried Rice - Chicken",
+     "price": 14.8,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Rosa's Fried Rice - King Prawns",
+     "price": 16.4,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Veg & Tofu",
+     "price": 13.85,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Chicken",
+     "price": 14.85,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Prawns",
+     "price": 15.85,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Veg & Tofu",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Chicken",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Pork Belly",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Prawns",
+     "price": 15.7,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Veg & Tofu",
+     "price": 13.95,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Minced Chicken",
+     "price": 14.95,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Pork Belly",
+     "price": 15.45,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Prawns",
+     "price": 16,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Steamed Jasmine Rice",
+     "price": 3.85,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Coconut Rice",
+     "price": 4.6,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Brown Rice",
+     "price": 4.2,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Sticky Rice",
+     "price": 4.1,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Egg Fried Rice",
+     "price": 4.6,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Stir-Fried Vegetables",
+     "price": 5.55,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Stir-Fried Broccoli",
+     "price": 5.55,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Morning Glory",
+     "price": 6.55,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Roti Bread",
+     "price": 3.75,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "restaurant": "Rosa's Thai Westfield menu",
+   "source": "https://rosasthai.com/menus/westfield",
+   "items": [
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Classic Platter for 2",
+     "price": 19.95,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Veggie Platter for 2",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Prawn Crackers",
+     "price": 4.25,
+     "kcal": null
+    },
+    {
+     "section": "SHARING PLATTERS & CRACKERS",
+     "name": "Pumpkin Crackers",
+     "price": 4.25,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Chicken Satay",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Crispy Prawn Doughnuts",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Fresh Summer Rolls - Prawns",
+     "price": 8.9,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Thai Fried Chicken (TFC)",
+     "price": 6.75,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Kale Tempura",
+     "price": 5.1,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Sweetcorn Fritter Bites",
+     "price": 7.1,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Crispy Pad Cha Aubergine",
+     "price": 7.45,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Summer Rolls",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Thai Calamari",
+     "price": 9.15,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Veggie Spring Rolls",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "SMALL PLATES",
+     "name": "Tom Yum Soup",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Rosa's Fried Rice - Veg & Tofu",
+     "price": 14.15,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Rosa's Fried Rice - Chicken",
+     "price": 15.15,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Rosa's Fried Rice - King Prawns",
+     "price": 16.75,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Chilli & Basil Stir-Fry - Veg & Tofu",
+     "price": 16.2,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Chilli & Basil Stir-Fry - Minced Chicken",
+     "price": 17.2,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Khao Mun Gai - Steamed Chicken",
+     "price": 16.4,
+     "kcal": null
+    },
+    {
+     "section": "ONE PLATE 'JARN DIEW'",
+     "name": "Khao Mun Gai - Crispy Breadcrumbed Chicken",
+     "price": 17.4,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Massaman Beef Curry",
+     "price": 19,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Veg & Tofu",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Chicken",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - King Prawns",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Green Curry - Slow-Cooked Beef",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Veg & Tofu",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Chicken",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Prawns",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Panang Curry - Slow-Cooked Beef",
+     "price": 18,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Veg & Tofu",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Chicken",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - King Prawns",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "CURRIES",
+     "name": "Red Curry - Slow-Cooked Beef",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Small Larb Gai",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Minced Chicken Salad",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Papaya Salad",
+     "price": 13.25,
+     "kcal": null
+    },
+    {
+     "section": "SALADS",
+     "name": "Small Papaya Salad",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Stir-Fried Aubergine",
+     "price": 13.2,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - Veg & Tofu",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - Chicken",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "STIR-FRIES",
+     "name": "Cashew Stir-Fry - King Prawns",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Veg & Tofu",
+     "price": 14.35,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Chicken",
+     "price": 15.35,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Pad Thai - Prawns",
+     "price": 15.85,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Veg & Tofu",
+     "price": 14.45,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Minced Chicken",
+     "price": 15.45,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Drunken Noodles - Prawns",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Veg & Tofu",
+     "price": 13.6,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Chicken",
+     "price": 14.6,
+     "kcal": null
+    },
+    {
+     "section": "NOODLES",
+     "name": "Stir-Fried Flat Noodles - Prawns",
+     "price": 15.8,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Veg",
+     "price": 14.65,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Chicken",
+     "price": 15.65,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Khao Soi Noodle Soup - Beef",
+     "price": 17.25,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Veg & Tofu",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Chicken",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "NOODLE SOUPS",
+     "name": "Tom Yum Noodle Soup - Prawns",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Steamed Jasmine Rice",
+     "price": 4.1,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Brown Rice",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Coconut Rice",
+     "price": 4.9,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Egg Fried Rice",
+     "price": 4.9,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Sticky Rice",
+     "price": 4.4,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Stir-Fried Vegetables",
+     "price": null,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Stir-Fried Broccoli",
+     "price": 5.8,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Morning Glory",
+     "price": 7.05,
+     "kcal": null
+    },
+    {
+     "section": "RICE & SIDES",
+     "name": "Roti Bread",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "section": "DESSERT",
+     "name": "Mango Sticky Rice",
+     "price": 7,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}

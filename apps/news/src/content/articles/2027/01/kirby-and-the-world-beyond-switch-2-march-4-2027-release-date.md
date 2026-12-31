@@ -2,7 +2,7 @@
 title: "Kirby and the World Beyond Release Date: March 4, 2027 on Switch 2"
 description: "Kirby and the World Beyond releases Thursday, March 4, 2027, on Switch 2, per Nintendo. See the 9.7 GB download, day counts and a free printable PDF."
 type: news
-publishedAt: "2027-01-28T13:10:00-05:00"
+publishedAt: "2027-01-09T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["kirby and the world beyond release date", "kirby and the world beyond switch 2", "kirby and the world beyond", "kirby march 4 2027"]

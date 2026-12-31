@@ -2,7 +2,7 @@
 title: "Chromebook auto update expiration dates in 2027, by model"
 description: "Chromebook auto update expiration is June 2027 for most 2027 entries on Google's list. Pixelbook and some HP and Samsung models show August 2027."
 type: explainer
-publishedAt: "2027-01-14T11:10:00-05:00"
+publishedAt: "2027-01-04T14:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["chromebook auto update expiration 2027", "chromebook auto update expiration list by model", "chromebook end of life 2027", "chromebook aue date"]

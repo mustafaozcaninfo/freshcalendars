@@ -2,7 +2,7 @@
 title: "Leagues Cup 2027 Schedule: Aug. 3 Start, Sept. 5 Final"
 description: "Leagues Cup 2027 runs Aug. 3 to Sept. 5 with 36 clubs from Major League Soccer (MLS) and Liga MX. Stage dates with weekdays, round gaps and a printable."
 type: news
-publishedAt: "2027-01-16T09:10:00-05:00"
+publishedAt: "2027-01-05T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Leagues Cup 2027 schedule", "Leagues Cup 2027 dates", "Leagues Cup 2027 final", "Leagues Cup Phase One 2027"]

@@ -2,7 +2,7 @@
 title: "Hertfordshire school term dates 2027: half term 15-19 February"
 description: "Hertfordshire school term dates put February half term on 15 to 19 February 2027. See both school years, the holidays and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-24T14:10:00-05:00"
+publishedAt: "2027-01-08T09:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["hertfordshire school term dates 2026-27 2027-28", "hertfordshire half term february 2027", "hertfordshire school holidays 2027", "hertfordshire school term dates 2027-28"]

@@ -2,7 +2,7 @@
 title: "BolderBoulder 2027 Is May 31: Registration Fees by Package"
 description: "BolderBoulder 2027 is Monday, May 31, Memorial Day. Adult 10K packages run $69 to $99. Fees by age group, add-on totals and a free printable."
 type: news
-publishedAt: "2027-01-14T09:10:00-05:00"
+publishedAt: "2027-01-04T13:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["bolderboulder 2027 registration fees", "bolderboulder 2027 date", "bolderboulder 2027", "bolderboulder 10k"]

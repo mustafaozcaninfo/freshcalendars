@@ -2,7 +2,7 @@
 title: "Eta Aquariid Meteor Shower 2027 Peaks May 5-6 Before Dawn"
 description: "Eta Aquariid meteor shower 2027 peaks May 5-6, best just before dawn. Two hourly rates side by side, active dates and New Moon time in four US zones."
 type: explainer
-publishedAt: "2027-01-13T14:10:00-05:00"
+publishedAt: "2027-01-04T10:40:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["eta aquariids 2027 peak date", "eta aquariid meteor shower 2027", "eta aquarids 2027", "may 2027 meteor shower"]

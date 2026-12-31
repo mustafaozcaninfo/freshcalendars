@@ -2,7 +2,7 @@
 title: "Summerfest 2027 Dates: Three Weekends, June 24 to July 10"
 description: "Summerfest 2027 in Milwaukee is set for June 24-26, July 1-3 and July 8-10. See all nine days, the July 1 headliners and a free printable PDF."
 type: news
-publishedAt: "2027-01-15T15:10:00-05:00"
+publishedAt: "2027-01-04T21:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Summerfest 2027 dates", "Summerfest 2027", "Summerfest Milwaukee 2027", "Summerfest 2027 headliners"]

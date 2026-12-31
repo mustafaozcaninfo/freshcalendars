@@ -2,7 +2,7 @@
 title: "CAASPP 2027 Testing Window: January 19 to June 30"
 description: "California Assessment of Student Performance and Progress (CAASPP) testing: Jan. 19 to June 30, 2027. Language and fitness test dates, free PDF."
 type: explainer
-publishedAt: "2027-01-28T12:10:00-05:00"
+publishedAt: "2027-01-09T19:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["caaspp testing window 2027", "CAASPP 2027 dates", "California testing dates 2027", "Smarter Balanced 2027 window", "ELPAC 2027 dates"]

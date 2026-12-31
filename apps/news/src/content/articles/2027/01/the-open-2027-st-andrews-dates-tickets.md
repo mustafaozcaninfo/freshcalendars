@@ -2,7 +2,7 @@
 title: "The Open 2027 at St Andrews: July 11-18 Dates and Tickets"
 description: "The Open 2027 returns to St Andrews July 11 to 18. Get a weekday for each date, the official ticket package notice and a free one-page PDF calendar."
 type: explainer
-publishedAt: "2027-01-16T16:10:00-05:00"
+publishedAt: "2027-01-05T11:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["the open 2027 st andrews", "the open 2027 dates", "the open 2027 tickets", "155th open st andrews"]

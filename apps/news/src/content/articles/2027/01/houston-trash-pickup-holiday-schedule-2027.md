@@ -2,7 +2,7 @@
 title: "Houston Trash Holiday Schedule 2027: All 13 City Holidays"
 description: "Houston's 2027 trash holiday list runs from New Year's Day, Jan. 1, to Christmas Day, Dec. 27. All 13 dates with weekdays in a free printable PDF."
 type: news
-publishedAt: "2027-01-24T15:10:00-05:00"
+publishedAt: "2027-01-08T09:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["houston trash holiday schedule 2027", "houston trash pickup holidays 2027", "houston recycling holiday schedule", "houston solid waste holidays"]

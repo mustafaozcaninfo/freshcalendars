@@ -2,7 +2,7 @@
 title: "Denver Zoo Free Days 2027: 7 Dates and When Tickets Release"
 description: "Denver Zoo free days 2027: seven dates, with tickets released 10 days ahead. Feb. 21 tickets come out Feb. 11. Free printable release-date list."
 type: explainer
-publishedAt: "2027-01-27T08:10:00-05:00"
+publishedAt: "2027-01-09T10:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["denver zoo free days 2027", "denver zoo free days 2027 dates", "denver zoo free day tickets", "denver zoo community free days"]

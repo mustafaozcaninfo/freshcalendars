@@ -2,7 +2,7 @@
 title: "Grand Canyon North Rim 2027: Tentative Reopening May 15"
 description: "Grand Canyon North Rim 2027 reopening is tentatively Saturday, May 15, per the National Park Service. See what 2026 offered and get a free checklist."
 type: news
-publishedAt: "2027-01-13T11:10:00-05:00"
+publishedAt: "2027-01-04T09:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["grand canyon north rim 2027 open date", "grand canyon north rim 2027", "north rim reopening 2027", "when does the north rim open 2027"]

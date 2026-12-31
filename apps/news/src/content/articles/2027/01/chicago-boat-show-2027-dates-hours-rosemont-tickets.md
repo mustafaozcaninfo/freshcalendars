@@ -2,7 +2,7 @@
 title: "Chicago Boat Show 2027 Hours: February 3-7 in Rosemont"
 description: "Chicago Boat Show 2027 runs Feb. 3-7 in Rosemont. See opening and closing times for all five days, the venue address and a free printable hours sheet."
 type: news
-publishedAt: "2027-01-06T09:10:00-05:00"
+publishedAt: "2027-01-02T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["chicago boat show 2027 hours and dates", "chicago boat show 2027", "chicago boat show 2027 tickets", "chicago boat show rosemont"]

@@ -2,7 +2,7 @@
 title: "World Book Day 2027 is March 4: £1 token dates and books"
 description: "World Book Day 2027 is Thursday, March 4. The £1/€1.50 book token runs Feb. 14 to March 21 in the UK and Ireland, with 15 children's books at that price."
 type: news
-publishedAt: "2027-01-28T17:10:00-05:00"
+publishedAt: "2027-01-09T21:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["world book day 2027", "world book day 2027 date", "world book day book token 2027", "world book day £1 books"]

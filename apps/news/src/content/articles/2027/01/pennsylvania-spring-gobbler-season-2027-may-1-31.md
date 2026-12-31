@@ -2,7 +2,7 @@
 title: "Pennsylvania Spring Turkey Season 2027: General Gobbler May 1-31"
 description: "Pennsylvania spring turkey season 2027 runs May 1-31 in preliminary Game Commission dates. Youth weekend April 24-25, May 17 hours change, free date sheet."
 type: explainer
-publishedAt: "2027-01-13T07:10:00-05:00"
+publishedAt: "2027-01-04T07:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["pennsylvania spring turkey season 2027", "pa spring gobbler season 2027", "pa youth turkey season 2027", "pennsylvania turkey hunting hours 2027"]

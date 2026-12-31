@@ -2,7 +2,7 @@
 title: "Alberta Child and Family Benefit Payment Dates 2027: Feb. 26"
 description: "Alberta Child and Family Benefit pays Feb. 26, May 27, Aug. 27 and Nov. 26, 2027. Amounts per child, income thresholds and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-27T07:10:00-05:00"
+publishedAt: "2027-01-09T10:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["Alberta Child and Family Benefit payment dates 2027", "ACFB payment dates 2027", "Alberta Child and Family Benefit amounts", "ACFB February 26 2027"]

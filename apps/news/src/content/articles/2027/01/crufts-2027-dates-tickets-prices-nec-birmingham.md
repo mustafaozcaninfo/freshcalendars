@@ -2,7 +2,7 @@
 title: "Crufts 2027 Dates and Ticket Prices: March 4-7 at NEC Birmingham"
 description: "Crufts 2027 runs March 4-7 at The NEC Birmingham. Adult advance day tickets cost £25 to £34 before fees. See concessions, passes and each day's breeds."
 type: news
-publishedAt: "2027-01-08T13:10:00-05:00"
+publishedAt: "2027-01-02T18:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["crufts 2027 dates and ticket prices", "crufts 2027 tickets", "crufts 2027 dates", "crufts nec birmingham 2027"]

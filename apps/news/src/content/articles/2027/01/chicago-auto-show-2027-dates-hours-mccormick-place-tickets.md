@@ -2,7 +2,7 @@
 title: "Chicago Auto Show 2027: February 13-21 at McCormick Place"
 description: "Chicago Auto Show 2027 runs Feb. 13-21 at McCormick Place, opening daily at 10 a.m. See all nine days by weekday and print a free visit planner."
 type: explainer
-publishedAt: "2027-01-06T10:10:00-05:00"
+publishedAt: "2027-01-02T08:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["chicago auto show 2027 dates and hours", "chicago auto show 2027", "chicago auto show 2027 tickets", "chicago auto show mccormick place"]

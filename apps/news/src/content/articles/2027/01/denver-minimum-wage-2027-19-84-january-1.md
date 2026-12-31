@@ -2,7 +2,7 @@
 title: "Denver Minimum Wage 2027: $19.84 an Hour From January 1"
 description: "Denver minimum wage 2027 is $19.84 an hour from January 1, up from $19.29. See the $16.82 tipped rate, yearly pay and a free printable PDF chart."
 type: explainer
-publishedAt: "2027-01-26T10:10:00-05:00"
+publishedAt: "2027-01-08T20:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["denver minimum wage 2027", "denver minimum wage", "denver tipped minimum wage 2027"]

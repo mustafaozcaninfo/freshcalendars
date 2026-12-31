@@ -2,7 +2,7 @@
 title: "NYC Property Tax Due Dates 2027: Jan. 15 Quarterly Grace Date"
 description: "NYC property tax due dates 2027: Jan. 1, April 1, July 1 and Oct. 1, interest-free for quarterly payers through the 15th. Weekdays and a printable PDF."
 type: news
-publishedAt: "2026-12-31T18:10:00-05:00"
+publishedAt: "2026-12-31T11:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["nyc property tax due dates 2027", "nyc property tax grace period", "nyc quarterly property tax due dates", "nyc property tax january 2027"]

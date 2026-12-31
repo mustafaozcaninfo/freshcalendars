@@ -2,7 +2,7 @@
 title: "Epcot Flower and Garden Festival 2027 Dates: March 10 to May 31"
 description: "Epcot Flower and Garden Festival 2027 runs March 10 to May 31. See weekdays, a week-by-week table, Garden Rocks concert entry and a free printable PDF."
 type: news
-publishedAt: "2027-01-09T07:10:00-05:00"
+publishedAt: "2027-01-02T20:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["epcot flower and garden festival 2027 dates", "epcot flower and garden festival 2027", "epcot garden rocks 2027", "disney flower and garden festival 2027"]

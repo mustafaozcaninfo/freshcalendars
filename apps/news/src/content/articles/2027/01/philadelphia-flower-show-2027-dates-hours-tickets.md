@@ -2,7 +2,7 @@
 title: "Philadelphia Flower Show 2027 Hours and Tickets: March 13-21"
 description: "Philadelphia Flower Show 2027 runs March 13-21, members' preview March 12. See hours by day, the $105 every-day pass and a free printable PDF."
 type: news
-publishedAt: "2027-01-09T10:10:00-05:00"
+publishedAt: "2027-01-03T06:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["philadelphia flower show 2027 hours and tickets", "philadelphia flower show 2027", "philadelphia flower show 2027 dates", "phs flower show 2027 tickets"]

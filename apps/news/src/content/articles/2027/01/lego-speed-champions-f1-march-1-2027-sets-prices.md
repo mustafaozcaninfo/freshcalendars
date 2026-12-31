@@ -2,7 +2,7 @@
 title: "LEGO Speed Champions F1 Sets: March 1, 2027 Release at $29.99"
 description: "LEGO Speed Champions F1 sets are listed for March 1, 2027 at $29.99 each. See the eight cars, the $239.92 total and a free printable checklist PDF."
 type: news
-publishedAt: "2027-01-28T09:10:00-05:00"
+publishedAt: "2027-01-09T17:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["lego speed champions f1 2027", "lego f1 sets release date", "lego speed champions march 2027", "lego f1 sets price"]

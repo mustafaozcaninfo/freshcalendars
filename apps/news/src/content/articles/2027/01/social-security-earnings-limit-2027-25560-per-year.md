@@ -2,7 +2,7 @@
 title: "Social Security Earnings Limit 2027 Is $25,560 a Year"
 description: "The Social Security earnings limit for 2027 is $25,560 a year under full retirement age. See monthly amounts, withholding examples and a free PDF."
 type: explainer
-publishedAt: "2027-01-25T11:10:00-05:00"
+publishedAt: "2027-01-08T14:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["social security earnings limit 2027", "social security earnings test 2027", "how much can I earn on social security in 2027"]

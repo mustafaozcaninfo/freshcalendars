@@ -2,7 +2,7 @@
 title: "Actor Awards 2027: February 28 on Netflix at 8 p.m. ET"
 description: "The Actor Awards 2027 stream live on Netflix on Sunday, Feb. 28 at 8 p.m. ET. Keke Palmer hosts. Start times by time zone and a free printable PDF."
 type: news
-publishedAt: "2027-01-27T15:10:00-05:00"
+publishedAt: "2027-01-09T14:10:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["actor awards 2027", "actor awards 2027 date", "actor awards 2027 time", "actor awards netflix", "actor awards 2027 host"]

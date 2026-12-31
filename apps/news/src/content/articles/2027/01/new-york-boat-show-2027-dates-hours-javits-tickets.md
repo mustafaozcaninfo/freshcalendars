@@ -2,7 +2,7 @@
 title: "New York Boat Show 2027: Jan. 20-24 Hours and $20 Tickets"
 description: "New York Boat Show 2027 runs Jan. 20-24 at the Javits Center. See hours for each of the five days, family ticket math and a free printable hours sheet."
 type: news
-publishedAt: "2027-01-04T13:10:00-05:00"
+publishedAt: "2027-01-01T14:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["new york boat show 2027", "new york boat show 2027 hours and tickets", "new york boat show javits center", "new york boat show 2027 dates"]

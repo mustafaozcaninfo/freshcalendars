@@ -2,7 +2,7 @@
 title: "Glastonbury 2027 Dates and Ticket Prices: June 23-27, Sold Out"
 description: "Glastonbury 2027 runs June 23-27 and tickets are sold out. See the £408 price, the April 1-7 balance window in ET and a free payment timeline PDF."
 type: explainer
-publishedAt: "2027-01-16T06:10:00-05:00"
+publishedAt: "2027-01-05T06:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["glastonbury 2027 dates and ticket prices", "glastonbury 2027 sold out", "glastonbury 2027 balance payment", "glastonbury 2027 resale"]

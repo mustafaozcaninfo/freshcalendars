@@ -2,7 +2,7 @@
 title: "New Brunswick Statutory Holidays 2027: Family Day Is Feb. 15"
 description: "New Brunswick statutory holidays 2027: the 11 prescribed days of rest with weekdays, the gaps between them and a free printable year calendar."
 type: explainer
-publishedAt: "2027-01-21T16:10:00-05:00"
+publishedAt: "2027-01-06T21:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["New Brunswick statutory holidays 2027", "New Brunswick stat holidays 2027", "New Brunswick Day 2027", "Family Day 2027 New Brunswick"]

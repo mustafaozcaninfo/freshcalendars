@@ -2,7 +2,7 @@
 title: "Washington State Rent Increase Cap for 2027 Is 10 Percent"
 description: "Washington State rent increase cap 2027: 10% from Jan. 1 to Dec. 31, per the Department of Commerce. Compare 2026's 9.683% and see dollar examples."
 type: news
-publishedAt: "2027-01-21T17:10:00-05:00"
+publishedAt: "2027-01-07T06:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["washington state rent increase cap 2027", "washington rent cap 2027", "washington 10% rent cap", "washington rent increase limit"]

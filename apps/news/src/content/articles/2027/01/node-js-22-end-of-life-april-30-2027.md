@@ -2,7 +2,7 @@
 title: "Node.js 22 End-of-Life Date Is April 30, 2027"
 description: "Node.js 22 end-of-life is Friday, April 30, 2027, per the Node.js release schedule. Version 20, 22 and 24 dates side by side, with weekdays and day counts."
 type: explainer
-publishedAt: "2027-01-25T12:10:00-05:00"
+publishedAt: "2027-01-08T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["node js 22 end of life date 2027", "node 22 eol", "node.js 24 end of life date", "node.js release schedule"]

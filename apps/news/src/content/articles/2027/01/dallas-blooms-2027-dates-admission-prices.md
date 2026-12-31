@@ -2,7 +2,7 @@
 title: "Dallas Blooms 2027 Dates: February 20 to April 4 at the Arboretum"
 description: "Dallas Blooms 2027 runs Feb. 20 to April 4 at the Dallas Arboretum, a 44-day season. Posted ticket and parking prices by visit day, plus a free PDF."
 type: news
-publishedAt: "2027-01-26T07:10:00-05:00"
+publishedAt: "2027-01-08T19:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["dallas blooms 2027", "dallas blooms 2027 dates", "dallas blooms tickets prices", "dallas arboretum parking"]

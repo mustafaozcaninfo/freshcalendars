@@ -2,7 +2,7 @@
 title: "New Jersey 2027 Election Dates: Primary June 8, General Nov. 2"
 description: "New Jersey's 2027 primary is Tuesday, June 8, and the general election is Nov. 2. See registration and early voting dates, plus a free printable."
 type: explainer
-publishedAt: "2027-01-14T16:10:00-05:00"
+publishedAt: "2027-01-04T16:40:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["New Jersey 2027 election dates", "New Jersey primary 2027", "New Jersey 2027 voter registration deadline", "New Jersey early voting 2027", "New Jersey general election 2027"]

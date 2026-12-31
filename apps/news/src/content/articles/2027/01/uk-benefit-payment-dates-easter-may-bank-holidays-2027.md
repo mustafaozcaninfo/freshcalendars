@@ -2,7 +2,7 @@
 title: "UK Benefit Payment Dates Easter 2027: Likely Thursday, March 25"
 description: "Benefits due on Good Friday or Easter Monday 2027 would usually be paid Thursday, March 25, under the GOV.UK rule. May bank holiday dates worked out too."
 type: explainer
-publishedAt: "2027-01-10T07:10:00-05:00"
+publishedAt: "2027-01-03T08:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["benefit payment dates easter 2027 bank holiday", "benefits paid early easter 2027", "may bank holiday benefit payments 2027"]

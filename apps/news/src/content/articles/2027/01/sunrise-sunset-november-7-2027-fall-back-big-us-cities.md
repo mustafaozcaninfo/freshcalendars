@@ -2,7 +2,7 @@
 title: "Sunrise and Sunset November 7, 2027: New York Sunset 4:46 p.m."
 description: "Sunset on Sunday, November 7, 2027, is 4:46 p.m. in New York and 4:38 p.m. in Chicago. Sunrise, solar noon and day length for five big US cities."
 type: explainer
-publishedAt: "2027-01-19T12:10:00-05:00"
+publishedAt: "2027-01-06T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["sunrise and sunset times November 7 2027", "sunset November 7 2027", "sunrise November 7 2027", "fall back 2027 sunset time"]

@@ -2,7 +2,7 @@
 title: "Bay to Breakers 2027 on May 16: 12K Start Times and Prices"
 description: "Bay to Breakers 2027 is Sunday, May 16, with 12K waves from 8:00 to 8:45 a.m. and listed prices of $79, $89 and $109. Free printable race sheet."
 type: explainer
-publishedAt: "2027-01-27T16:10:00-05:00"
+publishedAt: "2027-01-09T14:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["Bay to Breakers 2027", "Bay to Breakers 2027 start time", "Bay to Breakers 2027 price", "Bay to Breakers 12K"]

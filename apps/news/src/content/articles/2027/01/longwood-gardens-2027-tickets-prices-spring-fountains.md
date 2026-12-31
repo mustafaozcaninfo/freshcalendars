@@ -2,7 +2,7 @@
 title: "Longwood Gardens 2027 Tickets: Adult $35, Jan. 13 to March 25"
 description: "Longwood Gardens tickets for Jan. 13 to March 25, 2027 cost $35 for adults. Senior, youth and military prices, group totals and a free printable PDF."
 type: news
-publishedAt: "2027-01-20T15:10:00-05:00"
+publishedAt: "2027-01-06T14:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["longwood gardens tickets prices 2027", "longwood gardens ticket prices", "longwood gardens 2027", "longwood gardens main fountain garden 2027"]

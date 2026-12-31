@@ -2,7 +2,7 @@
 title: "Rock the Universe 2027 Dates: Jan. 22 and 23, 4 p.m. to 1 a.m."
 description: "Rock the Universe 2027 is Jan. 22 and 23 at Universal Studios Florida, a separately ticketed event. Hours in four U.S. time zones and a free PDF."
 type: news
-publishedAt: "2027-01-04T15:10:00-05:00"
+publishedAt: "2027-01-01T15:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["rock the universe 2027 dates", "rock the universe 2027", "rock the universe 2027 hours", "universal orlando christian music festival"]

@@ -2,7 +2,7 @@
 title: "Quebec Statutory Holidays 2027: Fête Nationale Is Thursday, June 24"
 description: "Quebec statutory holidays 2027: Fête nationale is Thursday, June 24. Weekdays, days between dates and the August holiday that leaves Quebec out."
 type: explainer
-publishedAt: "2027-01-25T06:10:00-05:00"
+publishedAt: "2027-01-08T12:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["Quebec statutory holidays 2027", "Quebec stat holidays 2027", "Fête nationale 2027", "Saint-Jean-Baptiste Day 2027"]

@@ -2,7 +2,7 @@
 title: "Detroit Autorama 2027: March 5-7 Hours and Ticket Prices"
 description: "Detroit Autorama 2027 runs March 5-7 at Huntington Place. Compare hours by day with gate and discount ticket prices, and print a free visit planner."
 type: news
-publishedAt: "2027-01-28T19:10:00-05:00"
+publishedAt: "2027-01-10T06:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["detroit autorama 2027 hours and tickets", "detroit autorama 2027", "detroit autorama tickets", "autorama huntington place"]

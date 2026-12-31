@@ -2,7 +2,7 @@
 title: "US Open Cup 2027 Schedule Dates: April 13 Start, Dec. 15 Final"
 description: "The 2027 US Open Cup opens April 13 and ends with a Dec. 15 final, per U.S. Soccer. Every round with its weekday, plus a free one-page PDF."
 type: news
-publishedAt: "2027-01-12T07:10:00-05:00"
+publishedAt: "2027-01-03T18:10:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us open cup 2027 schedule dates", "2027 us open cup", "us open cup 2027 final", "us open cup 2027 rounds"]

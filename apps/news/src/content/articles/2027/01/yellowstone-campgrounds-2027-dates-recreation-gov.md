@@ -2,7 +2,7 @@
 title: "Yellowstone Campgrounds 2027: Madison Opens May 7, Mammoth Year-Round"
 description: "Yellowstone campgrounds 2027: Madison and Bridge Bay open Friday, May 7. Dates or status for 11 campgrounds, booking rule and a printable trip planner."
 type: explainer
-publishedAt: "2027-01-25T16:10:00-05:00"
+publishedAt: "2027-01-08T16:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["yellowstone campgrounds open dates 2027", "yellowstone campgrounds 2027", "yellowstone camping reservations 2027", "madison campground opening date 2027"]

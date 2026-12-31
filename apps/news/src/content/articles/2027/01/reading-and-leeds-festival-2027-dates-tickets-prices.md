@@ -2,7 +2,7 @@
 title: "Reading and Leeds Festival 2027 Dates: Both Run Aug. 26-29"
 description: "Reading and Leeds Festival 2027 runs Aug. 26-29. Reading lists weekend tickets from £296: see each price, the £20 deposit and a free printable."
 type: news
-publishedAt: "2027-01-18T06:10:00-05:00"
+publishedAt: "2027-01-05T18:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["reading and leeds festival 2027 dates and tickets", "reading festival 2027 ticket prices", "leeds festival 2027 dates", "reading festival 2027 dates"]

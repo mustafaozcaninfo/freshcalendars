@@ -2,7 +2,7 @@
 title: "Indonesia Public Holidays 2027: Idul Fitri Is March 10-11"
 description: "Indonesia public holidays 2027: Idul Fitri is March 10-11. Decree dates with weekdays, cuti bersama leave days and a computed 10-day March break."
 type: news
-publishedAt: "2027-01-30T10:10:00-05:00"
+publishedAt: "2027-01-10T16:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["indonesia public holidays 2027 dates", "indonesia public holidays 2027", "cuti bersama 2027", "idul fitri 2027 indonesia"]

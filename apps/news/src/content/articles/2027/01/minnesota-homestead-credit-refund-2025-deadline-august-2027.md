@@ -2,7 +2,7 @@
 title: "Minnesota Homestead Credit Refund: 2025 Claims Due Aug. 16, 2027"
 description: "Minnesota Homestead Credit Refund filing for 2025 stays open until Monday, Aug. 16, 2027. The one-time increase of nearly 15%, plus a printable sheet."
 type: explainer
-publishedAt: "2027-01-17T07:10:00-05:00"
+publishedAt: "2027-01-05T13:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["minnesota homestead credit refund deadline 2027", "minnesota homestead credit refund", "2025 homestead credit refund", "minnesota property tax refund deadline"]

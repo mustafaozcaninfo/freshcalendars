@@ -2,7 +2,7 @@
 title: "World Aquatics Championships 2027: June 26 to July 18 in Budapest"
 description: "World Aquatics Championships 2027 run June 26 to July 18 in Budapest. Dates for each of the six disciplines, the Masters events and a free PDF."
 type: explainer
-publishedAt: "2027-01-15T16:10:00-05:00"
+publishedAt: "2027-01-04T21:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["world aquatics championships 2027 dates", "budapest 2027 world aquatics schedule", "world swimming championships 2027 dates"]

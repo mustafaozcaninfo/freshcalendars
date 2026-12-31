@@ -2,7 +2,7 @@
 title: "Reds 2027 Home Opener: March 25 vs Cardinals, 4:10 p.m. ET"
 description: "The Reds open at home Thursday, March 25, 2027, against the Cardinals. See first-pitch times for all six homestand games and get a free printable PDF."
 type: explainer
-publishedAt: "2027-01-31T15:10:00-05:00"
+publishedAt: "2027-01-11T09:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["reds 2027 home opener time", "reds 2027 schedule first homestand", "reds home opener 2027"]

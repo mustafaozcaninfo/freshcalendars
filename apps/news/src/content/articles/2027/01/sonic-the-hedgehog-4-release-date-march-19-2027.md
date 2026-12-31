@@ -2,7 +2,7 @@
 title: "Sonic the Hedgehog 4 Release Date: March 19, 2027"
 description: "Sonic the Hedgehog 4 opens in theaters Friday, March 19, 2027, per the official film site. See day counts from February and March and a free date card."
 type: news
-publishedAt: "2027-01-30T19:10:00-05:00"
+publishedAt: "2027-01-10T20:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["sonic the hedgehog 4 release date march 2027", "sonic 4 release date", "sonic the hedgehog 4 theaters"]

@@ -2,7 +2,7 @@
 title: "Virginia 4 PM Burning Law 2027: February 15 to April 30 Rules"
 description: "Virginia 4 PM burning law 2027: Feb. 15 to April 30, no open fires before 4 p.m. within 300 feet of woods. Grill rules, fine and a printable PDF."
 type: explainer
-publishedAt: "2027-01-24T18:10:00-05:00"
+publishedAt: "2027-01-08T11:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["virginia 4 pm burning law 2027", "virginia burning law dates 2027", "virginia 4 pm burn law", "virginia open burning february 15"]

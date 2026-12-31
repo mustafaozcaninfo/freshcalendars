@@ -2,7 +2,7 @@
 title: "Maryland Home + Garden Show 2027: March 6-7, 12-14 Hours, Tickets"
 description: "Maryland Home + Garden Show 2027 is March 6-7 and 12-14 in Timonium. Daily hours, $10 online adult tickets, $5 Friday door entry and a free printable."
 type: news
-publishedAt: "2027-01-29T07:10:00-05:00"
+publishedAt: "2027-01-10T07:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["maryland home and garden show 2027 dates hours tickets", "maryland home and garden show 2027", "maryland home and garden show tickets", "timonium home show 2027"]

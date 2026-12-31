@@ -2,7 +2,7 @@
 title: "Tijuana and Juárez Daylight Saving Time 2027: March 14 to Nov. 7"
 description: "Tijuana and Juárez change clocks March 14 and Nov. 7, 2027, on the US dates. Mexico City does not. See which border towns Mexican law lists."
 type: explainer
-publishedAt: "2027-01-30T08:10:00-05:00"
+publishedAt: "2027-01-10T15:10:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["tijuana juarez daylight saving time 2027", "border cities time change 2027 Mexico", "does Tijuana change clocks 2027", "Juarez time change March 2027", "Nuevo Laredo time change 2027"]

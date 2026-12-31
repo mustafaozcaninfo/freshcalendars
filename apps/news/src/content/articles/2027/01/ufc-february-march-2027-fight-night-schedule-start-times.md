@@ -2,7 +2,7 @@
 title: "UFC Schedule February 2027: Four Saturdays, Main Cards 8 p.m. ET"
 description: "Ultimate Fighting Championship (UFC) cards: Feb. 6, 13, 20, 27 and March 6, 2027. Prelim times, Sydney clock and a free printable sheet."
 type: news
-publishedAt: "2027-01-23T07:10:00-05:00"
+publishedAt: "2027-01-07T14:40:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ufc schedule february 2027", "ufc start times february 2027", "ufc march 6 2027", "ufc sydney february 2027 time"]

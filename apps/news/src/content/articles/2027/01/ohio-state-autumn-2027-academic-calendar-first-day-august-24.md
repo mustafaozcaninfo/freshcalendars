@@ -2,7 +2,7 @@
 title: "Ohio State Autumn 2027 Calendar: Classes Start Aug. 24, Finals Dec. 10"
 description: "Ohio State fall 2027 classes start Tuesday, Aug. 24. See Thanksgiving, the last class day, five finals dates and a free printable PDF."
 type: news
-publishedAt: "2027-01-17T15:10:00-05:00"
+publishedAt: "2027-01-05T17:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["ohio state fall 2027 academic calendar", "ohio state autumn 2027 calendar", "ohio state first day of classes 2027", "ohio state finals december 2027"]

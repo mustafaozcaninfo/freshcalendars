@@ -2,7 +2,7 @@
 title: "Windows 11 25H2 Home and Pro End of Support: October 13, 2027"
 description: "Windows 11 25H2 Home and Pro support ends Oct. 13, 2027, at 6:59:59 a.m. PT. Time zone table, editions covered, and 24H2 and 26H2 dates."
 type: explainer
-publishedAt: "2027-01-19T10:10:00-05:00"
+publishedAt: "2027-01-06T08:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["windows 11 25h2 end of support date", "windows 11 home pro end of support 2027", "windows 11 24h2 end of support", "windows 11 26h2 end of support"]

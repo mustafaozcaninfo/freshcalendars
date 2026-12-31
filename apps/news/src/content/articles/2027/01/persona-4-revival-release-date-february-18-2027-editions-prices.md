@@ -2,7 +2,7 @@
 title: "Persona 4 Revival Release Date: February 18, 2027 on PS5, Xbox"
 description: "Persona 4 Revival launches Thursday, Feb. 18, 2027, Sega says. Four Japan editions run from 9,900 to 18,480 yen, with a free printable release sheet."
 type: news
-publishedAt: "2027-01-07T09:10:00-05:00"
+publishedAt: "2027-01-02T13:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["persona 4 revival release date", "persona 4 revival editions", "persona 4 revival price", "persona 4 revival ps5"]

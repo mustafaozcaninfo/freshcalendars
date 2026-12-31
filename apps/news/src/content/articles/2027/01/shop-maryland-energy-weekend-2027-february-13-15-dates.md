@@ -2,7 +2,7 @@
 title: "Shop Maryland Energy Weekend 2027: February 13 to 15 Dates"
 description: "Shop Maryland Energy weekend 2027 runs Feb. 13-15 under the state's rule. See the Energy Star tax exemption, dates to 2030 and a free PDF checklist."
 type: explainer
-publishedAt: "2027-01-07T06:10:00-05:00"
+publishedAt: "2027-01-02T12:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["shop maryland energy weekend 2027 dates", "shop maryland energy weekend 2027", "maryland energy star tax free weekend"]

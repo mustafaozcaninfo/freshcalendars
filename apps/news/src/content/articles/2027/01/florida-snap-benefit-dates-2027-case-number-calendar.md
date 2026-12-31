@@ -2,7 +2,7 @@
 title: "Florida SNAP Benefit Dates 2027: First 28 Days of the Month"
 description: "Florida Supplemental Nutrition Assistance Program (SNAP) benefits load on days 1 to 28, set by case number. Free 2027 PDF of monthly windows."
 type: explainer
-publishedAt: "2027-01-29T13:10:00-05:00"
+publishedAt: "2027-01-10T10:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["Florida SNAP benefit dates 2027 by case number", "Florida SNAP deposit dates 2027", "Florida food stamp schedule 2027"]

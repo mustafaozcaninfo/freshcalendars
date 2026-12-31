@@ -2,7 +2,7 @@
 title: "First quarter moon dates 2027: all 12 times, Eastern"
 description: "First quarter moon dates 2027 run from Jan. 15 to Dec. 6. All 12 with weekdays and times for Eastern, Central, Mountain and Pacific clocks."
 type: explainer
-publishedAt: "2027-01-24T06:10:00-05:00"
+publishedAt: "2027-01-07T21:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["first quarter moon dates 2027", "first quarter moon 2027", "2027 moon phases first quarter"]

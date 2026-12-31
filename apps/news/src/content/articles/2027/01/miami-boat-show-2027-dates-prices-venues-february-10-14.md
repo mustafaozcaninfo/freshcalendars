@@ -2,7 +2,7 @@
 title: "Miami Boat Show 2027: Feb. 10-14, $99 Family Four-Pack"
 description: "Miami Boat Show 2027 runs Wednesday, Feb. 10, to Sunday, Feb. 14. See the four venues, a $30 Sunday adult ticket and a printable price sheet."
 type: explainer
-publishedAt: "2027-01-06T06:10:00-05:00"
+publishedAt: "2027-01-02T06:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["miami boat show 2027", "miami boat show 2027 tickets", "miami boat show 2027 dates", "miami international boat show 2027"]

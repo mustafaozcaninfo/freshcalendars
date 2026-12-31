@@ -2,7 +2,7 @@
 title: "Philadelphia real estate tax due date 2027: Wednesday, March 31"
 description: "Philadelphia real estate tax due date 2027 is Wednesday, March 31. Installments for qualified homeowners, the 2025 rate split and a free printable PDF."
 type: news
-publishedAt: "2027-01-10T17:10:00-05:00"
+publishedAt: "2027-01-03T12:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["philadelphia real estate tax due date 2027", "philadelphia property tax due date 2027", "philadelphia real estate tax installments", "philadelphia property tax rate"]

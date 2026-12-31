@@ -2,7 +2,7 @@
 title: "Weekends Until Summer 2027: 25 Before the June 21 Solstice"
 description: "There are 25 full weekends from Jan. 2 to the June 21, 2027 solstice, and 22 before June 1. Every date is listed, with a free printable checklist."
 type: explainer
-publishedAt: "2027-01-15T14:10:00-05:00"
+publishedAt: "2027-01-04T20:40:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["how many weekends until summer 2027", "weekends until summer 2027", "weekends left before summer 2027", "summer solstice 2027"]

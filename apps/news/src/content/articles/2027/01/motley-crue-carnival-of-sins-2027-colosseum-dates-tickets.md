@@ -2,7 +2,7 @@
 title: "Mötley Crüe Las Vegas Residency 2027: Eight Shows, March 19-April 3"
 description: "Mötley Crüe plays eight Las Vegas shows from March 19 to April 3, 2027, at Caesars Palace. See the weekends, on-sale times by zone and a printable PDF."
 type: news
-publishedAt: "2027-01-21T09:10:00-05:00"
+publishedAt: "2027-01-06T18:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["Motley Crue Las Vegas residency 2027", "Motley Crue 2027 dates", "Motley Crue Carnival of Sins tickets", "Motley Crue Colosseum Caesars Palace"]

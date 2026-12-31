@@ -2,7 +2,7 @@
 title: "Supermoons 2027: Jan. 22 and Feb. 20 Full Moon Times"
 description: "Supermoons 2027 fall on Jan. 22 and Feb. 20, per NASA. Full Moon times for U.S. zones, Toronto and London, plus the eclipse on the second date."
 type: explainer
-publishedAt: "2027-01-04T16:10:00-05:00"
+publishedAt: "2027-01-01T16:10:00-05:00"
 authors: [jessica-hartwell]
 category: sky-events
 keywords: ["supermoon 2027 dates", "supermoons 2027", "january 2027 supermoon", "february 2027 supermoon"]

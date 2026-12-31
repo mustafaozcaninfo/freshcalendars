@@ -2,7 +2,7 @@
 title: "Dine Out Boston 2027: February 20 to March 7 and Menu Prices"
 description: "Dine Out Boston 2027 runs Feb. 20 to March 7. Lunch at $27, $32 or $36, dinner at $38, $46 or $55, with a 16-day date table and a printable price card."
 type: news
-publishedAt: "2027-01-08T06:10:00-05:00"
+publishedAt: "2027-01-02T15:40:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["dine out boston 2027", "dine out boston 2027 dates and prices", "boston restaurant week 2027", "dine out boston 2027 menu prices"]

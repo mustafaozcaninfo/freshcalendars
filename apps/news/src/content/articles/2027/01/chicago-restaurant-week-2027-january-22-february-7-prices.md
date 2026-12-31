@@ -2,7 +2,7 @@
 title: "Chicago Restaurant Week 2027: Jan. 22 to Feb. 7 and Prices"
 description: "Chicago Restaurant Week 2027 runs Jan. 22 to Feb. 7: brunch or lunch $30, dinner $45 or $60. Week-by-week day counts and a price card to print."
 type: news
-publishedAt: "2027-01-04T06:10:00-05:00"
+publishedAt: "2027-01-01T11:10:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["chicago restaurant week 2027", "chicago restaurant week 2027 dates", "chicago restaurant week 2027 prices"]

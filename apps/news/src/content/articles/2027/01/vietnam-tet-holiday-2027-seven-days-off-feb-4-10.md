@@ -2,7 +2,7 @@
 title: "Vietnam Tet holiday 2027: 7 days off for state staff, Feb. 4-10"
 description: "Vietnam's Tet holiday 2027 gives civil servants 7 days off, Feb. 4 to 10. See each date with its weekday, the return day and a February calendar PDF."
 type: news
-publishedAt: "2027-01-22T15:10:00-05:00"
+publishedAt: "2027-01-07T11:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["vietnam tet holiday 2027", "vietnam tet 2027 days off", "vietnam public holidays 2027", "vietnam lunar new year 2027"]

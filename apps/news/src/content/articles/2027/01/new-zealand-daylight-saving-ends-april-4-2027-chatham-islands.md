@@ -2,7 +2,7 @@
 title: "New Zealand Daylight Saving Ends April 4, 2027: Clocks Back at 3am"
 description: "New Zealand daylight saving ends Sunday, April 4, 2027, when 3 a.m. becomes 2 a.m. Chatham Islands times and the New York gap, before and after."
 type: explainer
-publishedAt: "2027-01-12T12:10:00-05:00"
+publishedAt: "2027-01-03T20:40:00-05:00"
 authors: [jessica-hartwell]
 category: time-change
 keywords: ["new zealand daylight saving 2027", "new zealand daylight saving ends 2027", "chatham islands daylight saving 2027", "nz clocks go back 2027"]

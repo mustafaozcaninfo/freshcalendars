@@ -2,7 +2,7 @@
 title: "Philadelphia Restaurant Week 2027: Jan. 24 to Feb. 6, $45 or $60"
 description: "Philadelphia Restaurant Week 2027 runs Jan. 24 to Feb. 6: dinners $45 or $60, some $20 lunches. Day counts by week and a price card to print."
 type: news
-publishedAt: "2027-01-05T07:10:00-05:00"
+publishedAt: "2027-01-01T17:40:00-05:00"
 authors: [aaron-kessler]
 category: food-menus
 keywords: ["philadelphia restaurant week 2027", "philadelphia restaurant week 2027 dates", "philadelphia restaurant week 2027 prices", "center city restaurant week 2027"]

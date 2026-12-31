@@ -2,7 +2,7 @@
 title: "Pennsylvania Trout Opening Day 2027: April 3, 9-Inch Minimum"
 description: "Pennsylvania trout opening day 2027 is Saturday, April 3. Newsrooms report a 9-inch minimum from Jan. 1. Free date sheet with the March 27 youth day."
 type: news
-publishedAt: "2027-01-12T08:10:00-05:00"
+publishedAt: "2027-01-03T18:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["pennsylvania trout opening day 2027", "pa trout season 2027", "pennsylvania trout size limit 2027", "mentored youth trout day 2027", "2027 pa fishing license"]

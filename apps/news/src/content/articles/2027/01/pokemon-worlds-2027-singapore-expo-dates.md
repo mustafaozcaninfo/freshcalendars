@@ -2,7 +2,7 @@
 title: "Pokémon Worlds 2027 Dates: Aug. 13-15 at Singapore Expo"
 description: "Pokémon World Championships 2027 run Aug. 13-15 at Singapore Expo. See each weekday, when the Singapore days begin in U.S. time, and a free planner PDF."
 type: news
-publishedAt: "2027-01-16T17:10:00-05:00"
+publishedAt: "2027-01-05T12:10:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["pokemon world championships 2027 dates", "pokemon worlds 2027", "pokemon worlds 2027 singapore", "pokemon worlds 2027 venue"]

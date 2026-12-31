@@ -2,7 +2,7 @@
 title: "Calgary Stampede 2027 Runs July 9 to 18, Parade on July 9"
 description: "Calgary Stampede 2027 runs July 9 to 18, with the parade on Friday, July 9. Entry deadline, TV coverage time by zone and all 10 days by weekday."
 type: explainer
-publishedAt: "2027-01-16T12:10:00-05:00"
+publishedAt: "2027-01-05T09:40:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["calgary stampede 2027", "calgary stampede 2027 dates", "calgary stampede 2027 parade"]

@@ -2,7 +2,7 @@
 title: "Gundam Rogue Orbit Releases March 5, 2027: Platforms and Editions"
 description: "Gundam Rogue Orbit launches Friday, March 5, 2027, on PlayStation 5, Xbox Series X|S and Steam. Four editions, reported prices and a free printable PDF."
 type: news
-publishedAt: "2027-01-20T09:10:00-05:00"
+publishedAt: "2027-01-06T11:40:00-05:00"
 authors: [jessica-hartwell]
 category: gaming-tech
 keywords: ["gundam rogue orbit release date", "gundam rogue orbit march 2027", "gundam rogue orbit platforms", "gundam rogue orbit editions", "gundam rogue orbit price"]

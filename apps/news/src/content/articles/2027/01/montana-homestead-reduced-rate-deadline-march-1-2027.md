@@ -2,7 +2,7 @@
 title: "Montana Homestead Tax Rate 2027: Apply by March 1, 2027"
 description: "The Montana homestead application deadline for 2027 is Monday, March 1. Online and mail filing, plus the refund window for late home buyers."
 type: explainer
-publishedAt: "2027-01-28T10:10:00-05:00"
+publishedAt: "2027-01-09T18:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["montana homestead application deadline 2027", "montana homestead tax rate 2027", "montana homestead reduced rate", "montana principal residence application"]

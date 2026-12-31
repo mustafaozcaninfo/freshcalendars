@@ -2,7 +2,7 @@
 title: "Cherry Blossom Festival 2027 Dates: March 20 to April 11"
 description: "Cherry Blossom Festival 2027 runs March 20 to April 11 in Washington, DC. Event dates with weekdays, parade day and the peak bloom forecast status."
 type: explainer
-publishedAt: "2027-01-11T10:10:00-05:00"
+publishedAt: "2027-01-03T14:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["cherry blossom festival 2027 dates", "National Cherry Blossom Festival 2027", "cherry blossom peak bloom 2027", "cherry blossom parade 2027"]

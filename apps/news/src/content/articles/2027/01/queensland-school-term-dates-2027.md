@@ -2,7 +2,7 @@
 title: "Queensland school term dates 2027: Term 1 starts Jan. 27"
 description: "Queensland school term dates 2027: Term 1 starts Wednesday, Jan. 27. All four terms, each holiday's length in days and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-20T17:10:00-05:00"
+publishedAt: "2027-01-06T15:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["queensland school term dates 2027", "qld school holidays 2027", "qld term dates 2027", "queensland school holidays 2027"]

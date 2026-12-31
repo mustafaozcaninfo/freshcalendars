@@ -2,7 +2,7 @@
 title: "Alabama State Holidays 2027: Mardi Gras Only in Baldwin and Mobile"
 description: "Alabama state holidays 2027 for state employees: 15 holiday dates, with Mardi Gras on Feb. 9 in two counties only. Weekday table and free PDF list."
 type: explainer
-publishedAt: "2027-01-27T10:10:00-05:00"
+publishedAt: "2027-01-09T11:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["alabama state holidays 2027", "alabama state employee holidays 2027", "alabama holidays 2027 list", "alabama mardi gras holiday 2027"]

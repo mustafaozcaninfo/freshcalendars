@@ -2,7 +2,7 @@
 title: "Libraries Closed MLK Day 2027: Chicago, LA, Seattle, Houston"
 description: "Libraries in Chicago, Los Angeles, Seattle and Houston close Jan. 18, 2027, Martin Luther King (MLK) Day, and Feb. 15. Houston adds both weekends."
 type: news
-publishedAt: "2027-01-03T14:10:00-05:00"
+publishedAt: "2027-01-01T09:10:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["are libraries open on mlk day 2027", "are libraries open on presidents day 2027", "library closed mlk day 2027", "library holiday closures 2027"]

@@ -2,7 +2,7 @@
 title: "NCLEX Fee Increase 2027: $350 in the US From February 1"
 description: "National Council Licensure Examination (NCLEX) registration is $350 in the US from Monday, Feb. 1, 2027. Canada fee, retake rule and free table."
 type: news
-publishedAt: "2027-01-05T06:10:00-05:00"
+publishedAt: "2027-01-01T17:10:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["nclex fee increase 2027", "NCLEX registration fee 2027", "NCLEX $350 fee", "NCLEX fee Canada", "NCLEX retake fee 2027"]

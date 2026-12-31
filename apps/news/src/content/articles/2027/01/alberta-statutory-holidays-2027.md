@@ -2,7 +2,7 @@
 title: "Alberta statutory holidays 2027: nine days, Family Day Feb. 15"
 description: "Alberta statutory holidays 2027: nine general holidays and four optional ones, with weekdays, 2026 dates, the gaps between them and a printable."
 type: explainer
-publishedAt: "2027-01-26T12:10:00-05:00"
+publishedAt: "2027-01-08T21:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["Alberta statutory holidays 2027", "Alberta statutory holidays 2027 list", "Alberta general holidays 2027", "Alberta stat holidays 2027", "Alberta Family Day 2027"]

@@ -2,7 +2,7 @@
 title: "CalSTRS Pay Dates 2027: January Benefit Deposits Feb. 1"
 description: "CalSTRS pay dates 2027: the January benefit deposits Feb. 1. All 12 deposit dates, Southern and Northern California columns and a free one-page PDF."
 type: explainer
-publishedAt: "2027-01-05T09:10:00-05:00"
+publishedAt: "2027-01-01T18:40:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["calstrs pay dates 2027", "calstrs direct deposit dates 2027", "calstrs payment schedule 2027"]

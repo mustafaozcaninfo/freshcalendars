@@ -2,7 +2,7 @@
 title: "Stay NJ 2027 Payment Dates: February and May Installments"
 description: "Stay NJ 2027 payment dates: the 2025 benefit is paid in February and May, days not yet announced. See maximums by income and a free one-page PDF."
 type: explainer
-publishedAt: "2027-01-05T16:10:00-05:00"
+publishedAt: "2027-01-02T06:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["stay nj payment dates 2027", "stay nj 2027", "stay nj benefit amounts 2027", "stay nj february 2027 payment"]

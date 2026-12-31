@@ -2,7 +2,7 @@
 title: "Seattle Boat Show 2027: February 5-13 Hours by Day"
 description: "Seattle Boat Show 2027 runs Feb. 5-13 at Lumen Field Event Center and Bell Harbor Marina. See indoor hours for all nine days and a free printable sheet."
 type: news
-publishedAt: "2027-01-06T14:10:00-05:00"
+publishedAt: "2027-01-02T10:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["seattle boat show 2027", "seattle boat show 2027 hours", "seattle boat show 2027 dates", "seattle boat show lumen field"]

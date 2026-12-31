@@ -2,7 +2,7 @@
 title: "Newfoundland and Labrador Paid Holidays 2027: 14 Government Dates"
 description: "Newfoundland and Labrador paid holidays 2027: all 14 government dates with weekdays, the gaps between them and a free printable year calendar."
 type: explainer
-publishedAt: "2027-01-23T15:10:00-05:00"
+publishedAt: "2027-01-07T18:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["Newfoundland and Labrador paid holidays 2027", "Newfoundland holidays 2027", "St. Patrick's Day holiday 2027", "Orangeman's Day 2027"]

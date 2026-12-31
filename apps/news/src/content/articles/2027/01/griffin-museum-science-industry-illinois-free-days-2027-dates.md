@@ -2,7 +2,7 @@
 title: "Museum of Science and Industry Free Days 2027: 26 Illinois Dates"
 description: "Museum of Science and Industry free days 2027 for Illinois residents: 26 listed dates from Jan. 11 to June 18, with weekdays and a printable PDF."
 type: explainer
-publishedAt: "2027-01-23T08:10:00-05:00"
+publishedAt: "2027-01-07T15:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["museum of science and industry illinois resident free days 2027", "museum of science and industry free days 2027", "griffin museum free days 2027"]

@@ -2,7 +2,7 @@
 title: "New Zealand Public Holidays 2027: Matariki Is Friday, June 25"
 description: "New Zealand public holidays 2027: Matariki is Friday, June 25. See all 11 national holidays, regional anniversary days and a free printable calendar."
 type: explainer
-publishedAt: "2026-12-31T16:10:00-05:00"
+publishedAt: "2026-12-31T10:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["new zealand public holidays 2027", "matariki 2027", "nz anniversary days 2027", "new zealand holidays 2027"]

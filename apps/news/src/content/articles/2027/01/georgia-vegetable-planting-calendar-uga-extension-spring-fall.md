@@ -2,7 +2,7 @@
 title: "Georgia Vegetable Planting Calendar: Fall Cutoffs July 20-Aug. 31"
 description: "Georgia vegetable planting calendar: plant tomatoes and okra by July 20, squash by Aug. 31, per University of Georgia Extension. Free printable PDF."
 type: explainer
-publishedAt: "2027-01-21T18:10:00-05:00"
+publishedAt: "2027-01-07T06:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["georgia vegetable planting calendar", "when to plant vegetables in georgia", "georgia fall planting dates", "uga vegetable garden calendar"]

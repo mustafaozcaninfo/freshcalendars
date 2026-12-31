@@ -2,7 +2,7 @@
 title: "BAH Rates 2027: Average 2.3% Increase Starting Jan. 1"
 description: "Basic Allowance for Housing (BAH) rises an average 2.3% on Jan. 1, 2027. Compare it with 4.2% for 2026 and two Charleston rates, with a free PDF."
 type: news
-publishedAt: "2027-01-27T11:10:00-05:00"
+publishedAt: "2027-01-09T12:10:00-05:00"
 authors: [aaron-kessler]
 category: money-benefits
 keywords: ["bah rates 2027 increase", "2027 BAH rates", "BAH 2027", "military housing allowance 2027"]

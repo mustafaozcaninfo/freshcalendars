@@ -2,7 +2,7 @@
 title: "Free Fishing Days 2027 by State: 4 States, June 5 to Sept. 25"
 description: "Free fishing days 2027 start June 5 in Georgia and run to Sept. 25. Dates for California, Washington and Idaho too, with a free printable."
 type: explainer
-publishedAt: "2027-01-15T10:10:00-05:00"
+publishedAt: "2027-01-04T19:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["free fishing days 2027 by state", "free fishing days 2027", "free fishing weekend 2027", "free fishing day 2027"]

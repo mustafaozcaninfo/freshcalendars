@@ -2,7 +2,7 @@
 title: "Atlantic City Boat Show 2027: Feb. 24-28, Convention Center Hours"
 description: "Atlantic City Boat Show 2027 runs Wednesday, Feb. 24, to Sunday, Feb. 28. See hours for all five days, the venue address and a printable hours sheet."
 type: news
-publishedAt: "2027-01-26T16:10:00-05:00"
+publishedAt: "2027-01-09T07:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["atlantic city boat show 2027 dates hours", "atlantic city boat show 2027", "atlantic city boat show hours", "atlantic city boat show convention center"]

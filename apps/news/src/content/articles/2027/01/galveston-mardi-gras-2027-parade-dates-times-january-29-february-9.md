@@ -2,7 +2,7 @@
 title: "Galveston Mardi Gras 2027 Parade Dates: Jan. 29 to Feb. 9"
 description: "Galveston Mardi Gras 2027 runs Jan. 29 to Feb. 9. See opening and finale parade times by time zone and get a free printable PDF to plan each parade day."
 type: news
-publishedAt: "2027-01-05T11:10:00-05:00"
+publishedAt: "2027-01-01T19:40:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["galveston mardi gras 2027", "galveston mardi gras 2027 parade schedule", "galveston mardi gras 2027 dates", "mardi gras galveston parade times"]

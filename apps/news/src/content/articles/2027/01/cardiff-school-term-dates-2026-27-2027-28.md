@@ -2,7 +2,7 @@
 title: "Cardiff school term dates 2027: February half term 8-12 February"
 description: "Cardiff school term dates for 2027: spring half term is 8 to 12 February. See the 2026-27 and 2027-28 terms, half terms and listed holidays."
 type: explainer
-publishedAt: "2027-01-23T10:10:00-05:00"
+publishedAt: "2027-01-07T16:10:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["cardiff school term dates 2026-27 and 2027-28", "cardiff half term february 2027", "cardiff school holidays 2027", "cardiff school term dates 2027-28"]

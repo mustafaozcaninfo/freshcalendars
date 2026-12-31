@@ -2,7 +2,7 @@
 title: "Palm Beach Boat Show 2027: March 17-21 Dates and Daily Hours"
 description: "Palm Beach International Boat Show 2027 runs March 17-21 in West Palm Beach. Daily hours, 41 show hours in all, 2026 ticket prices and a free PDF."
 type: explainer
-publishedAt: "2027-01-30T15:10:00-05:00"
+publishedAt: "2027-01-10T18:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["palm beach boat show 2027", "palm beach boat show 2027 hours", "palm beach boat show 2027 tickets", "palm beach international boat show 2027"]

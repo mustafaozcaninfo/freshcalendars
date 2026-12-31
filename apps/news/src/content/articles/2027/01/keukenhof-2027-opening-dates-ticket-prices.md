@@ -2,7 +2,7 @@
 title: "Keukenhof 2027 Dates: March 18 to May 9, Adults From €21 Online"
 description: "Keukenhof 2027 is open March 18 to May 9. See online and box office ticket prices, parking rates, the season by month and a free printable price sheet."
 type: news
-publishedAt: "2027-01-30T17:10:00-05:00"
+publishedAt: "2027-01-10T19:40:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["keukenhof 2027 opening dates ticket prices", "keukenhof 2027 dates", "keukenhof 2027 tickets", "keukenhof parking price"]

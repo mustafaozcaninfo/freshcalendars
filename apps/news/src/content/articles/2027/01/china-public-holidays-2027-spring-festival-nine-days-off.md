@@ -2,7 +2,7 @@
 title: "China Public Holidays 2027: Spring Festival 9 Days Off, Feb. 5-13"
 description: "China's State Council set Feb. 5-13 as the 2027 Spring Festival break. See all seven holidays, 29 days off and the five weekend workdays."
 type: news
-publishedAt: "2027-01-20T16:10:00-05:00"
+publishedAt: "2027-01-06T15:10:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["china public holidays 2027", "china spring festival holiday 2027", "china golden week 2027", "china make-up workdays 2027"]

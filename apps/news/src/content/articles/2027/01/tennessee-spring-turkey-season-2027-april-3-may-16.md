@@ -2,7 +2,7 @@
 title: "Tennessee Spring Turkey Season 2027 Dates: April 3 to May 16"
 description: "Tennessee spring turkey season 2027 runs April 3 to May 16, after a March 27-28 Young Sportsman Hunt. Weekdays, bag limit and a free printable."
 type: explainer
-publishedAt: "2027-01-31T19:10:00-05:00"
+publishedAt: "2027-01-11T11:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["tennessee spring turkey season 2027 dates", "tennessee turkey season 2027", "tennessee young sportsman turkey hunt 2027"]

@@ -2,7 +2,7 @@
 title: "Minnesota State Park Reservations Open 120 Days Ahead, 8 a.m."
 description: "Minnesota state park reservations open up to 120 days before arrival, from 8 a.m. Central. See July 4 and Labor Day 2027 booking dates, fees and a PDF."
 type: explainer
-publishedAt: "2027-01-29T08:10:00-05:00"
+publishedAt: "2027-01-10T08:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["minnesota state park reservations how far in advance", "minnesota state park camping reservations", "minnesota dnr reservations 2027", "minnesota state park 120 days"]

@@ -2,7 +2,7 @@
 title: "Wisconsin Spring Turkey Season 2027 Dates: Youth Hunt April 17-18"
 description: "Wisconsin spring turkey season 2027 opens with the April 17-18 youth hunt. Periods A to F run April 21 to June 1. Weekdays and a free printable PDF."
 type: explainer
-publishedAt: "2027-01-22T12:10:00-05:00"
+publishedAt: "2027-01-07T10:10:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["wisconsin spring turkey season 2027 dates", "wisconsin turkey season 2027", "wisconsin youth turkey hunt 2027", "wisconsin turkey periods 2027"]

@@ -2,7 +2,7 @@
 title: "Gracie Abrams Australia Tour 2027 Dates: 6 Shows From July 27"
 description: "Gracie Abrams plays Melbourne July 27, 28 and 30 and Sydney Aug. 3, 4 and 6, 2027. Venues, weekdays, ticket status and the time gap from US zones."
 type: news
-publishedAt: "2027-01-17T10:10:00-05:00"
+publishedAt: "2027-01-05T14:40:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["gracie abrams australia tour 2027 dates", "Gracie Abrams 2027 tour", "Gracie Abrams Melbourne", "Gracie Abrams Sydney"]

@@ -2,7 +2,7 @@
 title: "Texas Fall Vegetable Planting Dates by Region: Broccoli July 15-Nov. 1"
 description: "Texas fall vegetable planting dates by region: broccoli runs July 15 in Region I to Nov. 1 in Region V, per Texas A&M AgriLife. Free printable PDF."
 type: explainer
-publishedAt: "2027-01-23T09:10:00-05:00"
+publishedAt: "2027-01-07T15:40:00-05:00"
 authors: [christina-gerland]
 category: planning
 keywords: ["texas fall vegetable planting dates by region", "texas fall planting guide", "when to plant fall vegetables in texas", "texas fall garden dates"]
