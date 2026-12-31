@@ -3,6 +3,7 @@ title: "Islanders Schedule January 2027: 14 Games, 2 on TNT"
 description: "The Islanders play 14 games in January 2027, five at home, opening Jan. 2 at Seattle. Every start in ET with U.S. and Canadian TV, plus a printable."
 type: news
 publishedAt: "2026-12-18T22:50:00-05:00"
+updatedAt: "2026-12-31T01:24:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["islanders schedule january 2027", "new york islanders january 2027 games", "islanders games january 2027 tv"]
@@ -18,8 +19,8 @@ assets:
     group: nhl-2026-27
     title: "Islanders Schedule, January 2027"
     subtitle: "All 14 January games in Eastern Time, with U.S. and Canadian TV"
-    note: "Source: National Hockey League club schedule for the New York Islanders, January 2027, read Dec. 18, 2026. Times are Eastern Time (ET), converted from the feed's UTC start times. TV listings can change."
-    description: "All 14 Islanders games in January 2027 with Eastern Time start times, home or away and U.S. and Canadian TV, from the NHL schedule read Dec. 18, 2026."
+    note: "Source: National Hockey League club schedule for the New York Islanders, January 2027, read Dec. 31, 2026. Times are Eastern Time (ET), converted from the feed's UTC start times. TV listings can change."
+    description: "All 14 Islanders games in January 2027 with Eastern Time start times, home or away and U.S. and Canadian TV, from the NHL schedule read Dec. 31, 2026."
     alt: "Printable Islanders schedule for January 2027 listing 14 games with Eastern Time start times and TV channels"
     data:
       pick: "Result"
@@ -34,7 +35,7 @@ assets:
         - { start: "2027-01-17T00:00Z", title: "Islanders at Devils", detail: "Away, Newark", channel: "MSGSN2", airing: live, src: 1, quote: "NYI @ NJD startTimeUTC 2027-01-17 00:00:00Z MSGSN2 US A; MSGSN US H" }
         - { start: "2027-01-18T20:00Z", title: "Predators at Islanders", detail: "Home, afternoon", channel: "MSGSN", airing: live, src: 1, quote: "NSH @ NYI startTimeUTC 2027-01-18 20:00:00Z MSGSN US H; SCRIPPS US A" }
         - { start: "2027-01-21T00:00Z", title: "Sabres at Islanders", detail: "Home", channel: "MSGSN", airing: live, src: 1, quote: "BUF @ NYI startTimeUTC 2027-01-21 00:00:00Z MSGSN US H; MSG-B US A" }
-        - { start: "2027-01-23T00:00Z", title: "Islanders at Capitals", detail: "Away, Washington", channel: "MSGSN; TVAS (Canada)", airing: live, src: 1, quote: "NYI @ WSH startTimeUTC 2027-01-23 00:00:00Z TVAS CA N; MSGSN US A; MNMT US H" }
+        - { start: "2027-01-23T00:00Z", title: "Islanders at Capitals", detail: "Away, Washington, national TV", channel: "NHL Network, MSGSN; TVAS (Canada)", airing: live, src: 1, quote: "NYI @ WSH startTimeUTC 2027-01-23 00:00:00Z NHLN US N; TVAS CA N; MSGSN US A; MNMT US H" }
         - { start: "2027-01-24T00:30Z", title: "Kraken at Islanders", detail: "Home", channel: "MSGSN", airing: live, src: 1, quote: "SEA @ NYI startTimeUTC 2027-01-24 00:30:00Z MSGSN US H; Prime Video US A; KONG US A" }
         - { start: "2027-01-27T00:00Z", title: "Islanders at Penguins", detail: "Away, Pittsburgh", channel: "MSGSN2", airing: live, src: 1, quote: "NYI @ PIT startTimeUTC 2027-01-27 00:00:00Z MSGSN2 US A; SN-PIT US H" }
         - { start: "2027-01-28T23:30Z", title: "Islanders at Hurricanes", detail: "Away, national TV", channel: "TNT, truTV, HBO Max", airing: live, src: 1, quote: "NYI @ CAR startTimeUTC 2027-01-28 23:30:00Z TNT US N; truTV US N; HBO MAX US N" }
@@ -55,31 +56,39 @@ hero:
 downloads:
   - group: "Islanders Schedule printables"
     title: "Islanders Schedule, January 2027"
-    description: "All 14 Islanders games in January 2027 with Eastern Time start times, home or away and U.S. and Canadian TV, from the NHL schedule read Dec. 18, 2026."
+    description: "All 14 Islanders games in January 2027 with Eastern Time start times, home or away and U.S. and Canadian TV, from the NHL schedule read Dec. 31, 2026."
     preview: ../../../../assets/news/nhl-2026-27/new-york-islanders-schedule-january-2027.png
     alt: "Printable Islanders schedule for January 2027 listing 14 games with Eastern Time start times and TV channels"
     pdf: "/news/downloads/nhl-2026-27/new-york-islanders-schedule-january-2027.pdf"
     png: "/news/downloads/nhl-2026-27/new-york-islanders-schedule-january-2027.png"
     pages: 1
 summary:
-  - "The New York Islanders play 14 games in January 2027, five at UBS Arena in Elmont, N.Y. and nine away, per the National Hockey League (NHL) club schedule read Dec. 18, 2026."
+  - "The New York Islanders play 14 games in January 2027, five at UBS Arena in Elmont, N.Y. and nine away, per the National Hockey League (NHL) club schedule read Dec. 31, 2026."
   - "The month opens Sat., Jan. 2, at Seattle (10 p.m. ET) and closes Sat., Jan. 30, at Tampa Bay (7 p.m. ET)."
-  - "Two games have a national U.S. listing: Wed., Jan. 13, against Pittsburgh (TNT, HBO Max) and Thu., Jan. 28, at Carolina (TNT, truTV, HBO Max)."
+  - "Three games have a national U.S. listing: Wed., Jan. 13, against Pittsburgh (TNT, HBO Max), Fri., Jan. 22, at Washington (NHL Network) and Thu., Jan. 28, at Carolina (TNT, truTV, HBO Max)."
   - "Jan. 2, 5, 7 and 9 are four straight road games at Seattle, Vancouver, Calgary and Edmonton."
 faq:
   - q: "Which Islanders games are on national TV in January 2027?"
-    a: "Two in the U.S. feed: Wed., Jan. 13, against Pittsburgh at 7:30 p.m. ET on TNT and HBO Max, and Thu., Jan. 28, at Carolina at 6:30 p.m. ET on TNT, truTV and HBO Max."
+    a: "Three in the U.S. feed: Wed., Jan. 13, against Pittsburgh at 7:30 p.m. ET on TNT and HBO Max, Fri., Jan. 22, at Washington at 7 p.m. ET on NHL Network, and Thu., Jan. 28, at Carolina at 6:30 p.m. ET on TNT, truTV and HBO Max."
   - q: "Do the Islanders play back-to-back games in January 2027?"
     a: "Yes, two sets by our count from the feed: Fri., Jan. 15, at home against Dallas and Sat., Jan. 16, at New Jersey, then Fri., Jan. 22, at Washington and Sat., Jan. 23, at home against Seattle."
   - q: "What time are the Islanders western games in January 2027?"
-    a: "Jan. 2 at Seattle starts at 10 p.m. ET (7 p.m. Pacific Time), Jan. 5 at Vancouver at 9 p.m. ET (6 p.m. Pacific Time), Jan. 7 at Calgary at 8 p.m. ET (6 p.m. Mountain Time) and Jan. 9 at Edmonton at 3:30 p.m. ET (1:30 p.m. Mountain Time)."
+    a: "Jan. 2 at Seattle starts at 10 p.m. ET (7 p.m. in Seattle), Jan. 5 at Vancouver at 9 p.m. ET (7 p.m. in Vancouver), Jan. 7 at Calgary at 8 p.m. ET (7 p.m. in Calgary) and Jan. 9 at Edmonton at 3:30 p.m. ET (2:30 p.m. in Edmonton)."
   - q: "Can the Islanders TV listings change?"
-    a: "Yes. The feed lists broadcasters as of Dec. 18, 2026, and they can change, so check NHL.com on game day."
+    a: "Yes. The feed lists broadcasters as of Dec. 31, 2026, and they can change, so check NHL.com on game day."
 sources:
   - title: "New York Islanders club schedule, January 2027 (NHL web API)"
     url: "https://api-web.nhle.com/v1/club-schedule/NYI/month/2027-01"
     publisher: "National Hockey League"
-    date: "2026-12-18"
+    date: "2026-12-31"
+  - title: "Alberta's new time system (ABT)"
+    url: "https://www.alberta.ca/albertas-new-time-system"
+    publisher: "Government of Alberta"
+    date: "2026-12-31"
+  - title: "B.C.'s new time zone (Pacific time)"
+    url: "https://www2.gov.bc.ca/gov/content/governments/celebrating-british-columbia/daylight-saving-time"
+    publisher: "Government of British Columbia"
+    date: "2026-10-30"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -93,7 +102,7 @@ draft: false
 
 ## Islanders game times and TV for every January game
 
-The source is the NHL's club schedule feed for the Islanders, read Dec. 18, 2026. It gives each start in UTC. We converted the times to ET, which is Elmont time, and calculated the weekdays. Network names are as the feed lists them. MSGSN and MSGSN2 are the Islanders' own channels in the U.S. feed on the dates below, and the U.S. column leaves out the opponents' regional channels. Sportsnet (SN), SN1, SN+ and Télé-Diffuseurs Associés (TVA) Sports (TVAS) are Canadian networks. Turner Network Television (TNT), truTV and HBO Max carry the national games.
+The source is the NHL's club schedule feed for the Islanders, read Dec. 31, 2026. It gives each start in UTC. We converted the times to ET, which is Elmont time, and calculated the weekdays. Network names are as the feed lists them. MSGSN and MSGSN2 are the Islanders' own channels in the U.S. feed on the dates below, and the U.S. column leaves out the opponents' regional channels. Sportsnet (SN), SN1, SN+ and Télé-Diffuseurs Associés (TVA) Sports (TVAS) are Canadian networks. Turner Network Television (TNT), truTV, HBO Max and NHL Network (NHLN) carry the national games.
 
 | Date | Game | Venue | Home or away | Time (ET) | TV in the U.S. | TV in Canada |
 |---|---|---|---|---|---|---|
@@ -106,7 +115,7 @@ The source is the NHL's club schedule feed for the Islanders, read Dec. 18, 2026
 | Sat., Jan. 16 | Islanders at Devils | Prudential Center | Away | 7 p.m. | MSGSN2 | None listed |
 | Mon., Jan. 18 | Predators at Islanders | UBS Arena | Home | 3 p.m. | MSGSN | None listed |
 | Wed., Jan. 20 | Sabres at Islanders | UBS Arena | Home | 7 p.m. | MSGSN | None listed |
-| Fri., Jan. 22 | Islanders at Capitals | Capital One Arena | Away | 7 p.m. | MSGSN | TVAS |
+| Fri., Jan. 22 | Islanders at Capitals | Capital One Arena | Away | 7 p.m. | NHL Network, MSGSN | TVAS |
 | Sat., Jan. 23 | Kraken at Islanders | UBS Arena | Home | 7:30 p.m. | MSGSN | None listed |
 | Tue., Jan. 26 | Islanders at Penguins | PPG Paints Arena | Away | 7 p.m. | MSGSN2 | None listed |
 | Thu., Jan. 28 | Islanders at Hurricanes | Lenovo Center | Away | 6:30 p.m. | TNT, truTV, HBO Max | None listed |
@@ -114,15 +123,15 @@ The source is the NHL's club schedule feed for the Islanders, read Dec. 18, 2026
 
 On Jan. 5 the feed lists only a Canucks home-market channel, so no Canadian national listing is counted.
 
-## Islanders on TNT: Pittsburgh at home, Carolina on the road
+## Islanders on TNT and NHL Network: Jan. 13, 22 and 28
 
-The feed marks two Islanders games with a national U.S. listing. Wednesday, Jan. 13, is Pittsburgh at UBS Arena at 7:30 p.m. ET on TNT and HBO Max. Thursday, Jan. 28, is the Islanders at Carolina at 6:30 p.m. ET on TNT, truTV and HBO Max. The Penguins return to the schedule on Tuesday, Jan. 26, when the Islanders visit Pittsburgh; our [Penguins January schedule](/news/pittsburgh-penguins-schedule-january-2027-game-times-tv-printable/) has that game from the home side. The other 12 games show only regional listings in the U.S.
+The feed marks three Islanders games with a national U.S. listing. Wednesday, Jan. 13, is Pittsburgh at UBS Arena at 7:30 p.m. ET on TNT and HBO Max. Friday, Jan. 22, is the Islanders at Washington at 7 p.m. ET on NHL Network, with MSGSN also listed. Thursday, Jan. 28, is the Islanders at Carolina at 6:30 p.m. ET on TNT, truTV and HBO Max. The Penguins return to the schedule on Tuesday, Jan. 26, when the Islanders visit Pittsburgh; our [Penguins January schedule](/news/pittsburgh-penguins-schedule-january-2027-game-times-tv-printable/) has that game from the home side. The other 11 games show only regional listings in the U.S.
 
 In Canada, the feed gives a national listing to four games: Jan. 7 (SN1), Jan. 9 (SN and TVAS), Jan. 15 (SN+) and Jan. 22 (TVAS). The other ten have none.
 
 ## Islanders road trip through Seattle and Western Canada, Jan. 2-9
 
-The Islanders open the year with four straight road games: Saturday, Jan. 2, at Seattle, Tuesday, Jan. 5, at Vancouver, Thursday, Jan. 7, at Calgary and Saturday, Jan. 9, at Edmonton. In our conversion the starts are 10 p.m. ET (7 p.m. Pacific Time, PT), 9 p.m. ET (6 p.m. PT), 8 p.m. ET (6 p.m. Mountain Time, MT) and 3:30 p.m. ET (1:30 p.m. MT). The Jan. 2 game is the latest start of the month in ET.
+The Islanders open the year with four straight road games: Saturday, Jan. 2, at Seattle, Tuesday, Jan. 5, at Vancouver, Thursday, Jan. 7, at Calgary and Saturday, Jan. 9, at Edmonton. In ET and local time, the starts are 10 p.m. ET (7 p.m. in Seattle), 9 p.m. ET (7 p.m. in Vancouver), 8 p.m. ET (7 p.m. in Calgary) and 3:30 p.m. ET (2:30 p.m. in Edmonton). Vancouver is an hour ahead of Seattle on Jan. 5 because British Columbia stayed seven hours behind Coordinated Universal Time (UTC) instead of turning clocks back on Nov. 1, 2026, while Seattle is on standard time. Alberta did not turn back either. The Jan. 2 game is the latest start of the month in ET.
 
 The first home game is Wednesday, Jan. 13. Later road games are Jan. 16 at New Jersey in Newark (see our [Devils January schedule](/news/new-jersey-devils-schedule-january-2027-game-times-tv-printable/)), Jan. 22 at Washington, Jan. 26 at Pittsburgh, Jan. 28 at Carolina and Jan. 30 at Tampa Bay.
 
