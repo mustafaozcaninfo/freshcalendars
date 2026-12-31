@@ -21,7 +21,9 @@
   body.cr-prism .cr-dock.fc-dock-on .fs-cb--card{flex-wrap:nowrap!important;align-items:center;gap:16px!important;margin:0!important}
   body.cr-prism .cr-dock.fc-dock-on .fs-cb__price{flex-basis:auto!important;margin:0!important;font-weight:600}
 }
-.justify-end :is(a[href*="facebook.com/freshcalendars"],a[href*="pinterest.com/freshcalendarscom"]){display:grid;place-items:center;width:40px;height:40px;margin-inline:-10px}</style>
+.justify-end :is(a[href*="facebook.com/freshcalendars"],a[href*="pinterest.com/freshcalendarscom"]){display:grid;place-items:center;width:40px;height:40px;margin-inline:-10px}
+/* From 1024 px the full menu shows, but the icons only fit from about 1100: below that they pushed the page sideways. The footer keeps them. */
+@media (max-width:1159px){.justify-end :has(>a[href*="pinterest.com/freshcalendarscom"]){display:none!important}}</style>
 <script>
 /* Google Analytics 4 and Microsoft Clarity, the same property and project as freshcalendars.com/news/
    (apps/news/src/lib/analytics.ts). The queue is set up at once; both libraries load after window load

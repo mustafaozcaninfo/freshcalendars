@@ -226,3 +226,17 @@
   box.parentNode.insertBefore(c,box.nextSibling); /* a sibling, so phones can order it below the description */
 })();
 </script>
+<script>
+/* The platform builds the social links without www or the closing slash and strips a slash saved in
+   the handle, so each click went through redirects. Point them at the final address. */
+(function(){
+  var full={'https://pinterest.com/freshcalendarscom':'https://www.pinterest.com/freshcalendarscom/',
+    'https://facebook.com/freshcalendars':'https://www.facebook.com/freshcalendars/'};
+  Object.keys(full).forEach(function(u){
+    document.querySelectorAll('a[href="'+u+'"]').forEach(function(a){ a.href=full[u]; });
+    document.querySelectorAll('script[type="application/ld+json"]').forEach(function(s){
+      if(s.textContent.indexOf('"'+u+'"')>-1) s.textContent=s.textContent.split('"'+u+'"').join('"'+full[u]+'"');
+    });
+  });
+})();
+</script>
