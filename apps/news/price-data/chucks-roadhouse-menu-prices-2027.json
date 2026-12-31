@@ -1,0 +1,746 @@
+{
+ "chain": "Chuck's Roadhouse",
+ "currency": "CAD",
+ "note": "Read in a browser on Dec. 31, 2026 from https://chucksroadhouse.com/menu/, which lists one menu and names no restaurant. Prices are before tax. Calories are the figures printed beside each dish; section sides (fries, corn, coleslaw, butter) are printed separately. A null calorie figure means the menu prints none.",
+ "readings": [
+  {
+   "date": "2026-12-31",
+   "restaurant": "chucksroadhouse.com national menu",
+   "source": "https://chucksroadhouse.com/menu/",
+   "items": [
+    {
+     "section": "Lunch Express",
+     "name": "Golden Coast Grilled Cheese & Bacon",
+     "price": 9,
+     "kcal": 1000
+    },
+    {
+     "section": "Lunch Express",
+     "name": "Chicken Caesar Wrap",
+     "price": 13.99,
+     "kcal": 1340
+    },
+    {
+     "section": "Lunch Express",
+     "name": "Brewhouse Burger",
+     "price": 14.99,
+     "kcal": 1270
+    },
+    {
+     "section": "Lunch Express",
+     "name": "Harvest Salad",
+     "price": 13.99,
+     "kcal": 450
+    },
+    {
+     "section": "Lunch Express",
+     "name": "Cuban Sandwich",
+     "price": 13.99,
+     "kcal": 860
+    },
+    {
+     "section": "Lunch Express",
+     "name": "Baked Penne",
+     "price": 9,
+     "kcal": 740
+    },
+    {
+     "section": "Lunch Express",
+     "name": "Baja Fish Tacos",
+     "price": 13.99,
+     "kcal": 640
+    },
+    {
+     "section": "Lunch Express",
+     "name": "Chuck’s Toasted Club",
+     "price": 12.99,
+     "kcal": 1080
+    },
+    {
+     "section": "Appetizers",
+     "name": "Garlic Skillet Bread",
+     "price": 8.99,
+     "kcal": 1700
+    },
+    {
+     "section": "Appetizers",
+     "name": "Buffalo Chicken Quesadilla",
+     "price": 14.99,
+     "kcal": 1010
+    },
+    {
+     "section": "Appetizers",
+     "name": "Mozzarella Sticks",
+     "price": 12.99,
+     "kcal": 610
+    },
+    {
+     "section": "Appetizers",
+     "name": "Bruschetta Flatbread",
+     "price": 13.99,
+     "kcal": 240
+    },
+    {
+     "section": "Appetizers",
+     "name": "Steak Bites",
+     "price": 18.99,
+     "kcal": 570
+    },
+    {
+     "section": "Appetizers",
+     "name": "Spinach & Goat Cheese Dip",
+     "price": 14.99,
+     "kcal": 720
+    },
+    {
+     "section": "Appetizers",
+     "name": "Chuck’s Combo Platter",
+     "price": 24.99,
+     "kcal": 2440
+    },
+    {
+     "section": "Appetizers",
+     "name": "Calamari",
+     "price": 14.99,
+     "kcal": 660
+    },
+    {
+     "section": "Appetizers",
+     "name": "Chuck’s Nachos",
+     "price": 16.99,
+     "kcal": 1420
+    },
+    {
+     "section": "Appetizers",
+     "name": "Loaded Cheese Fries",
+     "price": 13.99,
+     "kcal": 1170
+    },
+    {
+     "section": "Appetizers",
+     "name": "Beast Mode Fries",
+     "price": 13.99,
+     "kcal": 1350
+    },
+    {
+     "section": "Appetizers",
+     "name": "Onion Rings",
+     "price": 11.99,
+     "kcal": 1080
+    },
+    {
+     "section": "Appetizers",
+     "name": "Chicken Wings, regular 8 pc.",
+     "price": 14.99,
+     "kcal": 1150
+    },
+    {
+     "section": "Appetizers",
+     "name": "Chicken Wings, regular 16 pc.",
+     "price": 25.99,
+     "kcal": 2300
+    },
+    {
+     "section": "Appetizers",
+     "name": "Chicken Wings, boneless 10 pc.",
+     "price": 14.99,
+     "kcal": 840
+    },
+    {
+     "section": "Appetizers",
+     "name": "Chicken Wings, boneless 20 pc.",
+     "price": 25.99,
+     "kcal": 1670
+    },
+    {
+     "section": "Appetizers",
+     "name": "Wings & Fingers Combo",
+     "price": 18.99,
+     "kcal": 1300
+    },
+    {
+     "section": "Appetizers",
+     "name": "Wings & Fries",
+     "price": 15.99,
+     "kcal": 1150
+    },
+    {
+     "section": "Appetizers",
+     "name": "Chuck’s Fingers",
+     "price": 15.99,
+     "kcal": 830
+    },
+    {
+     "section": "Appetizers",
+     "name": "Boneless Wings & Fries",
+     "price": 15.99,
+     "kcal": 840
+    },
+    {
+     "section": "Salads & Soups",
+     "name": "Chuck’s Size Caesar",
+     "price": 12.99,
+     "kcal": 890
+    },
+    {
+     "section": "Salads & Soups",
+     "name": "Caesar Salad",
+     "price": 8.99,
+     "kcal": 470
+    },
+    {
+     "section": "Salads & Soups",
+     "name": "Strawberry Pecan Salad",
+     "price": 14.99,
+     "kcal": 300
+    },
+    {
+     "section": "Salads & Soups",
+     "name": "Featured Soup",
+     "price": 5.99,
+     "kcal": "50-260"
+    },
+    {
+     "section": "Burgers",
+     "name": "Chuck’s Burger",
+     "price": 9,
+     "kcal": 690
+    },
+    {
+     "section": "Burgers",
+     "name": "Bacon Cheeseburger",
+     "price": 15.99,
+     "kcal": 840
+    },
+    {
+     "section": "Burgers",
+     "name": "Roadhouse Burger",
+     "price": 14.99,
+     "kcal": 990
+    },
+    {
+     "section": "Burgers",
+     "name": "Cheeseburger",
+     "price": 13.99,
+     "kcal": 810
+    },
+    {
+     "section": "Burgers",
+     "name": "Texas Twister",
+     "price": 16.99,
+     "kcal": 1180
+    },
+    {
+     "section": "Burgers",
+     "name": "The Big “Chuck”",
+     "price": 20.99,
+     "kcal": 1370
+    },
+    {
+     "section": "Burgers",
+     "name": "Veggie Burger",
+     "price": 15.99,
+     "kcal": 710
+    },
+    {
+     "section": "Sandwiches",
+     "name": "Nashville Hot Chicken",
+     "price": 15.99,
+     "kcal": 770
+    },
+    {
+     "section": "Sandwiches",
+     "name": "Grilled Chicken Club",
+     "price": 15.99,
+     "kcal": 620
+    },
+    {
+     "section": "Sandwiches",
+     "name": "Buffalo Chicken",
+     "price": 15.99,
+     "kcal": 680
+    },
+    {
+     "section": "Sandwiches",
+     "name": "Philly Cheese",
+     "price": 16.99,
+     "kcal": 710
+    },
+    {
+     "section": "Sandwiches",
+     "name": "Chuck’s Toasted Club",
+     "price": 12.99,
+     "kcal": 1080
+    },
+    {
+     "section": "Steaks & Lobster",
+     "name": "Top Sirloin & Lobster Tail",
+     "price": 25.99,
+     "kcal": 680
+    },
+    {
+     "section": "Steaks & Lobster",
+     "name": "Top Sirloin",
+     "price": 15,
+     "kcal": 470
+    },
+    {
+     "section": "Steaks & Lobster",
+     "name": "Porterhouse",
+     "price": 36.99,
+     "kcal": 1590
+    },
+    {
+     "section": "Steaks & Lobster",
+     "name": "Filet Mignon & Lobster Tail",
+     "price": 36.99,
+     "kcal": 690
+    },
+    {
+     "section": "Steaks & Lobster",
+     "name": "New York",
+     "price": 24.99,
+     "kcal": 680
+    },
+    {
+     "section": "Steaks & Lobster",
+     "name": "Rib-Eye",
+     "price": 27.99,
+     "kcal": 880
+    },
+    {
+     "section": "Steaks & Lobster",
+     "name": "T-Bone",
+     "price": 27.99,
+     "kcal": 1040
+    },
+    {
+     "section": "Steaks & Lobster",
+     "name": "Filet Mignon",
+     "price": 26.99,
+     "kcal": 450
+    },
+    {
+     "section": "Ribs & BBQ",
+     "name": "BBQ Back Ribs, half rack",
+     "price": 16.99,
+     "kcal": 740
+    },
+    {
+     "section": "Ribs & BBQ",
+     "name": "BBQ Back Ribs, full rack",
+     "price": 23.99,
+     "kcal": 1480
+    },
+    {
+     "section": "Ribs & BBQ",
+     "name": "Steak & Rib Combo",
+     "price": 28.99,
+     "kcal": 1210
+    },
+    {
+     "section": "Ribs & BBQ",
+     "name": "Chicken & Rib Combo",
+     "price": 20.99,
+     "kcal": 810
+    },
+    {
+     "section": "Ribs & BBQ",
+     "name": "Rib & Wing Combo",
+     "price": 20.99,
+     "kcal": 1270
+    },
+    {
+     "section": "Sizzlers",
+     "name": "Hot Honey Chicken",
+     "price": 15.99,
+     "kcal": 550
+    },
+    {
+     "section": "Sizzlers",
+     "name": "Chicken Teriyaki",
+     "price": 15.99,
+     "kcal": 360
+    },
+    {
+     "section": "Sizzlers",
+     "name": "Steak Teriyaki",
+     "price": 19.99,
+     "kcal": 680
+    },
+    {
+     "section": "Sizzlers",
+     "name": "Veggie",
+     "price": 13.99,
+     "kcal": 160
+    },
+    {
+     "section": "Roadhouse Classics",
+     "name": "Chicken Parm Pasta",
+     "price": 17.99,
+     "kcal": 1090
+    },
+    {
+     "section": "Roadhouse Classics",
+     "name": "Fish & Chips, 1 pc.",
+     "price": 16.99,
+     "kcal": 820
+    },
+    {
+     "section": "Roadhouse Classics",
+     "name": "Fish & Chips, 2 pcs.",
+     "price": 20.99,
+     "kcal": 1330
+    },
+    {
+     "section": "Lil' Chuck's",
+     "name": "Hamburger",
+     "price": 7.49,
+     "kcal": 420
+    },
+    {
+     "section": "Lil' Chuck's",
+     "name": "Cheeseburger",
+     "price": 7.49,
+     "kcal": 480
+    },
+    {
+     "section": "Lil' Chuck's",
+     "name": "Chicken Fingers",
+     "price": 7.49,
+     "kcal": 200
+    },
+    {
+     "section": "Lil' Chuck's",
+     "name": "Grilled Cheese",
+     "price": 7.49,
+     "kcal": 310
+    },
+    {
+     "section": "Lil' Chuck's",
+     "name": "Marinara Pasta",
+     "price": 7.49,
+     "kcal": 440
+    },
+    {
+     "section": "Lil' Chuck's",
+     "name": "Butter Parm Pasta",
+     "price": 7.49,
+     "kcal": 680
+    },
+    {
+     "section": "Desserts",
+     "name": "Klondike Crumble",
+     "price": 7.99,
+     "kcal": 870
+    },
+    {
+     "section": "Desserts",
+     "name": "Carrot Cake",
+     "price": 8.99,
+     "kcal": 550
+    },
+    {
+     "section": "Desserts",
+     "name": "Butter Toffee Pudding",
+     "price": 7.99,
+     "kcal": 760
+    },
+    {
+     "section": "Desserts",
+     "name": "The Buckaroo",
+     "price": 9.99,
+     "kcal": 1000
+    },
+    {
+     "section": "Early Dine",
+     "name": "Fish & Chips",
+     "price": 12.99,
+     "kcal": 820
+    },
+    {
+     "section": "Early Dine",
+     "name": "Half Rack Ribs",
+     "price": 12.99,
+     "kcal": 1330
+    },
+    {
+     "section": "Early Dine",
+     "name": "Bacon Cheeseburger",
+     "price": 12.99,
+     "kcal": 1190
+    },
+    {
+     "section": "Early Dine",
+     "name": "Chicken Teriyaki Sizzler",
+     "price": 12.99,
+     "kcal": 360
+    },
+    {
+     "section": "Early Dine",
+     "name": "Boneless Wings & Fries",
+     "price": 12.99,
+     "kcal": 1020
+    },
+    {
+     "section": "Early Dine",
+     "name": "Chuck’s Toasted Club",
+     "price": 12.99,
+     "kcal": 1080
+    },
+    {
+     "section": "Early Dine",
+     "name": "Chicken Parm Pasta",
+     "price": 12.99,
+     "kcal": 1090
+    },
+    {
+     "section": "Early Dine",
+     "name": "Top Sirloin",
+     "price": 12.99,
+     "kcal": 470
+    },
+    {
+     "section": "Early Dine dessert",
+     "name": "Butter Toffee Pudding",
+     "price": 6,
+     "kcal": 750
+    },
+    {
+     "section": "Early Dine dessert",
+     "name": "Klondike Crumble",
+     "price": 6,
+     "kcal": 870
+    },
+    {
+     "section": "Early Dine dessert",
+     "name": "Carrot Cake",
+     "price": 6,
+     "kcal": 550
+    },
+    {
+     "section": "Early Dine dessert",
+     "name": "The Buckaroo",
+     "price": 6,
+     "kcal": 1000
+    },
+    {
+     "section": "Add-ons",
+     "name": "Cheese for Garlic Skillet Bread",
+     "price": 2.99,
+     "kcal": 450
+    },
+    {
+     "section": "Add-ons",
+     "name": "Guacamole for Nachos",
+     "price": 2.99,
+     "kcal": 80
+    },
+    {
+     "section": "Add-ons",
+     "name": "Buffalo Chicken for Nachos",
+     "price": 3.99,
+     "kcal": 260
+    },
+    {
+     "section": "Add-ons",
+     "name": "Ranch or Blue Cheese for wings",
+     "price": 0.99,
+     "kcal": null
+    },
+    {
+     "section": "Add-ons",
+     "name": "Grilled Chicken for Strawberry Pecan Salad",
+     "price": 5.99,
+     "kcal": 110
+    },
+    {
+     "section": "Beverages",
+     "name": "Pop / Iced Tea",
+     "price": 3.49,
+     "kcal": "10-200"
+    },
+    {
+     "section": "Beverages",
+     "name": "Orange / Apple Juice",
+     "price": 3.49,
+     "kcal": 160
+    },
+    {
+     "section": "Beverages",
+     "name": "Hot Coffee / Tea",
+     "price": 3.49,
+     "kcal": 0
+    },
+    {
+     "section": "Beverages",
+     "name": "Sparkling Water",
+     "price": 3.99,
+     "kcal": 0
+    },
+    {
+     "section": "Beverages",
+     "name": "Bottled Water",
+     "price": 2.99,
+     "kcal": 0
+    },
+    {
+     "section": "Draught beer",
+     "name": "12oz. glass",
+     "price": 3.25,
+     "kcal": null
+    },
+    {
+     "section": "Draught beer",
+     "name": "18oz. glass",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "section": "Draught beer",
+     "name": "30oz. stein",
+     "price": 9,
+     "kcal": null
+    },
+    {
+     "section": "Draught beer",
+     "name": "54oz. pitcher",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "Bottled beer",
+     "name": "341mL domestic",
+     "price": 4.25,
+     "kcal": null
+    },
+    {
+     "section": "Bottled beer",
+     "name": "330mL-341mL imported or premium",
+     "price": 6.25,
+     "kcal": null
+    },
+    {
+     "section": "Wine",
+     "name": "6oz. glass",
+     "price": 7.99,
+     "kcal": null
+    },
+    {
+     "section": "Wine",
+     "name": "9oz. glass",
+     "price": 10.99,
+     "kcal": null
+    },
+    {
+     "section": "Wine",
+     "name": "Bottle",
+     "price": 31.99,
+     "kcal": null
+    },
+    {
+     "section": "Wine",
+     "name": "Fontanafredda Barolo (Ontario only)",
+     "price": 42.99,
+     "kcal": null
+    },
+    {
+     "section": "Wine",
+     "name": "Santa Margherita",
+     "price": 34.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Chuck’s Caesar, 22oz.",
+     "price": 8.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Chuck’s Caesar, 14oz.",
+     "price": 6.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Cosmopolitan",
+     "price": 6.49,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Chuck’s Old Fashioned",
+     "price": 8.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Negroni",
+     "price": 7.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Cactus Flower Sangria",
+     "price": 7.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Classic Martini",
+     "price": 6.49,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Salted Caramel Chocotini",
+     "price": 7.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Strawberry Mojito",
+     "price": 7.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Cool Blue",
+     "price": 6.49,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Spicy Margarita",
+     "price": 8.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Strawberry Margarita",
+     "price": 8.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Casamigos Margarita",
+     "price": 8.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Shooters, Shots & Mixed Drinks, 1oz.",
+     "price": 4.99,
+     "kcal": null
+    },
+    {
+     "section": "Cocktails and mixed drinks",
+     "name": "Casamigos Shooters, Shots & Mixed Drinks, 1oz.",
+     "price": 5.99,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}
