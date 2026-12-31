@@ -1,8 +1,9 @@
 ---
 title: "Flames Schedule January 2027: 14 Games, 8 at the Saddledome"
-description: "The Flames open January 2027 on Jan. 2 at Winnipeg, 5 p.m. MT, and play 14 games. Every game in ET and MT with Canadian and U.S. TV, plus a printable."
+description: "The Flames open January 2027 on Jan. 2 at Winnipeg, 6 p.m. Alberta Time, and play 14 games. Every game in ET and Calgary time, with TV and a printable."
 type: news
 publishedAt: "2026-12-16T22:43:00-05:00"
+updatedAt: "2026-12-30T23:28:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["flames schedule january 2027", "calgary flames january 2027 games", "flames games january 2027", "calgary flames schedule"]
@@ -11,16 +12,16 @@ assets:
   overlay: true
   kicker: "Flames January 2027 schedule"
   date: "2027-01-02"
-  card: { top: "Eight of 14 games at the Saddledome", big: "5 p.m. MT", bottom: "Sat., Jan. 2, at Winnipeg, 7 p.m. ET" }
+  card: { top: "Eight of 14 games at the Saddledome", big: "6 p.m. in Calgary", bottom: "Sat., Jan. 2, at Winnipeg, 7 p.m. ET" }
   printable:
     kit: watch-guide
     slug: calgary-flames-schedule-january-2027
     group: nhl-2026-27
     title: "Flames Schedule, January 2027"
-    subtitle: "All 14 January games in Mountain and Eastern Time, with TV"
+    subtitle: "All 14 January games with TV. Calgary time is the CT column (Alberta is at UTC-6)"
     note: "Source: National Hockey League club schedule for Calgary, January 2027, fetched Dec. 16, 2026. Times are converted from the feed's UTC start times. TV listings can change."
-    description: "All 14 Flames games in January 2027 with Mountain and Eastern Time start times, home or away and TV, from the NHL schedule fetched Dec. 16, 2026."
-    alt: "Printable Flames schedule for January 2027 listing 14 games with Mountain and Eastern Time start times and TV"
+    description: "All 14 Flames games in January 2027 with start times in four U.S. time zones, home or away and TV, from the NHL schedule fetched Dec. 16, 2026."
+    alt: "Printable Flames schedule for January 2027 listing 14 games with start times in four U.S. time zones and TV"
     data:
       pick: "Result"
       layout: table
@@ -54,24 +55,24 @@ hero:
 downloads:
   - group: "Flames Schedule printables"
     title: "Flames Schedule, January 2027"
-    description: "All 14 Flames games in January 2027 with Mountain and Eastern Time start times, home or away and TV, from the NHL schedule fetched Dec. 16, 2026."
+    description: "All 14 Flames games in January 2027 with start times in four U.S. time zones, home or away and TV, from the NHL schedule fetched Dec. 16, 2026."
     preview: ../../../../assets/news/nhl-2026-27/calgary-flames-schedule-january-2027.png
-    alt: "Printable Flames schedule for January 2027 listing 14 games with Mountain and Eastern Time start times and TV"
+    alt: "Printable Flames schedule for January 2027 listing 14 games with start times in four U.S. time zones and TV"
     pdf: "/news/downloads/nhl-2026-27/calgary-flames-schedule-january-2027.pdf"
     png: "/news/downloads/nhl-2026-27/calgary-flames-schedule-january-2027.png"
     pages: 1
 summary:
   - "The Calgary Flames play 14 games in January 2027, eight at the Scotiabank Saddledome and six on the road, per the NHL club schedule fetched Dec. 16, 2026."
-  - "The month opens Sat., Jan. 2, at Winnipeg (5 p.m. MT, 7 p.m. ET) and ends Sat., Jan. 30, against New Jersey (1:30 p.m. MT, 3:30 p.m. ET)."
+  - "The month opens Sat., Jan. 2, at Winnipeg (6 p.m. Alberta Time, 7 p.m. ET) and ends Sat., Jan. 30, against New Jersey (2:30 p.m. Alberta Time, 3:30 p.m. ET)."
   - "The Flames play six straight home games from Jan. 5 to Jan. 16, then a four-game road trip from Jan. 18 to Jan. 26."
   - "The only back-to-back is Jan. 2-3, at Winnipeg and then at St. Louis."
 faq:
   - q: "Who do the Flames play first in January 2027?"
-    a: "The Winnipeg Jets, on Saturday, Jan. 2, at Canada Life Centre. Puck drop is 7 p.m. ET (5 p.m. MT), and the feed lists Sportsnet West in Canada."
+    a: "The Winnipeg Jets, on Saturday, Jan. 2, at Canada Life Centre. Puck drop is 7 p.m. ET (6 p.m. Alberta Time), and the feed lists Sportsnet West in Canada."
   - q: "How many Flames home games are there in January 2027?"
     a: "Eight at the Scotiabank Saddledome, by our count from the feed: Jan. 5, 7, 9, 12, 14 and 16, then Jan. 28 and 30."
   - q: "When do the Flames play their last game of January 2027?"
-    a: "Saturday, Jan. 30, against the New Jersey Devils at the Saddledome, at 3:30 p.m. ET (1:30 p.m. MT), on Sportsnet in Canada."
+    a: "Saturday, Jan. 30, against the New Jersey Devils at the Saddledome, at 3:30 p.m. ET (2:30 p.m. Alberta Time), on Sportsnet in Canada."
   - q: "Why does a Flames game show a different date on some sites?"
     a: "The NHL feed gives start times in UTC, and an evening game in Canada can fall on the next UTC date. The Jan. 23 game at Montréal starts at 00:00 UTC on Jan. 24, but it is a Saturday evening game in Montréal and in Calgary. This page dates each game by its Eastern Time date."
   - q: "Can the Flames TV listings change?"
@@ -85,6 +86,10 @@ sources:
     url: "https://api-web.nhle.com/v1/club-schedule/CGY/month/2026-12"
     publisher: "National Hockey League"
     date: "2026-11-12"
+  - title: "Alberta's new time system (ABT)"
+    url: "https://www.alberta.ca/albertas-new-time-system"
+    publisher: "Government of Alberta"
+    date: "2026-12-30"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -94,32 +99,32 @@ related: [calgary-flames-schedule-december-2026-game-times-tv-printable, edmonto
 draft: false
 ---
 
-**The Calgary Flames play 14 games in January 2027, eight of them at the Scotiabank Saddledome, according to the National Hockey League (NHL) club schedule.** The month opens Saturday, Jan. 2, at Winnipeg at 7 p.m. Eastern Time (ET), which is 5 p.m. Mountain Time (MT), on Sportsnet West in Canada, and ends Saturday, Jan. 30, at home against New Jersey.
+**The Calgary Flames play 14 games in January 2027, eight of them at the Scotiabank Saddledome, according to the National Hockey League (NHL) club schedule.** The month opens Saturday, Jan. 2, at Winnipeg at 7 p.m. Eastern Time (ET), which is 6 p.m. Alberta Time, on Sportsnet West in Canada, and ends Saturday, Jan. 30, at home against New Jersey.
 
 ## Flames January 2027 game times with Canadian and U.S. TV
 
 Canadian channels include Télé-Diffuseurs Associés (TVA) Sports and Réseau des sports (RDS).
 
-| Date | Game | Time (ET) | Time (MT) | Canadian TV | TV in the U.S. |
+| Date | Game | Time (ET) | Alberta Time | Canadian TV | TV in the U.S. |
 |---|---|---|---|---|---|
-| Sat., Jan. 2 | Flames at Jets | 7 p.m. | 5 p.m. | Sportsnet West | None listed |
-| Sun., Jan. 3 | Flames at Blues | 7 p.m. | 5 p.m. | Sportsnet West | Regional channels (St. Louis) |
-| Tue., Jan. 5 | Panthers at Flames | 8 p.m. | 6 p.m. | Sportsnet One | Regional channel (Florida) |
-| Thu., Jan. 7 | Islanders at Flames | 8 p.m. | 6 p.m. | Sportsnet One | Regional channel (New York Islanders) |
-| Sat., Jan. 9 | Lightning at Flames | 3:30 p.m. | 1:30 p.m. | Sportsnet One | Regional channel (Tampa Bay) |
-| Tue., Jan. 12 | Blue Jackets at Flames | 8 p.m. | 6 p.m. | Sportsnet West | Regional channels (Columbus) |
-| Thu., Jan. 14 | Sharks at Flames | 8 p.m. | 6 p.m. | Sportsnet West | Regional channel (San Jose) |
-| Sat., Jan. 16 | Kings at Flames | 10 p.m. | 8 p.m. | Sportsnet | Regional channel (Los Angeles) |
-| Mon., Jan. 18 | Flames at Blackhawks | 8:30 p.m. | 6:30 p.m. | Sportsnet+ | Regional channel (Chicago) |
-| Thu., Jan. 21 | Flames at Blue Jackets | 7 p.m. | 5 p.m. | Sportsnet West | Regional channels (Columbus) |
-| Sat., Jan. 23 | Flames at Canadiens | 7 p.m. | 5 p.m. | Sportsnet, TVA Sports | None listed |
-| Tue., Jan. 26 | Flames at Maple Leafs | 7 p.m. | 5 p.m. | Sportsnet West, TSN4 | None listed |
-| Thu., Jan. 28 | Canadiens at Flames | 8 p.m. | 6 p.m. | Sportsnet West, TSN2, RDS | None listed |
-| Sat., Jan. 30 | Devils at Flames | 3:30 p.m. | 1:30 p.m. | Sportsnet | Regional channel (New Jersey) |
+| Sat., Jan. 2 | Flames at Jets | 7 p.m. | 6 p.m. | Sportsnet West | None listed |
+| Sun., Jan. 3 | Flames at Blues | 7 p.m. | 6 p.m. | Sportsnet West | Regional channels (St. Louis) |
+| Tue., Jan. 5 | Panthers at Flames | 8 p.m. | 7 p.m. | Sportsnet One | Regional channel (Florida) |
+| Thu., Jan. 7 | Islanders at Flames | 8 p.m. | 7 p.m. | Sportsnet One | Regional channel (New York Islanders) |
+| Sat., Jan. 9 | Lightning at Flames | 3:30 p.m. | 2:30 p.m. | Sportsnet One | Regional channel (Tampa Bay) |
+| Tue., Jan. 12 | Blue Jackets at Flames | 8 p.m. | 7 p.m. | Sportsnet West | Regional channels (Columbus) |
+| Thu., Jan. 14 | Sharks at Flames | 8 p.m. | 7 p.m. | Sportsnet West | Regional channel (San Jose) |
+| Sat., Jan. 16 | Kings at Flames | 10 p.m. | 9 p.m. | Sportsnet | Regional channel (Los Angeles) |
+| Mon., Jan. 18 | Flames at Blackhawks | 8:30 p.m. | 7:30 p.m. | Sportsnet+ | Regional channel (Chicago) |
+| Thu., Jan. 21 | Flames at Blue Jackets | 7 p.m. | 6 p.m. | Sportsnet West | Regional channels (Columbus) |
+| Sat., Jan. 23 | Flames at Canadiens | 7 p.m. | 6 p.m. | Sportsnet, TVA Sports | None listed |
+| Tue., Jan. 26 | Flames at Maple Leafs | 7 p.m. | 6 p.m. | Sportsnet West, TSN4 | None listed |
+| Thu., Jan. 28 | Canadiens at Flames | 8 p.m. | 7 p.m. | Sportsnet West, TSN2, RDS | None listed |
+| Sat., Jan. 30 | Devils at Flames | 3:30 p.m. | 2:30 p.m. | Sportsnet | Regional channel (New Jersey) |
 
 Back-to-back: Jan. 2 and 3 (Winnipeg, then St. Louis), the month's only one. Dates are the local date of each game in Eastern Time, not the UTC date the feed prints. Listings change, so check NHL.com on game day.
 
-The source is the NHL's club schedule feed for Calgary, read Dec. 16, 2026. It gives every start in UTC, so we converted the times to ET and to MT, which is Calgary time, and worked out the weekdays. Every count below is our own from the feed.
+The source is the NHL's club schedule feed for Calgary, read Dec. 16, 2026. It gives every start in UTC, so we converted the times to ET and to Calgary time, and worked out the weekdays. Alberta did not turn its clocks back on Nov. 1, 2026: the province says Alberta Time is "equivalent to UTC-6:00", so Calgary is one hour behind ET this winter, and the feed gives Calgary home games the same offset. Every count below is our own from the feed.
 
 ## Which channels show the Flames in Canada?
 
@@ -127,14 +132,14 @@ Sportsnet and its channels (Sportsnet West, Sportsnet One, Sportsnet+) carry eve
 
 ## Flames home stand at the Saddledome, Jan. 5 to Jan. 16
 
-Six games in a row at the Scotiabank Saddledome: Florida (Jan. 5), the New York Islanders (Jan. 7), Tampa Bay (Jan. 9), Columbus (Jan. 12), San Jose (Jan. 14) and Los Angeles (Jan. 16). Jan. 9 is the afternoon game, at 1:30 p.m. MT, and Jan. 16 is the late one, at 8 p.m. MT. The Flames return home for the last two games of the month, against Montréal on Jan. 28 and New Jersey on Jan. 30.
+Six games in a row at the Scotiabank Saddledome: Florida (Jan. 5), the New York Islanders (Jan. 7), Tampa Bay (Jan. 9), Columbus (Jan. 12), San Jose (Jan. 14) and Los Angeles (Jan. 16). Jan. 9 is the afternoon game, at 2:30 p.m. Alberta Time, and Jan. 16 is the late one, at 9 p.m. Alberta Time. The Flames return home for the last two games of the month, against Montréal on Jan. 28 and New Jersey on Jan. 30.
 
 Two opponents appear twice: Columbus visits on Jan. 12 and hosts the Flames at Nationwide Arena on Jan. 21, and Montréal hosts the Flames at Centre Bell on Jan. 23 before visiting Calgary on Jan. 28.
 
 ## Flames road trips and back-to-backs in January 2027
 
-- **Opening road games, Jan. 2 and 3:** Winnipeg at Canada Life Centre, then St. Louis at Enterprise Center, both at 5 p.m. MT. The December schedule ended with the Flames at home against Winnipeg on Thursday, Dec. 31, so the Jets are met twice in three days.
-- **Four-game road trip, Jan. 18 to Jan. 26:** Chicago (United Center, Jan. 18), Columbus (Jan. 21), Montréal (Jan. 23) and Toronto (Scotiabank Arena, Jan. 26). The Jan. 18 game starts at 6:30 p.m. MT, and the other three at 5 p.m. MT.
+- **Opening road games, Jan. 2 and 3:** Winnipeg at Canada Life Centre, then St. Louis at Enterprise Center, both at 6 p.m. Alberta Time. The December schedule ended with the Flames at home against Winnipeg on Thursday, Dec. 31, so the Jets are met twice in three days.
+- **Four-game road trip, Jan. 18 to Jan. 26:** Chicago (United Center, Jan. 18), Columbus (Jan. 21), Montréal (Jan. 23) and Toronto (Scotiabank Arena, Jan. 26). The Jan. 18 game starts at 7:30 p.m. Alberta Time, and the other three at 6 p.m. Alberta Time.
 - **Back-to-back:** Jan. 2 and 3 is the only one in the month.
 
 By our count, two games start in the afternoon ET (Jan. 9 and 30) and six are away from home.
@@ -145,6 +150,6 @@ The month before is in our [Flames December schedule](/news/calgary-flames-sched
 
 ## Is there a printable Flames schedule for January 2027?
 
-Yes, and it is free. The sheet, "Flames Schedule, January 2027", lists all 14 games with home or away, start times in Mountain and Eastern Time, Canadian TV and a result box. Keep it next to the [January 2027 printable calendar](/january-calendars.html) or copy the games into a [printable weekly calendar](/printable-weekly-calendar.html).
+Yes, and it is free. The sheet, "Flames Schedule, January 2027", lists all 14 games with home or away, start times in ET, Central Time (CT), Mountain Time (MT) and Pacific Time (PT), Canadian TV and a result box. Keep it next to the [January 2027 printable calendar](/january-calendars.html) or copy the games into a [printable weekly calendar](/printable-weekly-calendar.html).
 
 Confirm puck drop and channel on NHL.com before game day. Results, line-ups, tickets and radio are not part of the schedule feed and are not covered here.
