@@ -101,7 +101,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas-day/"
     label: "When is Christmas Day 2026?"
-related: [krispy-kreme-holiday-doughnuts-2026, dunkin-free-donut-friday-december-11-2026, einstein-bros-12-days-of-everything-2026-december-9-half-dozen]
+related: [krispy-kreme-holiday-doughnuts-2026, dunkin-free-donut-friday-december-11-2026, krispy-kreme-new-years-deal-2027-two-dozen-for-20-27]
 draft: false
 ---
 
