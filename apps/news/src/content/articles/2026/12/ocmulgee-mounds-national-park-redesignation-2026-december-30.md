@@ -87,7 +87,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [national-park-free-days-2027, national-parks-open-thanksgiving-2026-statue-of-liberty-alcatraz, national-parks-free-days-october-27-veterans-day-2026]
+related: [is-the-rose-parade-canceled-2027-rain-status, national-park-free-days-2027, national-parks-open-thanksgiving-2026-statue-of-liberty-alcatraz]
 draft: false
 ---
 

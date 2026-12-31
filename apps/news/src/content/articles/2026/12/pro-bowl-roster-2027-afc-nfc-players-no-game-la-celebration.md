@@ -87,7 +87,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi, super-bowl-lxi-2027-date-sofi-stadium-channel-halftime, super-bowl-lxi-week-events-2027-los-angeles-schedule]
+related: [ocmulgee-mounds-national-park-redesignation-2026-december-30, nfl-playoff-schedule-2027-wild-card-divisional-championship-super-bowl-lxi, super-bowl-lxi-2027-date-sofi-stadium-channel-halftime]
 draft: false
 ---
 
