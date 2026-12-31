@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:aee61aa1-c7f6-43de-bc0e-8ec297ef33d6",
+  "source": "Openverse",
+  "provider": "rawpixel",
+  "title": "San Francisco skyline night",
+  "page": "https://www.rawpixel.com/image/433918/free-photo-image-city-carol-highsmith-san-francisco-skyline",
+  "file": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcGQxOS0zLTEzMDI0dS5qcGc.jpg",
+  "width": 7583,
+  "height": 5917,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "thumb": "https://api.openverse.org/v1/images/aee61aa1-c7f6-43de-bc0e-8ec297ef33d6/thumb/",
+  "author": "Carol M Highsmith",
+  "ok": true,
+  "slug": "palladino-files-ronan-farrow-hbo-january-14-2027",
+  "fetchedAt": "2026-12-31T15:46:12.341Z",
+  "original": "1024×799",
+  "output": "2400×1350",
+  "cropped": false,
+  "framed": true,
+  "credit": "Photo: Carol M Highsmith / rawpixel, edited",
+  "overlay": true
+}
