@@ -1,5 +1,6 @@
 export * from "./months.js";
 export * from "./resolve.js";
+export * from "./datedLinks.js";
 export * from "./grid.js";
 export * from "./site.js";
 export * from "./urls.js";

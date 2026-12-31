@@ -25,6 +25,7 @@ zamanlanmış işler GitHub bildirim e-postasıyla gelir.
 | Her gün 05:25 | `refresh-meta`: bugün kartı, when-is tarihleri, bu hafta |
 | Ayın 1'i 06:30 (Şubat-Aralık) | `refresh`: yeni ayın PNG/PDF'leri, R2'ye yükleme |
 | 1 Eylül 08:45 | `generate-next`: gelecek yılın takvimleri |
+| 25 Aralık 05:25 | günlük `refresh-meta` siteyi yeni yıla geçirir (1 hafta erken, `docs/YEAR-ROLLOVER.md`) |
 | 1 Ocak 06:30 | `rollover` |
 | Pazartesi 07:15 | sağlık kontrolü |
 

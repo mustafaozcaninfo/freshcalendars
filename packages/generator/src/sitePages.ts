@@ -24,6 +24,7 @@ import {
   resolveHolidayYear,
   resolveMonthYear,
   resolvePlanningYear,
+  resolveFeaturedMonth,
   sundayWeekRangeLabel,
   sundayWeekStart,
   schoolYearStartYear,
@@ -1886,7 +1887,7 @@ ${faqSection(meta)}${shopBoxHtml(`when-is:${slug}`)}`;
           }),
           links: [
             { href: `/${mSlug}-calendars.html`, label: `${mName} ${y} printable`, title: `Printable ${mName} ${y} calendar` },
-            { href: hub, label: `${y} ${hubLabel}`, title: `${y} ${hubLabel} list` },
+            { href: hub, label: `${Math.max(y, resolvePlanningYear(today))} ${hubLabel}`, title: `${Math.max(y, resolvePlanningYear(today))} ${hubLabel} list` },
             { href: "/printable-weekly-calendar.html", label: "Weekly planner", title: "Printable weekly calendar" },
             { href: "/printable-calendars.html", label: `${resolvePlanningYear(today)} yearly calendar`, title: "Printable yearly calendar" },
             ...nearby.slice(0, 2).map((x) => ({ href: holidayWhenIsPath(x.slug), label: x.name, title: `When is ${x.name}?` })),
@@ -2556,7 +2557,7 @@ export function resolveEntryYear(
   monthYears: Record<number, number>,
 ): { year: number; month?: number } {
   if (entry.kind === "home") {
-    return { year: planningYear, month: today.getMonth() + 1 };
+    return resolveFeaturedMonth(today);
   }
   if (entry.year) {
     return {

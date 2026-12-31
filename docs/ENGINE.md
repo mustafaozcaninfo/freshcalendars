@@ -17,7 +17,7 @@ Package: `@freshcalendars/engine`
 
 - Mid-August onward: **January** hub → next civil year  
 - After **1 September**: **August** → next year  
-- **1 January**: planning year flip  
+- **25 December**: planning year flip, a week before 1 January (`PLANNING_LEAD_DAYS`)  
 - `refresh-evergreen` always bakes **Y and Y+1**
 
 ## URL helpers (Fresh)
