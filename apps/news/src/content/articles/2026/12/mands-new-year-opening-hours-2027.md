@@ -132,7 +132,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [whats-open-new-years-day-2027-uk, mands-christmas-opening-hours-2026-boxing-day, new-years-day-tv-2027-uk-bbc-one-bbc-two-times]
+related: [whats-open-new-years-day-2027-uk, mands-christmas-opening-hours-2026-boxing-day, halfords-new-year-opening-hours-2027]
 downloads:
   - group: "M&S New Year Opening Times 2027 printables"
     title: "M&S New Year Opening Times 2027: Seven Stores"

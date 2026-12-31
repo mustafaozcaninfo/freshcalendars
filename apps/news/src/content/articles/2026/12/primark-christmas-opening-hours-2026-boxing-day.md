@@ -181,3 +181,5 @@ Hours varied by store in 2025, so the store finder on Primark's website is the c
 ## Print the Primark Christmas hours card
 
 The printable lists Dec. 24 to Jan. 1, the London, Birmingham, Chester and Redditch 2026 listings, the 2025 figures with their sources, the Dec. 28 bank holiday, and a line to write your store's hours.
+
+For New Year, [B&M New Year opening times 2027](/news/b-and-m-new-year-opening-hours-2027/) are listed store by store for Dec. 31 to Jan. 2.
