@@ -50,6 +50,7 @@ Every tool writes its output, backups and audits to `.cache/shop/` (gitignored).
 
 **Pages and design**
 - **Own pages draw only Sections.** A page made with `POST pages` shows nothing from its `content` field. Add `heading` (tag h1) and `content` blocks with `PATCH pages/{id}/sections`. The `content-band` block did not render.
+- **Related products box under guides (Dec. 31, 2026):** `settings/article` has `related_products_skip_embedded` true and `related_products_random` false. With skip off the box repeated 8 products the guide already embeds; with it on the box shows up to 4 others from the guide's `product_category_id`. No enabled product left in that category means no box, so give a new guide a category that is live and holds more products than the guide embeds. Undo: set both back (backup `settings-article-before-box-2026-12-31.json` in the main checkout).
 - In a `products` section, `quantity` must equal the number of `custom_ids`, or the platform fills the gap with unrelated products. Heading size `large` is huge on phones; use `medium`.
 - **CSS specificity:** the theme sets many `!important` rules under `.cr-prism`. Override with `body.cr-prism ...` plus `!important`. The theme's second gradient color comes from `--cr-p2`, which we set to dark green.
 - **Template texts:** `PATCH store/texts`. Setting a text to `""` restores the default, so it cannot be used to blank a text.
