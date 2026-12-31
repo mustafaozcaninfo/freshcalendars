@@ -3,7 +3,7 @@ title: "New Year's Day TV Schedule 2027: Rose Parade at 11 a.m. ET"
 description: "New Year's Day 2027 TV by hour in ET and PT: Rose Parade at 11 a.m. ET, Rose Bowl at 8 p.m. Channels, streams and a free printable viewing sheet PDF."
 type: news
 publishedAt: "2026-12-28T04:48:00-05:00"
-updatedAt: "2026-12-28T09:23:00-05:00"
+updatedAt: "2026-12-31T11:27:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
 keywords: ["new years day tv schedule 2027", "what's on tv new years day 2027", "rose parade 2027 time channel", "new year's day 2027 bowl games tv"]
@@ -26,7 +26,7 @@ assets:
       events:
         - { start: "2027-01-01T09:00-05:00", title: "Mummers Parade, Philadelphia", detail: "Philadelphia-area TV", channel: "MeTV2, WFMZ-TV 69", airing: live, src: 3, quote: "kicks off at 9 a.m. on Friday, January 1, 2027" }
         - { start: "2027-01-01T11:00-05:00", title: "138th Rose Parade presented by Honda", detail: "NBC coverage runs to 1 p.m. ET", channel: "ABC, NBC", stream: "Peacock", airing: live, src: 1, quote: "live from Pasadena, California, on Friday, Jan. 1, 2027, at 11 a.m. ET/8 a.m. PT." }
-        - { start: "2027-01-01T12:00-05:00", title: "Cotton Bowl, CFP quarterfinal", detail: "No. 3 Notre Dame vs. No. 11 Iowa", channel: "TNT, truTV", stream: "HBO Max", airing: live, src: 8, quote: "Fri., Jan. 1 | Noon | TNT/truTV/HBO Max" }
+        - { start: "2027-01-01T12:00-05:00", title: "Cotton Bowl, CFP quarterfinal", detail: "No. 3 Notre Dame vs. No. 11 Iowa", channel: "TNT, TBS, truTV", stream: "HBO Max", airing: live, src: 13, quote: "Fri, Jan 1 | Noon | CFP Quarterfinal at the Goodyear Cotton Bowl Classic: Iowa vs. Notre Dame | TNT, TBS, truTV & HBO Max" }
         - { start: "2027-01-01T16:00-05:00", title: "Peach Bowl, CFP quarterfinal", detail: "No. 1 Georgia vs. No. 8 BYU", channel: "ABC, ESPN", airing: live, src: 8, quote: "Fri., Jan. 1 | 4 p.m. | ABC/ESPN" }
         - { start: "2027-01-01T20:00-05:00", title: "113th Rose Bowl Game presented by Prudential", detail: "CFP quarterfinal: No. 4 Wake Forest vs. No. 5 Texas", channel: "ESPN", airing: live, src: 8, quote: "Fri., Jan. 1 | 8 p.m. | ESPN" }
         - { start: "2027-01-01T21:00-05:00", title: "From Vienna: The New Year's Celebration 2027", detail: "Local times may differ", channel: "PBS", airing: delayed, src: 6, quote: "premieres Friday, January 1 at 9/8c on PBS" }
@@ -44,7 +44,7 @@ hero:
     author: "Historic American Buildings Survey (HABS), Library of Congress"
 summary:
   - "ABC shows the 138th Rose Parade live on Friday, Jan. 1, 2027, at 11 a.m. ET (8 a.m. PT); NBC and Peacock carry it from 11 a.m. to 1 p.m. ET."
-  - "The College Football Playoff (CFP) quarterfinals on Jan. 1: No. 3 Notre Dame vs. No. 11 Iowa at noon on Turner Network Television (TNT), truTV and HBO Max; No. 1 Georgia vs. No. 8 Brigham Young University (BYU) at 4 p.m. on ABC and ESPN; No. 4 Wake Forest vs. No. 5 Texas at 8 p.m. ET on ESPN in the Rose Bowl."
+  - "The College Football Playoff (CFP) quarterfinals on Jan. 1: No. 3 Notre Dame vs. No. 11 Iowa at noon on Turner Network Television (TNT), Turner Broadcasting System (TBS), truTV and HBO Max; No. 1 Georgia vs. No. 8 Brigham Young University (BYU) at 4 p.m. on ABC and ESPN; No. 4 Wake Forest vs. No. 5 Texas at 8 p.m. ET on ESPN in the Rose Bowl."
   - "PBS premieres the Vienna New Year's celebration at 9/8c, and H&I runs its Twilight Zone marathon all day."
   - "The NHL Winter Classic is not on New Year's Day: it is played Thursday, Dec. 31, in Salt Lake City."
 faq:
@@ -103,6 +103,14 @@ sources:
   - title: "Where to Watch"
     url: "https://tournamentofroses.com/where-to-watch/"
     publisher: "Tournament of Roses"
+  - title: "ESPN rings in 2027 with signature MegaCast of CFP Quarterfinal clashes, Dec. 30 & Jan. 1"
+    url: "https://espnpressroom.com/press-release/espn-rings-in-2027-with-signature-megacast-of-cfp-quarterfinal-clashes-dec-30-jan-1/"
+    publisher: "ESPN Press Room"
+    date: "2026-12-28"
+  - title: "CFP Quarterfinal Recap: Vrbo Fiesta Bowl"
+    url: "https://collegefootballplayoff.com/sports/2026/12/31/QF-fiesta-recap"
+    publisher: "College Football Playoff"
+    date: "2026-12-31"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -128,7 +136,7 @@ draft: false
 | All day | All day | A Toast to Twilight, Twilight Zone marathon (starts Dec. 31 at 8 p.m. Eastern, 7 Central) | H&I |
 | 9 a.m. | 6 a.m. | Mummers Parade (Philadelphia-area TV) | MeTV2 (WDPN-TV), Channel 69 (WFMZ-TV) |
 | 11 a.m. | 8 a.m. | 138th Rose Parade | ABC; NBC and Peacock until 1 p.m. ET |
-| noon | 9 a.m. | Cotton Bowl, College Football Playoff (CFP) quarterfinal: No. 3 Notre Dame vs. No. 11 Iowa | Turner Network Television (TNT), truTV, HBO Max |
+| noon | 9 a.m. | Cotton Bowl, College Football Playoff (CFP) quarterfinal: No. 3 Notre Dame vs. No. 11 Iowa | Turner Network Television (TNT), Turner Broadcasting System (TBS), truTV, HBO Max |
 | 4 p.m. | 1 p.m. | Peach Bowl, CFP quarterfinal: No. 1 Georgia vs. No. 8 Brigham Young University (BYU) | ABC, ESPN |
 | 8 p.m. | 5 p.m. | Rose Bowl Game, CFP quarterfinal: No. 4 Wake Forest vs. No. 5 Texas | ESPN |
 | 9 p.m. (9/8c) | Local listings | From Vienna: The New Year's Celebration 2027 | PBS |
@@ -137,7 +145,7 @@ Pacific times for the Cotton and Peach bowls are our conversion from Eastern.
 
 ## What time is the Rose Parade on TV on New Year's Day 2027?
 
-The parade is on ABC "live from Pasadena, California, on Friday, Jan. 1, 2027, at 11 a.m. ET/8 a.m. PT," ESPN Press Room announced on Dec. 23, 2026. The same release says Dolly Parton "will be posthumously honored as this year's Grand Marshal."
+The parade is on ABC "live from Pasadena, California, on Friday, Jan. 1, 2027, at 11 a.m. ET/8 a.m. PT," ESPN Press Room announced on Dec. 23, 2026. The same release says Dolly Parton "will be posthumously honored as this year's Grand Marshal." Kevin Negandhi and Hannah Storm host ABC's coverage, with John Naber reporting.
 
 NBC's coverage runs from 8 to 10 a.m. PT, which is 11 a.m. to 1 p.m. ET, with a Peacock simulcast. Al Roker and Hoda Kotb host, according to NBCUniversal.
 
@@ -147,17 +155,17 @@ The Tournament of Roses lists 2027 broadcasters that include ABC, CNN, FOX, Grea
 
 Three CFP quarterfinals are on Jan. 1:
 
-- **Cotton Bowl, noon ET, TNT, truTV and HBO Max.** No. 3 Notre Dame vs. No. 11 Iowa.
-- **Peach Bowl, 4 p.m. ET, ABC and ESPN.** No. 1 Georgia vs. No. 8 BYU.
-- **113th Rose Bowl Game presented by Prudential, 8 p.m. ET (5 p.m. PT), ESPN.** No. 4 Wake Forest vs. No. 5 Texas.
+- **Cotton Bowl, noon ET, TNT, TBS, truTV and HBO Max.** No. 3 Notre Dame vs. No. 11 Iowa. Joe Tessitore, Jesse Palmer, Kris Budden and Quint Kessenich are the commentators.
+- **Peach Bowl, 4 p.m. ET, ABC and ESPN.** No. 1 Georgia vs. No. 8 BYU, with Chris Fowler, Kirk Herbstreit, Holly Rowe and Laura Rutledge. Also: Field Pass with The Pat McAfee Show on ESPN2, Skycast+ on ESPNU, Command Center on ESPNews.
+- **113th Rose Bowl Game presented by Prudential, 8 p.m. ET (5 p.m. PT), ESPN.** No. 4 Wake Forest vs. No. 5 Texas, with Sean McDonough, Greg McElroy, Katie George and Stormy Buonantony. Also: Skycast+ on ESPN2, Command Center on ESPNU.
 
-The fourth quarterfinal, No. 2 Utah vs. No. 7 Miami in the Fiesta Bowl, is two days earlier, on Wed., Dec. 30, at 7:30 p.m. ET on TNT, truTV and HBO Max. The semifinals follow at the Orange Bowl on Thu., Jan. 14 (7:30 p.m. ET, TNT) and the Sugar Bowl on Fri., Jan. 15 (7:30 p.m. ET, ABC and ESPN). For dates, times and time zones, see our [CFP quarterfinals guide](/news/college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose/), and the rest of the day's games are on the [Jan. 1 sports on TV page](/news/sports-on-tv-today-january-1-2027/).
+In the fourth quarterfinal, the Fiesta Bowl on Wed., Dec. 30, No. 2 Utah beat No. 7 Miami 35-18 and advanced to the semifinals. The semifinals follow at the Orange Bowl on Thu., Jan. 14 (7:30 p.m. ET, TNT) and the Sugar Bowl on Fri., Jan. 15 (7:30 p.m. ET, ABC and ESPN). For dates, times and time zones, see our [CFP quarterfinals guide](/news/college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose/), and the rest of the day's games are on the [Jan. 1 sports on TV page](/news/sports-on-tv-today-january-1-2027/).
 
 Hockey fans looking for the National Hockey League (NHL) Winter Classic need to tune in a day early: the Utah Mammoth and Colorado Avalanche play it on Dec. 31 at Rice-Eccles Stadium in Salt Lake City, per NHL.com.
 
 ## Where to watch the Mummers Parade 2027
 
-Philadelphia's parade "kicks off at 9 a.m. on Friday, January 1, 2027" and ends around 7 p.m. Visit Philly and PhillyVoice list live coverage on MeTV2 (WDPN-TV) and Channel 69 (WFMZ-TV), both Philadelphia-area stations. To see it in person, follow the City of Philadelphia's route from City Hall south on Broad Street to Washington Avenue. Road closures start at 6 a.m.
+Philadelphia's parade "kicks off at 9 a.m. on Friday, January 1, 2027" and ends around 7 p.m. Visit Philly and PhillyVoice list live coverage on MeTV2 (WDPN-TV) and Channel 69 (WFMZ-TV), both Philadelphia-area stations. To see it in person, follow the City of Philadelphia's route from City Hall south on Broad Street to Washington Avenue. The City of Philadelphia says road closures start at 3 a.m. on Jan. 1 on Market Street from 15th to 21st streets and on 15th Street from Arch to Chestnut. More follow at 6 a.m., and Broad Street from South Penn Square to Washington Avenue closes at 7 a.m.
 
 ## What else is on TV on New Year's Day 2027?
 
