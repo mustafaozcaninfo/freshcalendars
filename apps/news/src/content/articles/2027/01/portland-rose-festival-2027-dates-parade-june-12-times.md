@@ -128,7 +128,7 @@ Three items were missing from the official pages checked on Dec. 30, 2026:
 - Junior Parade date for 2027
 - Street Mile start time
 
-Do not confuse the Portland event with Pasadena's. The [Rose Parade on New Year's Day 2027](/news/rose-parade-2027-date-start-time-by-time-zone-route-floatfest/) is a different event.
+Do not confuse the Portland event with Pasadena's. The [2027 Rose Parade in Pasadena, moved to Saturday, Jan. 2,](/news/rose-parade-2027-date-start-time-by-time-zone-route-floatfest/) is a different event.
 
 ## Planning a June weekend in Portland
 

@@ -95,7 +95,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [ask-italian-christmas-menu-2026, pizza-express-christmas-menu-2026, zizzi-christmas-menu-2026]
+related: [ask-italian-christmas-menu-2026, pizza-express-christmas-menu-2026, bella-italia-menu-prices-2027]
 downloads:
   - group: "Bella Italia Christmas Menu 2026 printables"
     title: "Bella Italia Christmas Menu 2026: Dates and Prices Card"

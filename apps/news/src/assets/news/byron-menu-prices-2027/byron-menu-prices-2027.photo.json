@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:702ebf92-84f0-4a32-bccc-cc4fba8cf2ea",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Cheeseburger with fries",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=82000109",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Cheeseburger_with_fries.jpg",
+  "width": 4470,
+  "height": 3078,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/702ebf92-84f0-4a32-bccc-cc4fba8cf2ea/thumb/",
+  "author": "Mark Miller",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Mark_Miller",
+  "ok": true,
+  "slug": "byron-menu-prices-2027",
+  "fetchedAt": "2027-01-01T05:49:28.868Z",
+  "original": "4470×3078",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Mark Miller / wikimedia, cropped, edited",
+  "overlay": true
+}

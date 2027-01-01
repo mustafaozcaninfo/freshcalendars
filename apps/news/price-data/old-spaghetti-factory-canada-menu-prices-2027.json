@@ -1,0 +1,1464 @@
+{
+ "chain": "The Old Spaghetti Factory (Canada)",
+ "currency": "CAD",
+ "note": "Read in a headless browser from the location pages of oldspaghettifactory.ca. One reading per price list, taken from the restaurant named first. New Westminster also lists Hunters Chicken 24.50; the Edmonton restaurants add a few dishes. The pages print no calories.",
+ "readings": [
+  {
+   "date": "2027-01-01",
+   "restaurant": "Gastown, New Westminster, Victoria, Richmond, Langley, Abbotsford, Kelowna",
+   "source": "https://oldspaghettifactory.ca/locations/gastown/",
+   "items": [
+    {
+     "name": "Garlic Cheese Toast",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Bam Bam Shrimp",
+     "price": 10.5,
+     "kcal": null
+    },
+    {
+     "name": "Steamed Mussels",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calamari Fritti",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calabrian Chili Garlic Prawns",
+     "price": 10.95,
+     "kcal": null
+    },
+    {
+     "name": "Crispy Mozzarella Triangles",
+     "price": 11.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Wings",
+     "price": 13.95,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders",
+     "price": 10.95,
+     "kcal": null
+    },
+    {
+     "name": "Parmesan Sweet Potato Fries",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Penne with Chicken",
+     "price": 20.95,
+     "kcal": null
+    },
+    {
+     "name": "Lasagna",
+     "price": 21.25,
+     "kcal": null
+    },
+    {
+     "name": "Linguine with Clams",
+     "price": 19.75,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Alfredo with Mushroom and Mascarpone Cheese Ravioli",
+     "price": 23.25,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Fettuccine Alfredo",
+     "price": 22.95,
+     "kcal": null
+    },
+    {
+     "name": "Manicotti",
+     "price": 20.95,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro",
+     "price": 19.75,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Linguine Marinara",
+     "price": 21.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Parmigiana",
+     "price": 24.5,
+     "kcal": null
+    },
+    {
+     "name": "Roasted Garlic Grilled Chicken",
+     "price": 24.5,
+     "kcal": null
+    },
+    {
+     "name": "Baby Back Ribs",
+     "price": 27.25,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak",
+     "price": 32.95,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meatballs",
+     "price": 20.25,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with IMPOSSIBLE™ Meatballs",
+     "price": 22.25,
+     "kcal": null
+    },
+    {
+     "name": "Mushroom Alfredo Spaghetti",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "name": "The Manager’s Favourite",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Browned Butter and Mizithra Cheese",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meat Sauce",
+     "price": 17.75,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Spicy Meat Sauce",
+     "price": 17.75,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Marinara Sauce",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "name": "Pot-Pourri Spaghetti with Meat, Mizithra Cheese and Marinara Sauce",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "name": "Hot and Crispy Chicken Club",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Lasagna",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Manicotti",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "name": "Braised Beef Dip au Jus",
+     "price": 18.75,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak Sandwich",
+     "price": 23.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders & Fries",
+     "price": 17.95,
+     "kcal": null
+    },
+    {
+     "name": "Soup and Salad",
+     "price": 14.75,
+     "kcal": null
+    },
+    {
+     "name": "The Ultimate Cheesecake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Chocolate Layer Cake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Tiramisu",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "name": "Dubai Chocolate Crunch Bar",
+     "price": 7.95,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "restaurant": "Whistler, Banff",
+   "source": "https://oldspaghettifactory.ca/locations/whistler/",
+   "items": [
+    {
+     "name": "Garlic Cheese Toast",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Bam Bam Shrimp",
+     "price": 10.5,
+     "kcal": null
+    },
+    {
+     "name": "Steamed Mussels",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calamari Fritti",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calabrian Chili Garlic Prawns",
+     "price": 10.95,
+     "kcal": null
+    },
+    {
+     "name": "Crispy Mozzarella Triangles",
+     "price": 11.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Wings",
+     "price": 13.95,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders",
+     "price": 10.95,
+     "kcal": null
+    },
+    {
+     "name": "Parmesan Sweet Potato Fries",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad",
+     "price": 16.25,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad",
+     "price": 16.25,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine",
+     "price": 20.25,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Penne with Chicken",
+     "price": 21.95,
+     "kcal": null
+    },
+    {
+     "name": "Lasagna",
+     "price": 21.95,
+     "kcal": null
+    },
+    {
+     "name": "Linguine with Clams",
+     "price": 20.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Alfredo with Mushroom and Mascarpone Cheese Ravioli",
+     "price": 23.75,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Fettuccine Alfredo",
+     "price": 23.25,
+     "kcal": null
+    },
+    {
+     "name": "Manicotti",
+     "price": 21.75,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro",
+     "price": 20.5,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Linguine Marinara",
+     "price": 21.75,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Parmigiana",
+     "price": 25.75,
+     "kcal": null
+    },
+    {
+     "name": "Roasted Garlic Grilled Chicken",
+     "price": 25.75,
+     "kcal": null
+    },
+    {
+     "name": "Baby Back Ribs",
+     "price": 27.25,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak",
+     "price": 33.75,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meatballs",
+     "price": 20.75,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with IMPOSSIBLE™ Meatballs",
+     "price": 22.75,
+     "kcal": null
+    },
+    {
+     "name": "Mushroom Alfredo Spaghetti",
+     "price": 19.45,
+     "kcal": null
+    },
+    {
+     "name": "The Manager’s Favourite",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Browned Butter and Mizithra Cheese",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meat Sauce",
+     "price": 18.25,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Spicy Meat Sauce",
+     "price": 18.25,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Marinara Sauce",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "name": "Pot-Pourri Spaghetti with Meat, Mizithra Cheese and Marinara Sauce",
+     "price": 18.75,
+     "kcal": null
+    },
+    {
+     "name": "The Ultimate Cheesecake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Chocolate Layer Cake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Tiramisu",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "name": "Dubai Chocolate Crunch Bar",
+     "price": 7.95,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "restaurant": "Calgary, Edmonton Downtown, West Edmonton Mall",
+   "source": "https://oldspaghettifactory.ca/locations/calgary/",
+   "items": [
+    {
+     "name": "Garlic Cheese Toast",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Bam Bam Shrimp",
+     "price": 10.5,
+     "kcal": null
+    },
+    {
+     "name": "Steamed Mussels",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calamari Fritti",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calabrian Chili Garlic Prawns",
+     "price": 10.95,
+     "kcal": null
+    },
+    {
+     "name": "Crispy Mozzarella Triangles",
+     "price": 11.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Wings",
+     "price": 13.95,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders",
+     "price": 10.95,
+     "kcal": null
+    },
+    {
+     "name": "Parmesan Sweet Potato Fries",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine",
+     "price": 18.75,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Penne with Chicken",
+     "price": 20.25,
+     "kcal": null
+    },
+    {
+     "name": "Lasagna",
+     "price": 20.5,
+     "kcal": null
+    },
+    {
+     "name": "Linguine with Clams",
+     "price": 19.25,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Alfredo with Mushroom and Mascarpone Cheese Ravioli",
+     "price": 22.45,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo",
+     "price": 17.95,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Fettuccine Alfredo",
+     "price": 21.95,
+     "kcal": null
+    },
+    {
+     "name": "Manicotti",
+     "price": 20.5,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Linguine Marinara",
+     "price": 20.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Parmigiana",
+     "price": 23.5,
+     "kcal": null
+    },
+    {
+     "name": "Roasted Garlic Grilled Chicken",
+     "price": 23.5,
+     "kcal": null
+    },
+    {
+     "name": "Baby Back Ribs",
+     "price": 26.95,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak",
+     "price": 32.75,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meatballs",
+     "price": 19.75,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with IMPOSSIBLE™ Meatballs",
+     "price": 21.5,
+     "kcal": null
+    },
+    {
+     "name": "Mushroom Alfredo Spaghetti",
+     "price": 17.75,
+     "kcal": null
+    },
+    {
+     "name": "The Manager’s Favourite",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Browned Butter and Mizithra Cheese",
+     "price": 17.75,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meat Sauce",
+     "price": 16.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Spicy Meat Sauce",
+     "price": 16.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Marinara Sauce",
+     "price": 15.25,
+     "kcal": null
+    },
+    {
+     "name": "Pot-Pourri Spaghetti with Meat, Mizithra Cheese and Marinara Sauce",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "name": "Hot and Crispy Chicken Club",
+     "price": 17.75,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Lasagna",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Manicotti",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "name": "Braised Beef Dip au Jus",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak Sandwich",
+     "price": 23.25,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders & Fries",
+     "price": 16.75,
+     "kcal": null
+    },
+    {
+     "name": "Soup and Salad",
+     "price": 13.75,
+     "kcal": null
+    },
+    {
+     "name": "The Ultimate Cheesecake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Chocolate Layer Cake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Tiramisu",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "name": "Dubai Chocolate Crunch Bar",
+     "price": 7.95,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "restaurant": "Saskatoon",
+   "source": "https://oldspaghettifactory.ca/locations/saskatoon/",
+   "items": [
+    {
+     "name": "Garlic Cheese Toast",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Bam Bam Shrimp",
+     "price": 10.5,
+     "kcal": null
+    },
+    {
+     "name": "Steamed Mussels",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calamari Fritti",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calabrian Chili Garlic Prawns",
+     "price": 10.95,
+     "kcal": null
+    },
+    {
+     "name": "Crispy Mozzarella Triangles",
+     "price": 11.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Wings",
+     "price": 13.95,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders",
+     "price": 11.25,
+     "kcal": null
+    },
+    {
+     "name": "Parmesan Sweet Potato Fries",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine",
+     "price": 19.25,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Penne with Chicken",
+     "price": 21.5,
+     "kcal": null
+    },
+    {
+     "name": "Lasagna",
+     "price": 21.25,
+     "kcal": null
+    },
+    {
+     "name": "Linguine with Clams",
+     "price": 20.25,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Alfredo with Mushroom and Mascarpone Cheese Ravioli",
+     "price": 23.75,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Fettuccine Alfredo",
+     "price": 22.95,
+     "kcal": null
+    },
+    {
+     "name": "Manicotti",
+     "price": 21.25,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro",
+     "price": 19.95,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Linguine Marinara",
+     "price": 20.95,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Parmigiana",
+     "price": 24.5,
+     "kcal": null
+    },
+    {
+     "name": "Roasted Garlic Grilled Chicken",
+     "price": 24.5,
+     "kcal": null
+    },
+    {
+     "name": "Baby Back Ribs",
+     "price": 27.5,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak",
+     "price": 32.75,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meatballs",
+     "price": 21.25,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with IMPOSSIBLE™ Meatballs",
+     "price": 22.5,
+     "kcal": null
+    },
+    {
+     "name": "Mushroom Alfredo Spaghetti",
+     "price": 17.95,
+     "kcal": null
+    },
+    {
+     "name": "The Manager’s Favourite",
+     "price": 18.25,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Browned Butter and Mizithra Cheese",
+     "price": 18.25,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meat Sauce",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Spicy Meat Sauce",
+     "price": 17.5,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Marinara Sauce",
+     "price": 16.25,
+     "kcal": null
+    },
+    {
+     "name": "Pot-Pourri Spaghetti with Meat, Mizithra Cheese and Marinara Sauce",
+     "price": 18.25,
+     "kcal": null
+    },
+    {
+     "name": "Hot and Crispy Chicken Club",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Spaghetti",
+     "price": 15.25,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Lasagna",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Manicotti",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Tortellini Pomodoro",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "name": "Braised Beef Dip au Jus",
+     "price": 19.5,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak Sandwich",
+     "price": 24.25,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders & Fries",
+     "price": 17.95,
+     "kcal": null
+    },
+    {
+     "name": "Soup and Salad",
+     "price": 14.75,
+     "kcal": null
+    },
+    {
+     "name": "The Ultimate Cheesecake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Chocolate Layer Cake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Tiramisu",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "name": "Dubai Chocolate Crunch Bar",
+     "price": 7.95,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "restaurant": "Winnipeg",
+   "source": "https://oldspaghettifactory.ca/locations/winnipeg/",
+   "items": [
+    {
+     "name": "Garlic Cheese Toast",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Bam Bam Shrimp",
+     "price": 10.5,
+     "kcal": null
+    },
+    {
+     "name": "Steamed Mussels",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calamari Fritti",
+     "price": 12.5,
+     "kcal": null
+    },
+    {
+     "name": "Calabrian Chili Garlic Prawns",
+     "price": 10.95,
+     "kcal": null
+    },
+    {
+     "name": "Crispy Mozzarella Triangles",
+     "price": 11.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Wings",
+     "price": 13.95,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders",
+     "price": 11.25,
+     "kcal": null
+    },
+    {
+     "name": "Parmesan Sweet Potato Fries",
+     "price": 9.75,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad",
+     "price": 15.25,
+     "kcal": null
+    },
+    {
+     "name": "Caesar Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad",
+     "price": 15.25,
+     "kcal": null
+    },
+    {
+     "name": "Cranberry Goat Cheese Spinach Salad (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "name": "Pesto Linguine (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Penne with Chicken",
+     "price": 19.95,
+     "kcal": null
+    },
+    {
+     "name": "Lasagna",
+     "price": 20.25,
+     "kcal": null
+    },
+    {
+     "name": "Linguine with Clams",
+     "price": 19.75,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Alfredo with Mushroom and Mascarpone Cheese Ravioli",
+     "price": 22.75,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo",
+     "price": 18.5,
+     "kcal": null
+    },
+    {
+     "name": "Fettuccine Alfredo (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Fettuccine Alfredo",
+     "price": 21.95,
+     "kcal": null
+    },
+    {
+     "name": "Manicotti",
+     "price": 20.25,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro",
+     "price": 18.95,
+     "kcal": null
+    },
+    {
+     "name": "Tortellini Pomodoro (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Linguine Marinara",
+     "price": 19.75,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Parmigiana",
+     "price": 22.95,
+     "kcal": null
+    },
+    {
+     "name": "Roasted Garlic Grilled Chicken",
+     "price": 22.95,
+     "kcal": null
+    },
+    {
+     "name": "Baby Back Ribs",
+     "price": 26.75,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak",
+     "price": 31.95,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak (add-on)",
+     "price": 3.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meatballs",
+     "price": 19.75,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with IMPOSSIBLE™ Meatballs",
+     "price": 21.5,
+     "kcal": null
+    },
+    {
+     "name": "Mushroom Alfredo Spaghetti",
+     "price": 16.95,
+     "kcal": null
+    },
+    {
+     "name": "The Manager’s Favourite",
+     "price": 16.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Browned Butter and Mizithra Cheese",
+     "price": 17.25,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meat Sauce",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Spicy Meat Sauce",
+     "price": 15.95,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Marinara Sauce",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "name": "Pot-Pourri Spaghetti with Meat, Mizithra Cheese and Marinara Sauce",
+     "price": 16.95,
+     "kcal": null
+    },
+    {
+     "name": "Hot and Crispy Chicken Club",
+     "price": 17.95,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Spaghetti",
+     "price": 14.95,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Lasagna",
+     "price": 15.25,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Manicotti",
+     "price": 15.25,
+     "kcal": null
+    },
+    {
+     "name": "Lunch Size Tortellini Pomodoro",
+     "price": 15.25,
+     "kcal": null
+    },
+    {
+     "name": "Braised Beef Dip au Jus",
+     "price": 18.75,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak Sandwich",
+     "price": 23.5,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Tenders & Fries",
+     "price": 17.75,
+     "kcal": null
+    },
+    {
+     "name": "Soup and Salad",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "name": "The Ultimate Cheesecake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Chocolate Layer Cake",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "name": "Tiramisu",
+     "price": 8.95,
+     "kcal": null
+    },
+    {
+     "name": "Dubai Chocolate Crunch Bar",
+     "price": 7.95,
+     "kcal": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "restaurant": "Toronto",
+   "source": "https://oldspaghettifactory.ca/locations/toronto/",
+   "items": [
+    {
+     "name": "Garlic Cheese Toast",
+     "price": 13.0,
+     "kcal": null
+    },
+    {
+     "name": "Bruschetta",
+     "price": 14.0,
+     "kcal": null
+    },
+    {
+     "name": "Risotto Balls",
+     "price": 15.0,
+     "kcal": null
+    },
+    {
+     "name": "Bam Bam Shrimp",
+     "price": 16.0,
+     "kcal": null
+    },
+    {
+     "name": "Provolone Sticks",
+     "price": 14.0,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Dippers",
+     "price": 15.0,
+     "kcal": null
+    },
+    {
+     "name": "Grilled Chicken Caesar Salad",
+     "price": 26.0,
+     "kcal": null
+    },
+    {
+     "name": "Esplanade Salad",
+     "price": 21.0,
+     "kcal": null
+    },
+    {
+     "name": "Esplanade Salad (add-on)",
+     "price": 8.0,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Alfredo with Mushroom and Mascarpone Cheese Ravioli",
+     "price": 35.0,
+     "kcal": null
+    },
+    {
+     "name": "Goat Cheese Agnolotti",
+     "price": 31.0,
+     "kcal": null
+    },
+    {
+     "name": "Goat Cheese Agnolotti (add-on)",
+     "price": 4.0,
+     "kcal": null
+    },
+    {
+     "name": "Factory Ravioli",
+     "price": 31.0,
+     "kcal": null
+    },
+    {
+     "name": "Factory Ravioli (add-on)",
+     "price": 4.0,
+     "kcal": null
+    },
+    {
+     "name": "Seafood Linguine",
+     "price": 37.0,
+     "kcal": null
+    },
+    {
+     "name": "Penne Arrabiata with Sausage",
+     "price": 31.0,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Fettuccine Alfredo",
+     "price": 31.0,
+     "kcal": null
+    },
+    {
+     "name": "Cheese Tortellini",
+     "price": 30.0,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meatballs",
+     "price": 30.0,
+     "kcal": null
+    },
+    {
+     "name": "Impossible™ Spaghetti and Meatballs",
+     "price": 30.0,
+     "kcal": null
+    },
+    {
+     "name": "The Manager’s Favourite",
+     "price": 28.0,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Meat Sauce",
+     "price": 27.0,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Spicy Meat Sauce",
+     "price": 27.0,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Marinara Sauce",
+     "price": 26.0,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Browned Butter and Mizithra Cheese",
+     "price": 28.0,
+     "kcal": null
+    },
+    {
+     "name": "Spaghetti with Mushroom Tarragon Sauce",
+     "price": 27.0,
+     "kcal": null
+    },
+    {
+     "name": "Tuscan Lasagna",
+     "price": 32.0,
+     "kcal": null
+    },
+    {
+     "name": "Baked Manicotti",
+     "price": 30.0,
+     "kcal": null
+    },
+    {
+     "name": "Lasagna",
+     "price": 32.0,
+     "kcal": null
+    },
+    {
+     "name": "Chicken Parmigiana",
+     "price": 35.0,
+     "kcal": null
+    },
+    {
+     "name": "New York Steak",
+     "price": 43.0,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}

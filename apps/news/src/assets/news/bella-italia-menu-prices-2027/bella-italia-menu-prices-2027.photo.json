@@ -1,0 +1,22 @@
+{
+  "ref": "openverse:25bec974-931a-46a9-b81f-9a3bbc7bf06a",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Pizza Margherita stu spivack",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=64311081",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Pizza_Margherita_stu_spivack.jpg",
+  "width": 3008,
+  "height": 2000,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/25bec974-931a-46a9-b81f-9a3bbc7bf06a/thumb/",
+  "author": "stu_spivack",
+  "ok": true,
+  "slug": "bella-italia-menu-prices-2027",
+  "fetchedAt": "2027-01-01T05:48:57.072Z",
+  "original": "3008×2000",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: stu_spivack / wikimedia, cropped, edited",
+  "overlay": true
+}

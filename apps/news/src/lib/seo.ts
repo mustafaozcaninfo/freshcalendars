@@ -2,6 +2,7 @@
  * Article <head> tags and JSON-LD @graph (docs/NEWS-ROADMAP.md §1.2, §1.3).
  * Pure functions on plain data so they can be unit-tested without Astro.
  */
+import { SOCIAL_PROFILES } from "@freshcalendars/site-chrome";
 import { NEWS_NAME, PUBLISHER, SITE_ORIGIN, TRUST_PAGES, absNewsUrl } from "./site.ts";
 
 export const ORG_ID = `${SITE_ORIGIN}/#organization`;
@@ -160,6 +161,8 @@ function organizationNode(): Record<string, unknown> {
     },
     // Where readers and Google reach the newsroom; the contact page is the one the footer links.
     contactPoint: { "@type": "ContactPoint", contactType: "editorial", email: PUBLISHER.email, url: `${SITE_ORIGIN}/page/contact/`, availableLanguage: "en" },
+    // The publisher's own profiles, the same list the footer links (site-chrome SOCIAL_PROFILES).
+    sameAs: SOCIAL_PROFILES.map(([, url]) => url),
   };
   // Trust pages are referenced only once they are published (N8) — no links to 404s.
   for (const [prop, path] of Object.entries(TRUST_PAGES)) {

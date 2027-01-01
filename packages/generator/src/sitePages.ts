@@ -63,6 +63,7 @@ import {
   iconHtml,
   THEME_BOOT_HTML,
   NOT_FOUND_JS,
+  SOCIAL_PROFILES,
 } from "@freshcalendars/site-chrome";
 import { brandHeadLinks, writeBrandIcons } from "./brandIcons.js";
 import { TOOLS_JS, countdownPath, hasCountdown, toolPages } from "./toolPages.js";
@@ -214,6 +215,7 @@ function metaTags(meta: SeoMeta, opts: { howTo?: boolean } = {}): string {
         width: 512,
         height: 512,
       },
+      sameAs: SOCIAL_PROFILES.map(([, url]) => url),
     },
     // No SearchAction: the site has no search page for it to point at.
   };

@@ -1,0 +1,1965 @@
+{
+ "chain": "Bella Italia",
+ "currency": "GBP",
+ "note": "Read in a headless browser on Jan. 1, 2027 from the Main Menu on each restaurant's own menu page (the page's schema.org Menu data, which matches the visible prices). Drinks, desserts, kids and event menus were not read. A null price is a choice shown without its own price.",
+ "readings": [
+  {
+   "date": "2027-01-01",
+   "restaurant": "Bella Italia London Cranbourn Street, Main Menu",
+   "source": "https://www.bellaitalia.co.uk/restaurants/london/cranbourn-street/menu",
+   "items": [
+    {
+     "section": "Main Menu > Festive Specials",
+     "name": "Pigs in Blankets",
+     "price": 5.49,
+     "kcal": 420
+    },
+    {
+     "section": "Main Menu > Festive Specials",
+     "name": "Christmas Loaded Fries",
+     "price": 7.59,
+     "kcal": 728
+    },
+    {
+     "section": "Main Menu > Festive Specials > Christmas Carbonara",
+     "name": "Christmas Carbonara",
+     "price": 19.49,
+     "kcal": 1139
+    },
+    {
+     "section": "Main Menu > Festive Specials > Truffle & Pumpkin Ravioli",
+     "name": "Truffle and Pumpkin Ravioli",
+     "price": 19.49,
+     "kcal": 747
+    },
+    {
+     "section": "Main Menu > Festive Specials > Christmas Camembert",
+     "name": "Christmas Camembert",
+     "price": 19.99,
+     "kcal": 1270
+    },
+    {
+     "section": "Main Menu > Starters",
+     "name": "Mozzarella Sticks",
+     "price": 8.29,
+     "kcal": 496
+    },
+    {
+     "section": "Main Menu > Starters",
+     "name": "Calamari",
+     "price": 9.69,
+     "kcal": 432
+    },
+    {
+     "section": "Main Menu > Starters",
+     "name": "Caprese Salad",
+     "price": 8.49,
+     "kcal": 384
+    },
+    {
+     "section": "Main Menu > Starters",
+     "name": "Green Olives",
+     "price": 5.49,
+     "kcal": 284
+    },
+    {
+     "section": "Main Menu > Starters > Cheesy Dough Ball Stack",
+     "name": "Small Cheesy Ball Dough Stack",
+     "price": 8.59,
+     "kcal": 503
+    },
+    {
+     "section": "Main Menu > Starters > Cheesy Dough Ball Stack",
+     "name": "Large Cheesy Ball Dough Stack",
+     "price": 13.49,
+     "kcal": 856
+    },
+    {
+     "section": "Main Menu > Starters > King Prawns",
+     "name": "King Prawns",
+     "price": 9.99,
+     "kcal": 431
+    },
+    {
+     "section": "Main Menu > Starters > King Prawns",
+     "name": "King Prawns (Gluten-Free)",
+     "price": 9.99,
+     "kcal": 363
+    },
+    {
+     "section": "Main Menu > Starters > Mushroom Al-Forno",
+     "name": "Mushroom Al-Forno",
+     "price": 8.89,
+     "kcal": 509
+    },
+    {
+     "section": "Main Menu > Starters > Mushroom Al-Forno",
+     "name": "Mushroom Al-Forno (Gluten-Free)",
+     "price": 8.89,
+     "kcal": 432
+    },
+    {
+     "section": "Main Menu > Starters > Tomato Bruschetta",
+     "name": "Tomato Bruschetta",
+     "price": 8.19,
+     "kcal": 310
+    },
+    {
+     "section": "Main Menu > Starters > Tomato Bruschetta",
+     "name": "Tomato Bruschetta (Gluten-Free)",
+     "price": 8.19,
+     "kcal": 305
+    },
+    {
+     "section": "Main Menu > Starters > Tomato Bruschetta > Add for £1:",
+     "name": "- Fresh Torn Mozzarella",
+     "price": null,
+     "kcal": 130
+    },
+    {
+     "section": "Main Menu > Starters > Garlic Flatbread",
+     "name": "Garlic Flatbread",
+     "price": 7.49,
+     "kcal": 452
+    },
+    {
+     "section": "Main Menu > Starters > Garlic Flatbread",
+     "name": "Garlic Flatbread (Vegan)",
+     "price": 7.49,
+     "kcal": 381
+    },
+    {
+     "section": "Main Menu > Starters > Garlic Flatbread",
+     "name": "Garlic Flatbread (Gluten-Free)",
+     "price": 7.49,
+     "kcal": 421
+    },
+    {
+     "section": "Main Menu > Starters > Mozzarella & Garlic Flatbread",
+     "name": "Mozzarella and Garlic Flatbread",
+     "price": 8.39,
+     "kcal": 531
+    },
+    {
+     "section": "Main Menu > Starters > Mozzarella & Garlic Flatbread",
+     "name": "Mozzarella & Garlic Flatbread (Vegan)",
+     "price": 8.39,
+     "kcal": 493
+    },
+    {
+     "section": "Main Menu > Starters > Mozzarella & Garlic Flatbread",
+     "name": "Mozzarella & Garlic Flatbread (Gluten-Free)",
+     "price": 8.39,
+     "kcal": 500
+    },
+    {
+     "section": "Main Menu > Starters > Caramelised Onion Flatbread",
+     "name": "Caramelised Onion Flatbread",
+     "price": 8.59,
+     "kcal": 624
+    },
+    {
+     "section": "Main Menu > Starters > Caramelised Onion Flatbread",
+     "name": "Caramelised Onion Flatbread (Gluten-Free)",
+     "price": 8.59,
+     "kcal": 609
+    },
+    {
+     "section": "Main Menu > Starters > Crispy Chicken Fries",
+     "name": "Small Crispy Chicken Fries",
+     "price": 8.99,
+     "kcal": 415
+    },
+    {
+     "section": "Main Menu > Starters > Crispy Chicken Fries",
+     "name": "Large Crispy Chicken Fries",
+     "price": 13.49,
+     "kcal": 644
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Spicy Sausage",
+     "price": 18.19,
+     "kcal": 927
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Goats' Cheese",
+     "price": 18.39,
+     "kcal": 676
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Spinach and Ricotta Cannelloni",
+     "price": 17.99,
+     "kcal": 555
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Lasagne",
+     "price": 17.99,
+     "kcal": 590
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Beef & Red Wine Tortellini",
+     "price": 20.39,
+     "kcal": 746
+    },
+    {
+     "section": "Main Menu > Pastas > Carbonara",
+     "name": "Carbonara",
+     "price": 17.49,
+     "kcal": 883
+    },
+    {
+     "section": "Main Menu > Pastas > Carbonara > Add tender pulled chicken for extra indulgence:",
+     "name": "- Pulled Chicken",
+     "price": 2.79,
+     "kcal": 62
+    },
+    {
+     "section": "Main Menu > Pastas > Premium Carbonara",
+     "name": "Signature Carbonara",
+     "price": 20.29,
+     "kcal": 1161
+    },
+    {
+     "section": "Main Menu > Pastas > Premium Carbonara > Add tender pulled chicken for extra indulgence:",
+     "name": "- Pulled Chicken",
+     "price": 2.79,
+     "kcal": 62
+    },
+    {
+     "section": "Main Menu > Pastas > Pomodoro Mozzarella",
+     "name": "Pomodoro Mozzarella",
+     "price": 14.29,
+     "kcal": 700
+    },
+    {
+     "section": "Main Menu > Pastas > Pomodoro Mozzarella",
+     "name": "Pomodoro Mozzarella (Vegan)",
+     "price": 14.29,
+     "kcal": 674
+    },
+    {
+     "section": "Main Menu > Pastas > Pomodoro Mozzarella",
+     "name": "Pomodoro Mozzarella (Gluten-Free)",
+     "price": 14.29,
+     "kcal": 594
+    },
+    {
+     "section": "Main Menu > Pastas > Pomodoro Mozzarella",
+     "name": "Pomodoro Mozzarella (Vegan & Gluten-Free)",
+     "price": 14.29,
+     "kcal": 553
+    },
+    {
+     "section": "Main Menu > Pastas > Bolognese",
+     "name": "Bolognese",
+     "price": 16.49,
+     "kcal": 769
+    },
+    {
+     "section": "Main Menu > Pastas > Bolognese",
+     "name": "Bolognese (Gluten-Free)",
+     "price": 16.49,
+     "kcal": 610
+    },
+    {
+     "section": "Main Menu > Pastas > Premium Bolognese",
+     "name": "Signature Bolognese",
+     "price": 19.19,
+     "kcal": 798
+    },
+    {
+     "section": "Main Menu > Pastas > Lentil Ragu",
+     "name": "Lentil Ragù",
+     "price": 15.99,
+     "kcal": 819
+    },
+    {
+     "section": "Main Menu > Pastas > Lentil Ragu",
+     "name": "Lentil Ragù (Gluten-Free)",
+     "price": 15.99,
+     "kcal": 660
+    },
+    {
+     "section": "Main Menu > Pastas > Gamberoni",
+     "name": "Gamberoni",
+     "price": 19.49,
+     "kcal": 844
+    },
+    {
+     "section": "Main Menu > Pastas > Gamberoni",
+     "name": "Gamberoni (Gluten-Free)",
+     "price": 19.49,
+     "kcal": 678
+    },
+    {
+     "section": "Main Menu > Pastas > Pollo Cacciatore",
+     "name": "Pollo Cacciatore",
+     "price": 18.39,
+     "kcal": 699
+    },
+    {
+     "section": "Main Menu > Pastas > Pollo Cacciatore",
+     "name": "Pollo Cacciatore (Gluten-Free)",
+     "price": 18.39,
+     "kcal": 700
+    },
+    {
+     "section": "Main Menu > Pastas > Marco Polo",
+     "name": "Marco Polo",
+     "price": 20.39,
+     "kcal": 997
+    },
+    {
+     "section": "Main Menu > Pastas > Marco Polo",
+     "name": "Marco Polo (Gluten-Free)",
+     "price": 20.39,
+     "kcal": 973
+    },
+    {
+     "section": "Main Menu > Pastas > Premium Lasagne",
+     "name": "Signature Lasagne",
+     "price": 19.99,
+     "kcal": 665
+    },
+    {
+     "section": "Main Menu > Pastas > Pollo Funghi",
+     "name": "Pollo Funghi",
+     "price": 17.69,
+     "kcal": 756
+    },
+    {
+     "section": "Main Menu > Pastas > Pollo Funghi",
+     "name": "Pollo Funghi (Gluten-Free)",
+     "price": 17.69,
+     "kcal": 732
+    },
+    {
+     "section": "Main Menu > Pastas > Mushroom Risotto",
+     "name": "Mushroom Risotto",
+     "price": 17.49,
+     "kcal": 906
+    },
+    {
+     "section": "Main Menu > Pastas > Mushroom Risotto > Add:",
+     "name": "- Pulled Chicken",
+     "price": 2.79,
+     "kcal": 62
+    },
+    {
+     "section": "Main Menu > Pastas > Mushroom Risotto > Add:",
+     "name": "- Pancetta",
+     "price": 2.49,
+     "kcal": 115
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Carbonara",
+     "price": 18.49,
+     "kcal": 1111
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Signature Carbonara",
+     "price": 21.29,
+     "kcal": 1389
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Pomodoro Mozzarella",
+     "price": 15.29,
+     "kcal": 965
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Bolognese",
+     "price": 17.49,
+     "kcal": 997
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Signature Bolognese",
+     "price": 20.19,
+     "kcal": 1025
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Lentil Ragu",
+     "price": 16.99,
+     "kcal": 1046
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Pollo Cacciatore",
+     "price": 18.19,
+     "kcal": 1073
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Marco Polo",
+     "price": 21.39,
+     "kcal": 1359
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Gamberoni",
+     "price": 20.49,
+     "kcal": 1072
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Pasta Funghi",
+     "price": 18.69,
+     "kcal": 1119
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Spicy Sausage",
+     "price": 19.19,
+     "kcal": 1192
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "BBQ Double Chicken",
+     "price": 19.29,
+     "kcal": 1165
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "Meat Feast",
+     "price": 18.99,
+     "kcal": 1223
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "Spicy Pulled Beef",
+     "price": 18.99,
+     "kcal": 1132
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "Ultimate Calzone",
+     "price": 19.89,
+     "kcal": 1215
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "Veggie Calzone",
+     "price": 18.39,
+     "kcal": 1069
+    },
+    {
+     "section": "Main Menu > Pizzas > Upgrade your pizza for 50p",
+     "name": "Garlic Butter Crust",
+     "price": 0.5,
+     "kcal": 182
+    },
+    {
+     "section": "Main Menu > Pizzas > Upgrade your pizza for 50p",
+     "name": "Roquito Hot Honey Drizzle",
+     "price": 0.5,
+     "kcal": 46
+    },
+    {
+     "section": "Main Menu > Pizzas > Margherita Pizza",
+     "name": "Margherita",
+     "price": 14.49,
+     "kcal": 839
+    },
+    {
+     "section": "Main Menu > Pizzas > Margherita Pizza",
+     "name": "Margherita (Vegan)",
+     "price": 14.49,
+     "kcal": 763
+    },
+    {
+     "section": "Main Menu > Pizzas > Margherita Pizza",
+     "name": "Margherita (Gluten-Free)",
+     "price": 14.49,
+     "kcal": 778
+    },
+    {
+     "section": "Main Menu > Pizzas > Margherita Pizza",
+     "name": "Margherita (Vegan and Gluten-Free)",
+     "price": 14.49,
+     "kcal": 702
+    },
+    {
+     "section": "Main Menu > Pizzas > Pepperoni Pizza",
+     "name": "Pepperoni",
+     "price": 16.49,
+     "kcal": 1007
+    },
+    {
+     "section": "Main Menu > Pizzas > Pepperoni Pizza",
+     "name": "Pepperoni (Gluten-Free)",
+     "price": 16.49,
+     "kcal": 946
+    },
+    {
+     "section": "Main Menu > Pizzas > Pepperoni Pizza > Fancy more pepperoni?",
+     "name": "- Pepperoni",
+     "price": 2,
+     "kcal": 268
+    },
+    {
+     "section": "Main Menu > Pizzas > Chicken, Mushroom and Ham Pizza",
+     "name": "Chicken, Mushroom and Ham",
+     "price": 17.69,
+     "kcal": 998
+    },
+    {
+     "section": "Main Menu > Pizzas > Chicken, Mushroom and Ham Pizza",
+     "name": "Chicken, Mushroom and Ham (Gluten-Free)",
+     "price": 17.69,
+     "kcal": 835
+    },
+    {
+     "section": "Main Menu > Pizzas > Vegetariana Pizza",
+     "name": "Vegetariana",
+     "price": 16.29,
+     "kcal": 889
+    },
+    {
+     "section": "Main Menu > Pizzas > Vegetariana Pizza",
+     "name": "Vegetariana (Vegan)",
+     "price": 16.29,
+     "kcal": 944
+    },
+    {
+     "section": "Main Menu > Pizzas > Vegetariana Pizza",
+     "name": "Vegetariana (Gluten-Free)",
+     "price": 16.29,
+     "kcal": 828
+    },
+    {
+     "section": "Main Menu > Pizzas > Spicy Sausage and Chicken",
+     "name": "Spicy Sausage and Chicken",
+     "price": 18.89,
+     "kcal": 1240
+    },
+    {
+     "section": "Main Menu > Pizzas > Spicy Sausage and Chicken",
+     "name": "Spicy Sausage and Chicken (Gluten-Free)",
+     "price": 18.89,
+     "kcal": 1179
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Spicy 'Nduja Sausage",
+     "price": 2.79,
+     "kcal": 197
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Ham",
+     "price": 2.79,
+     "kcal": 71
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Pulled Chicken",
+     "price": 2.79,
+     "kcal": 62
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Pancetta",
+     "price": 2.49,
+     "kcal": 115
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Pepperoni",
+     "price": 2.79,
+     "kcal": 268
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Meatballs",
+     "price": 2.79,
+     "kcal": 263
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Fresh Torn Mozzarella",
+     "price": 2.79,
+     "kcal": 130
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Grated Mozzarella",
+     "price": 2.79,
+     "kcal": 132
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Goat's Cheese",
+     "price": 2.79,
+     "kcal": 67
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Pulled Pork",
+     "price": 2.79,
+     "kcal": 188
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 1.25 each > Choose from:",
+     "name": "- Mushrooms",
+     "price": 1.25,
+     "kcal": 10
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 1.25 each > Choose from:",
+     "name": "- Red Onions",
+     "price": 1.25,
+     "kcal": 47
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 1.25 each > Choose from:",
+     "name": "- Chilli Pearls",
+     "price": 1.25,
+     "kcal": 54
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 1.25 each > Choose from:",
+     "name": "- Red Pepper",
+     "price": 1.25,
+     "kcal": 56
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Garlic & Herb",
+     "price": 0.75,
+     "kcal": 187
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Buffalo Hot Sauce",
+     "price": 0.75,
+     "kcal": 18
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Hickory BBQ",
+     "price": 0.75,
+     "kcal": 116
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Blue Cheese",
+     "price": 0.75,
+     "kcal": 230
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Ranch Dressing",
+     "price": 0.75,
+     "kcal": 257
+    },
+    {
+     "section": "Main Menu > Go Lighter",
+     "name": "Half BBQ Double Chicken Pizza",
+     "price": 19.29,
+     "kcal": 725
+    },
+    {
+     "section": "Main Menu > Go Lighter",
+     "name": "Half Meat Feast Pizza",
+     "price": 18.99,
+     "kcal": 636
+    },
+    {
+     "section": "Main Menu > Go Lighter",
+     "name": "Half Pulled Beef Pizza",
+     "price": 18.99,
+     "kcal": 709
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Margherita Pizza",
+     "name": "Half Margherita Pizza",
+     "price": 14.49,
+     "kcal": 600
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Margherita Pizza",
+     "name": "Half Margherita Pizza (Gluten Free)",
+     "price": 14.49,
+     "kcal": 531
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Margherita Pizza",
+     "name": "Half Margherita Pizza (Vegan)",
+     "price": 14.49,
+     "kcal": 614
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Margherita Pizza",
+     "name": "Half Margherita Pizza (Vegan & Gluten-Free)",
+     "price": 14.49,
+     "kcal": 493
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Pepperoni Pizza",
+     "name": "Half Pepperoni Pizza",
+     "price": 16.49,
+     "kcal": 646
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Pepperoni Pizza",
+     "name": "Half Pepperoni Pizza (Gluten-Free)",
+     "price": 16.49,
+     "kcal": 616
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Chicken, Ham and Mushroom Pizza",
+     "name": "Half Chicken, Ham and Mushroom Pizza",
+     "price": 17.69,
+     "kcal": 590
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Chicken, Ham and Mushroom Pizza",
+     "name": "Half Chicken, Ham and Mushroom Pizza (Gluten-Free)",
+     "price": 17.69,
+     "kcal": 560
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Vegetariana Pizza",
+     "name": "Half Vegetariana Pizza",
+     "price": 16.29,
+     "kcal": 563
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Vegetariana Pizza",
+     "name": "Half Vegetariana Pizza (Gluten-Free)",
+     "price": 16.29,
+     "kcal": 556
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Vegetariana Pizza",
+     "name": "Half Vegetariana Pizza (Vegan)",
+     "price": 16.29,
+     "kcal": 615
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Vegetariana Pizza",
+     "name": "Half Vegetarian Pizza (Vegan & Gluten-Free)",
+     "price": 16.29,
+     "kcal": 584
+    },
+    {
+     "section": "Main Menu > Go Lighter > Spicy Sausage and Chicken",
+     "name": "Half Spicy Sausage and Chicken Pizza",
+     "price": 18.89,
+     "kcal": 630
+    },
+    {
+     "section": "Main Menu > Go Lighter > Spicy Sausage and Chicken",
+     "name": "Half Pollo Piccante Pizza (Gluten-Free)",
+     "price": 18.89,
+     "kcal": 751
+    },
+    {
+     "section": "Main Menu > Something Different",
+     "name": "Seabass",
+     "price": 19.89,
+     "kcal": 491
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs",
+     "name": "Full Rack BBQ Ribs",
+     "price": 23.49,
+     "kcal": 698
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs > Served with your choice of:",
+     "name": "Fries",
+     "price": null,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs > Served with your choice of:",
+     "name": "Fries (Vegan & Gluten-Free)",
+     "price": null,
+     "kcal": 289
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs > Served with your choice of:",
+     "name": "Mixed Salad",
+     "price": null,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs > Upgrade:",
+     "name": "Sweet Potato Fries",
+     "price": 1,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger",
+     "name": "Cheeseburger",
+     "price": 18.39,
+     "kcal": 962
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Served with your choice of:",
+     "name": "Fries",
+     "price": null,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Served with your choice of:",
+     "name": "Fries (Vegan & Gluten-Free)",
+     "price": null,
+     "kcal": 289
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Served with your choice of:",
+     "name": "Mixed Salad",
+     "price": null,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Upgrade:",
+     "name": "Sweet Potato Fries",
+     "price": 1,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Add:",
+     "name": "- Extra Patty",
+     "price": 3.5,
+     "kcal": 427
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Add:",
+     "name": "- Pulled Beef",
+     "price": 2.49,
+     "kcal": 77
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger",
+     "name": "Buttermilk Chicken Burger",
+     "price": 17.79,
+     "kcal": 941
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger > Served with your choice of:",
+     "name": "Fries",
+     "price": null,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger > Served with your choice of:",
+     "name": "Fries (Vegan & Gluten-Free)",
+     "price": null,
+     "kcal": 289
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger > Served with your choice of:",
+     "name": "Mixed Salad",
+     "price": null,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger > Upgrade:",
+     "name": "Sweet Potato Fries",
+     "price": 1,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese",
+     "name": "Chicken Milanese",
+     "price": 19.29,
+     "kcal": 729
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese > Served with your choice of:",
+     "name": "Fries",
+     "price": null,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese > Served with your choice of:",
+     "name": "Tomato Spaghetti",
+     "price": null,
+     "kcal": 279
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese > Served with your choice of:",
+     "name": "Mixed Salad",
+     "price": null,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese > Upgrade:",
+     "name": "Sweet Potato Fries",
+     "price": 1,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Caesar Salad",
+     "name": "Chicken Caesar Salad",
+     "price": 16.99,
+     "kcal": 688
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Caesar Salad",
+     "name": "Chicken Caesar Salad (Gluten-Free)",
+     "price": 16.99,
+     "kcal": 566
+    },
+    {
+     "section": "Main Menu > Something Different > Seasonal Garden Salad",
+     "name": "Seasonal Garden Salad",
+     "price": 15.49,
+     "kcal": 420
+    },
+    {
+     "section": "Main Menu > Something Different > Seasonal Garden Salad > Add grilled chicken breast for an extra protein boost:",
+     "name": "Grilled Chicken Breast",
+     "price": 2.79,
+     "kcal": 277
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Bella House Fries",
+     "price": 6.49,
+     "kcal": 523
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Courgette Fries",
+     "price": 5.49,
+     "kcal": 323
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Mini Mac & Cheese",
+     "price": 5.79,
+     "kcal": 427
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Mixed Salad",
+     "price": 4.99,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Sweet Potato Fries",
+     "price": 6.49,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Garlic Ciabatta Wedges",
+     "price": 4.99,
+     "kcal": 366
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Bacon, Cheese and Onion Loaded Fries",
+     "price": 7.49,
+     "kcal": 751
+    },
+    {
+     "section": "Main Menu > Sides > Fries",
+     "name": "Fries",
+     "price": 5.49,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Sides > Fries",
+     "name": "Fries (Vegan & Gluten-Free)",
+     "price": 5.49,
+     "kcal": 289
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "restaurant": "Bella Italia Leicester Meridian, Main Menu",
+   "source": "https://www.bellaitalia.co.uk/restaurants/leicester/meridian/menu",
+   "items": [
+    {
+     "section": "Main Menu > Festive Specials",
+     "name": "Pigs in Blankets",
+     "price": 4.99,
+     "kcal": 420
+    },
+    {
+     "section": "Main Menu > Festive Specials",
+     "name": "Christmas Loaded Fries",
+     "price": 6.99,
+     "kcal": 728
+    },
+    {
+     "section": "Main Menu > Festive Specials > Christmas Carbonara",
+     "name": "Christmas Carbonara",
+     "price": 18.49,
+     "kcal": 1139
+    },
+    {
+     "section": "Main Menu > Festive Specials > Truffle & Pumpkin Ravioli",
+     "name": "Truffle and Pumpkin Ravioli",
+     "price": 18.49,
+     "kcal": 747
+    },
+    {
+     "section": "Main Menu > Festive Specials > Christmas Camembert",
+     "name": "Christmas Camembert",
+     "price": 18.99,
+     "kcal": 1270
+    },
+    {
+     "section": "Main Menu > Starters",
+     "name": "Mozzarella Sticks",
+     "price": 7.89,
+     "kcal": 496
+    },
+    {
+     "section": "Main Menu > Starters",
+     "name": "Calamari",
+     "price": 8.99,
+     "kcal": 432
+    },
+    {
+     "section": "Main Menu > Starters",
+     "name": "Caprese Salad",
+     "price": 7.99,
+     "kcal": 384
+    },
+    {
+     "section": "Main Menu > Starters",
+     "name": "Green Olives",
+     "price": 4.99,
+     "kcal": 284
+    },
+    {
+     "section": "Main Menu > Starters > Cheesy Dough Ball Stack",
+     "name": "Small Cheesy Ball Dough Stack",
+     "price": 7.99,
+     "kcal": 503
+    },
+    {
+     "section": "Main Menu > Starters > Cheesy Dough Ball Stack",
+     "name": "Large Cheesy Ball Dough Stack",
+     "price": 12.99,
+     "kcal": 856
+    },
+    {
+     "section": "Main Menu > Starters > King Prawns",
+     "name": "King Prawns",
+     "price": 9.29,
+     "kcal": 431
+    },
+    {
+     "section": "Main Menu > Starters > King Prawns",
+     "name": "King Prawns (Gluten-Free)",
+     "price": 9.29,
+     "kcal": 363
+    },
+    {
+     "section": "Main Menu > Starters > Mushroom Al-Forno",
+     "name": "Mushroom Al-Forno",
+     "price": 8.19,
+     "kcal": 509
+    },
+    {
+     "section": "Main Menu > Starters > Mushroom Al-Forno",
+     "name": "Mushroom Al-Forno (Gluten-Free)",
+     "price": 8.19,
+     "kcal": 432
+    },
+    {
+     "section": "Main Menu > Starters > Tomato Bruschetta",
+     "name": "Tomato Bruschetta",
+     "price": 7.69,
+     "kcal": 310
+    },
+    {
+     "section": "Main Menu > Starters > Tomato Bruschetta",
+     "name": "Tomato Bruschetta (Gluten-Free)",
+     "price": 7.69,
+     "kcal": 305
+    },
+    {
+     "section": "Main Menu > Starters > Tomato Bruschetta > Add for £1:",
+     "name": "- Fresh Torn Mozzarella",
+     "price": null,
+     "kcal": 130
+    },
+    {
+     "section": "Main Menu > Starters > Garlic Flatbread",
+     "name": "Garlic Flatbread",
+     "price": 6.99,
+     "kcal": 452
+    },
+    {
+     "section": "Main Menu > Starters > Garlic Flatbread",
+     "name": "Garlic Flatbread (Vegan)",
+     "price": 6.99,
+     "kcal": 381
+    },
+    {
+     "section": "Main Menu > Starters > Garlic Flatbread",
+     "name": "Garlic Flatbread (Gluten-Free)",
+     "price": 6.99,
+     "kcal": 421
+    },
+    {
+     "section": "Main Menu > Starters > Mozzarella & Garlic Flatbread",
+     "name": "Mozzarella and Garlic Flatbread",
+     "price": 7.99,
+     "kcal": 531
+    },
+    {
+     "section": "Main Menu > Starters > Mozzarella & Garlic Flatbread",
+     "name": "Mozzarella & Garlic Flatbread (Vegan)",
+     "price": 7.99,
+     "kcal": 493
+    },
+    {
+     "section": "Main Menu > Starters > Mozzarella & Garlic Flatbread",
+     "name": "Mozzarella & Garlic Flatbread (Gluten-Free)",
+     "price": 7.99,
+     "kcal": 500
+    },
+    {
+     "section": "Main Menu > Starters > Caramelised Onion Flatbread",
+     "name": "Caramelised Onion Flatbread",
+     "price": 8.19,
+     "kcal": 624
+    },
+    {
+     "section": "Main Menu > Starters > Caramelised Onion Flatbread",
+     "name": "Caramelised Onion Flatbread (Gluten-Free)",
+     "price": 8.19,
+     "kcal": 609
+    },
+    {
+     "section": "Main Menu > Starters > Crispy Chicken Fries",
+     "name": "Small Crispy Chicken Fries",
+     "price": 8.49,
+     "kcal": 415
+    },
+    {
+     "section": "Main Menu > Starters > Crispy Chicken Fries",
+     "name": "Large Crispy Chicken Fries",
+     "price": 12.99,
+     "kcal": 644
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Spicy Sausage",
+     "price": 17.19,
+     "kcal": 927
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Goats' Cheese",
+     "price": 17.39,
+     "kcal": 676
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Spinach and Ricotta Cannelloni",
+     "price": 16.99,
+     "kcal": 555
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Lasagne",
+     "price": 16.99,
+     "kcal": 590
+    },
+    {
+     "section": "Main Menu > Pastas",
+     "name": "Beef & Red Wine Tortellini",
+     "price": 19.39,
+     "kcal": 746
+    },
+    {
+     "section": "Main Menu > Pastas > Carbonara",
+     "name": "Carbonara",
+     "price": 16.49,
+     "kcal": 883
+    },
+    {
+     "section": "Main Menu > Pastas > Carbonara > Add tender pulled chicken for extra indulgence:",
+     "name": "- Pulled Chicken",
+     "price": 2.49,
+     "kcal": 62
+    },
+    {
+     "section": "Main Menu > Pastas > Premium Carbonara",
+     "name": "Signature Carbonara",
+     "price": 19.29,
+     "kcal": 1161
+    },
+    {
+     "section": "Main Menu > Pastas > Premium Carbonara > Add tender pulled chicken for extra indulgence:",
+     "name": "- Pulled Chicken",
+     "price": 2.49,
+     "kcal": 62
+    },
+    {
+     "section": "Main Menu > Pastas > Pomodoro Mozzarella",
+     "name": "Pomodoro Mozzarella",
+     "price": 13.29,
+     "kcal": 700
+    },
+    {
+     "section": "Main Menu > Pastas > Pomodoro Mozzarella",
+     "name": "Pomodoro Mozzarella (Vegan)",
+     "price": 13.29,
+     "kcal": 674
+    },
+    {
+     "section": "Main Menu > Pastas > Pomodoro Mozzarella",
+     "name": "Pomodoro Mozzarella (Gluten-Free)",
+     "price": 13.29,
+     "kcal": 594
+    },
+    {
+     "section": "Main Menu > Pastas > Pomodoro Mozzarella",
+     "name": "Pomodoro Mozzarella (Vegan & Gluten-Free)",
+     "price": 13.29,
+     "kcal": 553
+    },
+    {
+     "section": "Main Menu > Pastas > Bolognese",
+     "name": "Bolognese",
+     "price": 15.49,
+     "kcal": 769
+    },
+    {
+     "section": "Main Menu > Pastas > Bolognese",
+     "name": "Bolognese (Gluten-Free)",
+     "price": 15.49,
+     "kcal": 610
+    },
+    {
+     "section": "Main Menu > Pastas > Premium Bolognese",
+     "name": "Signature Bolognese",
+     "price": 18.19,
+     "kcal": 798
+    },
+    {
+     "section": "Main Menu > Pastas > Lentil Ragu",
+     "name": "Lentil Ragù",
+     "price": 14.99,
+     "kcal": 819
+    },
+    {
+     "section": "Main Menu > Pastas > Lentil Ragu",
+     "name": "Lentil Ragù (Gluten-Free)",
+     "price": 14.99,
+     "kcal": 660
+    },
+    {
+     "section": "Main Menu > Pastas > Gamberoni",
+     "name": "Gamberoni",
+     "price": 18.49,
+     "kcal": 844
+    },
+    {
+     "section": "Main Menu > Pastas > Gamberoni",
+     "name": "Gamberoni (Gluten-Free)",
+     "price": 18.49,
+     "kcal": 678
+    },
+    {
+     "section": "Main Menu > Pastas > Pollo Cacciatore",
+     "name": "Pollo Cacciatore",
+     "price": 17.39,
+     "kcal": 699
+    },
+    {
+     "section": "Main Menu > Pastas > Pollo Cacciatore",
+     "name": "Pollo Cacciatore (Gluten-Free)",
+     "price": 17.39,
+     "kcal": 700
+    },
+    {
+     "section": "Main Menu > Pastas > Marco Polo",
+     "name": "Marco Polo",
+     "price": 19.39,
+     "kcal": 997
+    },
+    {
+     "section": "Main Menu > Pastas > Marco Polo",
+     "name": "Marco Polo (Gluten-Free)",
+     "price": 19.39,
+     "kcal": 973
+    },
+    {
+     "section": "Main Menu > Pastas > Premium Lasagne",
+     "name": "Signature Lasagne",
+     "price": 18.99,
+     "kcal": 665
+    },
+    {
+     "section": "Main Menu > Pastas > Pollo Funghi",
+     "name": "Pollo Funghi",
+     "price": 16.59,
+     "kcal": 756
+    },
+    {
+     "section": "Main Menu > Pastas > Pollo Funghi",
+     "name": "Pollo Funghi (Gluten-Free)",
+     "price": 16.59,
+     "kcal": 732
+    },
+    {
+     "section": "Main Menu > Pastas > Mushroom Risotto",
+     "name": "Mushroom Risotto",
+     "price": 16.49,
+     "kcal": 906
+    },
+    {
+     "section": "Main Menu > Pastas > Mushroom Risotto > Add:",
+     "name": "- Pulled Chicken",
+     "price": 2.49,
+     "kcal": 62
+    },
+    {
+     "section": "Main Menu > Pastas > Mushroom Risotto > Add:",
+     "name": "- Pancetta",
+     "price": 2.29,
+     "kcal": 115
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Carbonara",
+     "price": 17.49,
+     "kcal": 1111
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Signature Carbonara",
+     "price": 20.29,
+     "kcal": 1389
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Pomodoro Mozzarella",
+     "price": 14.29,
+     "kcal": 965
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Bolognese",
+     "price": 16.49,
+     "kcal": 997
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Signature Bolognese",
+     "price": 19.19,
+     "kcal": 1025
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Lentil Ragu",
+     "price": 15.99,
+     "kcal": 1046
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Pollo Cacciatore",
+     "price": 18.39,
+     "kcal": 1073
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Marco Polo",
+     "price": 20.39,
+     "kcal": 1359
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Gamberoni",
+     "price": 19.49,
+     "kcal": 1072
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Pasta Funghi",
+     "price": 17.59,
+     "kcal": 1119
+    },
+    {
+     "section": "Main Menu > Pastas > Protein Enriched Pasta",
+     "name": "Spicy Sausage",
+     "price": 18.19,
+     "kcal": 1192
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "BBQ Double Chicken",
+     "price": 18.29,
+     "kcal": 1165
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "Meat Feast",
+     "price": 17.99,
+     "kcal": 1223
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "Spicy Pulled Beef",
+     "price": 17.99,
+     "kcal": 1132
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "Ultimate Calzone",
+     "price": 18.89,
+     "kcal": 1215
+    },
+    {
+     "section": "Main Menu > Pizzas",
+     "name": "Veggie Calzone",
+     "price": 17.39,
+     "kcal": 1069
+    },
+    {
+     "section": "Main Menu > Pizzas > Upgrade your pizza for 50p",
+     "name": "Garlic Butter Crust",
+     "price": 0.5,
+     "kcal": 182
+    },
+    {
+     "section": "Main Menu > Pizzas > Upgrade your pizza for 50p",
+     "name": "Roquito Hot Honey Drizzle",
+     "price": 0.5,
+     "kcal": 46
+    },
+    {
+     "section": "Main Menu > Pizzas > Margherita Pizza",
+     "name": "Margherita",
+     "price": 13.49,
+     "kcal": 839
+    },
+    {
+     "section": "Main Menu > Pizzas > Margherita Pizza",
+     "name": "Margherita (Vegan)",
+     "price": 13.49,
+     "kcal": 763
+    },
+    {
+     "section": "Main Menu > Pizzas > Margherita Pizza",
+     "name": "Margherita (Gluten-Free)",
+     "price": 13.49,
+     "kcal": 778
+    },
+    {
+     "section": "Main Menu > Pizzas > Margherita Pizza",
+     "name": "Margherita (Vegan and Gluten-Free)",
+     "price": 13.49,
+     "kcal": 702
+    },
+    {
+     "section": "Main Menu > Pizzas > Pepperoni Pizza",
+     "name": "Pepperoni",
+     "price": 15.49,
+     "kcal": 1007
+    },
+    {
+     "section": "Main Menu > Pizzas > Pepperoni Pizza",
+     "name": "Pepperoni (Gluten-Free)",
+     "price": 15.49,
+     "kcal": 946
+    },
+    {
+     "section": "Main Menu > Pizzas > Pepperoni Pizza > Fancy more pepperoni?",
+     "name": "- Pepperoni",
+     "price": 2,
+     "kcal": 268
+    },
+    {
+     "section": "Main Menu > Pizzas > Chicken, Mushroom and Ham Pizza",
+     "name": "Chicken, Mushroom and Ham",
+     "price": 16.69,
+     "kcal": 998
+    },
+    {
+     "section": "Main Menu > Pizzas > Chicken, Mushroom and Ham Pizza",
+     "name": "Chicken, Mushroom and Ham (Gluten-Free)",
+     "price": 16.69,
+     "kcal": 835
+    },
+    {
+     "section": "Main Menu > Pizzas > Vegetariana Pizza",
+     "name": "Vegetariana",
+     "price": 15.29,
+     "kcal": 889
+    },
+    {
+     "section": "Main Menu > Pizzas > Vegetariana Pizza",
+     "name": "Vegetariana (Vegan)",
+     "price": 15.29,
+     "kcal": 944
+    },
+    {
+     "section": "Main Menu > Pizzas > Vegetariana Pizza",
+     "name": "Vegetariana (Gluten-Free)",
+     "price": 15.29,
+     "kcal": 828
+    },
+    {
+     "section": "Main Menu > Pizzas > Spicy Sausage and Chicken",
+     "name": "Spicy Sausage and Chicken",
+     "price": 17.89,
+     "kcal": 1240
+    },
+    {
+     "section": "Main Menu > Pizzas > Spicy Sausage and Chicken",
+     "name": "Spicy Sausage and Chicken (Gluten-Free)",
+     "price": 17.89,
+     "kcal": 1179
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Spicy 'Nduja Sausage",
+     "price": 2.49,
+     "kcal": 197
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Ham",
+     "price": 2.49,
+     "kcal": 71
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Pulled Chicken",
+     "price": 2.49,
+     "kcal": 62
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Pancetta",
+     "price": 2.29,
+     "kcal": 115
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Pepperoni",
+     "price": 2.49,
+     "kcal": 268
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Meatballs",
+     "price": 2.49,
+     "kcal": 263
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Fresh Torn Mozzarella",
+     "price": 2.49,
+     "kcal": 130
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Grated Mozzarella",
+     "price": 2.49,
+     "kcal": 132
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Goat's Cheese",
+     "price": 2.49,
+     "kcal": 67
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 2.00 each > Choose from:",
+     "name": "- Pulled Pork",
+     "price": 2.49,
+     "kcal": 188
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 1.25 each > Choose from:",
+     "name": "- Mushrooms",
+     "price": 1.25,
+     "kcal": 10
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 1.25 each > Choose from:",
+     "name": "- Red Onions",
+     "price": 1.25,
+     "kcal": 47
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 1.25 each > Choose from:",
+     "name": "- Chilli Pearls",
+     "price": 1.25,
+     "kcal": 54
+    },
+    {
+     "section": "Main Menu > Pizzas > Extra Pizza Toppings / 1.25 each > Choose from:",
+     "name": "- Red Pepper",
+     "price": 1.25,
+     "kcal": 56
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Garlic & Herb",
+     "price": 0.75,
+     "kcal": 187
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Buffalo Hot Sauce",
+     "price": 0.75,
+     "kcal": 18
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Hickory BBQ",
+     "price": 0.75,
+     "kcal": 116
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Blue Cheese",
+     "price": 0.75,
+     "kcal": 230
+    },
+    {
+     "section": "Main Menu > Pizzas > Crust Dips / 75p each > Choose from:",
+     "name": "- Ranch Dressing",
+     "price": 0.75,
+     "kcal": 257
+    },
+    {
+     "section": "Main Menu > Go Lighter",
+     "name": "Half BBQ Double Chicken Pizza",
+     "price": 18.29,
+     "kcal": 725
+    },
+    {
+     "section": "Main Menu > Go Lighter",
+     "name": "Half Meat Feast Pizza",
+     "price": 17.99,
+     "kcal": 636
+    },
+    {
+     "section": "Main Menu > Go Lighter",
+     "name": "Half Pulled Beef Pizza",
+     "price": 17.99,
+     "kcal": 709
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Margherita Pizza",
+     "name": "Half Margherita Pizza",
+     "price": 13.49,
+     "kcal": 600
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Margherita Pizza",
+     "name": "Half Margherita Pizza (Gluten Free)",
+     "price": 13.49,
+     "kcal": 531
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Margherita Pizza",
+     "name": "Half Margherita Pizza (Vegan)",
+     "price": 13.49,
+     "kcal": 614
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Margherita Pizza",
+     "name": "Half Margherita Pizza (Vegan & Gluten-Free)",
+     "price": 13.49,
+     "kcal": 493
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Pepperoni Pizza",
+     "name": "Half Pepperoni Pizza",
+     "price": 15.49,
+     "kcal": 646
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Pepperoni Pizza",
+     "name": "Half Pepperoni Pizza (Gluten-Free)",
+     "price": 15.49,
+     "kcal": 616
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Chicken, Ham and Mushroom Pizza",
+     "name": "Half Chicken, Ham and Mushroom Pizza",
+     "price": 16.69,
+     "kcal": 590
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Chicken, Ham and Mushroom Pizza",
+     "name": "Half Chicken, Ham and Mushroom Pizza (Gluten-Free)",
+     "price": 16.69,
+     "kcal": 560
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Vegetariana Pizza",
+     "name": "Half Vegetariana Pizza",
+     "price": 15.29,
+     "kcal": 563
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Vegetariana Pizza",
+     "name": "Half Vegetariana Pizza (Gluten-Free)",
+     "price": 15.29,
+     "kcal": 556
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Vegetariana Pizza",
+     "name": "Half Vegetariana Pizza (Vegan)",
+     "price": 15.29,
+     "kcal": 615
+    },
+    {
+     "section": "Main Menu > Go Lighter > Half Vegetariana Pizza",
+     "name": "Half Vegetarian Pizza (Vegan & Gluten-Free)",
+     "price": 15.29,
+     "kcal": 584
+    },
+    {
+     "section": "Main Menu > Go Lighter > Spicy Sausage and Chicken",
+     "name": "Half Spicy Sausage and Chicken Pizza",
+     "price": 17.89,
+     "kcal": 630
+    },
+    {
+     "section": "Main Menu > Go Lighter > Spicy Sausage and Chicken",
+     "name": "Half Pollo Piccante Pizza (Gluten-Free)",
+     "price": 17.89,
+     "kcal": 751
+    },
+    {
+     "section": "Main Menu > Something Different",
+     "name": "Seabass",
+     "price": 18.89,
+     "kcal": 491
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs",
+     "name": "Full Rack BBQ Ribs",
+     "price": 22.49,
+     "kcal": 698
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs > Served with your choice of:",
+     "name": "Fries",
+     "price": null,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs > Served with your choice of:",
+     "name": "Fries (Vegan & Gluten-Free)",
+     "price": null,
+     "kcal": 289
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs > Served with your choice of:",
+     "name": "Mixed Salad",
+     "price": null,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Something Different > Full Rack BBQ Ribs > Upgrade:",
+     "name": "Sweet Potato Fries",
+     "price": 1,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger",
+     "name": "Cheeseburger",
+     "price": 17.39,
+     "kcal": 962
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Served with your choice of:",
+     "name": "Fries",
+     "price": null,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Served with your choice of:",
+     "name": "Fries (Vegan & Gluten-Free)",
+     "price": null,
+     "kcal": 289
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Served with your choice of:",
+     "name": "Mixed Salad",
+     "price": null,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Upgrade:",
+     "name": "Sweet Potato Fries",
+     "price": 1,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Add:",
+     "name": "- Extra Patty",
+     "price": 3.5,
+     "kcal": 427
+    },
+    {
+     "section": "Main Menu > Something Different > Cheeseburger > Add:",
+     "name": "- Pulled Beef",
+     "price": 2.49,
+     "kcal": 77
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger",
+     "name": "Buttermilk Chicken Burger",
+     "price": 16.79,
+     "kcal": 941
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger > Served with your choice of:",
+     "name": "Fries",
+     "price": null,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger > Served with your choice of:",
+     "name": "Fries (Vegan & Gluten-Free)",
+     "price": null,
+     "kcal": 289
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger > Served with your choice of:",
+     "name": "Mixed Salad",
+     "price": null,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Something Different > Buttermilk Chicken Burger > Upgrade:",
+     "name": "Sweet Potato Fries",
+     "price": 1,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese",
+     "name": "Chicken Milanese",
+     "price": 18.29,
+     "kcal": 729
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese > Served with your choice of:",
+     "name": "Fries",
+     "price": null,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese > Served with your choice of:",
+     "name": "Tomato Spaghetti",
+     "price": null,
+     "kcal": 279
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese > Served with your choice of:",
+     "name": "Mixed Salad",
+     "price": null,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Milanese > Upgrade:",
+     "name": "Sweet Potato Fries",
+     "price": 1,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Caesar Salad",
+     "name": "Chicken Caesar Salad",
+     "price": 15.99,
+     "kcal": 688
+    },
+    {
+     "section": "Main Menu > Something Different > Chicken Caesar Salad",
+     "name": "Chicken Caesar Salad (Gluten-Free)",
+     "price": 15.99,
+     "kcal": 566
+    },
+    {
+     "section": "Main Menu > Something Different > Seasonal Garden Salad",
+     "name": "Seasonal Garden Salad",
+     "price": 14.49,
+     "kcal": 420
+    },
+    {
+     "section": "Main Menu > Something Different > Seasonal Garden Salad > Add grilled chicken breast for an extra protein boost:",
+     "name": "Grilled Chicken Breast",
+     "price": 2.49,
+     "kcal": 277
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Bella House Fries",
+     "price": 5.99,
+     "kcal": 523
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Courgette Fries",
+     "price": 4.99,
+     "kcal": 323
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Mini Mac & Cheese",
+     "price": 5.29,
+     "kcal": 427
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Mixed Salad",
+     "price": 4.49,
+     "kcal": 143
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Sweet Potato Fries",
+     "price": 5.99,
+     "kcal": 499
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Garlic Ciabatta Wedges",
+     "price": 4.49,
+     "kcal": 366
+    },
+    {
+     "section": "Main Menu > Sides",
+     "name": "Bacon, Cheese and Onion Loaded Fries",
+     "price": 6.99,
+     "kcal": 751
+    },
+    {
+     "section": "Main Menu > Sides > Fries",
+     "name": "Fries",
+     "price": 4.99,
+     "kcal": 532
+    },
+    {
+     "section": "Main Menu > Sides > Fries",
+     "name": "Fries (Vegan & Gluten-Free)",
+     "price": 4.99,
+     "kcal": 289
+    }
+   ]
+  }
+ ]
+}
