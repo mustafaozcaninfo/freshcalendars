@@ -141,3 +141,5 @@ Ask your mentor or regional partner for your own event dates, then write them ne
 ## Mark the FRC dates on a calendar
 
 Start with January. A [January 2027 printable calendar](/january-calendars.html) has room for the Jan. 9 kickoff, and an [April 2027 printable calendar](/april-calendars.html) covers the championship opening on April 28; May 1 falls on the following month's page. Teams that want the whole school year on paper can use a [printable school calendar](/printable-school-calendar.html).
+
+Where a team watches is its own choice. Streamed coverage is the default for the kickoff, and local events vary.

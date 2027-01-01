@@ -81,7 +81,7 @@ assets:
         - { cells: { authority: "Shire district councils", limit: "Up to 3% or £5, whichever is higher" }, src: 1, quote: "a council tax referendum principle of up to 3% or £5, whichever is higher, for shire district councils" }
         - { cells: { authority: "Fire and Rescue Authorities", limit: "£5" }, src: 1, quote: "a council tax principle of £5 for Fire and Rescue Authorities" }
         - { cells: { authority: "Six named councils", limit: "5% plus £150" }, src: 2, quote: "referendum principles of 5% plus £150 for these 6 councils in 2027-28 and 2028-29" }
-        - { cells: { authority: "Town and parish councils", limit: "None set to date" }, src: 2, quote: "To date, no referendum principles have been set for town and parish councils." }
+        - { cells: { authority: "Town and parish councils", limit: "no limit set to date" }, src: 2, quote: "To date, no referendum principles have been set for town and parish councils." }
         - { cells: { authority: "Police and Crime Commissioners", limit: "To come at the Police Funding Settlement" }, src: 1, quote: "The council tax referendum principles for Police and Crime Commissioners will be set out at the Police Funding Settlement." }
       note:
         - "Six councils: Wandsworth, Westminster, Hammersmith and Fulham, City of London, Kensington and Chelsea, Windsor and Maidenhead."

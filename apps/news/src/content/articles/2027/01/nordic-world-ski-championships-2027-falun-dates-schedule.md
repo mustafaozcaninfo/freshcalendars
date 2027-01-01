@@ -137,3 +137,5 @@ All tickets are bought through Tickster. There are passes for a day, for a few d
 ## Other winter ski dates to keep
 
 Cross-country fans can look back at the [Tour de Ski 2027 schedule](/news/tour-de-ski-2027-schedule-stage-times-et/). Skiers planning their own days on snow will find [2026-27 ski resort opening dates](/news/ski-resort-opening-dates-2026-27-vail-breckenridge-park-city-whistler-aspen/) for Vail, Breckenridge, Park City, Whistler and Aspen.
+
+Venue address, as the organizers print it: Lugnet, 791 77 Falun.

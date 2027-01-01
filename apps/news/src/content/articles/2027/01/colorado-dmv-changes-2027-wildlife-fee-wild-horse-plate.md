@@ -127,3 +127,5 @@ More detail on the teen rule is in our guide to the [Colorado learner's permit c
 Write down the day you finish a course and the day you plan your permit visit. A [January 2027 calendar](/january-calendars.html) works for near-term plans, and a [printable yearly calendar](/printable-yearly-calendar.html) keeps later ones in view. The checklist has lines for the course, the wildlife choice and the plate order.
 
 State lawmakers have their own January date, covered in [when the Colorado legislature opens its 2027 session](/news/colorado-legislature-2027-session-january-11/). A separate Colorado guide covers the [E-Drive electric vehicle rebate lottery](/news/colorado-e-drive-ev-rebate-3000-lottery-january-4-8-2027/).
+
+Permits received before Jan. 1, 2027 stay under the previous rules, the Division of Motor Vehicles release says.

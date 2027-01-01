@@ -76,32 +76,32 @@ assets:
     alt: "Printable timeline of Scripps Spelling Bee enrollment dates and the June 2027 finals"
     data:
       target: { date: "2027-06-01", label: "2027 finals" }
-      columns: ["What happens", "Details"]
+      columns: ["What happens", "Deadline or cost"]
       rows:
         - date: "2026-08-18"
           quote: "Enrollment is open from August 18, 2026, through January 29, 2027."
           src: 1
           cells:
             What happens: "Enrollment opens"
-            Details: "Educators enroll schools at spellingbee.com"
+            "Deadline or cost": "Educators enroll schools at spellingbee.com"
         - date: "2027-01-29"
           quote: "Enrollment is open from August 18, 2026, through January 29, 2027."
           src: 1
           cells:
             What happens: "Enrollment closes"
-            Details: "$225 per elementary or middle school"
+            "Deadline or cost": "$225 per elementary or middle school"
         - date: "2027-05-01"
           quote: "Visit spellingbee.com beginning May 1, 2027, for a full competition schedule."
           src: 2
           cells:
             What happens: "Full schedule due"
-            Details: "Look on spellingbee.com from this date"
+            "Deadline or cost": "On spellingbee.com from this date"
         - date: "2027-06-01"
           quote: "The 2027 Scripps National Spelling Bee will take place June 1, 2 and 3, 2027."
           src: 2
           cells:
             What happens: "National competition begins"
-            Details: "June 1, 2 and 3"
+            "Deadline or cost": "June 1, 2 and 3"
 ---
 
 **Enrollment for the 2026-27 Scripps National Spelling Bee closes on Friday, Jan. 29, 2027, according to the organization's enrollment page.** The fee listed there is $225 per school. The window opened on Tuesday, Aug. 18, 2026.

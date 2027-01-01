@@ -14,7 +14,7 @@ hero:
 summary:
   - "New York's sunrise moves from 7:06 a.m. on Feb. 1 to 6:32 a.m. on Feb. 28, 2027, per the U.S. Naval Observatory."
   - "Seattle gains 1 h 27 min of daylight between those two dates and Miami gains 37 minutes, by our subtraction."
-  - "Daylight saving time starts Sunday, March 14, 2027, so no clock change applies to the February times."
+  - "Los Angeles sunset moves from 5:23 p.m. on Feb. 1 to 5:48 p.m. on Feb. 28, 2027."
 faq:
   - q: "Which of the seven cities has the latest sunset on Feb. 28, 2027?"
     a: "Dallas, at 6:24 p.m. Miami follows at 6:22 p.m. On Feb. 1 the order is reversed, with Miami at 6:04 p.m. and Dallas at 6:00 p.m."
