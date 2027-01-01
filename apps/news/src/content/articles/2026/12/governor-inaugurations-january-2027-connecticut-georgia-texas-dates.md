@@ -82,6 +82,8 @@ draft: false
 
 **The governor inauguration dates for January 2027 in Connecticut and Georgia are Wednesday, Jan. 6, and Tuesday, Jan. 12, according to each state's website.** In Texas, FOX 4 News reports a swearing-in on Tuesday, Jan. 19. That report is not confirmed here on a Texas state page, and event times had not been announced.
 
+Ceremonies in other states have their own pages: [California on Jan. 4](/news/california-governor-inauguration-january-4-2027-time/), [Arizona on Jan. 4](/news/arizona-governor-inauguration-january-4-2027-time/), [Nevada on Jan. 4](/news/nevada-governor-inauguration-january-4-2027-time/) and [Maine on Jan. 6](/news/maine-governor-inauguration-january-6-2027-time/).
+
 ## Connecticut, Georgia and Texas inauguration dates and places
 
 | State | Date in 2027 | Start time | Place | Status |
