@@ -180,7 +180,7 @@ function baseMeta(partial: {
       description: partial.description,
       image: ogAbs,
     },
-    jsonLd: ["WebSite", "BreadcrumbList", "ImageObject", "FAQPage"],
+    jsonLd: ["WebSite", "BreadcrumbList", "ImageObject"],
     breadcrumbs: partial.breadcrumbs,
     faq: partial.faq,
     download: { pdf, png },
