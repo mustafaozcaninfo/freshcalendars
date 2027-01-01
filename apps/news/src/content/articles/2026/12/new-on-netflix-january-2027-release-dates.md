@@ -99,7 +99,7 @@ Two other series arrive with two seasons at once: Gypsy Rose: Life After Lock Up
 | Tue., Jan. 5 | The Proof Is Out There S2 | None |
 | Wed., Jan. 6 | The Body at the Mansion; Look Who's Talking | Bride of the Barrier Master; Faceless; Just the Two of Us; Tainted |
 | Thu., Jan. 7 | Poser | Pan's Labyrinth |
-| Fri., Jan. 8 | Dad's House; Ink | None |
+| Fri., Jan. 8 | [Dad's House](/news/dads-house-netflix-january-8-2027/); Ink | None |
 | Sat., Jan. 9 | None | NFL Week 18 game (live) |
 | Sun., Jan. 10 | Just My Luck | None |
 | Tue., Jan. 12 | Jon Rudnitsky: Special Boy | None |
