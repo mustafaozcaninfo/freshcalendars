@@ -273,12 +273,12 @@
   "cluster": "best-wall-calendars",
   "products": [
    273,
-   11447,
    290,
    291,
    294,
    300,
-   957
+   957,
+   11447
   ],
   "h2": [
    "How the seven wall calendars were compared",
@@ -1275,7 +1275,6 @@
   "primary_query": "2027 wall calendars under $15: 10 compared by price per month",
   "cluster": "wall-calendars-under-15",
   "products": [
-   11455,
    291,
    300,
    938,
@@ -1284,7 +1283,8 @@
    950,
    955,
    957,
-   1425
+   1425,
+   11455
   ],
   "h2": [
    "How we chose these wall calendars under $15",
@@ -2446,10 +2446,10 @@
   "primary_query": "wall calendar vs desk calendar: size, daily space and cost",
   "cluster": "wall-calendar-vs-desk-calendar",
   "products": [
-   11447,
    290,
    296,
-   299
+   299,
+   11447
   ],
   "h2": [
    "Where each one earns its place",
@@ -2761,11 +2761,11 @@
   "primary_query": "how to organize a family calendar: 5 steps and which format fits",
   "cluster": "how-to-organize-a-family-calendar",
   "products": [
-   11447,
    290,
    361,
    1450,
-   10048
+   10048,
+   11447
   ],
   "h2": [
    "Five steps to set up the household calendar",
@@ -5348,14 +5348,14 @@
   "primary_query": "2027 wall calendar large print",
   "cluster": "wall-large-print",
   "products": [
-   11447,
    290,
    294,
    938,
    1427,
    10326,
    10521,
-   10532
+   10532,
+   11447
   ],
   "h2": [
    "How we picked these large-print wall calendars",
@@ -9564,13 +9564,13 @@
    5072,
    5074,
    5075,
-   5082,
    5095,
    5101,
    5104,
    5117,
    5422,
-   10337
+   10337,
+   10353
   ],
   "h2": [
    "How we picked these 15 inch digital calendars",
@@ -9590,7 +9590,6 @@
   "price_checked": "2026-12-29",
   "refresh_by": "2027-01-26",
   "prices": {
-   "5082": 148.19,
    "5095": 99.99,
    "5072": 129.99,
    "5104": 119.99,
@@ -9599,7 +9598,8 @@
    "5101": 159.99,
    "5117": 139.99,
    "5422": 269.99,
-   "5074": 239.0
+   "5074": 239.0,
+   "10353": 149.99
   }
  },
  {
@@ -10065,10 +10065,10 @@
   "primary_query": "guasslee wall calendar review",
   "cluster": "guasslee-wall-review",
   "products": [
-   11447,
    290,
    934,
-   1379
+   1379,
+   11447
   ],
   "h2": [
    "The GuassLee against three large wall calendars",
@@ -12095,7 +12095,7 @@
    5428,
    10075,
    10079,
-   10349,
+   10353,
    10834,
    11359,
    11360
@@ -12107,10 +12107,10 @@
    "Which 15 inch digital calendar costs least per inch of screen?",
    "Do 15 inch digital calendars sync with Google, Outlook and iCloud?",
    "Can a 15 inch digital calendar go on a desk or a refrigerator?",
+   "Linkdaze 15.6 in: star points and 64GB",
    "Zrgzob 15.6 in: lowest price per inch, 64GB",
    "Nexrary 15.6 in: weather and meal planning",
    "Apolosign 15.6 in: Android mode and voice assistant",
-   "Bigasuo 15.6 in: a named free app",
    "Hoocen 15.6 in: magnetic for the refrigerator",
    "15.6 in Digital Calendar, 32GB: chore chart and photo frame",
    "Dragon Touch 15 in: automatic rotation",
@@ -12134,13 +12134,13 @@
    "10075": 99.99,
    "5073": 119.96,
    "5421": 229.99,
-   "10349": 128.22,
    "11360": 178.99,
    "5083": 169.99,
    "5428": 169.99,
    "11359": 139.99,
    "10834": 169.99,
-   "10079": 149.99
+   "10079": 149.99,
+   "10353": 149.99
   }
  },
  {
@@ -15248,12 +15248,12 @@
   "products": [
    5085,
    5096,
+   6070,
    6075,
    9658,
    9660,
    9673,
    9684,
-   6070,
    9964,
    10064,
    10080,
@@ -16563,9 +16563,9 @@
    "Cozi sync direction, inches, price and app for ten screens",
    "Can you edit Cozi events from the screen on the wall?",
    "SkyPeace: the two-way Cozi claim at 15.6 inches",
+   "Which 15.6-inch screen names Cozi and has the top score?",
    "Screens that state a one-way or import link to Cozi",
    "Is a 10-inch screen enough for a Cozi family calendar?",
-   "Which 15.6-inch screen names Cozi and has the top score?",
    "What do the 21.5, 27 and 32-inch screens say about Cozi?",
    "Does Skylight Calendar 2 work with Cozi without the paid plan?",
    "What should you do before moving the family onto a screen?"
@@ -17011,6 +17011,108 @@
    "10497": 23.99,
    "10500": 14.99,
    "14421": 18.59
+  }
+ },
+ {
+  "slug": "day-clocks-under-50-with-remote",
+  "id": 348,
+  "title": "Day Clock Under $50 With a Remote: 10 Compared by Screen Size",
+  "type": "price",
+  "primary_query": "day clock under $50",
+  "cluster": "day-clocks-under-50-remote",
+  "products": [
+   5127,
+   5128,
+   5135,
+   5143,
+   5407,
+   5414,
+   9708,
+   9713,
+   9739,
+   10310
+  ],
+  "h2": [
+   "Ten remote-control day clocks by price and screen size",
+   "How we chose these day clocks",
+   "Which of these clocks change for daylight saving time by themselves?",
+   "What happens when the power goes out?",
+   "Each clock, with the limit its listing shows",
+   "Put a paper calendar beside the clock"
+  ],
+  "related": [
+   "day-clocks-under-30",
+   "day-clocks-for-seniors",
+   "day-clocks-with-reminders"
+  ],
+  "image": "https://images.pexels.com/photos/2046808/pexels-photo-2046808.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2027-01-01T06:29:23.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2027-01-01",
+  "refresh_by": null,
+  "prices": {
+   "5127": 49.98,
+   "5128": 29.99,
+   "5135": 32.99,
+   "5143": 39.99,
+   "5407": 33.98,
+   "5414": 49.99,
+   "9708": 49.99,
+   "9713": 41.99,
+   "9739": 34.99,
+   "10310": 29.99
+  }
+ },
+ {
+  "slug": "hourly-one-page-per-day-planners-under-25",
+  "id": 349,
+  "title": "Hourly One Page Per Day Planner Under $25: 10 by Printed Hours",
+  "type": "price",
+  "primary_query": "hourly one page per day planner under $25",
+  "cluster": "hourly-one-page-per-day-under-25",
+  "products": [
+   1442,
+   2621,
+   9901,
+   10914,
+   11420,
+   14743,
+   14885,
+   14891,
+   15113,
+   15265
+  ],
+  "h2": [
+   "Ten hourly page-a-day planners, by printed hours and price",
+   "How we picked planners with printed hours",
+   "Why a shared weekend page changes the count",
+   "Hourly, half-hour or 15-minute lines?",
+   "Every planner, and what its listing leaves out",
+   "Starting after January 1"
+  ],
+  "related": [
+   "one-page-per-day-planners-under-20",
+   "one-page-per-day-planners",
+   "hourly-planners-30-minute-slots"
+  ],
+  "image": "https://images.unsplash.com/photo-1462642109801-4ac2971a3a51?ixid=M3w5NTExMTl8MHwxfHNlYXJjaHwxfHxvcGVuJTIwZGFpbHklMjBwbGFubmVyJTIwZGVzayUyMHBlbnxlbnwxfDB8fHwxNzk4Nzg0OTk0fDA&ixlib=rb-4.1.0&w=2400&fit=max&q=85&fm=jpg",
+  "published_at": "2027-01-01T06:29:52.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2027-01-01",
+  "refresh_by": null,
+  "prices": {
+   "1442": 14.99,
+   "2621": 18.96,
+   "9901": 16.99,
+   "10914": 22.99,
+   "11420": 19.99,
+   "14743": 21.96,
+   "14885": 24.99,
+   "14891": 14.7,
+   "15113": 17.99,
+   "15265": 22.99
   }
  }
 ]

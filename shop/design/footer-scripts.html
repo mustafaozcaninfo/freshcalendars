@@ -256,3 +256,19 @@
   document.querySelectorAll('a[href*="facebook.com/freshcalendars"],a[href*="pinterest.com/freshcalendarscom"]').forEach(function(a){ if(!a.textContent.trim() && !a.getAttribute('aria-label')) a.setAttribute('aria-label','Fresh Calendars on '+(/facebook/.test(a.href)?'Facebook':'Pinterest')); });
 })();
 </script>
+<script>
+/* Amazon Affiliate+ campaigns (Jan. 1, 2027). The bonus is tracked by the campaignId in the link Amazon gives for the campaign, and the
+   platform builds its own Amazon link without it. So the buttons of these products open Amazon's campaign link until the campaign ends;
+   after that day, or without this script, they go through /out/ as before. data-fs-out stays, so affiliate_click is still counted
+   (the shop's own click report misses these products). id: [ASIN, campaign, last day]. Add a row only for an ASIN listed in the campaign. */
+(function(){
+  var C={10353:['B0H3Z5PBWB','22Q74746SHN4Z','2027-02-10'],1472:['B0DT128QT1','3J67WZVXD51F5','2027-11-30']}, now=new Date().toISOString().slice(0,10);
+  function set(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[data-fs-out]'):null, m, c; if(!a) return;
+    try{ m=atob(a.getAttribute('data-fs-out')).match(/^\/out\/(?:offer|product)\/(\d+)/); }catch(x){}
+    c=m&&C[m[1]]; if(!c||now>c[2]) return;
+    a.setAttribute('href','https://www.amazon.com/dp/'+c[0]+'?tag=freshcalendar-20&linkCode=tr1&campaignId=amzn1.campaign.'+c[1]+'&th=1&psc=1');
+  }
+  ['pointerover','pointerdown','mousedown','touchstart','focusin','contextmenu','click'].forEach(function(t){ addEventListener(t,set,{capture:true,passive:true}); });
+})();
+</script>
