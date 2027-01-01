@@ -273,7 +273,7 @@
   "cluster": "best-wall-calendars",
   "products": [
    273,
-   274,
+   11447,
    290,
    291,
    294,
@@ -300,16 +300,16 @@
   "published_at": "2026-11-09T10:15:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-01",
+  "refresh_by": "2027-01-29",
   "prices": {
    "294": 4.99,
-   "290": 33.99,
-   "274": 13.99,
+   "290": 35.99,
    "291": 9.99,
    "300": 14.99,
-   "273": 5.99,
-   "957": 7.99
+   "273": 8.99,
+   "957": 7.99,
+   "11447": 19.99
   }
  },
  {
@@ -1275,7 +1275,7 @@
   "primary_query": "2027 wall calendars under $15: 10 compared by price per month",
   "cluster": "wall-calendars-under-15",
   "products": [
-   274,
+   11455,
    291,
    300,
    938,
@@ -1300,8 +1300,8 @@
   "published_at": "2026-11-16T07:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-01",
+  "refresh_by": "2027-01-29",
   "prices": {
    "955": 5.99,
    "291": 9.99,
@@ -1309,10 +1309,10 @@
    "945": 9.99,
    "300": 14.99,
    "949": 8.99,
-   "274": 13.99,
-   "1425": 11.97,
+   "1425": 12.49,
    "957": 7.99,
-   "950": 13.99
+   "950": 13.99,
+   "11455": 12.99
   }
  },
  {
@@ -2446,7 +2446,7 @@
   "primary_query": "wall calendar vs desk calendar: size, daily space and cost",
   "cluster": "wall-calendar-vs-desk-calendar",
   "products": [
-   274,
+   11447,
    290,
    296,
    299
@@ -2466,13 +2466,13 @@
   "published_at": "2026-11-20T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-10",
-  "refresh_by": null,
+  "price_checked": "2027-01-01",
+  "refresh_by": "2027-01-29",
   "prices": {
-   "274": 13.99,
-   "290": 31.99,
+   "290": 35.99,
    "296": 11.19,
-   "299": 24.99
+   "299": 24.99,
+   "11447": 19.99
   }
  },
  {
@@ -2761,7 +2761,7 @@
   "primary_query": "how to organize a family calendar: 5 steps and which format fits",
   "cluster": "how-to-organize-a-family-calendar",
   "products": [
-   274,
+   11447,
    290,
    361,
    1450,
@@ -2786,14 +2786,14 @@
   "published_at": "2026-11-22T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-27",
-  "refresh_by": "2027-01-23",
+  "price_checked": "2027-01-01",
+  "refresh_by": "2027-01-29",
   "prices": {
-   "274": 13.99,
-   "290": 31.99,
+   "290": 35.99,
    "361": 24.69,
    "1450": 52.99,
-   "10048": 19.99
+   "10048": 21.99,
+   "11447": 19.99
   }
  },
  {
@@ -5348,7 +5348,7 @@
   "primary_query": "2027 wall calendar large print",
   "cluster": "wall-large-print",
   "products": [
-   274,
+   11447,
    290,
    294,
    938,
@@ -5383,17 +5383,17 @@
   "published_at": "2026-12-02T12:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-01",
+  "refresh_by": "2027-01-29",
   "prices": {
-   "274": 13.99,
    "10521": 5.99,
    "10326": 11.99,
    "294": 4.99,
-   "10532": 7.99,
+   "10532": 8.99,
    "938": 9.98,
-   "290": 33.99,
-   "1427": 17.99
+   "290": 35.99,
+   "1427": 17.99,
+   "11447": 19.99
   }
  },
  {
@@ -10065,7 +10065,7 @@
   "primary_query": "guasslee wall calendar review",
   "cluster": "guasslee-wall-review",
   "products": [
-   274,
+   11447,
    290,
    934,
    1379
@@ -10086,13 +10086,13 @@
   "published_at": "2026-11-21T21:13:16.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2027-01-01",
+  "refresh_by": "2027-01-29",
   "prices": {
-   "274": 13.99,
-   "290": 31.99,
+   "290": 35.99,
    "934": 21.49,
-   "1379": 21.99
+   "1379": 21.99,
+   "11447": 19.99
   }
  },
  {
