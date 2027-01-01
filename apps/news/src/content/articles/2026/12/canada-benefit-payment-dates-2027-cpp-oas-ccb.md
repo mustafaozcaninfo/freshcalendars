@@ -3,7 +3,7 @@ title: "CPP Payment Dates 2027: All 12 Months, Jan. 27 to Dec. 22"
 description: "Canada Pension Plan (CPP) and Old Age Security pay Jan. 27 to Dec. 22, 2027, per Service Canada. All child and disability benefit dates, free PDF."
 type: news
 publishedAt: "2026-12-27T19:03:00-05:00"
-updatedAt: "2026-12-27T19:03:00-05:00"
+updatedAt: "2026-12-31T21:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["CPP payment dates 2027", "OAS payment dates 2027", "CCB payment dates 2027", "Canada benefit payment dates 2027"]
@@ -62,7 +62,7 @@ summary:
   - "Canada Pension Plan (CPP) and Old Age Security (OAS) have 12 payment dates in 2027, from Wednesday, Jan. 27 to Wednesday, Dec. 22."
   - "The Canada Child Benefit (CCB) starts Wednesday, Jan. 20 and ends Monday, Dec. 13, 2027."
   - "The Canada Groceries and Essentials Benefit (CGEB) pays on Jan. 5, April 5, July 5 and Oct. 5, 2027."
-  - "The 2027 CPP maximum pension is not yet announced; the 2026 maximum at age 65 is $1,507.65 a month."
+  - "For a pension starting in January 2027, the CPP maximum at 65 is $1,578.42 a month; OAS pays up to $765.55 (ages 65 to 74) or $842.11 (75 and over) from January to March."
 faq:
   - q: "What is the last CPP payment date of 2027?"
     a: "Wednesday, Dec. 22, 2027. Old Age Security is paid the same day, and the November date is Friday, Nov. 26."
@@ -96,11 +96,11 @@ sources:
   - title: "CPP payment amounts"
     url: "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html"
     publisher: "Government of Canada"
-    date: "2026-09-29"
+    date: "2026-12-29"
   - title: "Old Age Security payment amounts"
     url: "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html"
     publisher: "Government of Canada"
-    date: "2026-11-23"
+    date: "2026-12-29"
   - title: "How much you can get: Canada Child Benefit"
     url: "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html"
     publisher: "Canada Revenue Agency"
@@ -190,14 +190,14 @@ CPP and OAS fall between the 22nd and the 28th of the month all year. The latest
 
 ## CPP, OAS and child benefit amounts posted so far
 
-The 2027 CPP maximum is not yet announced on Service Canada's payment amounts page. The figures there are for 2026. For OAS, Service Canada says benefits "will increase by 0.4% for the January to March 2027 quarter." The new dollar amounts are not yet posted, so the OAS rows below are for October to December 2026.
+Service Canada puts the CPP maximum retirement pension at 65 at $1,578.42 a month for benefits beginning in January 2027, up from $1,507.65 in 2026. Maximum CPP amounts increase every month as a result of the enhancement. OAS benefits increased by 0.4% for the January to March 2027 quarter, and by 3.1% from January 2026 to January 2027.
 
 | Benefit | Amount | Period |
 |---|---|---|
-| CPP maximum retirement pension at 65 | $1,507.65 a month | 2026 |
-| CPP average for new beneficiaries | $858.34 a month | July 2026 |
-| OAS, ages 65 to 74 | Up to $762.50 | Oct. to Dec. 2026 |
-| OAS, ages 75 and older | Up to $838.75 | Oct. to Dec. 2026 |
+| CPP maximum retirement pension at 65 | $1,578.42 a month | January 2027 |
+| CPP average for new beneficiaries at 65 | $871.84 a month | October 2026 |
+| OAS, ages 65 to 74 | Up to $765.55 a month | Jan. to March 2027 |
+| OAS, ages 75 and older | Up to $842.11 a month | Jan. to March 2027 |
 | CCB, child under 6 | Up to $679.75 a month | July 2026 to June 2027 |
 | CCB, child 6 to 17 | Up to $573.58 a month | July 2026 to June 2027 |
 | Canada Disability Benefit | Up to $204.20 a month | July 2026 to June 2027 |
@@ -215,4 +215,4 @@ The Government of Canada page on the CPP disability benefit says: "Cheques will 
 
 The Canada Carbon Rebate is closed: the CRA says there will be no further quarterly payments after the April 2025 payment.
 
-The dates here were read on Dec. 27, 2026 from the Government of Canada calendar (modified Dec. 11, 2026) and the CRA payment dates page (modified Dec. 18, 2026). Weekdays are computed from those dates.
+The dates here were read on Dec. 27, 2026 from the Government of Canada calendar (modified Dec. 11, 2026) and the CRA payment dates page (modified Dec. 18, 2026). Weekdays are computed from those dates. The CPP and OAS amounts were read on Dec. 31, 2026.
