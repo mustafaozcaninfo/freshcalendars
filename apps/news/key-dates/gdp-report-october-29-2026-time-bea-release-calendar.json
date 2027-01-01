@@ -1,18 +1,50 @@
 [
   {
-    "date": "2026-10-29",
-    "label": "GDP advance estimate, 3rd quarter 2026, 8:30 a.m. ET (BEA)"
-  },
-  {
-    "date": "2026-11-25",
-    "label": "GDP second estimate, 3rd quarter 2026, 8:30 a.m. ET (BEA)"
-  },
-  {
-    "date": "2026-12-23",
-    "label": "GDP third estimate, 3rd quarter 2026, 8:30 a.m. ET (BEA)"
-  },
-  {
     "date": "2027-01-28",
-    "label": "Q4 2026 GDP advance estimate, 8:30 a.m. ET (BEA)"
+    "label": "GDP advance estimate, Q4 and year 2026, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-02-25",
+    "label": "GDP second estimate, Q4 and year 2026, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-03-31",
+    "label": "GDP third estimate, Q4 and year 2026, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-04-29",
+    "label": "GDP advance estimate, Q1 2027, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-05-27",
+    "label": "GDP second estimate, Q1 2027, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-06-25",
+    "label": "GDP third estimate, Q1 2027, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-07-29",
+    "label": "GDP advance estimate, Q2 2027, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-08-25",
+    "label": "GDP second estimate, Q2 2027, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-09-30",
+    "label": "GDP third estimate, Q2 2027, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-10-28",
+    "label": "GDP advance estimate, Q3 2027, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-11-24",
+    "label": "GDP second estimate, Q3 2027, and PCE data, 8:30 a.m. ET (BEA)"
+  },
+  {
+    "date": "2027-12-22",
+    "label": "GDP third estimate, Q3 2027, and PCE data, 8:30 a.m. ET (BEA)"
   }
 ]
