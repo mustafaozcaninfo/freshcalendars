@@ -1226,6 +1226,11 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-strands-hints-answers-january-12-2027-1045", "strands", "#0f2f3a", "#fdba74", "Strands #1045 · Tue., Jan. 12, 2027", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-january-12-a"],
   ["nyt-pips-hints-answers-january-12-2027", "pips", "#1e293b", "#86efac", "Pips · Tue., Jan. 12, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-12-a"],
   ["nyt-spelling-bee-hints-answers-january-12-2027", "bee", "#1c1917", "#f9a8d4", "Spelling Bee · Tue., Jan. 12, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-12-a"],
+  ["nyt-letter-boxed-answer-hints-january-6-2027", "letterboxed", "#3d1f1a", "#86efac", "Letter Boxed · Wed., Jan. 6, 2027", "Letter Boxed hints", "Par 5 today: first letters and lengths, the route at the end.", "nyt-letter-boxed-january-6-a"],
+  ["wordle-hint-answer-today-january-13-2027-2034", "wordle", "#121213", "#a5f3fc", "Wordle #2034 · Wed., Jan. 13, 2027", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-january-13-a"],
+  ["nyt-strands-hints-answers-january-13-2027-1046", "strands", "#0f2f3a", "#f9a8d4", "Strands #1046 · Wed., Jan. 13, 2027", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-january-13-a"],
+  ["nyt-pips-hints-answers-january-13-2027", "pips", "#1e293b", "#c4b5fd", "Pips · Wed., Jan. 13, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-13-a"],
+  ["nyt-spelling-bee-hints-answers-january-13-2027", "bee", "#1c1917", "#fdba74", "Spelling Bee · Wed., Jan. 13, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-13-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
