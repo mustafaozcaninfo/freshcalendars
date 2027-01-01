@@ -962,3 +962,23 @@ The owner's order: nothing about advent or gifts on the homepage, more of what s
 - **Guide order.** Linkdaze replaced Bigasuo in 256 and YosaToo in 204, and moved up in 181, 292 and 339; Westsee and Okulaku moved up in 204, TOPELOTEK in 181. Facts come from the listings and no score changed. Price guides stay sorted by price.
 - **New guides.** 348 `day-clocks-under-50-with-remote` and 349 `hourly-one-page-per-day-planners-under-25`, linked from 246, 182, 317, 313 and their categories.
 - **Undo.** Backups in `.cache/shop/backup/`: `footer-before-campaign-links-2027-01-01.json`, `article-<id>-before-order-2027-01-01.json`, `article-<id>-before-link-2027-01-01.json`.
+
+## 30-day growth plan (Jan. 1 to 31, 2027, the owner's yes of Jan. 1)
+
+**Why.** Dec. 25 to Jan. 1: AI assistants brought 46% of the visits that clicked a retailer (38% of their visits click; search engines 19%, direct 9%). In seven Clarity days 71% of ChatGPT landings were product pages, 16% guides, 10% categories; a guide page still takes about 3.5 times the landings of a product page. Planner demand falls after January, digital calendars sell all year.
+
+**Goal.** Digital calendar clicks from about 18 a day (Dec. 26 to 31) to 30 a day by Jan. 31. Read it weekly in `reports/history.csv`.
+
+| When | What |
+|---|---|
+| Jan. 1 | Product page test (below); guide links on the 26 product pages of guides 348, 349, 204 and 256 |
+| Jan. 5 and 7 | Phone product page and guide readings. No template or guide layout change before them |
+| Jan. 10 | Import gate. Until then no new product |
+| Jan. 15 | Read the product page test. Extend it only if it wins |
+| From Jan. 15 | Undated planners; prepare the 2027-28 academic planners for spring |
+
+**Product page test.** Ten digital calendar pages got one more answered question and a comparison table with two or three similar calendars, between `<!--fc-compare-->` markers. Ten pages of similar traffic stay as they are: **do not edit their text before Jan. 15.**
+- Treated: 10352, 6075, 10059, 10350, 5115, 5104, 5100, 5097, 9678, 10353
+- Control: 9981, 10087, 9661, 10363, 5077, 10351, 9959, 9688, 9989, 10334
+- Read on Jan. 15: ChatGPT sessions and retailer clicks per group, Jan. 1 to 14 against the 14 days before. 10353 is read by sessions only, because its button goes straight to Amazon since Jan. 1 and the shop no longer counts its clicks. 10087 was out of stock on Jan. 1; leave it out if it still is. Visits per page are small, so only a clear gap counts. An earlier reading found that page format made no difference inside a family, so no gain is a likely result; then the other 170 or so short pages are left alone.
+- Undo: `.cache/shop/backup/product-<id>-before-compare-2027-01-01.json`.
