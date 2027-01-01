@@ -3,7 +3,7 @@ title: "January 2027 Calendar Printable: 12 Free Templates, PDF"
 description: "January 2027 starts on Friday, Jan. 1 and has 31 days. Get 12 free printable calendar templates in PDF, with holidays, week numbers and moon phases."
 type: explainer
 publishedAt: "2026-10-26T04:50:00-04:00"
-updatedAt: "2026-12-22T13:30:00-05:00"
+updatedAt: "2026-12-31T21:24:00-05:00"
 authors: [jessica-hartwell]
 category: calendar-guides
 keywords: ["january 2027 calendar", "january 2027 calendar printable", "january 2027 calendar with holidays", "printable january 2027 calendar pdf", "blank january 2027 calendar"]
@@ -65,6 +65,10 @@ sources:
   - title: "The 84th Annual Golden Globes: Timetable, Eligibility Rules and Campaign Guidelines Announced"
     url: "https://goldenglobes.com/articles/the-84th-annual-golden-globes-timetable-eligibility-rules-and-campaign-guidelines-announced/"
     publisher: "Golden Globes"
+  - title: "Nominations Announced for 84th Annual Golden Globes"
+    url: "https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/"
+    publisher: "Golden Globes"
+    date: "2026-12-07"
   - title: "32nd Annual Critics Choice Awards to be held on Sunday, January 3, 2027"
     url: "https://www.criticschoice.com/32nd-annual-critics-choice-awards-to-be-held-on-sunday-january-3-2027-at-the-barker-hangar/"
     publisher: "Critics Choice Association"
@@ -220,7 +224,7 @@ Two rows below are federal holidays. The rest are dates that go on a January cal
 | Thu., Jan. 7 | Orthodox Christmas | Fresh Calendars' calendar arithmetic |
 | Thu., Jan. 7, 3:24 p.m. EST | New moon | U.S. Naval Observatory |
 | Sat., Jan. 9 to Sun., Jan. 10 | National Football League (NFL) Week 18, the end of the regular season | NFL |
-| Sun., Jan. 10 | 84th Golden Globes on CBS, 8 p.m. ET | Golden Globes |
+| Sun., Jan. 10 | 84th Golden Globes on CBS, 7:30 p.m. ET | Golden Globes |
 | Wed., Jan. 13 | Social Security payment, birthdays on the 1st to 10th | Social Security Administration |
 | Fri., Jan. 15 | Fourth-quarter 2026 estimated tax payment due | Internal Revenue Service (IRS) |
 | Fri., Jan. 15, 3:34 p.m. EST | First quarter Moon | U.S. Naval Observatory |
