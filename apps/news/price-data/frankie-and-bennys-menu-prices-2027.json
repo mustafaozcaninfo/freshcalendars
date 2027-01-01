@@ -1,0 +1,1413 @@
+{
+ "chain": "Frankie & Benny's",
+ "currency": "GBP",
+ "note": "Main menu only, read in a browser on Jan. 1, 2027 from the two restaurants' own menu pages. Festive Specials are seasonal. An optional service charge may be added to the bill. Sauces and flavours with no price of their own are left out.",
+ "readings": [
+  {
+   "date": "2027-01-01",
+   "restaurant": "London Covent Garden",
+   "source": "https://www.frankieandbennys.com/restaurants/london-covent-garden/menu?mguid=284141c2-51a0-4f0a-9db6-c01dc32d9ef6",
+   "items": [
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Loaded Crimbo Burger",
+     "price": 19.29,
+     "kcal": 1049
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Festive Fondue Melt Pizza",
+     "price": 17.99,
+     "kcal": 1553
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Pigs In Blankets",
+     "price": 4.99,
+     "kcal": 416
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Festive Loaded Fries",
+     "price": 8.49,
+     "kcal": 476
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Cinnamon Bun Cheesecake",
+     "price": 8.99,
+     "kcal": 685
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Cherry Chocolate Sundae",
+     "price": 9.69,
+     "kcal": 845
+    },
+    {
+     "section": "STARTERS",
+     "name": "Giant Mozzarella Stick",
+     "price": 7.99,
+     "kcal": 446
+    },
+    {
+     "section": "STARTERS",
+     "name": "Crispy Calamari",
+     "price": 9.29,
+     "kcal": 402
+    },
+    {
+     "section": "STARTERS",
+     "name": "Crispy Cauli Bites",
+     "price": 7.79,
+     "kcal": 654
+    },
+    {
+     "section": "STARTERS",
+     "name": "Frankie's Faves Combo",
+     "price": 17.29,
+     "kcal": 1542
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread",
+     "name": "Garlic Bread",
+     "price": 6.79,
+     "kcal": 430
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread",
+     "name": "Garlic Bread To Share",
+     "price": 8.79,
+     "kcal": 860
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread",
+     "name": "Garlic Bread To Share Gluten-Free",
+     "price": 8.79,
+     "kcal": 783
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread > Fancy Cheese...",
+     "name": "Cheesy Garlic Bread",
+     "price": 7.79,
+     "kcal": 514
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread > Fancy Cheese...",
+     "name": "Cheesy Garlic Bread Sharer",
+     "price": 9.79,
+     "kcal": 1028
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread > Fancy Cheese...",
+     "name": "Cheesy Garlic Bread Sharer Gluten-Free",
+     "price": 9.79,
+     "kcal": 951
+    },
+    {
+     "section": "STARTERS > Frankie's Classic Meatballs",
+     "name": "Classic Meatballs",
+     "price": 8.99,
+     "kcal": 425
+    },
+    {
+     "section": "STARTERS > Frankie's Classic Meatballs > Go on... add a little extra!",
+     "name": "'Nduja",
+     "price": 1.95,
+     "kcal": 123
+    },
+    {
+     "section": "STARTERS > Southern Fried Chicken Tenders",
+     "name": "Southern Fried Chicken tenders",
+     "price": 8.79,
+     "kcal": 425
+    },
+    {
+     "section": "STARTERS > Frankie's Wings > Choose your size:",
+     "name": "5 Piece",
+     "price": 7.59,
+     "kcal": 412
+    },
+    {
+     "section": "STARTERS > Frankie's Wings > Choose your size:",
+     "name": "8 Piece",
+     "price": 9.69,
+     "kcal": 637
+    },
+    {
+     "section": "STARTERS > Frankie's Wings > Choose your size:",
+     "name": "11 Piece",
+     "price": 11.69,
+     "kcal": 862
+    },
+    {
+     "section": "STARTERS > Frankie's Bruschetta",
+     "name": "Tomato Bruschetta",
+     "price": 7.79,
+     "kcal": 547
+    },
+    {
+     "section": "STARTERS > Frankie's Bruschetta",
+     "name": "Tomato Bruschetta Vegan",
+     "price": 7.79,
+     "kcal": 438
+    },
+    {
+     "section": "BURGERS > Classic Burgers",
+     "name": "Classic Crispy Chicken Burger",
+     "price": 14.99,
+     "kcal": 664
+    },
+    {
+     "section": "BURGERS > Classic Burgers > Classic Beef burger",
+     "name": "Classic Beef Burger",
+     "price": 15.49,
+     "kcal": 756
+    },
+    {
+     "section": "BURGERS > Classic Burgers > Classic Beef burger",
+     "name": "Classic Beef Burger (Gluten-Free)",
+     "price": 15.49,
+     "kcal": 796
+    },
+    {
+     "section": "BURGERS > Signature Burgers",
+     "name": "Central Park",
+     "price": 16.79,
+     "kcal": 1040
+    },
+    {
+     "section": "BURGERS > Signature Burgers",
+     "name": "Crispy BBQ Chicken",
+     "price": 18.79,
+     "kcal": 1092
+    },
+    {
+     "section": "BURGERS > Signature Burgers",
+     "name": "Mac Daddy Burger",
+     "price": 17.69,
+     "kcal": 1123
+    },
+    {
+     "section": "BURGERS > Signature Burgers",
+     "name": "Steakhouse Burger",
+     "price": 18.99,
+     "kcal": 1174
+    },
+    {
+     "section": "BURGERS > Signature Burgers > Double stack",
+     "name": "Double Stack",
+     "price": 19.49,
+     "kcal": 1528
+    },
+    {
+     "section": "BURGERS > Signature Burgers > Double stack",
+     "name": "The Double Stack (Gluten-Free)",
+     "price": 19.49,
+     "kcal": 1552
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Monterey Jack Cheese",
+     "price": 1,
+     "kcal": 74
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Cajun Spiced Fried Halloumi",
+     "price": 3.75,
+     "kcal": 132
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Smoked Streaky Bacon",
+     "price": 1.5,
+     "kcal": 109
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Onion Rings",
+     "price": 1.5,
+     "kcal": 107
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Pulled Beef Brisket",
+     "price": 2,
+     "kcal": 96
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Double Up Your Patty > Choose from:",
+     "name": "Beef Patty",
+     "price": 3.5,
+     "kcal": 429
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Double Up Your Patty > Choose from:",
+     "name": "Crispy Chicken",
+     "price": 3.5,
+     "kcal": 345
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Double Up Your Patty > Choose from:",
+     "name": "Plant Patty",
+     "price": 3.5,
+     "kcal": 237
+    },
+    {
+     "section": "PIZZA",
+     "name": "Meat Medley",
+     "price": 17.99,
+     "kcal": 1196
+    },
+    {
+     "section": "PIZZA > Margherita Pizza",
+     "name": "Margherita Pizza",
+     "price": 13.39,
+     "kcal": 853
+    },
+    {
+     "section": "PIZZA > Margherita Pizza",
+     "name": "Margherita Pizza (Vegan)",
+     "price": 13.39,
+     "kcal": 700
+    },
+    {
+     "section": "PIZZA > Margherita Pizza",
+     "name": "Margherita Pizza (Gluten-Free)",
+     "price": 13.39,
+     "kcal": 776
+    },
+    {
+     "section": "PIZZA > Pepperoni Pizza",
+     "name": "Pepperoni Pizza",
+     "price": 15.39,
+     "kcal": 1038
+    },
+    {
+     "section": "PIZZA > Pepperoni Pizza",
+     "name": "Pepperoni Pizza (Gluten-Free)",
+     "price": 15.39,
+     "kcal": 943
+    },
+    {
+     "section": "PIZZA > BBQ Chicken Pizza",
+     "name": "BBQ Chicken Pizza",
+     "price": 15.79,
+     "kcal": 900
+    },
+    {
+     "section": "PIZZA > BBQ Chicken Pizza",
+     "name": "BBQ Chicken Pizza (Gluten-Free)",
+     "price": 15.79,
+     "kcal": 823
+    },
+    {
+     "section": "PIZZA > The Blanco",
+     "name": "The Blanco Pizza",
+     "price": 15.29,
+     "kcal": 999
+    },
+    {
+     "section": "PIZZA > The Blanco",
+     "name": "Blanco Mushroom & Spinach (Gluten-Free)",
+     "price": 15.29,
+     "kcal": 922
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Pepperoni",
+     "price": 1.95,
+     "kcal": 336
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Chicken",
+     "price": 1.95,
+     "kcal": 59
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "N'duja",
+     "price": 1.95,
+     "kcal": 167
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Ham",
+     "price": 1.25,
+     "kcal": 41
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Mushrooms",
+     "price": 1.25,
+     "kcal": 14
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Mozzarella",
+     "price": 1.25,
+     "kcal": 168
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Chillis",
+     "price": 1.25,
+     "kcal": 2
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Sweetcorn",
+     "price": 1.25,
+     "kcal": 39
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Level Up With Our Dips:",
+     "name": "Garlic & Herb Ranch",
+     "price": 1,
+     "kcal": 192
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Level Up With Our Dips:",
+     "name": "Blue Cheese",
+     "price": 1,
+     "kcal": 243
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Level Up With Our Dips:",
+     "name": "Frankie's Secret Sauce",
+     "price": 1,
+     "kcal": 213
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Level Up With Our Dips:",
+     "name": "BBQ Sauce",
+     "price": 1,
+     "kcal": 88
+    },
+    {
+     "section": "CALZONES",
+     "name": "Calizza",
+     "price": 18.69,
+     "kcal": 1670
+    },
+    {
+     "section": "CALZONES",
+     "name": "Manhattan Calzone",
+     "price": 18.69,
+     "kcal": 1431
+    },
+    {
+     "section": "CALZONES",
+     "name": "Cajun Chicken Alfredo Calzone",
+     "price": 18.39,
+     "kcal": 1476
+    },
+    {
+     "section": "CALZONES > Veg Calzone",
+     "name": "Roasted Vegetable Calzone",
+     "price": 17.99,
+     "kcal": 1209
+    },
+    {
+     "section": "CALZONES > Veg Calzone",
+     "name": "Roasted Vegetable Calzone (Vegan)",
+     "price": 17.99,
+     "kcal": 1032
+    },
+    {
+     "section": "PASTA",
+     "name": "Frankie’s Spaghetti & Meatballs",
+     "price": 17.79,
+     "kcal": 1203
+    },
+    {
+     "section": "PASTA",
+     "name": "Classic Beef Lasagne",
+     "price": 16.59,
+     "kcal": 607
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese",
+     "name": "House Mac 'n' Cheese",
+     "price": 14.99,
+     "kcal": 737
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese > Go on... add a little extra!",
+     "name": "Bacon",
+     "price": 1.5,
+     "kcal": 109
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese > Go on... add a little extra!",
+     "name": "'Nduja",
+     "price": 1.95,
+     "kcal": 251
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese > Go on... add a little extra!",
+     "name": "Buffalo Chicken",
+     "price": 2,
+     "kcal": 119
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese > Go on... add a little extra!",
+     "name": "BBQ Brisket",
+     "price": 2,
+     "kcal": 112
+    },
+    {
+     "section": "PASTA > Chicken Piccanteㅤ",
+     "name": "Chicken Piccante",
+     "price": 17.79,
+     "kcal": 1105
+    },
+    {
+     "section": "PASTA > Chicken Piccanteㅤ",
+     "name": "Chicken Piccante (Gluten-Free)",
+     "price": 17.79,
+     "kcal": 1129
+    },
+    {
+     "section": "PASTA > Spaghetti Bologneseㅤ",
+     "name": "Bolognese",
+     "price": 15.59,
+     "kcal": 702
+    },
+    {
+     "section": "PASTA > Spaghetti Bologneseㅤ",
+     "name": "Bolognese (Gluten-Free)",
+     "price": 15.59,
+     "kcal": 604
+    },
+    {
+     "section": "PASTA > Carbonara ㅤ",
+     "name": "Carbonara",
+     "price": 15.99,
+     "kcal": 842
+    },
+    {
+     "section": "PASTA > Carbonara ㅤ > Add:",
+     "name": "Pulled Chicken",
+     "price": 3.25,
+     "kcal": 117
+    },
+    {
+     "section": "PASTA > Arrabiatta",
+     "name": "Arrabiatta",
+     "price": 13.39,
+     "kcal": 483
+    },
+    {
+     "section": "PASTA > Arrabiatta",
+     "name": "Arrabbiata (Gluten-Free)",
+     "price": 13.39,
+     "kcal": 550
+    },
+    {
+     "section": "PASTA > Arrabiatta > Go on... add a little extra!",
+     "name": "Bacon",
+     "price": 1.5,
+     "kcal": 109
+    },
+    {
+     "section": "PASTA > Arrabiatta > Go on... add a little extra!",
+     "name": "Pulled Chicken",
+     "price": 3.25,
+     "kcal": 117
+    },
+    {
+     "section": "PASTA > The Chicken Parm",
+     "name": "The Chicken Parm",
+     "price": 17.79,
+     "kcal": 1021
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > BBQ Chicken",
+     "name": "BBQ Chicken Stack",
+     "price": 19.89,
+     "kcal": 1010
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > Slow-Cooked Hickory Smoked BBQ Ribs > Choose from:",
+     "name": "Whole Rack",
+     "price": 26.49,
+     "kcal": 1223
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > Slow-Cooked Hickory Smoked BBQ Ribs > Choose from:",
+     "name": "Ribs - Half Rack",
+     "price": 19.49,
+     "kcal": 710
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > Steak & Fries",
+     "name": "Sirloin Steak",
+     "price": 24.49,
+     "kcal": 803
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > Steak & Fries",
+     "name": "Grilled Prawn & Red Pepper Skewer",
+     "price": 3.95,
+     "kcal": 140
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > BBQ Platter",
+     "name": "BBQ Platter",
+     "price": 29.99,
+     "kcal": 1787
+    },
+    {
+     "section": "SALADS > Cobb Salad",
+     "name": "Cobb Salad",
+     "price": 13.49,
+     "kcal": 440
+    },
+    {
+     "section": "SALADS > Cobb Salad > Why not add:",
+     "name": "Grilled Prawn & Red Pepper Skewer",
+     "price": 3.95,
+     "kcal": 140
+    },
+    {
+     "section": "SALADS > Cobb Salad > Why not add:",
+     "name": "Pulled Chicken",
+     "price": 3.25,
+     "kcal": 117
+    },
+    {
+     "section": "SALADS > Cobb Salad > Why not add:",
+     "name": "Halloumi",
+     "price": 3.25,
+     "kcal": 308
+    },
+    {
+     "section": "SALADS > Caesar Salad",
+     "name": "Classic Caesar",
+     "price": 13.99,
+     "kcal": 562
+    },
+    {
+     "section": "SALADS > Caesar Salad > Why not add:",
+     "name": "Grilled Prawn & Red Pepper Skewer",
+     "price": 3.95,
+     "kcal": 140
+    },
+    {
+     "section": "SALADS > Caesar Salad > Why not add:",
+     "name": "Pulled Chicken",
+     "price": 3.25,
+     "kcal": 117
+    },
+    {
+     "section": "SALADS > Caesar Salad > Why not add:",
+     "name": "Halloumi",
+     "price": 3.25,
+     "kcal": 308
+    },
+    {
+     "section": "SIDES",
+     "name": "Tenderstem Broccoli",
+     "price": 3.49,
+     "kcal": 36
+    },
+    {
+     "section": "SIDES",
+     "name": "Sweet Potato Fries",
+     "price": 5.49,
+     "kcal": 261
+    },
+    {
+     "section": "SIDES",
+     "name": "Skin-on Fries",
+     "price": 4.99,
+     "kcal": 339
+    },
+    {
+     "section": "SIDES",
+     "name": "Onion Rings",
+     "price": 4.79,
+     "kcal": 365
+    },
+    {
+     "section": "SIDES",
+     "name": "Cheese Sauce",
+     "price": 1,
+     "kcal": 101
+    },
+    {
+     "section": "SIDES",
+     "name": "'Slaw",
+     "price": 3.49,
+     "kcal": 197
+    },
+    {
+     "section": "SIDES",
+     "name": "Crispy Cauli Bites",
+     "price": 3.79,
+     "kcal": 230
+    },
+    {
+     "section": "SIDES",
+     "name": "House Mac & Cheese",
+     "price": 4.99,
+     "kcal": 291
+    },
+    {
+     "section": "SIDES",
+     "name": "Cajun Haloumi Fries",
+     "price": 4.49,
+     "kcal": 309
+    },
+    {
+     "section": "SIDES",
+     "name": "Hickory Smoked BBQ Beans",
+     "price": 3.49,
+     "kcal": 166
+    },
+    {
+     "section": "SIDES",
+     "name": "Padron Peppers",
+     "price": 3.49,
+     "kcal": 33
+    },
+    {
+     "section": "SIDES > Garlic Pizza Bread",
+     "name": "Garlic Bread",
+     "price": 6.79,
+     "kcal": 430
+    },
+    {
+     "section": "SIDES > Garlic Pizza Bread > Why not add mozzarella...",
+     "name": "Cheesy Garlic Bread",
+     "price": 7.79,
+     "kcal": 514
+    },
+    {
+     "section": "SIDES > Loaded Fries",
+     "name": "BBQ Beef Brisket Fries",
+     "price": 8.49,
+     "kcal": 723
+    },
+    {
+     "section": "SIDES > Loaded Fries",
+     "name": "Buffalo Chicken Fries",
+     "price": 6.99,
+     "kcal": 745
+    },
+    {
+     "section": "SIDES > Loaded Fries",
+     "name": "Bacon & Cheese Loaded Fries",
+     "price": 6.99,
+     "kcal": 649
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "restaurant": "Merthyr Tydfil",
+   "source": "https://www.frankieandbennys.com/restaurants/merthyr-tydfil/menu?mguid=284141c2-51a0-4f0a-9db6-c01dc32d9ef6",
+   "items": [
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Loaded Crimbo Burger",
+     "price": 19.29,
+     "kcal": 1049
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Festive Fondue Melt Pizza",
+     "price": 17.99,
+     "kcal": 1553
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Pigs In Blankets",
+     "price": 4.99,
+     "kcal": 416
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Festive Loaded Fries",
+     "price": 8.49,
+     "kcal": 476
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Cinnamon Bun Cheesecake",
+     "price": 8.99,
+     "kcal": 685
+    },
+    {
+     "section": "FESTIVE SPECIALS",
+     "name": "Cherry Chocolate Sundae",
+     "price": 9.69,
+     "kcal": 845
+    },
+    {
+     "section": "STARTERS",
+     "name": "Giant Mozzarella Stick",
+     "price": 7.99,
+     "kcal": 446
+    },
+    {
+     "section": "STARTERS",
+     "name": "Crispy Calamari",
+     "price": 9.29,
+     "kcal": 402
+    },
+    {
+     "section": "STARTERS",
+     "name": "Crispy Cauli Bites",
+     "price": 7.79,
+     "kcal": 654
+    },
+    {
+     "section": "STARTERS",
+     "name": "Frankie's Faves Combo",
+     "price": 17.29,
+     "kcal": 1542
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread",
+     "name": "Garlic Bread",
+     "price": 6.79,
+     "kcal": 430
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread",
+     "name": "Garlic Bread To Share",
+     "price": 8.79,
+     "kcal": 860
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread",
+     "name": "Garlic Bread To Share Gluten-Free",
+     "price": 8.79,
+     "kcal": 783
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread > Fancy Cheese...",
+     "name": "Cheesy Garlic Bread",
+     "price": 7.79,
+     "kcal": 514
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread > Fancy Cheese...",
+     "name": "Cheesy Garlic Bread Sharer",
+     "price": 9.79,
+     "kcal": 1028
+    },
+    {
+     "section": "STARTERS > Garlic Pizza Bread > Fancy Cheese...",
+     "name": "Cheesy Garlic Bread Sharer Gluten-Free",
+     "price": 9.79,
+     "kcal": 951
+    },
+    {
+     "section": "STARTERS > Frankie's Classic Meatballs",
+     "name": "Classic Meatballs",
+     "price": 8.99,
+     "kcal": 425
+    },
+    {
+     "section": "STARTERS > Frankie's Classic Meatballs > Go on... add a little extra!",
+     "name": "'Nduja",
+     "price": 1.95,
+     "kcal": 123
+    },
+    {
+     "section": "STARTERS > Southern Fried Chicken Tenders",
+     "name": "Southern Fried Chicken tenders",
+     "price": 8.79,
+     "kcal": 425
+    },
+    {
+     "section": "STARTERS > Frankie's Wings > Choose your size:",
+     "name": "5 Piece",
+     "price": 7.59,
+     "kcal": 412
+    },
+    {
+     "section": "STARTERS > Frankie's Wings > Choose your size:",
+     "name": "8 Piece",
+     "price": 9.69,
+     "kcal": 637
+    },
+    {
+     "section": "STARTERS > Frankie's Wings > Choose your size:",
+     "name": "11 Piece",
+     "price": 11.69,
+     "kcal": 862
+    },
+    {
+     "section": "STARTERS > Frankie's Bruschetta",
+     "name": "Tomato Bruschetta",
+     "price": 7.79,
+     "kcal": 547
+    },
+    {
+     "section": "STARTERS > Frankie's Bruschetta",
+     "name": "Tomato Bruschetta Vegan",
+     "price": 7.79,
+     "kcal": 438
+    },
+    {
+     "section": "BURGERS > Classic Burgers",
+     "name": "Classic Crispy Chicken Burger",
+     "price": 14.99,
+     "kcal": 664
+    },
+    {
+     "section": "BURGERS > Classic Burgers > Classic Beef burger",
+     "name": "Classic Beef Burger",
+     "price": 15.49,
+     "kcal": 756
+    },
+    {
+     "section": "BURGERS > Classic Burgers > Classic Beef burger",
+     "name": "Classic Beef Burger (Gluten-Free)",
+     "price": 15.49,
+     "kcal": 796
+    },
+    {
+     "section": "BURGERS > Signature Burgers",
+     "name": "Central Park",
+     "price": 16.79,
+     "kcal": 1040
+    },
+    {
+     "section": "BURGERS > Signature Burgers",
+     "name": "Crispy BBQ Chicken",
+     "price": 18.79,
+     "kcal": 1092
+    },
+    {
+     "section": "BURGERS > Signature Burgers",
+     "name": "Mac Daddy Burger",
+     "price": 17.69,
+     "kcal": 1123
+    },
+    {
+     "section": "BURGERS > Signature Burgers",
+     "name": "Steakhouse Burger",
+     "price": 18.99,
+     "kcal": 1174
+    },
+    {
+     "section": "BURGERS > Signature Burgers > Double stack",
+     "name": "Double Stack",
+     "price": 19.49,
+     "kcal": 1528
+    },
+    {
+     "section": "BURGERS > Signature Burgers > Double stack",
+     "name": "The Double Stack (Gluten-Free)",
+     "price": 19.49,
+     "kcal": 1552
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Monterey Jack Cheese",
+     "price": 1,
+     "kcal": 74
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Cajun Spiced Fried Halloumi",
+     "price": 3.75,
+     "kcal": 132
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Smoked Streaky Bacon",
+     "price": 1.5,
+     "kcal": 109
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Onion Rings",
+     "price": 1.5,
+     "kcal": 107
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Beef Up Your Burger > Choose from:",
+     "name": "Pulled Beef Brisket",
+     "price": 2,
+     "kcal": 96
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Double Up Your Patty > Choose from:",
+     "name": "Beef Patty",
+     "price": 3.5,
+     "kcal": 429
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Double Up Your Patty > Choose from:",
+     "name": "Crispy Chicken",
+     "price": 3.5,
+     "kcal": 345
+    },
+    {
+     "section": "BURGERS > Add a little extra: > Double Up Your Patty > Choose from:",
+     "name": "Plant Patty",
+     "price": 3.5,
+     "kcal": 237
+    },
+    {
+     "section": "PIZZA",
+     "name": "Meat Medley",
+     "price": 17.99,
+     "kcal": 1196
+    },
+    {
+     "section": "PIZZA > Margherita Pizza",
+     "name": "Margherita Pizza",
+     "price": 13.39,
+     "kcal": 853
+    },
+    {
+     "section": "PIZZA > Margherita Pizza",
+     "name": "Margherita Pizza (Vegan)",
+     "price": 13.39,
+     "kcal": 700
+    },
+    {
+     "section": "PIZZA > Margherita Pizza",
+     "name": "Margherita Pizza (Gluten-Free)",
+     "price": 13.39,
+     "kcal": 776
+    },
+    {
+     "section": "PIZZA > Pepperoni Pizza",
+     "name": "Pepperoni Pizza",
+     "price": 15.39,
+     "kcal": 1038
+    },
+    {
+     "section": "PIZZA > Pepperoni Pizza",
+     "name": "Pepperoni Pizza (Gluten-Free)",
+     "price": 15.39,
+     "kcal": 943
+    },
+    {
+     "section": "PIZZA > BBQ Chicken Pizza",
+     "name": "BBQ Chicken Pizza",
+     "price": 15.79,
+     "kcal": 900
+    },
+    {
+     "section": "PIZZA > BBQ Chicken Pizza",
+     "name": "BBQ Chicken Pizza (Gluten-Free)",
+     "price": 15.79,
+     "kcal": 823
+    },
+    {
+     "section": "PIZZA > The Blanco",
+     "name": "The Blanco Pizza",
+     "price": 15.29,
+     "kcal": 999
+    },
+    {
+     "section": "PIZZA > The Blanco",
+     "name": "Blanco Mushroom & Spinach (Gluten-Free)",
+     "price": 15.29,
+     "kcal": 922
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Pepperoni",
+     "price": 1.95,
+     "kcal": 336
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Chicken",
+     "price": 1.95,
+     "kcal": 59
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "N'duja",
+     "price": 1.95,
+     "kcal": 167
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Ham",
+     "price": 1.25,
+     "kcal": 41
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Mushrooms",
+     "price": 1.25,
+     "kcal": 14
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Mozzarella",
+     "price": 1.25,
+     "kcal": 168
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Chillis",
+     "price": 1.25,
+     "kcal": 2
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Extra Pizza Toppings:",
+     "name": "Sweetcorn",
+     "price": 1.25,
+     "kcal": 39
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Level Up With Our Dips:",
+     "name": "Garlic & Herb Ranch",
+     "price": 1,
+     "kcal": 192
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Level Up With Our Dips:",
+     "name": "Blue Cheese",
+     "price": 1,
+     "kcal": 243
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Level Up With Our Dips:",
+     "name": "Frankie's Secret Sauce",
+     "price": 1,
+     "kcal": 213
+    },
+    {
+     "section": "PIZZA > Add a little extra: > Level Up With Our Dips:",
+     "name": "BBQ Sauce",
+     "price": 1,
+     "kcal": 88
+    },
+    {
+     "section": "CALZONES",
+     "name": "Calizza",
+     "price": 18.69,
+     "kcal": 1670
+    },
+    {
+     "section": "CALZONES",
+     "name": "Manhattan Calzone",
+     "price": 18.69,
+     "kcal": 1431
+    },
+    {
+     "section": "CALZONES",
+     "name": "Cajun Chicken Alfredo Calzone",
+     "price": 18.39,
+     "kcal": 1476
+    },
+    {
+     "section": "CALZONES > Veg Calzone",
+     "name": "Roasted Vegetable Calzone",
+     "price": 17.99,
+     "kcal": 1209
+    },
+    {
+     "section": "CALZONES > Veg Calzone",
+     "name": "Roasted Vegetable Calzone (Vegan)",
+     "price": 17.99,
+     "kcal": 1032
+    },
+    {
+     "section": "PASTA",
+     "name": "Frankie’s Spaghetti & Meatballs",
+     "price": 17.79,
+     "kcal": 1203
+    },
+    {
+     "section": "PASTA",
+     "name": "Classic Beef Lasagne",
+     "price": 16.59,
+     "kcal": 607
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese",
+     "name": "House Mac 'n' Cheese",
+     "price": 14.99,
+     "kcal": 737
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese > Go on... add a little extra!",
+     "name": "Bacon",
+     "price": 1.5,
+     "kcal": 109
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese > Go on... add a little extra!",
+     "name": "'Nduja",
+     "price": 1.95,
+     "kcal": 251
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese > Go on... add a little extra!",
+     "name": "Buffalo Chicken",
+     "price": 2,
+     "kcal": 119
+    },
+    {
+     "section": "PASTA > House Mac 'n' Cheese > Go on... add a little extra!",
+     "name": "BBQ Brisket",
+     "price": 2,
+     "kcal": 112
+    },
+    {
+     "section": "PASTA > Chicken Piccanteㅤ",
+     "name": "Chicken Piccante",
+     "price": 17.79,
+     "kcal": 1105
+    },
+    {
+     "section": "PASTA > Chicken Piccanteㅤ",
+     "name": "Chicken Piccante (Gluten-Free)",
+     "price": 17.79,
+     "kcal": 1129
+    },
+    {
+     "section": "PASTA > Spaghetti Bologneseㅤ",
+     "name": "Bolognese",
+     "price": 15.59,
+     "kcal": 702
+    },
+    {
+     "section": "PASTA > Spaghetti Bologneseㅤ",
+     "name": "Bolognese (Gluten-Free)",
+     "price": 15.59,
+     "kcal": 604
+    },
+    {
+     "section": "PASTA > Carbonara ㅤ",
+     "name": "Carbonara",
+     "price": 15.99,
+     "kcal": 842
+    },
+    {
+     "section": "PASTA > Carbonara ㅤ > Add:",
+     "name": "Pulled Chicken",
+     "price": 3.25,
+     "kcal": 117
+    },
+    {
+     "section": "PASTA > Arrabiatta",
+     "name": "Arrabiatta",
+     "price": 13.39,
+     "kcal": 483
+    },
+    {
+     "section": "PASTA > Arrabiatta",
+     "name": "Arrabbiata (Gluten-Free)",
+     "price": 13.39,
+     "kcal": 550
+    },
+    {
+     "section": "PASTA > Arrabiatta > Go on... add a little extra!",
+     "name": "Bacon",
+     "price": 1.5,
+     "kcal": 109
+    },
+    {
+     "section": "PASTA > Arrabiatta > Go on... add a little extra!",
+     "name": "Pulled Chicken",
+     "price": 3.25,
+     "kcal": 117
+    },
+    {
+     "section": "PASTA > The Chicken Parm",
+     "name": "The Chicken Parm",
+     "price": 17.79,
+     "kcal": 1021
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > BBQ Chicken",
+     "name": "BBQ Chicken Stack",
+     "price": 19.89,
+     "kcal": 1010
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > Slow-Cooked Hickory Smoked BBQ Ribs > Choose from:",
+     "name": "Whole Rack",
+     "price": 26.49,
+     "kcal": 1223
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > Slow-Cooked Hickory Smoked BBQ Ribs > Choose from:",
+     "name": "Ribs - Half Rack",
+     "price": 19.49,
+     "kcal": 710
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > Steak & Fries",
+     "name": "Sirloin Steak",
+     "price": 24.49,
+     "kcal": 803
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > Steak & Fries",
+     "name": "Grilled Prawn & Red Pepper Skewer",
+     "price": 3.95,
+     "kcal": 140
+    },
+    {
+     "section": "SIGNATURE GRILLS & CLASSICS > BBQ Platter",
+     "name": "BBQ Platter",
+     "price": 29.99,
+     "kcal": 1787
+    },
+    {
+     "section": "SALADS > Cobb Salad",
+     "name": "Cobb Salad",
+     "price": 13.49,
+     "kcal": 440
+    },
+    {
+     "section": "SALADS > Cobb Salad > Why not add:",
+     "name": "Grilled Prawn & Red Pepper Skewer",
+     "price": 3.95,
+     "kcal": 140
+    },
+    {
+     "section": "SALADS > Cobb Salad > Why not add:",
+     "name": "Pulled Chicken",
+     "price": 3.25,
+     "kcal": 117
+    },
+    {
+     "section": "SALADS > Cobb Salad > Why not add:",
+     "name": "Halloumi",
+     "price": 3.25,
+     "kcal": 308
+    },
+    {
+     "section": "SALADS > Caesar Salad",
+     "name": "Classic Caesar",
+     "price": 13.99,
+     "kcal": 562
+    },
+    {
+     "section": "SALADS > Caesar Salad > Why not add:",
+     "name": "Grilled Prawn & Red Pepper Skewer",
+     "price": 3.95,
+     "kcal": 140
+    },
+    {
+     "section": "SALADS > Caesar Salad > Why not add:",
+     "name": "Pulled Chicken",
+     "price": 3.25,
+     "kcal": 117
+    },
+    {
+     "section": "SALADS > Caesar Salad > Why not add:",
+     "name": "Halloumi",
+     "price": 3.25,
+     "kcal": 308
+    },
+    {
+     "section": "SIDES",
+     "name": "Tenderstem Broccoli",
+     "price": 3.49,
+     "kcal": 36
+    },
+    {
+     "section": "SIDES",
+     "name": "Sweet Potato Fries",
+     "price": 5.49,
+     "kcal": 261
+    },
+    {
+     "section": "SIDES",
+     "name": "Skin-on Fries",
+     "price": 4.99,
+     "kcal": 339
+    },
+    {
+     "section": "SIDES",
+     "name": "Onion Rings",
+     "price": 4.79,
+     "kcal": 365
+    },
+    {
+     "section": "SIDES",
+     "name": "Cheese Sauce",
+     "price": 1,
+     "kcal": 101
+    },
+    {
+     "section": "SIDES",
+     "name": "'Slaw",
+     "price": 3.49,
+     "kcal": 197
+    },
+    {
+     "section": "SIDES",
+     "name": "Crispy Cauli Bites",
+     "price": 3.79,
+     "kcal": 230
+    },
+    {
+     "section": "SIDES",
+     "name": "House Mac & Cheese",
+     "price": 4.99,
+     "kcal": 291
+    },
+    {
+     "section": "SIDES",
+     "name": "Cajun Haloumi Fries",
+     "price": 4.49,
+     "kcal": 309
+    },
+    {
+     "section": "SIDES",
+     "name": "Hickory Smoked BBQ Beans",
+     "price": 3.49,
+     "kcal": 166
+    },
+    {
+     "section": "SIDES",
+     "name": "Padron Peppers",
+     "price": 3.49,
+     "kcal": 33
+    },
+    {
+     "section": "SIDES > Garlic Pizza Bread",
+     "name": "Garlic Bread",
+     "price": 6.79,
+     "kcal": 430
+    },
+    {
+     "section": "SIDES > Garlic Pizza Bread > Why not add mozzarella...",
+     "name": "Cheesy Garlic Bread",
+     "price": 7.79,
+     "kcal": 514
+    },
+    {
+     "section": "SIDES > Loaded Fries",
+     "name": "BBQ Beef Brisket Fries",
+     "price": 8.49,
+     "kcal": 723
+    },
+    {
+     "section": "SIDES > Loaded Fries",
+     "name": "Buffalo Chicken Fries",
+     "price": 6.99,
+     "kcal": 745
+    },
+    {
+     "section": "SIDES > Loaded Fries",
+     "name": "Bacon & Cheese Loaded Fries",
+     "price": 6.99,
+     "kcal": 649
+    }
+   ]
+  }
+ ]
+}

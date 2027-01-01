@@ -241,7 +241,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [gbk-menu-prices-2027, wahaca-menu-prices-2027, olive-garden-menu-prices-2027]
+related: [old-spaghetti-factory-canada-menu-prices-2027, wahaca-menu-prices-2027, olive-garden-menu-prices-2027]
 downloads:
   - group: "Jack Astor's Menu Prices 2027 PDF printables"
     title: "Jack Astor's Menu Prices 2027 PDF"

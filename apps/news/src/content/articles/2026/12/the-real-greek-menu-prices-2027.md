@@ -168,7 +168,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [rosas-thai-menu-prices-2027, wahaca-menu-prices-2027, giggling-squid-menu-prices-2027]
+related: [rosas-thai-menu-prices-2027, wahaca-menu-prices-2027, frankie-and-bennys-menu-prices-2027]
 downloads:
   - group: "The Real Greek Menu Prices 2027 PDF printables"
     title: "The Real Greek Menu Prices 2027 PDF"
