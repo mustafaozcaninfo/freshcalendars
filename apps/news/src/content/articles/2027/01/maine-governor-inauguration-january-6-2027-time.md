@@ -55,7 +55,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, wisconsin-governor-inauguration-january-4-2027-time]
+related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, michigan-governor-benson-inauguration-january-1-2027-time]
 assets:
   overlay: true
   kicker: "Maine inauguration, Jan. 6, 2027"
@@ -79,7 +79,7 @@ assets:
       rows:
         - { cells: { what: "Inauguration ceremony", when: "Wed., Jan. 6, noon ET", detail: "Augusta Civic Center. Open to the public; ticket required" }, src: 1, quote: "Governor-elect Hannah Pingree will be inaugurated as Maine's 76th Governor on Wednesday, January 6, 2027 at 12:00 p.m. at the Augusta Civic Center in Augusta, Maine." }
         - { cells: { what: "Free ticket online", when: "First come, first served", detail: "The /inauguration page at hannahpingreetransition.com" }, src: 1, quote: "The Inauguration is open to the public but tickets are required." }
-        - { cells: { what: "Free ticket by phone", when: "Call 207-830-9695", detail: "First come, first served" }, src: 1, quote: "The Inauguration is open to the public but tickets are required." }
+        - { cells: { what: "Free ticket by phone", when: "207-830-9695", detail: "First come, first served" }, src: 1, quote: "The Inauguration is open to the public but tickets are required." }
         - { cells: { what: "Inaugural Celebration", when: "Jan. 6, 7:30 p.m. to 10:30 p.m. ET", detail: "Augusta Civic Center. Invitation only" }, src: 1, quote: "from 7:30 p.m. to 10:30 p.m., also at the Augusta Civic Center" }
         - { cells: { what: "Optional donation", when: "When reserving tickets", detail: "United Way's Keep ME Warm Fund" }, src: 1, quote: "Charitable Giving Effort to Keep Maine People Warm and Fed" }
         - { cells: { what: "Optional donation", when: "When reserving tickets", detail: "Good Shepherd Food Bank" }, src: 1, quote: "Charitable Giving Effort to Keep Maine People Warm and Fed" }
@@ -127,4 +127,4 @@ Separately, [a Bangor television station reported](https://www.wabi.tv/2026/12/0
 
 These have not been announced: door opening time, ticket deadline, security rules, a livestream or TV broadcast, parking and road closures.
 
-Jan. 6 falls in the first full week on the [January 2027 printable calendar](/january-calendars.html), and a [printable weekly calendar](/printable-weekly-calendar.html) has room for the noon start. Other states have their own [January 2027 governor inauguration dates](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/), Wisconsin holds its [inauguration on Jan. 4](/news/wisconsin-governor-inauguration-january-4-2027-time/), and a separate list shows [when 2026 election winners take office](/news/when-do-2026-election-winners-take-office-congress-governors/).
+Jan. 6 falls in the first full week on the [January 2027 printable calendar](/january-calendars.html), and a [printable weekly calendar](/printable-weekly-calendar.html) has room for the noon start. Other states have their own [January 2027 governor inauguration dates](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/), Michigan held its [inauguration on Jan. 1](/news/michigan-governor-benson-inauguration-january-1-2027-time/), and a separate list shows [when 2026 election winners take office](/news/when-do-2026-election-winners-take-office-congress-governors/).

@@ -53,7 +53,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, wisconsin-governor-inauguration-january-4-2027-time, when-do-2026-election-winners-take-office-congress-governors]
+related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, michigan-governor-benson-inauguration-january-1-2027-time, when-do-2026-election-winners-take-office-congress-governors]
 assets:
   overlay: true
   kicker: "California inauguration, Jan. 4, 2027"
@@ -115,4 +115,4 @@ The Sunday program is family-friendly, with museum exhibits, activities and musi
 
 The one-page PDF lists the three events with Sacramento times and sources. Jan. 4 is the first Monday on the [January 2027 printable calendar](/january-calendars.html), and a [printable weekly calendar](/printable-weekly-calendar.html) has room for both days' hours.
 
-Other states are swearing in governors too: see the [January 2027 inauguration dates in Connecticut, Georgia and Texas](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/) and the [Wisconsin inauguration time on Jan. 4](/news/wisconsin-governor-inauguration-january-4-2027-time/).
+Other states are swearing in governors too: see the [January 2027 inauguration dates in Connecticut, Georgia and Texas](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/) and the [Michigan inauguration on Jan. 1](/news/michigan-governor-benson-inauguration-january-1-2027-time/).

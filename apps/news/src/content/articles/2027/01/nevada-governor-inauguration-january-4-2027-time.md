@@ -55,7 +55,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, wisconsin-governor-inauguration-january-4-2027-time]
+related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, michigan-governor-benson-inauguration-january-1-2027-time]
 assets:
   overlay: true
   kicker: "Nevada inauguration, Jan. 4, 2027"
@@ -122,4 +122,4 @@ Reno's ball on Feb. 5 at the Grand Sierra Resort is listed as sold out.
 
 The Nevada Independent's election results say Sandra Jauregui will become the next lieutenant governor and Nicole Cannizzaro the next attorney general. Secretary of State Cisco Aguilar will serve a second term. Whether they take their oaths at the Jan. 4 ceremony has not been confirmed.
 
-Other states have their own oath days. See [when 2026 election winners take office](/news/when-do-2026-election-winners-take-office-congress-governors/), the [governor inauguration dates in Connecticut, Georgia and Texas](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/) and [Wisconsin's Jan. 4 inauguration](/news/wisconsin-governor-inauguration-january-4-2027-time/).
+Other states have their own oath days. See [when 2026 election winners take office](/news/when-do-2026-election-winners-take-office-congress-governors/), the [governor inauguration dates in Connecticut, Georgia and Texas](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/) and [Michigan's Jan. 1 inauguration](/news/michigan-governor-benson-inauguration-january-1-2027-time/).

@@ -67,7 +67,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, wisconsin-governor-inauguration-january-4-2027-time]
+related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, michigan-governor-benson-inauguration-january-1-2027-time]
 assets:
   overlay: true
   kicker: "Arizona inauguration, Jan. 4, 2027"
@@ -90,13 +90,13 @@ assets:
       highlight: detail
       rows:
         - { cells: { what: "Ceremony", detail: "Mon., Jan. 4, 2027, at 10 a.m.", by: "Official site" }, src: 1, quote: "January 4, 2027 at 10:00 AM" }
-        - { cells: { what: "Listed hours", detail: "10 a.m. to 11:30 a.m.", by: "Organizer listing" }, src: 4, quote: "Monday, January 4, 2027 • 10 AM - 11:30 AM" }
+        - { cells: { what: "Ceremony window", detail: "10 a.m. to 11:30 a.m.", by: "Organizer listing" }, src: 4, quote: "Monday, January 4, 2027 • 10 AM - 11:30 AM" }
         - { cells: { what: "Place", detail: "State Capitol, 1700 West Washington Street", by: "Official site" }, src: 1, quote: "Arizona State Capitol / 1700 West Washington Street / Phoenix, AZ 85007" }
         - { cells: { what: "Tickets", detail: "Free, and required to attend", by: "Official site" }, src: 1, quote: "Tickets are free but required to attend." }
-        - { cells: { what: "Accessibility", detail: "Accessible parking and seating available", by: "Official site" }, src: 1, quote: "Handicapped parking and seating are available." }
-        - { cells: { what: "Bags", detail: "Small bags only, 6\"x4.5\" at most", by: "Organizer listing" }, src: 4, quote: "Small bags only, maximum size 6\"x4.5\"." }
-        - { cells: { what: "Leave at home", detail: "Flowers, gifts, signs, banners, balloons", by: "Organizer listing" }, src: 4, quote: "no flowers, gifts, signs, banners or balloons" }
-        - { cells: { what: "Drinks", detail: "Water only in clear, non-frozen bottles", by: "Organizer listing" }, src: 4, quote: "Liquids permitted only in clear, non-frozen water bottles." }
+        - { cells: { what: "Handicapped parking", detail: "Handicapped parking and seating are available", by: "Official site" }, src: 1, quote: "Handicapped parking and seating are available." }
+        - { cells: { what: "Small bags only", detail: "6\"x4.5\" at most", by: "Organizer listing" }, src: 4, quote: "Small bags only, maximum size 6\"x4.5\"." }
+        - { cells: { what: "Flowers and signs", detail: "Not allowed, nor gifts, banners or balloons", by: "Organizer listing" }, src: 4, quote: "no flowers, gifts, signs, banners or balloons" }
+        - { cells: { what: "Liquids", detail: "Water only in clear, non-frozen bottles", by: "Organizer listing" }, src: 4, quote: "Liquids permitted only in clear, non-frozen water bottles." }
         - { cells: { what: "Weapons", detail: "Not permitted", by: "Organizer listing" }, src: 4, quote: "No weapons permitted (ARS 13-3102)" }
         - { cells: { what: "Entry", detail: "Airport-like security screening", by: "Organizer listing" }, src: 4, quote: "airport-like security screening" }
         - { cells: { what: "Pacific Time", detail: "9 a.m.", by: "Our computation" }, src: 1, quote: "January 4, 2027 at 10:00 AM" }
@@ -154,4 +154,4 @@ Arizona does not observe daylight saving time. The conversions below are our com
 | Central Time (CT) | 11 a.m. |
 | Eastern Time (ET) | noon |
 
-To plan the day, write the ceremony into a [printable weekly calendar](/printable-weekly-calendar.html) or find the date on the [January 2027 printable calendar](/january-calendars.html). Other states' oath days are in our guides to [when 2026 election winners take office](/news/when-do-2026-election-winners-take-office-congress-governors/), the [Connecticut, Georgia and Texas inaugurations](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/) and the [Wisconsin ceremony on Jan. 4](/news/wisconsin-governor-inauguration-january-4-2027-time/).
+To plan the day, write the ceremony into a [printable weekly calendar](/printable-weekly-calendar.html) or find the date on the [January 2027 printable calendar](/january-calendars.html). Other states' oath days are in our guides to [when 2026 election winners take office](/news/when-do-2026-election-winners-take-office-congress-governors/), the [Connecticut, Georgia and Texas inaugurations](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/) and the [Michigan ceremony on Jan. 1](/news/michigan-governor-benson-inauguration-january-1-2027-time/).
