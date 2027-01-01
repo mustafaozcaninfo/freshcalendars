@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [3-body-problem-season-2-netflix-january-14-2027, 2027-movies-release-dates-calendar, poser-netflix-release-date-january-7-2027]
+related: [3-body-problem-season-2-netflix-january-14-2027, grown-ups-netflix-release-date-january-14-2027, poser-netflix-release-date-january-7-2027]
 draft: false
 ---
 
