@@ -1,9 +1,9 @@
 ---
 title: "World Juniors 2027 Schedule: Canada, USA Times, Dec. 26-Jan. 5"
-description: "Canada's World Juniors 2027 quarterfinal is Saturday, Jan. 2 at 8:30 p.m. ET. Scores through Dec. 31, group standings and a free printable schedule."
+description: "Canada vs Slovakia is 8:30 p.m. ET and USA vs Latvia 6 p.m. ET on Saturday, Jan. 2. World Juniors 2027 scores, standings and a free printable."
 type: news
 publishedAt: "2026-10-31T19:44:00-04:00"
-updatedAt: "2026-12-31T21:27:00-05:00"
+updatedAt: "2027-01-01T01:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["world juniors 2027 schedule", "world junior hockey championship 2027 schedule", "canada world juniors schedule", "wjc 2027 edmonton red deer"]
@@ -20,14 +20,16 @@ hero:
     author: "D. Benjamin Miller"
 summary:
   - "The 2027 World Junior Championship (WJC) is under way in Edmonton and Red Deer, Alberta, and runs through Jan. 5, 2027, according to NHL.com and Hockey Canada."
-  - "Canada won all four round-robin games, the last one 5-1 over Czechia on Dec. 31, and by Hockey Canada's pairing rule and standings meets Slovakia in Quarterfinal 4 on Saturday, Jan. 2 at 8:30 p.m. Eastern Time (ET), which is 7:30 p.m. Alberta Time."
-  - "The United States won its first three games, 6-3 over Germany, 4-3 over Slovakia and 2-1 over Finland in overtime; its Dec. 31 game against Sweden, an 8:30 p.m. ET start in Red Deer, had no final score posted at 9:25 p.m. ET."
+  - "Canada won all four round-robin games and meets Slovakia in Quarterfinal 4 on Saturday, Jan. 2 at 8:30 p.m. Eastern Time (ET), which is 7:30 p.m. Alberta Time."
+  - "The United States also won all four, the last one 6-2 over Sweden on Dec. 31, finished first in Group A and plays Latvia in Quarterfinal 3 on Jan. 2 at 6 p.m. ET in Red Deer."
   - "The bronze medal game is Tuesday, Jan. 5, 2027 at 4:30 p.m. ET and the gold medal game follows at 8:30 p.m. ET, both at Rogers Place."
 faq:
   - q: "When did the 2027 World Juniors start?"
     a: "On Saturday, Dec. 26, 2026, with four games across Edmonton and Red Deer, according to NHL.com and Hockey Canada. The gold medal game is Tuesday, Jan. 5, 2027."
   - q: "When does Canada play next at the 2027 World Juniors?"
-    a: "In Quarterfinal 4 on Saturday, Jan. 2, 2027 at 8:30 p.m. ET (7:30 p.m. Alberta Time) at Rogers Place in Edmonton. Hockey Canada's pairing rule and standings make Slovakia the opponent, though the team names are not yet printed in that slot."
+    a: "Against Slovakia in Quarterfinal 4 on Saturday, Jan. 2, 2027 at 8:30 p.m. ET (7:30 p.m. Alberta Time) at Rogers Place in Edmonton, according to Hockey Canada."
+  - q: "When does the United States play next at the 2027 World Juniors?"
+    a: "Against Latvia in Quarterfinal 3 on Saturday, Jan. 2, 2027 at 6 p.m. ET (5 p.m. Alberta Time) in Red Deer, according to Hockey Canada."
   - q: "Which groups are Canada and the United States in?"
     a: "Canada is in Group B in Edmonton with Czechia, Latvia, Norway and Switzerland. The United States is in Group A in Red Deer with Finland, Germany, Slovakia and Sweden."
   - q: "Where can I watch the 2027 World Juniors?"
@@ -37,7 +39,7 @@ faq:
 downloads:
   - group: "World Juniors 2027 Full Schedule printables"
     title: "World Juniors 2027 Full Schedule, Dec. 26, 2026 to Jan. 5, 2027"
-    description: "All 29 games of the 2027 World Junior Championship in Edmonton and Red Deer, with Eastern and Alberta times, results through Dec. 31 except USA vs Sweden, and a Done column."
+    description: "All 29 games of the 2027 World Junior Championship in Edmonton and Red Deer, with Eastern and Alberta times, results through Dec. 31, quarterfinal matchups and a Done column."
     preview: ../../../../assets/news/world-juniors-2027/world-juniors-2027-full-schedule.png
     alt: "List of World Juniors 2027 games from Dec. 26, 2026 to the gold medal game on Jan. 5, 2027"
     pdf: "/news/downloads/world-juniors-2027/world-juniors-2027-full-schedule.pdf"
@@ -67,7 +69,7 @@ sources:
   - title: "Schedule, IIHF World Junior Championship 2027"
     url: "https://video.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/schedule"
     publisher: "Hockey Canada"
-    date: "2026-12-30"
+    date: "2027-01-01"
   - title: "2027 World Junior Championship schedule, results"
     url: "https://www.nhl.com/news/world-junior-championship-2027-schedule-results-television-tv"
     publisher: "NHL.com"
@@ -145,27 +147,27 @@ assets:
       - ["Thu., Dec. 31, 2026", "1:00 p.m. ET (noon Alberta Time) Switzerland 7, Latvia 3, Edmonton"]
       - ["Thu., Dec. 31, 2026", "3:30 p.m. ET (2:30 p.m. Alberta Time) Finland 6, Slovakia 2, Red Deer"]
       - ["Thu., Dec. 31, 2026", "6:00 p.m. ET (5:00 p.m. Alberta Time) Canada 5, Czechia 1, Edmonton"]
-      - ["Thu., Dec. 31, 2026", "8:30 p.m. ET (7:30 p.m. Alberta Time) USA vs Sweden, Red Deer"]
+      - ["Thu., Dec. 31, 2026", "8:30 p.m. ET (7:30 p.m. Alberta Time) United States 6, Sweden 2, Red Deer"]
       - ["Sat., Jan. 2, 2027", "11:00 a.m. ET (10:00 a.m. Alberta Time) Relegation: Germany vs Norway, Edmonton"]
-      - ["Sat., Jan. 2, 2027", "1:00 p.m. ET (noon Alberta Time) Quarterfinal 1, Red Deer"]
-      - ["Sat., Jan. 2, 2027", "3:30 p.m. ET (2:30 p.m. Alberta Time) Quarterfinal 2, Edmonton"]
-      - ["Sat., Jan. 2, 2027", "6:00 p.m. ET (5:00 p.m. Alberta Time) Quarterfinal 3, Red Deer"]
+      - ["Sat., Jan. 2, 2027", "1:00 p.m. ET (noon Alberta Time) Quarterfinal 1: Switzerland vs Finland, Red Deer"]
+      - ["Sat., Jan. 2, 2027", "3:30 p.m. ET (2:30 p.m. Alberta Time) Quarterfinal 2: Sweden vs Czechia, Edmonton"]
+      - ["Sat., Jan. 2, 2027", "6:00 p.m. ET (5:00 p.m. Alberta Time) Quarterfinal 3: USA vs Latvia, Red Deer"]
       - ["Sat., Jan. 2, 2027", "8:30 p.m. ET (7:30 p.m. Alberta Time) Quarterfinal 4: Canada vs Slovakia, Edmonton"]
       - ["Mon., Jan. 4, 2027", "4:30 p.m. ET (3:30 p.m. Alberta Time) Semifinal 1, Edmonton"]
       - ["Mon., Jan. 4, 2027", "8:30 p.m. ET (7:30 p.m. Alberta Time) Semifinal 2, Edmonton"]
       - ["Tue., Jan. 5, 2027", "4:30 p.m. ET (3:30 p.m. Alberta Time) Bronze medal game, Edmonton"]
       - ["Tue., Jan. 5, 2027", "8:30 p.m. ET (7:30 p.m. Alberta Time) Gold medal game, Edmonton"]
-    note: "Source: NHL.com (Jan. 1, 2027), Hockey Canada. Results through Dec. 31 except USA vs Sweden. Alberta Time is ET minus 1 hour."
-    description: "All 29 games of the 2027 World Junior Championship in Edmonton and Red Deer, with Eastern and Alberta times, results through Dec. 31 except USA vs Sweden, and a Done column."
+    note: "Source: NHL.com (Jan. 1, 2027), Hockey Canada. Results through Dec. 31. Alberta Time is ET minus 1 hour."
+    description: "All 29 games of the 2027 World Junior Championship in Edmonton and Red Deer, with Eastern and Alberta times, results through Dec. 31, quarterfinal matchups and a Done column."
     alt: "List of World Juniors 2027 games from Dec. 26, 2026 to the gold medal game on Jan. 5, 2027"
 draft: false
 ---
 
-**The 2027 International Ice Hockey Federation (IIHF) World Junior Championship (WJC) is under way in Edmonton and Red Deer, Alberta, through Tuesday, Jan. 5, 2027, and Canada plays its quarterfinal on Saturday, Jan. 2 at 8:30 p.m. Eastern Time (ET), according to Hockey Canada.** On Thursday, Dec. 31, Canada beat Czechia 5-1, Switzerland beat Latvia 7-3 and Finland beat Slovakia 6-2, all in regulation. By Hockey Canada's pairing rule and standings, Canada's opponent on Jan. 2 is Slovakia. USA vs Sweden, an 8:30 p.m. ET start on Dec. 31, had no final score posted at 9:25 p.m. ET. NHL.com's results article is dated Jan. 1, 2027, and Hockey Canada's schedule page, which lists games in Alberta Time, matches its ET start times. Alberta Time is one hour behind ET this winter, because the province did not turn its clocks back on Nov. 1, 2026.
+**The 2027 International Ice Hockey Federation (IIHF) World Junior Championship (WJC) is under way in Edmonton and Red Deer, Alberta, through Tuesday, Jan. 5, 2027, and Canada plays its quarterfinal against Slovakia on Saturday, Jan. 2 at 8:30 p.m. Eastern Time (ET), according to Hockey Canada.** The United States plays Latvia at 6 p.m. ET the same day. On Thursday, Dec. 31, Canada beat Czechia 5-1, the United States beat Sweden 6-2, Switzerland beat Latvia 7-3 and Finland beat Slovakia 6-2, all in regulation. NHL.com's results article is dated Jan. 1, 2027, and Hockey Canada's schedule page, which lists games in Alberta Time, matches its ET start times. Alberta Time is one hour behind ET this winter, because the province did not turn its clocks back on Nov. 1, 2026.
 
 ## What is the full World Juniors 2027 schedule?
 
-Scores are final results through Dec. 31, winner first, as listed by NHL.com; OT means overtime. USA vs Sweden had no final score posted at 9:25 p.m. ET on Dec. 31. Times are ET as published by NHL.com. The Alberta Time, Pacific Time (PT) and Atlantic Time (AT) columns are our conversions. Alberta says its time is "equivalent to UTC-6:00" all year. PT is the U.S. West Coast clock; most of British Columbia also kept its summer clock and is one hour ahead of that column. Group A plays in Red Deer, at the Marchant Crane Centrium (renamed from the Peavey Mart Centrium in June 2025, per Westerner Park). Group B plays at Rogers Place in Edmonton.
+Scores are final results through Dec. 31, winner first, as listed by NHL.com; OT means overtime. Times are ET as published by NHL.com. The Alberta Time, Pacific Time (PT) and Atlantic Time (AT) columns are our conversions. Alberta says its time is "equivalent to UTC-6:00" all year. PT is the U.S. West Coast clock; most of British Columbia also kept its summer clock and is one hour ahead of that column. Group A plays in Red Deer, at the Marchant Crane Centrium (renamed from the Peavey Mart Centrium in June 2025, per Westerner Park). Group B plays at Rogers Place in Edmonton.
 
 | Date | Game | Result | Place | ET | Alberta Time | PT | AT |
 |---|---|---|---|---|---|---|---|
@@ -188,18 +190,18 @@ Scores are final results through Dec. 31, winner first, as listed by NHL.com; OT
 | Thu., Dec. 31 | Latvia vs Switzerland | Switzerland 7, Latvia 3 | Edmonton | 1:00 p.m. | noon | 10:00 a.m. | 2:00 p.m. |
 | Thu., Dec. 31 | Finland vs Slovakia | Finland 6, Slovakia 2 | Red Deer | 3:30 p.m. | 2:30 p.m. | 12:30 p.m. | 4:30 p.m. |
 | Thu., Dec. 31 | Czechia vs Canada | Canada 5, Czechia 1 | Edmonton | 6:00 p.m. | 5:00 p.m. | 3:00 p.m. | 7:00 p.m. |
-| Thu., Dec. 31 | USA vs Sweden | To play | Red Deer | 8:30 p.m. | 7:30 p.m. | 5:30 p.m. | 9:30 p.m. |
+| Thu., Dec. 31 | USA vs Sweden | United States 6, Sweden 2 | Red Deer | 8:30 p.m. | 7:30 p.m. | 5:30 p.m. | 9:30 p.m. |
 
 ## What are the knockout dates and times?
 
-NHL.com says the top four teams in each group advance to the quarterfinals. It lists a relegation game at Rogers Place on Saturday, Jan. 2, then Quarterfinals 1 and 3 in Red Deer and Quarterfinals 2 and 4 at Rogers Place. Hockey Canada's schedule page says the quarterfinals will pair A1 with B4, A2 with B3, B1 with A4 and B2 with A3 (A1 is first place in Group A, and so on), and that Canada is to play in Quarterfinal 4 on Jan. 2 at 8:30 p.m. ET (7:30 p.m. Alberta Time) in Edmonton. Canada finished first in Group B (B1) and Slovakia is certain to be fourth in Group A (A4), so that rule and the standings give Canada vs Slovakia, and Germany vs Norway in the relegation game between the fifth-place teams. Neither NHL.com nor Hockey Canada has printed those team names in the slots yet. The other three quarterfinal matchups are not set until USA vs Sweden ends. NHL.com lists the Jan. 5 games as the third-place game and the championship game; the tables call them the bronze and gold medal games.
+NHL.com says the top four teams in each group advance to the quarterfinals, and Hockey Canada's schedule page names the teams in every Jan. 2 game. NHL.com prints the same times and arenas without team names. The semifinal matchups are not set; Hockey Canada notes that Canada, if it qualifies, plays Semifinal 2 on Jan. 4 at 8:30 p.m. ET. NHL.com lists the Jan. 5 games as the third-place game and the championship game; the tables call them the bronze and gold medal games.
 
 | Date | Game | Place | ET | Alberta Time | PT | AT |
 |---|---|---|---|---|---|---|
 | Sat., Jan. 2 | Relegation game: Germany vs Norway | Edmonton | 11:00 a.m. | 10:00 a.m. | 8:00 a.m. | noon |
-| Sat., Jan. 2 | Quarterfinal 1 | Red Deer | 1:00 p.m. | noon | 10:00 a.m. | 2:00 p.m. |
-| Sat., Jan. 2 | Quarterfinal 2 | Edmonton | 3:30 p.m. | 2:30 p.m. | 12:30 p.m. | 4:30 p.m. |
-| Sat., Jan. 2 | Quarterfinal 3 | Red Deer | 6:00 p.m. | 5:00 p.m. | 3:00 p.m. | 7:00 p.m. |
+| Sat., Jan. 2 | Quarterfinal 1: Switzerland vs Finland | Red Deer | 1:00 p.m. | noon | 10:00 a.m. | 2:00 p.m. |
+| Sat., Jan. 2 | Quarterfinal 2: Sweden vs Czechia | Edmonton | 3:30 p.m. | 2:30 p.m. | 12:30 p.m. | 4:30 p.m. |
+| Sat., Jan. 2 | Quarterfinal 3: USA vs Latvia | Red Deer | 6:00 p.m. | 5:00 p.m. | 3:00 p.m. | 7:00 p.m. |
 | Sat., Jan. 2 | Quarterfinal 4: Canada vs Slovakia | Edmonton | 8:30 p.m. | 7:30 p.m. | 5:30 p.m. | 9:30 p.m. |
 | Mon., Jan. 4 | Semifinal 1 | Edmonton | 4:30 p.m. | 3:30 p.m. | 1:30 p.m. | 5:30 p.m. |
 | Mon., Jan. 4 | Semifinal 2 | Edmonton | 8:30 p.m. | 7:30 p.m. | 5:30 p.m. | 9:30 p.m. |
@@ -208,7 +210,7 @@ NHL.com says the top four teams in each group advance to the quarterfinals. It l
 
 ## When does Canada play at the 2027 World Juniors?
 
-Canada's next game is Quarterfinal 4 against Slovakia, on the pairing rule and standings, on Saturday, Jan. 2 at Rogers Place. It finished the round robin 4-0 with 12 points, first in Group B. All four of those games were at Rogers Place at 6 p.m. ET, the last one on New Year's Eve. Canada's 7-3 opening win came on Boxing Day, which our [Boxing Day 2026 story](/news/boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28/) covers for readers planning the long weekend. For another hockey date on Dec. 31, see our [NHL Winter Classic 2027 story](/news/nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city/).
+Canada's next game is Quarterfinal 4 against Slovakia on Saturday, Jan. 2 at Rogers Place. It finished the round robin 4-0 with 12 points, first in Group B. All four of those games were at Rogers Place at 6 p.m. ET, the last one on New Year's Eve. Canada's 7-3 opening win came on Boxing Day, which our [Boxing Day 2026 story](/news/boxing-day-2026-canada-saturday-december-26-day-off-monday-december-28/) covers for readers planning the long weekend. For another hockey date on Dec. 31, see our [NHL Winter Classic 2027 story](/news/nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city/).
 
 | Date | Game | Result | Place | ET | Alberta Time |
 |---|---|---|---|---|---|
@@ -222,14 +224,15 @@ Canada's captain is Cole Reschny, The Sports Network (TSN) reported on Dec. 17, 
 
 ## When does the United States play?
 
-The United States is in Group A and plays all four round-robin games in Red Deer, two at 8:30 p.m. ET and two at 3:30 p.m. ET. Its captain is Chase Reid, NHL.com reported on Dec. 20, 2026. The 25-player roster was set on Dec. 23, when forward J.P. Hurlbert and defenseman Blake Fiddler were cut, TSN reported. Adam Nightingale is the head coach, according to NHL.com on Dec. 14.
+The United States was in Group A and played all four round-robin games in Red Deer, two at 8:30 p.m. ET and two at 3:30 p.m. ET. It won all four and plays Latvia in Quarterfinal 3 on Saturday, Jan. 2, also in Red Deer. Its captain is Chase Reid, NHL.com reported on Dec. 20, 2026. The 25-player roster was set on Dec. 23, when forward J.P. Hurlbert and defenseman Blake Fiddler were cut, TSN reported. Adam Nightingale is the head coach, according to NHL.com on Dec. 14.
 
 | Date | Game | Result | Place | ET | Alberta Time |
 |---|---|---|---|---|---|
 | Sat., Dec. 26 | USA vs Germany | United States 6, Germany 3 | Red Deer | 8:30 p.m. | 7:30 p.m. |
 | Mon., Dec. 28 | Slovakia vs USA | United States 4, Slovakia 3 | Red Deer | 3:30 p.m. | 2:30 p.m. |
 | Tue., Dec. 29 | Finland vs USA | United States 2, Finland 1 (OT) | Red Deer | 3:30 p.m. | 2:30 p.m. |
-| Thu., Dec. 31 | USA vs Sweden | To play | Red Deer | 8:30 p.m. | 7:30 p.m. |
+| Thu., Dec. 31 | USA vs Sweden | United States 6, Sweden 2 | Red Deer | 8:30 p.m. | 7:30 p.m. |
+| Sat., Jan. 2 | USA vs Latvia (Quarterfinal 3) | To play | Red Deer | 6:00 p.m. | 5:00 p.m. |
 
 ## Which teams are in each group?
 
@@ -238,13 +241,13 @@ The United States is in Group A and plays all four round-robin games in Red Deer
 | Group A | Marchant Crane Centrium, Red Deer | Finland, Germany, Slovakia, Sweden, United States |
 | Group B | Rogers Place, Edmonton | Canada, Czechia, Latvia, Norway, Switzerland |
 
-Hockey Canada's standings on Dec. 31, 2026, without a final score for USA vs Sweden, show Group B complete. In Group A, Slovakia is certain to be fourth and Germany fifth, and the order of the top three is open until that game ends.
+Hockey Canada's standings show both groups complete, with the United States first in Group A and Canada first in Group B.
 
 | Group | Team | Games played | Points |
 |---|---|---|---|
+| A | United States | 4 | 11 |
 | A | Finland | 4 | 10 |
-| A | United States | 3 | 8 |
-| A | Sweden | 3 | 6 |
+| A | Sweden | 4 | 6 |
 | A | Slovakia | 4 | 2 |
 | A | Germany | 4 | 1 |
 | B | Canada | 4 | 12 |
@@ -274,4 +277,4 @@ Sweden beat Czechia 4-2 in the 2026 final on Jan. 5, 2026 in St. Paul, Minnesota
 
 ## Free World Juniors 2027 schedule printable
 
-Our one-page sheet lists all 29 games in the order they are played, with the ET start, the Alberta Time start, results through Dec. 31 (USA vs Sweden still blank) and a Done column. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) and the [January 2027 printable calendar](/january-calendars.html).
+Our one-page sheet lists all 29 games in the order they are played, with the ET start, the Alberta Time start, results through Dec. 31, the quarterfinal matchups and a Done column. Mark the dates on the [December 2026 printable calendar](/december-calendars.html) and the [January 2027 printable calendar](/january-calendars.html).
