@@ -115,7 +115,7 @@ internalLinks:
     label: "When is New Year's Day?"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [fresh-market-christmas-dinner-2026-order-by-december-21, whats-open-new-years-eve-new-years-day-2027, is-publix-open-new-years-day-2027-new-years-eve-hours]
+related: [fresh-market-christmas-dinner-2026-order-by-december-21, whats-open-new-years-eve-new-years-day-2027, fresh-market-little-big-meal-january-6-12-2027-shawarma]
 downloads:
   - group: "The Fresh Market New Year's Party Platters 2026 printables"
     title: "The Fresh Market New Year's Party Platters 2026: Prices, Order-By"

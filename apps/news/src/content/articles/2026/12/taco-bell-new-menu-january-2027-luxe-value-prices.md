@@ -75,7 +75,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [taco-bell-december-2026-menu-horchata-flamin-hot, is-taco-bell-open-new-years-day-2027-new-years-eve-hours, longhorn-steakhouse-menu-prices-2027]
+related: [taco-bell-december-2026-menu-horchata-flamin-hot, is-taco-bell-open-new-years-day-2027-new-years-eve-hours, wawa-value-menu-january-4-2027-prices]
 downloads:
   - group: "Taco Bell Luxe Value Menu Prices 2027 printables"
     title: "Taco Bell Luxe Value Menu Prices 2027"
