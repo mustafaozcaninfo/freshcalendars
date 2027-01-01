@@ -3,7 +3,7 @@ title: "Sports on TV Today, Jan. 1, 2027: 3 CFP Quarterfinals, Leeds-Everton"
 description: "Jan. 1, 2027: Cotton Bowl noon ET, Peach 4 p.m., Rose 8 p.m., plus Leeds-Everton on USA Network. Times in four U.S. zones and a free printable."
 type: news
 publishedAt: "2026-12-21T17:11:00-05:00"
-updatedAt: "2026-12-31T14:50:00-05:00"
+updatedAt: "2026-12-31T19:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sports on TV today", "sports on TV Friday January 1 2027", "New Year's Day 2027 sports on TV", "bowl games on TV today January 1", "printable sports TV schedule"]
@@ -18,8 +18,8 @@ assets:
     slug: sports-on-tv-friday-january-1-2027
     group: sports-tv-2027
     title: "Sports on TV Friday, Jan. 1, 2027"
-    subtitle: "CFP quarterfinals, darts and Premier League in ET, CT, MT and PT"
-    note: "Source: ESPN Press Room (June 1, 2026); CBS Los Angeles and FOX 11 Los Angeles (Dec. 30, 2026); Alexandra Palace; Premier League; Leeds United; NBC Sports; CBS Sports (Dec. 20, 2026). Time-zone conversions are ours. Times can change."
+    subtitle: "Times in ET, CT, MT and PT. Rose Parade: Sat., Jan. 2, 11 a.m. ET, NBC"
+    note: "Source: ESPN Press Room (June 1, 2026); Tournament of Roses and NBC Insider (Dec. 31, 2026); Alexandra Palace; Premier League; Leeds United; NBC Sports; CBS Sports (Dec. 20, 2026). Time-zone conversions are ours. Times can change."
     description: "A sports on TV sheet for Friday, Jan. 1, 2027: three bowl quarterfinals, darts and Leeds United v Everton with ET, CT, MT and PT times."
     alt: "Printable sports on TV sheet for Friday, Jan. 1, 2027, listing bowls, darts and soccer with times in four zones"
     data:
@@ -32,7 +32,6 @@ assets:
         - { start: "2027-01-01T16:00-05:00", title: "Peach Bowl: No. 1 Georgia vs. No. 8 BYU", detail: "Mercedes-Benz Stadium, Atlanta", channel: "ABC, ESPN", airing: live, src: 1, quote: "ESPN will broadcast CFP Quarterfinals on Friday, Jan. 1 at 4 p.m. (ABC & ESPN) and 8 p.m. (ESPN)." }
         - { start: "2027-01-01T20:00-05:00", title: "Rose Bowl: No. 4 Wake Forest vs. No. 5 Texas", detail: "Rose Bowl, Pasadena, Calif.", channel: "ESPN", airing: live, src: 1, quote: "ESPN will broadcast CFP Quarterfinals on Friday, Jan. 1 at 4 p.m. (ABC & ESPN) and 8 p.m. (ESPN)." }
       unconfirmed:
-        - { label: "138th Rose Parade", why: "Postponed Dec. 30; Saturday, Jan. 2 is the goal, not confirmed" }
         - { label: "National NBA games", why: "Not confirmed as of Dec. 21, 2026" }
         - { label: "U.S. TV for World Darts", why: "Not confirmed as of Dec. 21, 2026" }
 hero:
@@ -106,14 +105,14 @@ sources:
     url: "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
     publisher: "Premier League"
     date: "2026-10-19"
-  - title: "Rose Parade postponed 2027 New Year's Day Southern California storm"
-    url: "https://www.cbsnews.com/losangeles/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
-    publisher: "CBS Los Angeles"
-    date: "2026-12-30"
-  - title: "Rose Parade 2027 Pasadena update"
-    url: "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
-    publisher: "FOX 11 Los Angeles"
-    date: "2026-12-30"
+  - title: "Weather Updates"
+    url: "https://tournamentofroses.com/weather-updates/"
+    publisher: "Tournament of Roses"
+    date: "2026-12-31"
+  - title: "Everything to Know About the 2027 Rose Parade"
+    url: "https://www.nbc.com/nbc-insider/everything-to-know-about-the-2027-rose-parade"
+    publisher: "NBC Insider"
+    date: "2026-12-31"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -164,13 +163,13 @@ NBC Sports and CBS Sports both reported these matchups on Dec. 20, 2026.
 
 The Cotton Bowl airs on TNT, truTV and HBO Max. ESPN's June 3, 2026 [bowl slate](https://espnpressroom.com/press-release/espn-unveils-32-game-college-football-bowl-season-slate-for-2026-27-season/) has no other bowl on Jan. 1. The Dec. 30 game is covered with the other [CFP quarterfinals](/news/college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose/).
 
-## Rose Parade postponed
+## Rose Parade moves to Saturday, Jan. 2
 
-On Wednesday, Dec. 30, 2026, the Tournament of Roses postponed the 138th Rose Parade because of the storm. "The 2027 Rose Parade will not take place on Friday, January 1," says the statement carried by CBS Los Angeles and FOX 11 Los Angeles. The goal is Saturday, Jan. 2, 2027, but "we are not yet able to confirm the January 2 date."
+The Tournament of Roses postponed the 138th Rose Parade on Wednesday, Dec. 30, 2026, because of the storm. It has now [confirmed the new date](https://tournamentofroses.com/weather-updates/): Saturday, Jan. 2, 2027, at 8 a.m. PT (11 a.m. ET).
 
-FOX 11 reported that an official start time has not been determined. CBS Los Angeles quoted Pasadena Mayor Victor Gordo as saying the parade is scheduled for 8 a.m. Saturday, barring changing circumstances. TV for a new date has not been announced. According to FOX 11, this is the first weather-related postponement in the event's 138-year history.
+NBC and Peacock carry the parade live on Saturday from 11 a.m. to 1 p.m. ET, [NBC Insider](https://www.nbc.com/nbc-insider/everything-to-know-about-the-2027-rose-parade) reported on Dec. 31. On Friday, Jan. 1, NBC re-airs the 2026 parade from 11 a.m. to 1 p.m. ET.
 
-The Rose Bowl Game, Texas vs. Wake Forest, stays on Friday, Jan. 1 at 5 p.m. PT (8 p.m. ET). Follow the [Rose Parade postponement status](/news/is-the-rose-parade-canceled-2027-rain-status/) for the new date.
+The Rose Bowl Game, Texas vs. Wake Forest, stays on Friday, Jan. 1 at 5 p.m. PT (8 p.m. ET). Closures and the full channel list are in the [Rose Parade status report](/news/is-the-rose-parade-canceled-2027-rain-status/).
 
 ## Leeds United v Everton on USA Network
 

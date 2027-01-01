@@ -1,9 +1,13 @@
 {
   "v": 3,
   "kit": "watch-guide",
-  "hash": "b2f0a1f55fe483a3",
+  "hash": "a2bbca775873c422",
   "files": [
     "/news/downloads/nbc-holiday-specials-2026/nbc-holiday-specials-2026-tv-night-planner.pdf"
   ],
-  "computed": []
+  "computed": [
+    "10 a.m.",
+    "9 a.m.",
+    "8 a.m."
+  ]
 }
