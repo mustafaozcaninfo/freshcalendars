@@ -19,6 +19,7 @@ The site turns to the new year a week early (`PLANNING_LEAD_DAYS` in `packages/e
 1. Yearly hubs, home page, menus, library and holiday lists lead with Y+1 and Y+2; `/Y-calendar/` redirects to the yearly hub  
 2. The sheets of Y+5 are drawn in the same run, so that run takes longer  
 3. `/december-calendars.html`, the "Today" card and the `/when-is/` pages keep the real date until each day has passed  
+   - The school pages lead with the next school year and keep the current one, with only its remaining months, until July 31 (`schoolYearsShown`)  
 4. Links on /news/ that name a year ("2027 yearly calendar") go to the page that shows that year (`hrefForLabel`, `apps/news/src/middleware.ts`), from the next /news/ build on  
 5. `smoke:auto` fails when the home page or a yearly hub leads with the wrong year  
 
