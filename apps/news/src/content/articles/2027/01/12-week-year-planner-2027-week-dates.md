@@ -120,6 +120,57 @@ After block 4, ISO weeks 49 to 52 remain. They run from Monday, Dec. 6, 2027 to 
 
 To place any week of a later block, add 12 to the planner week for block 2, 24 for block 3 and 36 for block 4. Week 5 of block 3, for example, is ISO week 29, July 19 to July 25. The full list of [2027 week numbers](/news/week-numbers-2027-calendar-printable/) shows the same Monday starts.
 
+### Block 2 week dates
+
+| Planner week | Monday start | Sunday end |
+|---|---|---|
+| 1 | March 29 | April 4 |
+| 2 | April 5 | April 11 |
+| 3 | April 12 | April 18 |
+| 4 | April 19 | April 25 |
+| 5 | April 26 | May 2 |
+| 6 | May 3 | May 9 |
+| 7 | May 10 | May 16 |
+| 8 | May 17 | May 23 |
+| 9 | May 24 | May 30 |
+| 10 | May 31 | June 6 |
+| 11 | June 7 | June 13 |
+| 12 | June 14 | June 20 |
+
+### Block 3 week dates
+
+| Planner week | Monday start | Sunday end |
+|---|---|---|
+| 1 | June 21 | June 27 |
+| 2 | June 28 | July 4 |
+| 3 | July 5 | July 11 |
+| 4 | July 12 | July 18 |
+| 5 | July 19 | July 25 |
+| 6 | July 26 | Aug. 1 |
+| 7 | Aug. 2 | Aug. 8 |
+| 8 | Aug. 9 | Aug. 15 |
+| 9 | Aug. 16 | Aug. 22 |
+| 10 | Aug. 23 | Aug. 29 |
+| 11 | Aug. 30 | Sept. 5 |
+| 12 | Sept. 6 | Sept. 12 |
+
+### Block 4 week dates
+
+| Planner week | Monday start | Sunday end |
+|---|---|---|
+| 1 | Sept. 13 | Sept. 19 |
+| 2 | Sept. 20 | Sept. 26 |
+| 3 | Sept. 27 | Oct. 3 |
+| 4 | Oct. 4 | Oct. 10 |
+| 5 | Oct. 11 | Oct. 17 |
+| 6 | Oct. 18 | Oct. 24 |
+| 7 | Oct. 25 | Oct. 31 |
+| 8 | Nov. 1 | Nov. 7 |
+| 9 | Nov. 8 | Nov. 14 |
+| 10 | Nov. 15 | Nov. 21 |
+| 11 | Nov. 22 | Nov. 28 |
+| 12 | Nov. 29 | Dec. 5 |
+
 ## Later start dates for a 2027 12-week plan
 
 A plan that misses Jan. 4 can begin on any other Monday and run 84 days. These starts fall on the first Monday of a month.

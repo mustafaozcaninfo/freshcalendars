@@ -111,7 +111,7 @@ downloads:
 draft: false
 ---
 
-**Saltgrass Steak House's own menu page, read Jan. 1, 2027, listed Country Fried Steak at $19.99 and the Cheeseburger at $16.99.** The page showed one national list, and the prices here are before tax and tip.
+**Saltgrass Steak House's own menu page, read Jan. 1, 2027, listed Country Fried Steak at $19.99 and the Cheeseburger at $16.99.** The page showed one national list. Tax and tip are extra.
 
 | Saltgrass dish | Price |
 |---|---|
@@ -122,7 +122,7 @@ draft: false
 | Atlantic Salmon | $25.99 |
 | Filet Oscar | $40.99 |
 
-A [free printable price card](#downloads) keeps the main dishes on one sheet. The menu page showed no date and no location note, so confirm the price at your restaurant.
+A [free printable price card](#downloads) keeps the main dishes on one sheet. The menu page showed no date and no location note. Confirm the price at your restaurant.
 
 ## Saltgrass appetizer prices
 
@@ -205,10 +205,10 @@ By our count of the listed prices, 11 entrée, salad and sandwich listings came 
 - Chopped Steak, $19.49
 - Country Fried Steak and Chicken Fried Chicken, $19.99 each
 
-Under $10, the menu prices above come to nine items: the cup of soup, four side upgrades and four steak additions. Five of them are under $5, namely the four upgrades and Smother Your Steak.
+Nine items cost under $10. They are the cup of soup, four side upgrades and four steak additions. Five of them are under $5, namely the four upgrades and Smother Your Steak.
 
 ## Saltgrass price gaps and a two-course total
 
-These are our computations from the listed prices. Fried Mushrooms plus a Cheeseburger comes to $28.98 before tax and tip. Salmon Oscar at $34.99 costs $9.00 more than Atlantic Salmon at $25.99. The Brisket Burger is $2.00 above the Cheeseburger, and a bowl of soup costs $3.00 more than a cup.
+These are our computations from the listed prices. Small gaps add up. Fried Mushrooms plus a Cheeseburger comes to $28.98 before tax and tip. Salmon Oscar at $34.99 costs $9.00 more than Atlantic Salmon at $25.99. The Brisket Burger is $2.00 above the Cheeseburger. A bowl of soup costs $3.00 more than a cup.
 
 To plan a dinner date, use the [January 2027 printable calendar](/january-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For other chains, see our [LongHorn Steakhouse menu prices](/news/longhorn-steakhouse-menu-prices-2027/) and [Chuck's Roadhouse menu prices](/news/chucks-roadhouse-menu-prices-2027/).

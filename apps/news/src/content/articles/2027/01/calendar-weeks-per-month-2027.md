@@ -183,3 +183,5 @@ December's last week runs on to Sunday, Jan. 2, 2028. January's first three days
 There are 53 separate Monday-to-Sunday weeks with at least one day in 2027, from the week of Dec. 28, 2026 to the week of Dec. 27, 2027. Eight times a week is split between two months of the year, so it is counted twice: 53 plus 8 makes 61.
 
 For a year-level view, see [how many weeks are in 2027](/news/how-many-weeks-in-2027-52-weeks-1-day/). Counts of each weekday by month are in the [2027 Mondays, Fridays and weekends guide](/news/how-many-mondays-fridays-weekends-in-2027/). To lay the weeks out on paper, use the [printable weekly calendar](/printable-weekly-calendar.html) or the [printable yearly calendar](/printable-yearly-calendar.html).
+
+The first Monday of each month in 2027 falls on Jan. 4, Feb. 1, March 1, April 5, May 3, June 7, July 5, Aug. 2, Sept. 6, Oct. 4, Nov. 1 and Dec. 6.

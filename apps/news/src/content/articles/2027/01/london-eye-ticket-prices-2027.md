@@ -49,7 +49,7 @@ assets:
         - cells: { ticket: "Multi-attraction, bought together", online: "£49", walkup: "-" }
           src: 1
           quote: "Build Your Own Multi-attraction Ticket Online from £49"
-        - cells: { ticket: "Same, bought separately (from £78)", online: "-", walkup: "-" }
+        - cells: { ticket: "Both tickets bought separately (from £78)", online: "-", walkup: "-" }
           src: 1
           quote: "Build Your Own Multi-attraction Ticket From £78 Per adult when bought separately"
 hero:

@@ -114,7 +114,7 @@ draft: false
 | Chessington Annual Pass (per year) | £64 |
 | On Site Parking | from £12 |
 
-The online figure is a starting price, so some bookings may cost more. A [free printable price list](#downloads) puts the tickets, passes and parking on one page.
+The online figure is a starting price. Some bookings may cost more. A [free printable price list](#downloads) puts the tickets, passes and parking on one page.
 
 ## Chessington day ticket prices for 2027
 
@@ -126,11 +126,11 @@ The online figure is a starting price, so some bookings may cost more. A [free p
 
 Booking online at the £32 starting price saves £36 against the walk-up price, by our computation, or about 53%. That is the most the two listed figures allow, since a higher online price would narrow the gap.
 
-The page also showed Theme Park Entry from £24pp (per person), £8 under the online 2027 ticket. It carried no date, so check what it covers before counting on it for a 2027 visit.
+The page also showed Theme Park Entry from £24pp (per person), £8 under the online 2027 ticket. It carried no date. Check what it covers before counting on it for a 2027 visit.
 
 ## Chessington and Merlin annual pass prices
 
-The park's [annual passes page](https://www.chessington.com/tickets-passes/annual-passes/) listed four passes, priced per year. None was marked as a 2027 rate, so read them as the prices on sale on Jan. 1, 2027.
+The park's [annual passes page](https://www.chessington.com/tickets-passes/annual-passes/) listed four passes, priced per year. None was marked as a 2027 rate. Read them as the prices on sale on Jan. 1, 2027.
 
 | Annual pass | Price per year | Terms shown |
 |---|---|---|
@@ -152,10 +152,10 @@ Our computation divides each pass price by the £32 online starting price for a 
 | Merlin Gold Pass | £239 | eighth |
 | Merlin Platinum Pass | £299 | 10th |
 
-Two online tickets at £32 come to £64, the same as the Chessington pass, and a third would take the total to £96. Dearer online tickets or walk-up prices would move the break-even point earlier. The comparison leaves out parking, the other attractions on the Merlin passes and any dates a pass does not cover, so read the pass terms before buying.
+Two online tickets at £32 come to £64. That matches the Chessington pass. A third would take the total to £96. Dearer online tickets or walk-up prices would move the break-even point earlier, and the comparison also leaves out parking, the other attractions on the Merlin passes and any dates a pass does not cover, so read the pass terms before buying.
 
 ## Chessington parking and other costs
 
-On Site Parking was listed from £12 on the park's [tickets page](https://www.chessington.com/tickets/). The page did not say whether the charge is per car or which days it applies to. Adding that starting price to one online 2027 ticket gives £44, and adding it to one walk-up ticket gives £80. Both are our sums from starting figures, and the final bill can be higher.
+Parking costs extra. On Site Parking was listed from £12 on the park's [tickets page](https://www.chessington.com/tickets/). The page did not say whether the charge is per car or which days it applies to. Adding that starting price to one online 2027 ticket gives £44, and adding it to one walk-up ticket gives £80. Both are our sums from starting figures, and the final bill can be higher.
 
 None of the prices listed here is under £10. All were read on Jan. 1, 2027, from the three Chessington pages linked above and can change, so confirm the figure at checkout. To plan visit days, use the [2027 printable yearly calendar](/printable-yearly-calendar.html) or the [January 2027 printable calendar](/january-calendars.html).

@@ -126,7 +126,7 @@ downloads:
 draft: false
 ---
 
-**Christmas Day 2028 is a Monday, Dec. 25**, by our computation from the Gregorian calendar's leap year rule as published by the U.S. Naval Observatory. It is a Tuesday in 2029 and a Wednesday in 2030. Under that rule, a year divisible by four is a leap year, except century years that are not divisible by 400.
+**Christmas Day 2028 is a Monday, Dec. 25**, by our computation from the Gregorian calendar's leap year rule as published by the U.S. Naval Observatory. It is a Tuesday in 2029. It is a Wednesday in 2030. Under that rule, a year divisible by four is a leap year, except century years that are not divisible by 400.
 
 ## Weekdays for New Year's, Valentine's, July 4, Halloween and Christmas, 2028 to 2040
 
@@ -150,7 +150,7 @@ The last column names which of Christmas, July 4 or Halloween lands on a Saturda
 
 ## Observed federal holiday dates when New Year's, July 4 or Christmas is a Saturday
 
-Federal law, at [5 U.S.C. 6103](https://www.law.cornell.edu/uscode/text/5/6103), moves a Saturday holiday to the Friday before for federal employees whose basic workweek is Monday through Friday. New Year's Day, Independence Day and Christmas Day are on its holiday list. Valentine's Day and Halloween are not.
+Federal law, at [5 U.S.C. 6103](https://www.law.cornell.edu/uscode/text/5/6103), moves a Saturday holiday to the Friday before for federal employees whose basic workweek is Monday through Friday. New Year's Day, Independence Day and Christmas Day are on its holiday list, while two other dates in the table above, Valentine's Day and Halloween, are not on it.
 
 | Holiday on a Saturday | Federal day off |
 |---|---|
@@ -177,10 +177,10 @@ December 2032 therefore holds two of these Fridays, Dec. 24 and Dec. 31, and Dec
 
 ## Why July 4 and Halloween share a weekday, and other holiday patterns
 
-Oct. 31 comes 119 days after July 4, which is exactly 17 weeks. The two always match, in leap years and common years alike.
+Oct. 31 comes 119 days after July 4, which is exactly 17 weeks. The two always match. Leap years change nothing.
 
 Christmas and the following New Year's Day also match, because they are seven days apart. Christmas 2032 and New Year's Day 2033 are both Saturdays.
 
-From one year to the next, a date moves forward one weekday, or two when a Feb. 29 falls in between. July 4 goes from Sunday in 2038 to Monday in 2039, then jumps to Wednesday in leap year 2040. Valentine's Day comes before Feb. 29, so its two-day jump shows up a year later: Saturday in 2032, Monday in 2033.
+From one year to the next, a date moves forward one weekday. It moves two when a Feb. 29 falls in between. July 4 goes from Sunday in 2038 to Monday in 2039, then jumps to Wednesday in leap year 2040. Valentine's Day comes before Feb. 29, so its two-day jump shows up a year later: Saturday in 2032, Monday in 2033.
 
 For a wall copy, print the [one-page weekday table](#downloads), or see full months on the [printable yearly calendar](/printable-yearly-calendar.html). Countdowns are on the [Christmas](/when-is/christmas/) and [Halloween](/when-is/halloween/) pages.

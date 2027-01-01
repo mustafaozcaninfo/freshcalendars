@@ -120,7 +120,7 @@ assets:
           quote: "Week 01 of a year is per definition the first week that has the Thursday in this year"
 ---
 
-**The 2026-27 school year window holds 47 Monday-start weeks and 235 weekdays, from Monday, Aug. 3, 2026 to Friday, June 25, 2027.** That is our computation on the Gregorian calendar with the week rules of International Organization for Standardization (ISO) 8601. It runs from the first full week of August to the last full week of June, with no holidays or breaks removed. District calendars set their own first and last days, so treat these counts as a frame to fill in.
+**The 2026-27 school year window holds 47 Monday-start weeks and 235 weekdays, from Monday, Aug. 3, 2026 to Friday, June 25, 2027.** That is our computation on the Gregorian calendar with the week rules of International Organization for Standardization (ISO) 8601. It runs from the first full week of August to the last full week of June. No holidays or breaks are removed. District calendars set their own first and last days, so treat these counts as a frame to fill in.
 
 ## Weeks and weekdays in the 2026-27 school year by month
 
@@ -143,7 +143,7 @@ Date convention: weeks start on Monday, a week is counted in the month where its
 
 Week numbers refer to the weeks that begin in each month. Markus Kuhn's reference on the standard, hosted by NASA Goddard, puts it this way: "Week 01 of a year is per definition the first week that has the Thursday in this year". By that rule 2026 has a week 53, which starts Monday, Dec. 28.
 
-Because a week stays with its Monday, the weekday column is not always five times the week column. June 2027 shows 3 weeks and 19 weekdays: June 1 to 4 sit in the week of May 31, which is counted in May.
+Months can look uneven. Because a week stays with its Monday, the weekday column is not always five times the week column. June 2027 shows 3 weeks and 19 weekdays: June 1 to 4 sit in the week of May 31, which is counted in May.
 
 ## 2026-27 school year weeks before and after New Year
 
@@ -153,13 +153,13 @@ Because a week stays with its Monday, the weekday column is not always five time
 | Jan. 1 to June 25, 2027 | 25 | 126 |
 | Whole window | 47 | 235 |
 
-The 2027 part includes Friday, Jan. 1. The week of Dec. 28 is counted in December even though it ends in January. Counting from Monday, Jan. 4, 2027, there are 25 full weeks and 125 weekdays left through June 25.
+The 2027 part includes Friday, Jan. 1. That looks odd. The week of Dec. 28 is counted in December even though it ends in January. Counting from Monday, Jan. 4, 2027, there are 25 full weeks and 125 weekdays left through June 25.
 
 ## Subtracting holidays from the 2026-27 weekday count
 
 To get school days, take the weekdays for a month and subtract each weekday your district calendar marks as closed: holidays, breaks, teacher workdays and closures. Leave out dates that fall on Saturday or Sunday, since they were never counted.
 
-These totals are examples of the arithmetic, and none of them describes a particular district.
+These totals are examples only. None describes a particular district.
 
 | Weekdays off in your list | School days left of 235 | Equal to five-day weeks |
 |---|---|---|

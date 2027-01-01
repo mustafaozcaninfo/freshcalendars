@@ -118,7 +118,7 @@ draft: false
 | Empire State Building Flex Ticket (flexible date entry) | from $66 | +$20 |
 | 102nd Floor & 86th Floor Observation Decks | from $81 | +$35 |
 
-Each figure is a "from" price, and what you pay can change with the date and time you pick. The page shows a 2027 copyright line but does not label the figures as a rate card for the year. A [printable price card](#downloads) lists all of them on one sheet.
+Each figure is a "from" price. What you pay can change with the date and time you pick. The page shows a 2027 copyright line but does not label the figures as a rate card for the year. A [printable price card](#downloads) lists all of them on one sheet.
 
 ## What each Empire State Building upgrade adds to the $46 ticket
 
@@ -133,7 +133,7 @@ Our computation takes each starting price and subtracts the $46 for the 86th flo
 | Express 102nd Floor | $122 | $76 | 165% |
 | Starbucks Reserve Sunrise | $135 | $89 | 193% |
 
-Adding the higher 102nd floor deck to a standard visit costs $35 more at starting prices. Skipping the lines costs $41 more in both cases: the 86th floor goes from $46 to $87, and the two-deck visit goes from $81 to $122.
+Adding the higher 102nd floor deck to a standard visit costs $35 more at starting prices. Skipping lines costs more. The difference is $41 in both cases: the 86th floor goes from $46 to $87, and the two-deck visit goes from $81 to $122.
 
 ## Empire State Building Express Pass prices
 
@@ -160,9 +160,9 @@ The page also lists New Year's Eve at the Empire State Building, marked "Dec. 31
 
 The Empire State Building Best Value Ticket, listed under deals and local tickets, started at $46, the same figure as the 86th floor deck.
 
-The New York Pass, described as covering more than 100 experiences, started at $89. The page adds a $2 booking charge to each ticket under its CityPASS and New York Pass listings, so by our math an $89 pass comes to $91.
+The New York Pass started at $89. It is described as covering more than 100 experiences. The page adds a $2 booking charge to each ticket under its CityPASS and New York Pass listings, so by our math an $89 pass comes to $91.
 
-No dollar figure was shown for the Empire State Building Family Ticket Bundle or CityPASS; both point to ticket options. The local residents' ticket advertised 25% off without a base price.
+No dollar figure was shown for the Empire State Building Family Ticket Bundle or CityPASS. Both point to ticket options. The local residents' ticket advertised 25% off without a base price.
 
 ## How many Empire State Building tickets cost under $100?
 
@@ -170,6 +170,6 @@ Of the 12 priced listings, seven started below $100: $46 twice, then $66, $67, $
 
 ## Where to buy Empire State Building tickets
 
-Reservations are required for admission. Tickets can be bought online or at the ticket office at 12 W 34 Street, between Fifth and Sixth Avenue. Prices for sunset visits can differ, since the page says a sunset ticket upgrade may carry an extra charge.
+Reservations are required. Tickets can be bought online or at the ticket office at 12 W 34 Street, between Fifth and Sixth Avenue. Sunset may cost more. Prices for sunset visits can differ, since the page says a sunset ticket upgrade may carry an extra charge.
 
 For trip dates, use the [January 2027 printable calendar](/january-calendars.html) or the [printable yearly calendar](/printable-yearly-calendar.html). Other New York plans may include [Broadway shows closing in January 2027](/news/broadway-shows-closing-january-2027-final-performance-dates/) and [winter Restaurant Week](/news/nyc-restaurant-week-winter-2027-january-19-february-11-prices/).

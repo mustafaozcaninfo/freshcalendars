@@ -218,3 +218,5 @@ These combinations are our own sums, before tax and tip.
 | Two 12-piece meatball entrées and two kids meatball plates | $32.96 |
 
 None of these totals includes a drink. If a store visit is on your list, mark it on a [January 2027 printable calendar](/january-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). For shopping dates, see our [IKEA winter sale](/news/ikea-winter-sale-2026-december-22-january-19/) story.
+
+On the printable price card the Ikea items are grouped as Breakfast, Warm dishes, Cold dishes, Kids menu and Desserts.

@@ -65,16 +65,16 @@ assets:
         - { key: self, label: "Albuq. self", align: right }
         - { key: full, label: "Albuq. full", align: right }
       rows:
-        - cells: { copy: "B/W 8.5 x 11 (Pa.: 1-99)", pa: "$0.14", self: "$0.10", full: "$0.13" }
+        - cells: { copy: "Black and white 8.5 x 11 (Pa.: 1-99)", pa: "$0.14", self: "$0.10", full: "$0.13" }
           src: 1
           quote: '8.5 x 11: 1-99 $0.14 / 8.5" X 11" Black & White $0.10 / 8.5" x 11" Black & White $0.13'
-        - cells: { copy: "B/W 8.5 x 11, 100-499", pa: "$0.12", self: "-", full: "-" }
+        - cells: { copy: "Black and white 8.5 x 11, 100-499", pa: "$0.12", self: "-", full: "-" }
           src: 1
           quote: "8.5 x 11: 100-499 $0.12"
-        - cells: { copy: "B/W 8.5 x 11, 500-999", pa: "$0.10", self: "-", full: "-" }
+        - cells: { copy: "Black and white 8.5 x 11, 500-999", pa: "$0.10", self: "-", full: "-" }
           src: 1
           quote: "8.5 x 11: 500-999 $0.10"
-        - cells: { copy: "B/W 8.5 x 11, 1000+", pa: "$0.08", self: "-", full: "-" }
+        - cells: { copy: "Black and white 8.5 x 11, 1000+", pa: "$0.08", self: "-", full: "-" }
           src: 1
           quote: "8.5 x 11: 1000+ $0.08"
         - cells: { copy: "Color 8.5 x 11 (Pa.: 1-49)", pa: "$0.53", self: "$0.45", full: "$0.48" }
@@ -89,19 +89,19 @@ assets:
         - cells: { copy: "Color 8.5 x 11, 500+", pa: "$0.43", self: "-", full: "-" }
           src: 1
           quote: "8.5 x 11: 500+ $0.43"
-        - cells: { copy: "B/W 8.5 x 14", pa: "-", self: "$0.10", full: "$0.13" }
+        - cells: { copy: "Black and white 8.5 x 14", pa: "-", self: "$0.10", full: "$0.13" }
           src: 2
           quote: '8.5" X 14" Black & White $0.10 / 8.5" x 14" Black & White $0.13'
-        - cells: { copy: "B/W 8.5 x 14, 500-999", pa: "$0.14", self: "-", full: "-" }
+        - cells: { copy: "Black and white 8.5 x 14, 500-999", pa: "$0.14", self: "-", full: "-" }
           src: 1
           quote: "8.5 x 14: 500-999 $0.14"
-        - cells: { copy: "B/W 8.5 x 14, 1000+", pa: "$0.12", self: "-", full: "-" }
+        - cells: { copy: "Black and white 8.5 x 14, 1000+", pa: "$0.12", self: "-", full: "-" }
           src: 1
           quote: "8.5 x 14: 1000+ $0.12"
         - cells: { copy: "Color 8.5 x 14", pa: "-", self: "$0.45", full: "$0.48" }
           src: 2
           quote: '8.5" X 14" Color $0.45 / 8.5" x 14" Color $0.48'
-        - cells: { copy: "B/W 11 x 17", pa: "-", self: "$0.20", full: "$0.26" }
+        - cells: { copy: "Black and white 11 x 17", pa: "-", self: "$0.20", full: "$0.26" }
           src: 2
           quote: '11" X 17" Black & White $0.20 / 11" x 17" Black & White $0.26'
 downloads:

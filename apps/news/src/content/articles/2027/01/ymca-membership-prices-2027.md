@@ -56,25 +56,25 @@ assets:
         - cells: { plan: "Dual Adult Household with Children", place: "San Francisco", month: "$182", join: "$199" }
           src: 1
           quote: "Dual Adult Household with Children Monthly Fee $182 join fee $199"
-        - cells: { plan: "Youth (6-12)", place: "Stark County", month: "$25.56", join: "Not printed" }
+        - cells: { plan: "Youth (6-12)", place: "Stark County", month: "$25.56", join: "-" }
           src: 2
           quote: "YOUTH $25.56/Month"
-        - cells: { plan: "Teen/Young Adult (13-23)", place: "Stark County", month: "$34.08", join: "Not printed" }
+        - cells: { plan: "Teen/Young Adult (13-23)", place: "Stark County", month: "$34.08", join: "-" }
           src: 2
           quote: "TEEN/YOUNG ADULT $34.08/Month"
-        - cells: { plan: "Adult (24 and older)", place: "Stark County", month: "$55.38", join: "Not printed" }
+        - cells: { plan: "Adult (24 and older)", place: "Stark County", month: "$55.38", join: "-" }
           src: 2
           quote: "ADULT $55.38/Month"
-        - cells: { plan: "Senior Adult (65 or older)", place: "Stark County", month: "$47.93", join: "Not printed" }
+        - cells: { plan: "Senior Adult (65 or older)", place: "Stark County", month: "$47.93", join: "-" }
           src: 2
           quote: "SENIOR ADULT $47.93/Month"
-        - cells: { plan: "Senior Adult Couple (one 65 or older)", place: "Stark County", month: "$66.03", join: "Not printed" }
+        - cells: { plan: "Senior Adult Couple (one 65 or older)", place: "Stark County", month: "$66.03", join: "-" }
           src: 2
           quote: "SENIOR ADULT COUPLE $66.03/Month"
-        - cells: { plan: "Family", place: "Stark County", month: "$83.07", join: "Not printed" }
+        - cells: { plan: "Family", place: "Stark County", month: "$83.07", join: "-" }
           src: 2
           quote: "FAMILY $83.07/Month"
-        - cells: { plan: "Senior Couple, Minerva Branch only", place: "Stark County", month: "$47.93", join: "Not printed" }
+        - cells: { plan: "Senior Couple, Minerva Branch only", place: "Stark County", month: "$47.93", join: "-" }
           src: 2
           quote: "Branch Only Senior Couple: $47.93/Month"
 hero:

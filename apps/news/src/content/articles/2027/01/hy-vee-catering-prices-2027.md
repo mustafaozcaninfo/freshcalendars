@@ -156,7 +156,7 @@ downloads:
 draft: false
 ---
 
-**Hy-Vee's Catering Guide lists a Small Party Tray at $29.99 and a Large Party Tray at $39.99, as read on Jan. 1, 2027.** The file name dates the guide to 2024, and it is a single price list with no store-by-store columns, so these are not confirmed 2027 shelf prices. The guide prints "Prices subject to change" and notes that tray presentation may vary by store.
+**Hy-Vee's Catering Guide lists a Small Party Tray at $29.99 and a Large Party Tray at $39.99, as read on Jan. 1, 2027.** The file name dates the guide to 2024, and it is a single price list with no store-by-store columns, so these are not confirmed 2027 shelf prices. Treat them as a reference. The guide prints "Prices subject to change" and notes that tray presentation may vary by store.
 
 ## Hy-Vee party tray and platter prices
 
@@ -175,7 +175,7 @@ draft: false
 
 A [free printable price sheet](#downloads) puts these and the per-person items on paper.
 
-Our arithmetic on the tray list: the large party tray costs $10.00 more than the small one, about 33% extra. The Trio Platter is $6.00 above the Duo Platter. Sparkling Berry comes in two listings, a $30.00 tray and a $17.00 hostess tray, which are $13.00 apart.
+Our arithmetic on the tray list: the large party tray costs $10.00 more than the small one, about 33% extra. The Trio Platter is $6.00 above the Duo Platter. Sparkling Berry comes in two listings. One is a $30.00 tray. The other is a $17.00 hostess tray, $13.00 lower.
 
 ## Hy-Vee dessert and breakfast trays with starting prices
 
@@ -220,7 +220,7 @@ These totals are our computation: the per-person price times 20, with no tax or 
 | Taco, Pasta, Potato or Sandwich Bar | $260.00 |
 | Can Soda, added to any of these | $30.00 |
 
-Choosing Pick 5 Breakfast over Continental Breakfast adds $4.50 a person, or $90.00 for the group. A bar costs $3.00 more per person than the Old Fashioned Box Lunch.
+Upgrades add up. Choosing Pick 5 Breakfast over Continental Breakfast adds $4.50 a person, or $90.00 for the group. A bar costs $3.00 more per person than the Old Fashioned Box Lunch.
 
 ## Hy-Vee catering items under $5 and under $10
 
@@ -228,6 +228,6 @@ Three listings are under $5 a person: Egg Casserole at $3.00, Coffee at $2.00 an
 
 ## Checking Hy-Vee prices before you order
 
-Hy-Vee's [custom catering page](https://www.hy-vee.com/discover/shop/custom-catering) shows no tray prices. It does say that prices, promotions and availability may vary by store and online, and are set on the date the order is placed. Ask your store for its current figure, using the [2024 guide](https://www.hy-vee.com/webres/Image/StoreImages/c76595e8-d597-4558-944a-1bcc6b57ac18_CateringGuide_2024_ONLINE.pdf) as a starting point.
+Hy-Vee's [custom catering page](https://www.hy-vee.com/discover/shop/custom-catering) shows no tray prices. It does say one thing. Prices, promotions and availability may vary by store and online, and are set on the date the order is placed. Ask your store for its current figure, using the [2024 guide](https://www.hy-vee.com/webres/Image/StoreImages/c76595e8-d597-4558-944a-1bcc6b57ac18_CateringGuide_2024_ONLINE.pdf) as a starting point.
 
 To pencil in a pickup date, use the [January 2027 printable calendar](/january-calendars.html) or the [printable yearly calendar](/printable-yearly-calendar.html). For holiday ordering, see our earlier pages on [Hy-Vee Christmas meals](/news/hy-vee-christmas-meals-2026-order-by-december-22/) and [Publix New Year's Eve party platters](/news/publix-new-years-eve-2026-party-platters-order-24-hours-ahead/).

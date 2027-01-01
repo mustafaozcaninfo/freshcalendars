@@ -178,13 +178,13 @@ draft: false
 | 13-inch Medium | 10 | $23.29 | $22.99 | Ontario $0.30 more |
 | 15-inch Large | 12 | $26.59 | $26.99 | Atlantic $0.40 more |
 
-These are the prices at the "Choose Your Size" step. Charges at later steps of a custom order were not recorded. Figures are in Canadian dollars by our reading, before tax and tip, and they vary by regional menu. A [printable price sheet](#downloads) holds both menus.
+These are the prices at the "Choose Your Size" step. Charges at later steps of a custom order were not recorded. Figures are in Canadian dollars by our reading. They exclude tax and tip. They vary by regional menu. A [printable price sheet](#downloads) holds both menus.
 
-On create-your-own pizzas, neither menu is cheaper at every size. Ontario charges less for the small and the large, while Atlantic Canada charges less for the individual and the medium.
+On create-your-own pizzas, neither menu is cheaper at every size, because Ontario charges less for the small and the large, while Atlantic Canada charges less for the individual and the medium.
 
 ## Boston Pizza individual pizza prices
 
-The menu files name 13 pizzas in four sizes. Both list Pepperoni Stinger and Smash Burger as new.
+The menu files name 13 pizzas. Four sizes are listed. Both list Pepperoni Stinger and Smash Burger as new.
 
 | Boston Pizza pizza | Ontario | Atlantic Canada | Difference |
 |---|---|---|---|
@@ -274,7 +274,7 @@ The menu files name 13 pizzas in four sizes. Both list Pepperoni Stinger and Sma
 
 ## Gaps between Boston Pizza's Ontario and Atlantic menus
 
-Our desk matched 63 named-pizza prices (52 across the four sizes and 11 on cauliflower crust). Ontario is higher on 61, the two menus match on 2, and Atlantic Canada is higher on none. The matching lines are the medium Pepperoni Stinger at $28.79 and the individual Vegetarian at $14.29. The widest gap is $2.50 on the large Vegetarian: $33.49 in Ontario, $30.99 in Atlantic Canada.
+Our desk matched 63 named-pizza prices (52 across the four sizes and 11 on cauliflower crust). Ontario is higher on 61. The two menus match on 2. Atlantic Canada is higher on none. The matching lines are the medium Pepperoni Stinger at $28.79 and the individual Vegetarian at $14.29. The widest gap is $2.50 on the large Vegetarian: $33.49 in Ontario, $30.99 in Atlantic Canada.
 
 Create-your-own cost per slice, our computation from the size price divided by the slice count:
 
@@ -287,7 +287,7 @@ Create-your-own cost per slice, our computation from the size price divided by t
 
 ## What Boston Pizza pizza costs under $15
 
-No pizza price recorded here is under $10. The lowest is the create-your-own individual, $11.99 in Atlantic Canada and $12.29 in Ontario.
+No pizza price recorded here is under $10. Budgets still have options. The lowest is the create-your-own individual, $11.99 in Atlantic Canada and $12.29 in Ontario.
 
 Among named individual pizzas in Ontario, three are under $15: Vegetarian ($14.29), Smash Burger ($14.79) and Deluxe ($14.99). Atlantic Canada has nine:
 
