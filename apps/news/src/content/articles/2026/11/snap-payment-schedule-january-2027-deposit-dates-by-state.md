@@ -134,7 +134,7 @@ January 1, 2027 is a Friday, and Jan. 2 and 3 are a Saturday and Sunday. The tab
 | Alaska | 1st | Fri., Jan. 1 | Fri., Jan. 1 | Jan. 1 |
 | Arizona | 1st to 13th | Fri., Jan. 1 | Wed., Jan. 13 | Jan. 1 |
 | Arkansas | 4th to 13th | Mon., Jan. 4 | Wed., Jan. 13 | None |
-| California | 1st to 10th | Fri., Jan. 1 | Sun., Jan. 10 | Jan. 1 |
+| [California](/news/calfresh-payment-schedule-2027-case-number-last-digit/) | 1st to 10th | Fri., Jan. 1 | Sun., Jan. 10 | Jan. 1 |
 | Colorado | 1st to 10th (cash benefits 1st to 3rd) | Fri., Jan. 1 | Sun., Jan. 10 | Jan. 1 |
 | Connecticut | 1st to 8th | Fri., Jan. 1 | Fri., Jan. 8 | Jan. 1 |
 | Delaware | 2nd to 23rd | Sat., Jan. 2 | Sat., Jan. 23 | Jan. 18 |
@@ -151,7 +151,7 @@ January 1, 2027 is a Friday, and Jan. 2 and 3 are a Saturday and Sunday. The tab
 | Kentucky | 1st to 19th | Fri., Jan. 1 | Tue., Jan. 19 | Jan. 1 and Jan. 18 |
 | Louisiana | 1st to 23rd | Fri., Jan. 1 | Sat., Jan. 23 | Jan. 1 and Jan. 18 |
 | Maine | 10th to 14th | Sun., Jan. 10 | Thu., Jan. 14 | None |
-| Maryland | 4th to 23rd | Mon., Jan. 4 | Sat., Jan. 23 | Jan. 18 |
+| [Maryland](/news/maryland-snap-schedule-2027-last-name-letters/) | 4th to 23rd | Mon., Jan. 4 | Sat., Jan. 23 | Jan. 18 |
 | Massachusetts | 1st to 14th | Fri., Jan. 1 | Thu., Jan. 14 | Jan. 1 |
 | Michigan | 3rd to 21st | Sun., Jan. 3 | Thu., Jan. 21 | Jan. 18 |
 | Minnesota | 4th to 13th | Mon., Jan. 4 | Wed., Jan. 13 | None |
@@ -165,7 +165,7 @@ January 1, 2027 is a Friday, and Jan. 2 and 3 are a Saturday and Sunday. The tab
 | New Mexico | 1st to 20th | Fri., Jan. 1 | Wed., Jan. 20 | Jan. 1 and Jan. 18 |
 | New York (outside New York City) | 1st to 9th | Fri., Jan. 1 | Sat., Jan. 9 | Jan. 1 |
 | New York City | 13 days in the first two weeks | Weekdays not computed | Weekdays not computed | Check the city schedule |
-| North Carolina | 3rd to 21st | Sun., Jan. 3 | Thu., Jan. 21 | None: no deposit day on Jan. 18 |
+| [North Carolina](/news/north-carolina-food-stamps-schedule-2027-ssn-last-digit/) | 3rd to 21st | Sun., Jan. 3 | Thu., Jan. 21 | None: no deposit day on Jan. 18 |
 | North Dakota | 1st | Fri., Jan. 1 | Fri., Jan. 1 | Jan. 1 |
 | Ohio | 2nd to 20th | Sat., Jan. 2 | Wed., Jan. 20 | Jan. 18 |
 | Oklahoma | 1st, 5th or 10th | Fri., Jan. 1 | Sun., Jan. 10 | Jan. 1 |
@@ -183,7 +183,7 @@ January 1, 2027 is a Friday, and Jan. 2 and 3 are a Saturday and Sunday. The tab
 | Virginia | 1st, 4th or 7th | Fri., Jan. 1 | Thu., Jan. 7 | Jan. 1 |
 | Washington | 1st to 20th | Fri., Jan. 1 | Wed., Jan. 20 | Jan. 1 and Jan. 18 |
 | West Virginia | 1st to 9th | Fri., Jan. 1 | Sat., Jan. 9 | Jan. 1 |
-| Wisconsin | 2nd to 15th | Sat., Jan. 2 | Fri., Jan. 15 | None |
+| [Wisconsin](/news/foodshare-schedule-2027-wisconsin-ssn-eighth-digit/) | 2nd to 15th | Sat., Jan. 2 | Fri., Jan. 15 | None |
 | Wyoming | 1st to 4th | Fri., Jan. 1 | Mon., Jan. 4 | Jan. 1 |
 
 Connecticut's row is a correction to what many schedules still show. The Connecticut Department of Social Services (DSS) said on Jan. 16, 2026: "Starting on March 1st, 2026, DSS will issue SNAP and Cash benefits on new days." SNAP now goes out over the first 8 days of the month, by the last two digits of the Client ID: 00-12 on the 1st, 13-24 on the 2nd, 25-37 on the 3rd, 38-49 on the 4th, 50-62 on the 5th, 63-74 on the 6th, 75-87 on the 7th and 88-99 on the 8th. Before March 1 it was the first 3 days by last name, which matches the 1st to 3rd that the FNS table shows.
