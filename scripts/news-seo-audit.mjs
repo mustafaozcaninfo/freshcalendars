@@ -90,15 +90,6 @@ check("01-ADS-CENTER", "One top ad under the breadcrumb (stories: plus one fixed
       if (isArticle(h) && !/<\/figure>/.test(before)) return "top ad between the headline and the hero image";
     }
     const rest = ads.filter((m) => !/ad-slot--top/.test(m[0]));
-    // The wide-screen place of the in-article unit: right under the story's first table, nowhere else
-    // (owner's decision, Jan. 1, 2027). It is checked here and left out of the two-sections rule.
-    const desk = rest.filter((m) => /ad-slot--desk/.test(m[0]));
-    if (desk.length > 1) return `${desk.length} under-table units (max 1)`;
-    if (desk.length) {
-      const above = main.slice(main.indexOf('<div class="prose-news'), desk[0].index);
-      if (!/<\/table>\s*<\/figure>\s*$/.test(above) || (above.match(/<table[\s>]/g) ?? []).length !== 1) return "under-table unit not right under the first table";
-      rest.splice(rest.indexOf(desk[0]), 1);
-    }
     if (!rest.length) return null;
     const first = rest[0].index;
     if (isArticle(h)) {

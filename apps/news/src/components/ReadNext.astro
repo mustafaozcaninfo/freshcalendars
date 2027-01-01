@@ -7,11 +7,11 @@
  * an ad: the first in-body ad goes before the third heading or later (lib/ad-units.mjs). A story
  * with fewer than three sections keeps it under the body.
  */
-interface Props { items: { href: string; title: string }[]; label?: string; /** The sidebar copy (wide screens); the one in the body shows below 1100 px. */ side?: boolean; /** Set on the body copy when the sidebar shows the same list. */ hasSide?: boolean }
-const { items, label = "Read next", side = false, hasSide = false } = Astro.props;
+interface Props { items: { href: string; title: string }[]; label?: string }
+const { items, label = "Read next" } = Astro.props;
 ---
 {items.length > 0 && (
-  <aside class:list={["read-next", side && "read-next--side"]} aria-label={label} data-read-next={side ? undefined : ""} data-has-side={hasSide ? "" : undefined}>
+  <aside class="read-next" aria-label={label} data-read-next>
     <p class="rn-label">{label}</p>
     <ul>{items.map((i) => <li><a href={i.href}>{i.title}</a></li>)}</ul>
   </aside>
@@ -26,8 +26,5 @@ const { items, label = "Read next", side = false, hasSide = false } = Astro.prop
 .read-next li a::after{content:"→";flex-shrink:0;color:var(--muted);transition:transform .15s var(--ease)}
 .read-next li a:hover{color:var(--focus)}
 .read-next li a:hover::after{transform:translateX(3px);color:var(--focus)}
-.read-next--side{margin:0 0 20px}
-/* Beside the headline on wide screens (ArticleAside), so the copy in the body shows below 1100 px only */
-@media (min-width:1100px){.read-next[data-has-side]{display:none}}
 @media print{.read-next{display:none}}
 </style>

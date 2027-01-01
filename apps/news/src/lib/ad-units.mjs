@@ -5,30 +5,34 @@ import { isStaleDailyPuzzle } from "./stale-puzzle.mjs";
  */
 export const NEWS_AD_CLIENT = "ca-pub-2597035827677267";
 export const NEWS_AD_UNITS = {
-  1: "1955017321", // Fresh_News_1: in-article, under the first table (wide screens) or before the third section · home after "Coming up"
-  2: "2717259646", // Fresh_News_2: listings mid-list
+  1: "1955017321", // Fresh_News_1: in-article, before the third prose section · home after "Coming up"
+  2: "2717259646", // Fresh_News_2: after the story and printables · listings mid-list
   3: "3950625273", // Fresh_News_3: wide-screen article sidebar · home mid-sections · printables mid-page
-  4: "1404177977", // Fresh_News_4: home, lower sections
-  5: "7542210911", // Fresh_News_5: end of home and listing pages
+  4: "1404177977", // Fresh_News_4: after FAQ and sources
+  5: "7542210911", // Fresh_News_5: end of page, above the footer
   6: "8981385284", // Fresh_News_Top: top of every page, under the breadcrumb
-  7: "2999236762", // Fresh_News_Banner: above the headline until Jan. 1, 2027 (36% viewable); not in use
+  7: "2999236762", // Fresh_News_Banner: fixed 320x100 / 728x90 banner above the story headline
   // Square under the story headline (owner's decision, 2026-12-16). It reuses the Fresh_News_3 unit,
   // which already serves a fixed 300x250; give it its own unit in AdSense to report it separately.
   8: "3950625273",
 };
 export const ADS_ENABLED = process.env.NEWS_ADS !== "0";
 
-/** Stories with this many H2 sections or more get two sidebar rail segments (ArticleAside). */
+/** Stories with this many H2 sections or more get three sidebar rail segments (ArticleAside). */
 export const LONG_STORY_H2 = 7;
 
 /**
- * In-article placement. One unit per story at any width: two lower ones (Fresh_News_2 and 4) and the
- * second in-article unit (Fresh_News_5) were seen by 24-37% of readers and went on Jan. 1, 2027.
+ * In-article spacing, in words of story text. In-body units are where readers' eyes already are,
+ * so they earn the best click-through, but only when each one sits between full sections with
+ * real reading on both sides: at least ~250 words apart, so two units never share a phone screen.
  * Below-the-fold units are requested this far ahead of the viewport (see ADS_LOADER_JS).
  */
 export const NEWS_AD_RULES = {
   minSections: 4, // stories with fewer H2 sections get no in-article unit
+  wordsBetween: 250, // story words between two in-article units (about one phone screen)
   wordsAfter: 100, // story words left after the last in-article unit
+  maxInBody: 2, // Fresh_News_1, then Fresh_News_5 (moved up from the end of the page)
+  maxInBodyElections: 1, // election stories: one unit, never inside ballot or results sections
   lazyMargin: "200%", // request a unit when it is two screens from view
 };
 
@@ -36,11 +40,12 @@ export const NEWS_AD_RULES = {
 const SPOILER_H2 = /\bspoilers?\b/i;
 
 /**
- * Rehype plugin: the in-article unit. It goes before the third H2 (the lede, hero, key points and
- * the first two sections stay unbroken); on wide screens, when the story has a table above that
- * point, right under the table instead (two elements, one shown per width; the loader never
- * requests the hidden one). Never inside a spoiler section, so an ad never sits between puzzle
- * answers (one right before the spoiler heading is fine: a pause before the answers).
+ * Rehype plugin: in-article units at H2 boundaries. The first goes before the third H2 (the
+ * centerpiece rule: lede, hero, key points and the first two sections stay unbroken), the second
+ * before the first later H2 that has wordsBetween words above it and wordsAfter words below.
+ * Never inside a spoiler section, so an ad never sits between puzzle answers (one right before the
+ * spoiler heading is fine: a pause before the answers). Records the count in the story's
+ * remarkPluginFrontmatter.adsInBody so the page can drop its end-of-page unit.
  */
 export function rehypeMidArticleAd() {
   return (tree, file) => {
@@ -53,33 +58,26 @@ export function rehypeMidArticleAd() {
     const kids = tree.children;
     const h2 = kids.map((n, i) => (n.type === "element" && n.tagName === "h2" ? i : -1)).filter((i) => i >= 0);
     if (h2.length < NEWS_AD_RULES.minSections) return;
+    const max = fm?.category === "elections" ? NEWS_AD_RULES.maxInBodyElections : NEWS_AD_RULES.maxInBody;
     // Running word count before each top-level node.
     const at = [0];
     kids.forEach((n, i) => { at[i + 1] = at[i] + words(n); });
     const total = at[kids.length];
     const spoiler = h2.map((i) => SPOILER_H2.test(text(kids[i])));
-    let pick = -1;
-    for (let k = 2; k < h2.length && pick < 0; k++) {
+    const picks = [];
+    for (let k = 2; k < h2.length && picks.length < max; k++) {
       if (spoiler[k - 1]) continue; // the ad would follow answers inside a spoiler section
       if (clickable(near(kids, h2[k], -1)) || clickable(near(kids, h2[k], 1))) continue; // printable or tool next to it
+      const prev = picks.length ? at[picks.at(-1)] : 0;
+      if (picks.length && at[h2[k]] - prev < NEWS_AD_RULES.wordsBetween) continue;
       if (total - at[h2[k]] < NEWS_AD_RULES.wordsAfter) break;
-      pick = h2[k];
+      picks.push(h2[k]);
     }
-    // Wide screens: right under the story's first table, where readers stop (Clarity: the table holds
-    // them longest). Phones keep the place before the third section, two screens further down, so the
-    // unit never meets "Read next". Election tables are ballots and results, puzzle tables are answers.
-    const table = /^(elections|puzzles)$/.test(fm?.category ?? "") ? -1 : kids.findIndex(isTable);
-    const underTable = pick > 0 && table >= 0 && table < pick && near(kids, table, 1) !== kids[pick]
-      && !clickable(near(kids, table, 1)) && !clickable(kids[table]);
-    // Insert from the bottom so the earlier index stays valid.
-    if (pick > 0) kids.splice(pick, 0, midAd(NEWS_AD_UNITS[1], underTable ? "ad-slot--phone" : ""));
-    if (underTable) kids.splice(table + 1, 0, midAd(NEWS_AD_UNITS[1], "ad-slot--desk"));
+    // Insert from the bottom so earlier indexes stay valid.
+    picks.map((i, n) => [i, n === 0 ? NEWS_AD_UNITS[1] : NEWS_AD_UNITS[5]]).reverse()
+      .forEach(([i, slot]) => kids.splice(i, 0, midAd(slot)));
+    if (fm) fm.adsInBody = picks.length;
   };
-}
-
-/** A Markdown table, alone or in its scroll box (table-scroll.mjs runs first). */
-function isTable(n) {
-  return n.type === "element" && (n.tagName === "table" || [].concat(n.properties?.className ?? []).includes("table-scroll"));
 }
 
 /** The nearest non-blank node before (dir -1) or after the heading at index i (dir 1, skipping it). */
@@ -110,11 +108,11 @@ function words(n) {
   return (text(n).match(/\S+/g) ?? []).length;
 }
 
-function midAd(slot, width) {
+function midAd(slot) {
   return {
     type: "element",
     tagName: "aside",
-    properties: { className: ["ad-slot", "ad-slot--wide", "ad-slot--mid", ...(width ? [width] : [])], ariaLabel: "Advertisement" },
+    properties: { className: ["ad-slot", "ad-slot--wide", "ad-slot--mid"], ariaLabel: "Advertisement" },
     children: [{
       type: "element",
       tagName: "ins",

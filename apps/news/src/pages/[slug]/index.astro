@@ -57,7 +57,7 @@ export async function getStaticPaths() {
 interface Props { article: Article; all: Article[] }
 const { article, all } = Astro.props;
 const d = article.data;
-const { Content, headings } = await render(article);
+const { Content, headings, remarkPluginFrontmatter } = await render(article);
 // Answer-first layout test (owner's decision, Dec. 28, 2026; docs/desk/site-review-2026-12-28.md).
 // On a phone the main table started on the seventh screen and readers scroll about four, so for
 // half of the stories (even character sum of the slug, a fixed half that the desk can compare with
@@ -71,9 +71,8 @@ const answerFirst = ((): [string, string] | null => {
   const open = bodyHtml.indexOf('<figure class="table-scroll"');
   const end = open < 0 || open > 9000 ? -1 : bodyHtml.indexOf("</figure>", open);
   // The mid-article ad the Markdown pipeline places is dropped when it falls inside the answer
-  // block: nothing comes before the answer, and the headline ad follows it at once. So the unit under
-  // the table goes too, and the one before the third section then serves every width.
-  return end < 0 ? null : [bodyHtml.slice(0, end + 9).replace(/<aside class="ad-slot[^"]*ad-slot--mid"[\s\S]*?<\/aside>/g, ""), bodyHtml.slice(end + 9).replace(/<aside class="ad-slot[^"]*ad-slot--desk"[\s\S]*?<\/aside>/, "").replace(" ad-slot--phone", "")];
+  // block: nothing but the banner comes before the answer, and the headline ad follows it at once.
+  return end < 0 ? null : [bodyHtml.slice(0, end + 9).replace(/<aside class="ad-slot[^"]*ad-slot--mid"[\s\S]*?<\/aside>/g, ""), bodyHtml.slice(end + 9)];
 })();
 // Daily puzzle pages: searchers come for a hint or the answer, so both are one tap from the top,
 // above the byline and hero (the same targets as the shortcut bar in the story body).
@@ -82,6 +81,8 @@ const puzzleJump = puzzleOf(article.id) ? (() => {
   const answer = headings.find((h) => h.depth === 2 && /\bspoilers?\b/i.test(h.text));
   return [hints && { href: `#${hints.slug}`, label: "Hints" }, answer && { href: `#${answer.slug}`, label: "Answer" }].filter(Boolean) as { href: string; label: string }[];
 })() : [];
+// Stories with room for two in-article units carry Fresh_News_5 in the body (rehypeMidArticleAd), not at the end.
+const endAd = (remarkPluginFrontmatter?.adsInBody ?? 0) < 2;
 
 const category = (await getEntry(d.category))!;
 const authors = await Promise.all(d.authors.map(async (ref) => (await getEntry(ref))!));
@@ -192,6 +193,7 @@ const puzzleDay = pzThis ? {
   <div class="progress" aria-hidden="true" data-cat={category.id}><span></span></div>
   <SectionBar headings={headings} />
   <NewsBar section={category.id} />
+  {showAds && <AdSlot unit={7} variant="banner" />}
   <div class="article-layout" data-cat={category.id}>
   <article class="news-wrap article" data-layout={answerFirst ? "b" : "a"}>
     <Breadcrumb items={[
@@ -228,7 +230,7 @@ const puzzleDay = pzThis ? {
     <div class="prose-news">
       {answerFirst ? <Fragment set:html={answerFirst[1]} /> : <Content />}
     </div>
-    <ReadNext items={puzzleDay ? puzzleDay.links.slice(0, 4) : related.slice(0, 3)} label={puzzleDay ? "More puzzles for this date" : "Read next"} hasSide={!puzzleDay} />
+    <ReadNext items={puzzleDay ? puzzleDay.links.slice(0, 4) : related.slice(0, 3)} label={puzzleDay ? "More puzzles for this date" : "Read next"} />
     <DownloadGrid items={d.downloads} pageUrl={absNewsUrl(articlePath(article.id))} />
     <ShopCard campaign={shopCampaignFor(d.shop, category.id)} slug={article.id} />
     <div class="after">
@@ -236,11 +238,13 @@ const puzzleDay = pzThis ? {
       <a class="top-link" href="#main">Back to top ↑</a>
     </div>
     <PreferredSource />
+    {showAds && <AdSlot unit={2} />}
     <CalendarLinks links={d.internalLinks} />
     <Faq items={d.faq} />
     <Sources items={d.sources} />
     <CiteLine title={d.title} url={absNewsUrl(articlePath(article.id))} updated={lastModified(article)} />
     <Corrections items={d.corrections} />
+    {showAds && <AdSlot unit={4} />}
     {authors.map((a) => (
       <AuthorCard name={a.data.name} role={a.data.role} bio={a.data.bio} href={authorPath(a.id)} photo={a.data.photo} />
     ))}
@@ -253,8 +257,9 @@ const puzzleDay = pzThis ? {
     <RelatedGrid items={related} />
     <StoryNav section={{ name: category.data.name, href: categoryPath(category.id) }} more={more} prev={prev} next={next} />
     <Trending items={trending} place="inline" />
+    {showAds && endAd && <AdSlot unit={5} />}
   </article>
-  <ArticleAside ads={showAds} headings={headings} downloads={d.downloads.length} url={absNewsUrl(articlePath(article.id))} title={d.title} image={shareImage} trending={trending} puzzleDay={puzzleDay} readNext={puzzleDay ? [] : related.slice(0, 3)} prev={prev} next={next} keyDates={keyDates.slice(0, 3)} />
+  <ArticleAside ads={showAds} headings={headings} downloads={d.downloads.length} url={absNewsUrl(articlePath(article.id))} title={d.title} image={shareImage} trending={trending} puzzleDay={puzzleDay} prev={prev} next={next} keyDates={keyDates.slice(0, 3)} />
   <ShareIcons />
   </div>
   <script is:inline>

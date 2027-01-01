@@ -159,9 +159,6 @@ const fontPreload = [
   @media (max-width:767px){ .ad-slot--top{min-height:calc(100vw + 36px)} }
   .ad-slot--side{min-height:280px;margin:1.25rem 0 0;border-bottom:0}
   @media (min-width:768px){ .ad-slot--wide{min-height:280px} .ad-slot--top{min-height:316px} }
-  /* The in-article unit has two places, one per width (ad-units.mjs); the sidebar carries "Read next" on wide screens */
-  @media (min-width:1100px){ .ad-slot.ad-slot--phone{display:none} }
-  @media (max-width:1099.98px){ .ad-slot.ad-slot--desk{display:none} }
   /* Banner above the story headline: a fixed-size unit in a box of fixed height (label + ad), so it
      cannot shift the headline whether it fills or not. */
   .ad-slot--banner{height:136px;min-height:136px;margin:0 auto;padding:.5rem 0;border-top:0;overflow:hidden}
