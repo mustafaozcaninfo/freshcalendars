@@ -53,7 +53,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, michigan-governor-benson-inauguration-january-1-2027-time, when-do-2026-election-winners-take-office-congress-governors]
+related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, vermont-governor-inauguration-january-7-2027-time, when-do-2026-election-winners-take-office-congress-governors]
 assets:
   overlay: true
   kicker: "California inauguration, Jan. 4, 2027"

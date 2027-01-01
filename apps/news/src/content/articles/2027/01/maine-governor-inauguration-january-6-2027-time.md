@@ -55,7 +55,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, michigan-governor-benson-inauguration-january-1-2027-time]
+related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, rhode-island-governor-inauguration-january-5-2027-time]
 assets:
   overlay: true
   kicker: "Maine inauguration, Jan. 6, 2027"

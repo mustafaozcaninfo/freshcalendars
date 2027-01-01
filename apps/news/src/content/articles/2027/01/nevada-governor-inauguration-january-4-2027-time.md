@@ -55,7 +55,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, michigan-governor-benson-inauguration-january-1-2027-time]
+related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, wyoming-governor-inauguration-january-4-2027-time]
 assets:
   overlay: true
   kicker: "Nevada inauguration, Jan. 4, 2027"
