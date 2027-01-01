@@ -48,7 +48,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [nyt-connections-sports-edition-hints-answers-december-30-2026-828, nyt-connections-sports-edition-hints-answers-december-29-2026-827]
+related: [nyt-connections-sports-edition-hints-answers-january-1-2027-830, nyt-connections-sports-edition-hints-answers-december-30-2026-828]
 draft: false
 ---
 

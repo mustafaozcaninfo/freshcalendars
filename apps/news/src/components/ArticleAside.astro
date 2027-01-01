@@ -2,16 +2,19 @@
 /**
  * Wide-screen sidebar: contents list with the current section highlighted, Trending now (the
  * related stories are under the story, so the sidebar does not repeat them), printables and share,
- * then a rail of sticky ad segments. The segments split the rest of the sidebar's height equally;
+ * then a rail of sticky ad segments. The first ad is at the very top, beside the headline, with
+ * "Read next" under it (owner's decision, Jan. 1, 2027): under the contents list no one saw it on
+ * the first screen. The segments split the rest of the sidebar's height equally;
  * each ad sticks under the header through its share of the story, then slides away as the next
- * one arrives, so a long read sees a fresh unit instead of one ad for the whole page. One rail
- * per page (short stories), two from five sections, three from LONG_STORY_H2 sections.
+ * one arrives, so a long read sees a fresh unit instead of one ad for the whole page. No rail on
+ * short stories, one from five sections, two from LONG_STORY_H2 sections.
  * Under the contents: the day's other puzzles (puzzle pages), the series' previous and next story,
  * and the story's next dates, so the column answers "what next" before the ads.
  */
 import type { MarkdownHeading } from "astro";
 import ShareBar from "./ShareBar.astro";
 import AdSlot from "./AdSlot.astro";
+import ReadNext from "./ReadNext.astro";
 import Trending from "./Trending.astro";
 import { PRINTABLES_PATH } from "../lib/printables";
 import { LONG_STORY_H2 } from "../lib/ad-units.mjs";
@@ -22,17 +25,21 @@ interface Props {
   headings: MarkdownHeading[]; downloads: number; url: string; title: string; image: string; trending: Link[];
   /** The other games published for the same puzzle date. */
   puzzleDay?: { date: string; links: Link[] };
+  /** The "Read next" stories: on wide screens they show here, beside the headline, not in the body. */
+  readNext?: Link[];
   prev?: Link; next?: Link;
   keyDates?: { date: string; label: string }[];
 }
-const { ads = true, headings, downloads, url, title, image, trending, puzzleDay, prev, next, keyDates = [] } = Astro.props;
+const { ads = true, headings, downloads, url, title, image, trending, puzzleDay, readNext = [], prev, next, keyDates = [] } = Astro.props;
 const dayLabel = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" });
 const shortDay = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 const items = headings.filter((h) => h.depth === 2);
-const rails = !ads ? 0 : items.length >= LONG_STORY_H2 ? 3 : items.length >= 5 ? 2 : 1;
+const rails = !ads ? 0 : items.length >= LONG_STORY_H2 ? 2 : items.length >= 5 ? 1 : 0;
 ---
 <aside class="aside" aria-label="Article tools">
+  {ads && <div class="side-top"><AdSlot unit={3} variant="side" /></div>}
   <div class="stick">
+    <ReadNext items={readNext} side />
     {items.length >= 3 && (
       <nav class="toc-side" aria-labelledby="toc-side-title">
         <p class="tool-label" id="toc-side-title">In This Article</p>
@@ -74,10 +81,11 @@ const rails = !ads ? 0 : items.length >= LONG_STORY_H2 ? 3 : items.length >= 5 ?
     .rail{flex:1 1 0;min-height:0}
     .rail + .rail{padding-top:2rem}
     .side-ad{width:300px;position:sticky;top:5.25rem}
-    .side-ad :global(.ad-slot--side){min-height:296px}
+    .side-top{width:300px;margin-bottom:1.25rem}
+    :is(.side-ad,.side-top) :global(.ad-slot--side){min-height:296px}
   }
   @media (min-width:1100px) and (min-height:760px){
-    .side-ad :global(.ad-slot--side){min-height:646px}
+    :is(.side-ad,.side-top) :global(.ad-slot--side){min-height:646px}
   }
   .tool-label{margin:0 0 .5rem;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
   .toc-side{margin:0 0 1.25rem}

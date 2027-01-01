@@ -32,16 +32,18 @@ is rendered and every check still passes.
 
 ## Story page (`/news/<slug>/`)
 
+Fewer units since Jan. 1, 2027 (owner's decision on the AdSense unit report and Clarity): the banner
+above the headline (36% viewable), Fresh_News_2 after the story (27%), Fresh_News_4 after the sources
+(24%) and the second in-article unit, Fresh_News_5 (37%), are gone from stories. Auto ads are on in
+the account in spite of the missing `?client=`: vignettes, the bottom anchor, side rails and ad
+intents bring most of the revenue, so leave them on.
+
 | # | Where | Unit | Why it earns clicks |
 |---|---|---|---|
-| 0 | Under the menu bar, above the breadcrumb and headline: 320×100 on phones, 728×90 from 768 px, in a box of fixed height that never collapses | Fresh_News_Banner (7) | Seen on the first screen of every story, as on news sites. Owner's decision (2026-10-28) for revenue, against the earlier "nothing above the H1" rule: it pushes the headline and hero down by about 130 px, so watch Discover traffic and LCP in Search Console. |
 | 0b | Right under the headline, above the lede, centered: 300×250 on phones, 336×280 from 768 px, in a box of fixed height | Fresh_News_3's unit until it has its own (8) | Owner's decision (2026-12-16) for revenue: the first thing a reader sees after the headline. It pushes the lede down by 286 px on phones; watch LCP, time on page and the unit's RPM for a week. |
 | 1 | Under the hero, above Key points | Fresh_News_Top (6) | Seen by every reader; the hero and headline stay unbroken above it. |
-| 2 | Before the 3rd H2 | Fresh_News_1 | First natural pause after the reader has committed to the story; in-content units have the best CTR. |
-| 3 | First later H2 with ≥250 story words above and ≥100 below (about one phone screen later) | Fresh_News_5 | Mid-to-late read, where long-form readers slow down. Before, only stories with 7+ sections got it. |
-| 4 | After the story, share bar and Preferred Source | Fresh_News_2 | End-of-read moment, when readers decide what to do next. |
-| 5 | After FAQ, sources and corrections | Fresh_News_4 | Readers who checked the FAQ are still engaged. |
-| 6 | End of page, after Read next | Fresh_News_5 | Only when the story body did not already use Fresh_News_5. |
+| 2 | Wide screens: right under the first table. Phones, and stories without an early table: before the 3rd H2 | Fresh_News_1 (two elements, one shown per width) | Readers stop at the table (Clarity, December 2026). On phones it stays two screens below the top unit. |
+| S | Wide screens (≥1100 px): top of the sidebar, beside the headline, "Read next" under it | Fresh_News_3 | On the first screen; under the contents list it was not. |
 | R | Wide screens (≥1100 px): sticky sidebar rail, 1–3 segments | Fresh_News_3 | Visible for the whole read without covering text; 300×600 in tall windows. |
 
 Puzzle pages follow the same plan with the spoiler rule: an in-article unit may come right before
