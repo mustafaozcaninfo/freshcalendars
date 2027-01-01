@@ -1,0 +1,236 @@
+{
+ "chain": "Byron",
+ "currency": "GBP",
+ "note": "Read in a headless browser on Jan. 1, 2027 from byron.co.uk/menu, which shows one list with no restaurant choice; the site lists six restaurants. The menu page prints no calories, so kcal is null.",
+ "readings": [
+  {
+   "date": "2027-01-01",
+   "restaurant": "All six restaurants (one national menu on byron.co.uk/menu)",
+   "source": "https://www.byron.co.uk/menu",
+   "items": [
+    {
+     "section": "Burgers",
+     "name": "The Original",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Burgers",
+     "name": "The Classic Fillet",
+     "price": 12,
+     "kcal": null
+    },
+    {
+     "section": "Burgers",
+     "name": "The Spitfire",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "Burgers",
+     "name": "The Bean Goddess (vegan)",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "Burgers",
+     "name": "The Smash",
+     "price": 14.5,
+     "kcal": null
+    },
+    {
+     "section": "Burgers",
+     "name": "The Chicken Ploughman's",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "Burgers",
+     "name": "The Plant Byron (vegan)",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "Burgers",
+     "name": "The Byron",
+     "price": 15.5,
+     "kcal": null
+    },
+    {
+     "section": "Burgers",
+     "name": "The Soho",
+     "price": 16.5,
+     "kcal": null
+    },
+    {
+     "section": "Not burgers",
+     "name": "Mini sausage rolls",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "Not burgers",
+     "name": "British three-cheese croquettes",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "Not burgers",
+     "name": "Chicken goujons x3",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Not burgers",
+     "name": "Chicken goujons x5",
+     "price": 9.5,
+     "kcal": null
+    },
+    {
+     "section": "Not burgers",
+     "name": "Vegan chicken goujons",
+     "price": 10.5,
+     "kcal": null
+    },
+    {
+     "section": "Not burgers",
+     "name": "Byron chicken wings x6",
+     "price": 8.5,
+     "kcal": null
+    },
+    {
+     "section": "Not burgers",
+     "name": "Byron chicken wings x12",
+     "price": 15,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Skin-on chips",
+     "price": 4.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Sweet potato chips",
+     "price": 5.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Hash brown bites",
+     "price": 5.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "Onion rings",
+     "price": 5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "House salad",
+     "price": 4.5,
+     "kcal": null
+    },
+    {
+     "section": "Sides",
+     "name": "House coleslaw",
+     "price": 4.5,
+     "kcal": null
+    },
+    {
+     "section": "Greens",
+     "name": "Kale Caesar with grilled chicken",
+     "price": 13.5,
+     "kcal": null
+    },
+    {
+     "section": "Dips",
+     "name": "Dip, one",
+     "price": 1.5,
+     "kcal": null
+    },
+    {
+     "section": "Dips",
+     "name": "Dips, two",
+     "price": 2.5,
+     "kcal": null
+    },
+    {
+     "section": "Dips",
+     "name": "Gravy or mature cheddar sauce",
+     "price": 2.5,
+     "kcal": null
+    },
+    {
+     "section": "Sweets",
+     "name": "Chocolate trifle",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sweets",
+     "name": "Eton mess sundae",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Sweets",
+     "name": "Salted caramel brownie",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sweets",
+     "name": "Oreo cheesecake",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Sweets",
+     "name": "Chocolate cheesecake (vegan)",
+     "price": 7.5,
+     "kcal": null
+    },
+    {
+     "section": "Shakes",
+     "name": "Shake",
+     "price": 6.5,
+     "kcal": null
+    },
+    {
+     "section": "Drinks",
+     "name": "Byron Lager, 330ml",
+     "price": 6,
+     "kcal": null
+    },
+    {
+     "section": "Kids",
+     "name": "Kids menu: main, side and drink",
+     "price": 8,
+     "kcal": null
+    },
+    {
+     "section": "Kids",
+     "name": "Kids brownie",
+     "price": 3.5,
+     "kcal": null
+    },
+    {
+     "section": "Kids",
+     "name": "Kids ice cream, per scoop",
+     "price": 2.5,
+     "kcal": null
+    },
+    {
+     "section": "Kids",
+     "name": "Little shake",
+     "price": 3.5,
+     "kcal": null
+    }
+   ]
+  }
+ ]
+}

@@ -180,7 +180,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [wetherspoon-christmas-menu-2026, blacklock-menu-prices-2027, wetherspoon-january-sale-2027-prices]
+related: [frankie-and-bennys-menu-prices-2027, blacklock-menu-prices-2027, wetherspoon-january-sale-2027-prices]
 downloads:
   - group: "Wetherspoon Menu Prices 2027 PDF printables"
     title: "Wetherspoon Menu Prices 2027 PDF"

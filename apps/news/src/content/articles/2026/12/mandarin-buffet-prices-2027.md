@@ -120,7 +120,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [jack-astors-menu-prices-2027, chucks-roadhouse-menu-prices-2027, olive-garden-menu-prices-2027]
+related: [jack-astors-menu-prices-2027, chucks-roadhouse-menu-prices-2027, old-spaghetti-factory-canada-menu-prices-2027]
 downloads:
   - group: "Mandarin Buffet Prices 2027 PDF printables"
     title: "Mandarin Buffet Prices 2027 PDF"

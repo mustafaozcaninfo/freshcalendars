@@ -146,7 +146,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [gbk-menu-prices-2027, hawksmoor-menu-prices-2027, wetherspoon-menu-prices-2027]
+related: [gbk-menu-prices-2027, hawksmoor-menu-prices-2027, byron-menu-prices-2027]
 downloads:
   - group: "Burger & Lobster Menu Prices 2027 PDF printables"
     title: "Burger & Lobster Menu Prices 2027 PDF"

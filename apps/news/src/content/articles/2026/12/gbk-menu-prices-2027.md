@@ -219,7 +219,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [franco-manca-menu-prices-2027, dishoom-menu-prices-2027, burger-and-lobster-menu-prices-2027]
+related: [byron-menu-prices-2027, dishoom-menu-prices-2027, burger-and-lobster-menu-prices-2027]
 downloads:
   - group: "GBK Menu Prices 2027 PDF printables"
     title: "GBK Menu Prices 2027 PDF"
