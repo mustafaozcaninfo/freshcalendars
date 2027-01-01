@@ -1,17 +1,17 @@
 # The week in numbers (generated, do not edit)
 
-Built 2027-01-01T09:16 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
+Built 2027-01-01T17:24 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
 
 ## Real readers (beacon)
 
 | | This week | Week before | Change |
 |---|---:|---:|---:|
-| Page views | 15,106 | 12,696 | +19% |
-| Avg. seconds on page | 47 | 46 | +2% |
+| Page views | 16,596 | 12,696 | +31% |
+| Avg. seconds on page | 47 | 46 | +1% |
 | Avg. deepest scroll | 19% | 19% | |
-| Views from inside the site | 4.5% | 3.2% | |
+| Views from inside the site | 4.6% | 3.0% | |
 
-Devices: mobile 9,132 (44 s, 19% scroll) · desktop 7,461 (50 s, 19% scroll) · tablet 167 (60 s, 27% scroll)
+Devices: mobile 9,572 (43 s, 19% scroll) · desktop 7,804 (50 s, 19% scroll) · tablet 179 (60 s, 26% scroll)
 
 ## Clarity (daily average)
 
@@ -33,23 +33,23 @@ Devices: mobile 9,132 (44 s, 19% scroll) · desktop 7,461 (50 s, 19% scroll) · 
 
 ## Most read categories
 
-- uk-canada: 4,742 views (+36%), 28 per story
-- retail-dates: 2,593 views (+77%), 19 per story
-- sports: 2,085 views (+61%), 10 per story
-- entertainment: 1,687 views (+173%), 35 per story
-- holidays: 1,303 views (+56%), 15 per story
-- puzzles: 1,184 views (-1%), 12 per story
+- uk-canada: 4,935 views (+35%), 29 per story
+- retail-dates: 2,759 views (+74%), 21 per story
+- sports: 2,168 views (+68%), 10 per story
+- entertainment: 1,782 views (+186%), 39 per story
+- holidays: 1,420 views (+73%), 16 per story
+- puzzles: 1,168 views (-1%), 12 per story
 
 ## Most read stories
 
-- /news/new-years-eve-tv-2026-specials-schedule/: 721 views, 81 s
-- /news/asda-christmas-opening-hours-2026-boxing-day/: 707 views, 43 s
-- /news/hobby-lobby-christmas-clearance-2026/: 645 views, 55 s
-- /news/boots-christmas-opening-hours-2026-boxing-day/: 631 views, 43 s
-- /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/: 536 views, 69 s
-- /news/mands-christmas-opening-hours-2026-boxing-day/: 448 views, 41 s
-- /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/: 410 views, 25 s
-- /news/sports-on-tv-today-december-26-2026/: 205 views, 105 s
-- /news/spengler-cup-2026-schedule-game-times-davos/: 202 views, 73 s
-- /news/grocery-stores-open-new-years-day-2027-by-chain/: 144 views, 78 s
+- /news/new-years-eve-tv-2026-specials-schedule/: 756 views, 80 s
+- /news/asda-christmas-opening-hours-2026-boxing-day/: 750 views, 41 s
+- /news/hobby-lobby-christmas-clearance-2026/: 642 views, 54 s
+- /news/boots-christmas-opening-hours-2026-boxing-day/: 637 views, 41 s
+- /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/: 571 views, 68 s
+- /news/mands-christmas-opening-hours-2026-boxing-day/: 418 views, 38 s
+- /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/: 411 views, 25 s
+- /news/sports-on-tv-today-december-26-2026/: 202 views, 106 s
+- /news/spengler-cup-2026-schedule-game-times-davos/: 199 views, 72 s
+- /news/grocery-stores-open-new-years-day-2027-by-chain/: 194 views, 71 s
 

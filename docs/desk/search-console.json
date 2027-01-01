@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T09:14:31.757Z",
+ "generatedAt": "2027-01-01T17:22:29.012Z",
  "site": "sc-domain:freshcalendars.com",
  "windows": [
   {
@@ -135,7 +135,7 @@
  "gate": [
   {
    "rule": "At least 60% of /news/ URLs published 7 to 21 days ago are indexed",
-   "value": "95% (62 of 65 sampled)",
+   "value": "95% (63 of 66 sampled)",
    "pass": true
   },
   {
@@ -2497,27 +2497,27 @@
   ]
  },
  "indexed": {
-  "checked": 65,
+  "checked": 66,
   "sampled": 90,
-  "indexed": 62,
+  "indexed": 63,
   "notIndexed": [
    {
-    "url": "https://freshcalendars.com/news/nyt-crossword-answers-december-12-2026/",
+    "url": "https://freshcalendars.com/news/nyt-mini-crossword-answers-december-12-2026/",
+    "status": "not indexed",
+    "state": "Excluded by ‘noindex’ tag",
+    "age": 21
+   },
+   {
+    "url": "https://freshcalendars.com/news/nyt-midi-crossword-answers-december-13-2026/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 20
    },
    {
-    "url": "https://freshcalendars.com/news/waffle-answer-hints-today-december-13-2026-1787/",
+    "url": "https://freshcalendars.com/news/nyt-connections-sports-edition-hints-answers-december-13-2026-811/",
     "status": "not indexed",
     "state": "Excluded by ‘noindex’ tag",
     "age": 19
-   },
-   {
-    "url": "https://freshcalendars.com/news/wordle-hint-answer-today-december-15-2026-2005/",
-    "status": "not indexed",
-    "state": "Excluded by ‘noindex’ tag",
-    "age": 18
    }
   ],
   "states": {
@@ -2532,14 +2532,14 @@
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2027-01-01T05:01:38.337Z",
-   "submitted": 2427
+   "submitted": 2587
   },
   {
    "path": "https://shop.freshcalendars.com/sitemap.xml",
    "errors": 0,
    "warnings": 0,
    "lastDownloaded": "2026-12-31T18:55:05.759Z",
-   "submitted": 7940
+   "submitted": 7911
   },
   {
    "path": "https://freshcalendars.com/sitemap.xml",
@@ -2552,29 +2552,11 @@
    "path": "https://freshcalendars.com/news/news-sitemap.xml",
    "errors": 0,
    "warnings": 0,
-   "lastDownloaded": "2026-12-31T18:54:44.597Z",
-   "submitted": 188
+   "lastDownloaded": "2027-01-01T15:38:30.858Z",
+   "submitted": 231
   }
  ],
  "experiments": [
-  {
-   "slug": "what-calendar-year-is-the-same-as-2027",
-   "changedAt": "2026-12-15",
-   "what": "description: \"2021 is the latest year with the same calendar as 2027, and 2038 is the next. All start on a Friday with 365 days. See 21 matches and a printable list.\" → \"2021 and 2010 share the 2027 calendar; 2038 is next. Reusing a 2021 calendar? Easter moves to March 28 and Juneteenth may be missing. Printable list.\"; title kept",
-   "before": {
-    "clicks": 0,
-    "impressions": 1119,
-    "ctr": 0,
-    "position": 8.7
-   },
-   "after": {
-    "clicks": 2,
-    "impressions": 1889,
-    "ctr": 0.11,
-    "position": 8.7
-   },
-   "daysAfter": 14
-  },
   {
    "slug": "college-spring-break-2027-dates-universities",
    "changedAt": "2026-12-16",

@@ -140,6 +140,8 @@ Spider-Man is back Jan. 13. Ahsoka returns Jan. 20. Minnie's Bow-Toons: Pet Hote
 
 ## Hulu season premieres in January 2027
 
+For the Claire Danes and Ewan McGregor thriller dated Jan. 13, see [The Spot's Hulu release date and Wednesday schedule](/news/the-spot-hulu-january-13-2027/).
+
 The first Wednesday of the month brings High Potential and Will Trent back together. A day later, on Thursday, Jan. 7, The Masked Singer, The Rookie and Shifting Gears start new seasons, and The Rookie: North arrives too. The Fable returns on Saturday, Jan. 9.
 
 Later in the month, Love Thy Nader Season 2 is dated Jan. 21 and Celebrity Jeopardy! Season 5 is dated Jan. 30. Hulu puts the season finale of Only Murders in the Building on Tuesday, Jan. 26.

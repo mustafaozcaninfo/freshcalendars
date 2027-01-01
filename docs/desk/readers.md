@@ -1,6 +1,6 @@
 # Reader signals (generated, do not edit)
 
-Built 2027-01-01T09:16 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
+Built 2027-01-01T17:24 UTC by `scripts/news-readers.mjs` from the first-party beacon (last 7 days, `traffic.md`) and Microsoft Clarity (last 24 hours, `clarity.md`). What each desk does with it: `docs/DESK.md`, "Reader data". Puzzle pages are left out of the desk lists (the puzzle desk owns them).
 
 ## Readers leave fast (search desk: UX briefs)
 
@@ -8,31 +8,31 @@ Story pages with 30+ beacon views whose readers stay under 60% of the site's ave
 
 | Story | Views | Avg. seconds (site) | Avg. scroll | Why |
 |---|---:|---:|---:|---|
-| asda-christmas-opening-hours-2026-boxing-day | 707 | 43 (54) | 17% | low scroll |
-| boots-christmas-opening-hours-2026-boxing-day | 631 | 43 (54) | 15% | low scroll |
-| mands-christmas-opening-hours-2026-boxing-day | 448 | 41 (54) | 16% | low scroll |
-| barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27 | 410 | 25 (54) | 18% | leave fast, low scroll |
-| iceland-christmas-opening-hours-2026-boxing-day | 140 | 41 (54) | 14% | low scroll |
-| costco-canada-holiday-hours-2026-boxing-day-december-26 | 133 | 55 (54) | 16% | low scroll |
-| is-target-open-new-years-day-2027-new-years-eve-hours | 133 | 31 (54) | 15% | leave fast, low scroll |
-| is-post-office-open-new-years-eve-2026-new-years-day-2027-mail | 124 | 50 (54) | 18% | low scroll |
-| john-lewis-christmas-opening-hours-2026 | 122 | 37 (54) | 19% | low scroll |
-| b-and-m-new-year-opening-hours-2027 | 120 | 33 (54) | 6% | low scroll |
-| mands-new-year-opening-hours-2027 | 97 | 42 (54) | 19% | low scroll |
-| new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times | 96 | 43 (54) | 17% | low scroll |
-| what-calendar-year-is-the-same-as-2027 | 96 | 63 (54) | 13% | low scroll |
-| whats-open-new-years-eve-new-years-day-2027 | 89 | 42 (54) | 14% | low scroll |
-| is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours | 84 | 29 (54) | 13% | leave fast, low scroll |
-| costco-savings-book-december-21-january-18-2027 | 82 | 30 (54) | 12% | leave fast, low scroll |
-| shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day | 78 | 38 (54) | 17% | low scroll |
-| primark-christmas-opening-hours-2026-boxing-day | 77 | 34 (54) | 17% | low scroll |
-| monday-night-football-tonight-giants-lions-mnf-december-28-2026 | 71 | 30 (54) | 22% | leave fast |
-| aldi-uk-christmas-opening-hours-2026-boxing-day | 64 | 46 (54) | 12% | low scroll |
-| department-stores-open-new-years-eve-day-2027-kohls-macys-hours | 54 | 34 (54) | 14% | low scroll |
-| sports-on-tv-today-december-31-2026 | 52 | 52 (54) | 16% | low scroll |
-| nfl-saturday-games-january-2-2027-times-tv | 51 | 79 (54) | 15% | low scroll |
-| uk-tip-opening-hours-christmas-2026-by-council | 51 | 36 (54) | 15% | low scroll |
-| derbion-christmas-opening-hours-2026 | 49 | 37 (54) | 16% | low scroll |
+| asda-christmas-opening-hours-2026-boxing-day | 750 | 41 (53) | 17% | low scroll |
+| boots-christmas-opening-hours-2026-boxing-day | 637 | 41 (53) | 15% | low scroll |
+| mands-christmas-opening-hours-2026-boxing-day | 418 | 38 (53) | 17% | low scroll |
+| barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27 | 411 | 25 (53) | 18% | leave fast, low scroll |
+| is-target-open-new-years-day-2027-new-years-eve-hours | 182 | 28 (53) | 14% | leave fast, low scroll |
+| b-and-m-new-year-opening-hours-2027 | 168 | 33 (53) | 6% | low scroll |
+| iceland-christmas-opening-hours-2026-boxing-day | 163 | 42 (53) | 13% | low scroll |
+| is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours | 144 | 27 (53) | 11% | leave fast, low scroll |
+| is-post-office-open-new-years-eve-2026-new-years-day-2027-mail | 128 | 48 (53) | 17% | low scroll |
+| costco-canada-holiday-hours-2026-boxing-day-december-26 | 127 | 56 (53) | 15% | low scroll |
+| john-lewis-christmas-opening-hours-2026 | 118 | 37 (53) | 19% | low scroll |
+| mands-new-year-opening-hours-2027 | 118 | 39 (53) | 20% | low scroll |
+| what-calendar-year-is-the-same-as-2027 | 103 | 63 (53) | 13% | low scroll |
+| how-often-does-the-calendar-repeat | 100 | 94 (53) | 20% | low scroll |
+| whats-open-new-years-eve-new-years-day-2027 | 98 | 39 (53) | 13% | low scroll |
+| new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times | 95 | 43 (53) | 17% | low scroll |
+| costco-savings-book-december-21-january-18-2027 | 84 | 30 (53) | 13% | leave fast, low scroll |
+| when-to-take-down-christmas-decorations-2027-twelfth-night | 83 | 79 (53) | 20% | low scroll |
+| primark-christmas-opening-hours-2026-boxing-day | 72 | 34 (53) | 16% | low scroll |
+| monday-night-football-tonight-giants-lions-mnf-december-28-2026 | 71 | 30 (53) | 22% | leave fast |
+| department-stores-open-new-years-eve-day-2027-kohls-macys-hours | 71 | 36 (53) | 13% | low scroll |
+| aldi-uk-christmas-opening-hours-2026-boxing-day | 67 | 44 (53) | 11% | low scroll |
+| shoppers-drug-mart-holiday-hours-2026-christmas-boxing-day | 62 | 34 (53) | 15% | low scroll |
+| nfl-saturday-games-january-2-2027-times-tv | 60 | 109 (53) | 16% | low scroll |
+| derbion-christmas-opening-hours-2026 | 55 | 57 (53) | 17% | low scroll |
 
 ## Clarity: what readers struggle with (search desk: UX briefs)
 
@@ -52,14 +52,14 @@ Script errors in 30%+ of sessions come from code or ad scripts, never from a sto
 
 Slow taps (Interaction to Next Paint over 200 ms, beacon, 7 days): fix the element or the script named, then compare the share the week after.
 
-- /news/asda-christmas-opening-hours-2026-boxing-day/: 108 of 390 views with a tap were slow (avg. 197 ms)
-- /news/iceland-christmas-opening-hours-2026-boxing-day/: 20 of 79 views with a tap were slow (avg. 182 ms)
-- /news/primark-christmas-opening-hours-2026-boxing-day/: 11 of 38 views with a tap were slow (avg. 214 ms)
-- element (not recorded), script (none over 50 ms): 276 slow taps, avg. 416 ms, input delay 29 ms
-- element body, script (none over 50 ms): 29 slow taps, avg. 2,043 ms, input delay 99 ms
-- element (not recorded), script inline: 20 slow taps, avg. 360 ms, input delay 26 ms
+- /news/asda-christmas-opening-hours-2026-boxing-day/: 114 of 406 views with a tap were slow (avg. 197 ms)
+- /news/primark-christmas-opening-hours-2026-boxing-day/: 11 of 37 views with a tap were slow (avg. 215 ms)
+- /news/when-to-take-down-christmas-decorations-2027-twelfth-night/: 7 of 26 views with a tap were slow (avg. 198 ms)
+- element (not recorded), script (none over 50 ms): 290 slow taps, avg. 415 ms, input delay 29 ms
+- element body, script (none over 50 ms): 28 slow taps, avg. 2,095 ms, input delay 85 ms
+- element (not recorded), script inline: 20 slow taps, avg. 353 ms, input delay 27 ms
 - element div.grippy-host, script (none over 50 ms): 14 slow taps, avg. 616 ms, input delay 475 ms
-- element div.article-layout, script (none over 50 ms): 11 slow taps, avg. 597 ms, input delay 285 ms
+- element div.article-layout, script (none over 50 ms): 11 slow taps, avg. 656 ms, input delay 288 ms
 
 ## Reading by category (research desk: weigh topics)
 
@@ -67,20 +67,20 @@ Beacon views of the last 7 days against the 7 before, per category, and views pe
 
 | Category | Views | Week before | Change | Stories read | Views per story | Avg. seconds |
 |---|---:|---:|---:|---:|---:|---:|
-| uk-canada | 4,742 | 3,490 | +36% | 169 | 28 | 43 |
-| retail-dates | 2,593 | 1,464 | +77% | 135 | 19 | 42 |
-| sports | 2,085 | 1,299 | +61% | 217 | 10 | 59 |
-| entertainment | 1,687 | 618 | +173% | 48 | 35 | 69 |
-| holidays | 1,303 | 835 | +56% | 88 | 15 | 54 |
-| puzzles | 1,184 | 1,196 | -1% | 97 | 12 | 48 |
-| calendar-guides | 657 | 400 | +64% | 46 | 14 | 49 |
-| money-benefits | 352 | 183 | +92% | 34 | 10 | 22 |
-| planning | 227 | 124 | +83% | 19 | 12 | 48 |
-| school-calendars | 226 | 167 | +35% | 41 | 6 | 45 |
-| food-menus | 221 | 1,028 | -79% | 33 | 7 | 42 |
-| sky-events | 146 | 538 | -73% | 14 | 10 | 54 |
-| gaming-tech | 76 | 52 | +46% | 17 | 4 | 24 |
-| (other) | 69 | 34 | +103% | 3 | 23 | 17 |
-| elections | 45 | 48 | -6% | 11 | 4 | 28 |
+| uk-canada | 4,935 | 3,650 | +35% | 168 | 29 | 42 |
+| retail-dates | 2,759 | 1,590 | +74% | 132 | 21 | 41 |
+| sports | 2,168 | 1,289 | +68% | 220 | 10 | 60 |
+| entertainment | 1,782 | 622 | +186% | 46 | 39 | 68 |
+| holidays | 1,420 | 822 | +73% | 88 | 16 | 55 |
+| puzzles | 1,168 | 1,179 | -1% | 95 | 12 | 49 |
+| calendar-guides | 692 | 379 | +83% | 45 | 15 | 49 |
+| money-benefits | 394 | 182 | +116% | 40 | 10 | 26 |
+| planning | 229 | 125 | +83% | 18 | 13 | 47 |
+| school-calendars | 227 | 165 | +38% | 38 | 6 | 44 |
+| food-menus | 218 | 1,013 | -78% | 34 | 6 | 48 |
+| sky-events | 156 | 534 | -71% | 16 | 10 | 52 |
+| gaming-tech | 80 | 50 | +60% | 18 | 4 | 23 |
+| (other) | 71 | 31 | +129% | 3 | 24 | 17 |
+| elections | 64 | 45 | +42% | 13 | 5 | 43 |
 | time-change | 11 | 17 | -35% | 3 | 4 | 36 |
 
