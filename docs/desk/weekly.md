@@ -1,55 +1,55 @@
 # The week in numbers (generated, do not edit)
 
-Built 2026-12-31T17:12 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
+Built 2027-01-01T09:16 UTC. Last 7 days against the 7 before. Sources: `traffic.md` (beacon), `clarity.md`, `search-console.md`. How to read them: `docs/ANALYTICS.md`.
 
 ## Real readers (beacon)
 
 | | This week | Week before | Change |
 |---|---:|---:|---:|
-| Page views | 13,832 | 11,903 | +16% |
-| Avg. seconds on page | 45 | 47 | -3% |
-| Avg. deepest scroll | 19% | 20% | |
-| Views from inside the site | 4.3% | 3.3% | |
+| Page views | 15,106 | 12,696 | +19% |
+| Avg. seconds on page | 47 | 46 | +2% |
+| Avg. deepest scroll | 19% | 19% | |
+| Views from inside the site | 4.5% | 3.2% | |
 
-Devices: mobile 7,847 (42 s, 19% scroll) · desktop 6,533 (49 s, 19% scroll) · tablet 149 (73 s, 29% scroll)
+Devices: mobile 9,132 (44 s, 19% scroll) · desktop 7,461 (50 s, 19% scroll) · tablet 167 (60 s, 27% scroll)
 
 ## Clarity (daily average)
 
 | | This week | Week before |
 |---|---:|---:|
-| Sessions a day | 1,906 | 1,475 |
-| Pages per session | 1.25 | 1.30 |
+| Sessions a day | 2,207 | 1,551 |
+| Pages per session | 1.25 | 1.28 |
 | Mobile scroll | 19% | 19% |
-| Mobile active seconds | 35 | 37 |
+| Mobile active seconds | 37 | 36 |
 
 ## Bing search (also Yahoo and DuckDuckGo)
 
-- last 7 days with data: 5,451 clicks, 290,002 impressions (week before: 4,126 clicks, +32%)
+- last 7 days with data: 5,302 clicks, 290,986 impressions (week before: 4,373 clicks, +21%)
 
 ## Google search (/news/, web)
 
-- 2026-12-22..2026-12-28: 2,505 clicks, 560,750 impressions
-- 2026-12-15..2026-12-21: 2,100 clicks, 329,004 impressions
+- 2026-12-23..2026-12-29: 2,479 clicks, 553,597 impressions
+- 2026-12-16..2026-12-22: 2,164 clicks, 346,904 impressions
 
 ## Most read categories
 
-- uk-canada: 4,435 views (+37%), 26 per story
-- retail-dates: 2,284 views (+83%), 16 per story
-- sports: 1,983 views (+41%), 9 per story
-- puzzles: 1,170 views (-1%), 12 per story
-- entertainment: 1,040 views (+78%), 25 per story
-- holidays: 834 views (-1%), 11 per story
+- uk-canada: 4,742 views (+36%), 28 per story
+- retail-dates: 2,593 views (+77%), 19 per story
+- sports: 2,085 views (+61%), 10 per story
+- entertainment: 1,687 views (+173%), 35 per story
+- holidays: 1,303 views (+56%), 15 per story
+- puzzles: 1,184 views (-1%), 12 per story
 
 ## Most read stories
 
-- /news/asda-christmas-opening-hours-2026-boxing-day/: 719 views, 43 s
-- /news/hobby-lobby-christmas-clearance-2026/: 647 views, 54 s
-- /news/boots-christmas-opening-hours-2026-boxing-day/: 607 views, 45 s
-- /news/mands-christmas-opening-hours-2026-boxing-day/: 477 views, 43 s
-- /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/: 401 views, 26 s
-- /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/: 388 views, 74 s
-- /news/new-years-eve-tv-2026-specials-schedule/: 204 views, 75 s
-- /news/sports-on-tv-today-december-26-2026/: 204 views, 106 s
-- /news/spengler-cup-2026-schedule-game-times-davos/: 201 views, 74 s
-- /news/iceland-christmas-opening-hours-2026-boxing-day/: 133 views, 44 s
+- /news/new-years-eve-tv-2026-specials-schedule/: 721 views, 81 s
+- /news/asda-christmas-opening-hours-2026-boxing-day/: 707 views, 43 s
+- /news/hobby-lobby-christmas-clearance-2026/: 645 views, 55 s
+- /news/boots-christmas-opening-hours-2026-boxing-day/: 631 views, 43 s
+- /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/: 536 views, 69 s
+- /news/mands-christmas-opening-hours-2026-boxing-day/: 448 views, 41 s
+- /news/barnes-and-noble-after-christmas-sale-2026-50-off-hardcovers-december-27/: 410 views, 25 s
+- /news/sports-on-tv-today-december-26-2026/: 205 views, 105 s
+- /news/spengler-cup-2026-schedule-game-times-davos/: 202 views, 73 s
+- /news/grocery-stores-open-new-years-day-2027-by-chain/: 144 views, 78 s
 

@@ -1,12 +1,11 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2026-12-31 17:12 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2027-01-01 09:15 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Pages in Bing's index and crawl, last 14 days
 
 | Day | In index | Crawled | 2xx | 301 | 4xx | 5xx | Blocked by robots.txt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12-17 | 6214 | 897 | 6263 | 486 | 0 | 0 | 0 |
 | 2026-12-18 | 6722 | 1072 | 6773 | 545 | 0 | 0 | 0 |
 | 2026-12-19 | 6914 | 978 | 6967 | 608 | 1 | 0 | 0 |
 | 2026-12-20 | 7154 | 941 | 7211 | 664 | 0 | 0 | 0 |
@@ -20,12 +19,12 @@ Read 2026-12-31 17:12 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-28 | 8839 | 942 | 8921 | 1142 | 1 | 0 | 0 |
 | 2026-12-29 | 9059 | 860 | 9138 | 1210 | 1 | 8 | 0 |
 | 2026-12-30 | 9195 | 766 | 9284 | 1279 | 1 | 0 | 0 |
+| 2026-12-31 | 9300 | 763 | 9390 | 1406 | 2 | 1 | 0 |
 
 ## Clicks and impressions, last 14 days
 
 | Day | Clicks | Impressions |
 |---|---:|---:|
-| 2026-12-16 | 24 | 3865 |
 | 2026-12-17 | 6 | 2851 |
 | 2026-12-18 | 15 | 1341 |
 | 2026-12-19 | 8 | 853 |
@@ -39,6 +38,7 @@ Read 2026-12-31 17:12 UTC for https://shop.freshcalendars.com/. "In index" is th
 | 2026-12-27 | 9 | 988 |
 | 2026-12-28 | 11 | 1344 |
 | 2026-12-29 | 13 | 1292 |
+| 2026-12-30 | 14 | 1298 |
 
 ## Top pages, last 28 days
 
@@ -56,7 +56,7 @@ Read 2026-12-31 17:12 UTC for https://shop.freshcalendars.com/. "In index" is th
 | https://shop.freshcalendars.com/products/hotel-chocolat-hot-chocolate-advent-calendar-2026-24-days | 0 | 30 | 7 |
 | https://shop.freshcalendars.com/ | 5 | 27 | 2.6 |
 | https://shop.freshcalendars.com/categories/squishy-advent-calendars | 0 | 25 | 6.8 |
-| https://shop.freshcalendars.com/articles/harry-potter-advent-calendars | 0 | 24 | 5.9 |
+| https://shop.freshcalendars.com/articles/harry-potter-advent-calendars | 0 | 23 | 5.9 |
 | https://shop.freshcalendars.com/articles/fillable-advent-calendars | 0 | 22 | 8 |
 | https://shop.freshcalendars.com/products/barkbox-dog-advent-calendar-2026-toys-and-treats | 2 | 21 | 5.4 |
 | https://shop.freshcalendars.com/categories/slime-advent-calendars | 0 | 20 | 7.9 |
@@ -68,8 +68,8 @@ Read 2026-12-31 17:12 UTC for https://shop.freshcalendars.com/. "In index" is th
 | https://shop.freshcalendars.com/categories/golf-advent-calendars | 2 | 16 | 4.9 |
 | https://shop.freshcalendars.com/black-friday-advent-calendar-deals | 0 | 15 | 3 |
 | https://shop.freshcalendars.com/categories/desk-easel-calendars | 2 | 14 | 5 |
-| https://shop.freshcalendars.com/products/maaibok-2027-wall-calendar-with-moon-phases-12-x-24-in-open | 0 | 13 | 8 |
 | https://shop.freshcalendars.com/categories/sand-timers | 0 | 13 | 6 |
+| https://shop.freshcalendars.com/products/maaibok-2027-wall-calendar-with-moon-phases-12-x-24-in-open | 0 | 13 | 8 |
 | https://shop.freshcalendars.com/articles/lego-advent-calendars | 1 | 11 | 3 |
 | https://shop.freshcalendars.com/articles/best-budget-planners | 1 | 11 | 6.3 |
 | https://shop.freshcalendars.com/categories/wildlife-calendars | 0 | 11 | 5 |
@@ -103,8 +103,8 @@ Read 2026-12-31 17:12 UTC for https://shop.freshcalendars.com/. "In index" is th
 | sandtimer.shop | 0 | 13 | 6 |
 | site:shop.freshcalendars.com 2027 calendar | 1 | 10 | 6 |
 | nativity advent calendar | 0 | 10 | 6 |
-| page a day calendars 2027 | 0 | 10 | 7 |
 | site:shop.freshcalendars.com advent calendars 2026: toys, beauty, chocolate and more | 0 | 10 | 6 |
+| page a day calendars 2027 | 0 | 10 | 7 |
 | pocket calendar 2027 ontario canada | 1 | 10 | 4 |
 | plantable seed calendar 2027 | 0 | 9 | 7.7 |
 | family calendar organization tips | 0 | 9 | 6 |
@@ -116,16 +116,16 @@ Read 2026-12-31 17:12 UTC for https://shop.freshcalendars.com/. "In index" is th
 | grinch advent calendar 2026 what is in it | 0 | 6 | 2 |
 | grinch slime advent calendar | 0 | 6 | 6 |
 | hotel chocolat hot chocolate advent calendar | 0 | 5 | 9 |
-| golden retriever 2027 calendar | 0 | 5 | 8 |
 | pocket calendar 2027 | 0 | 5 | 7 |
+| golden retriever 2027 calendar | 0 | 5 | 8 |
 | category calendar pages squirrel.com | 0 | 5 | 9 |
-| lang puppy 2027 | 0 | 5 | 9 |
-| wall calendar lang calendars 2027 | 0 | 5 | 9 |
 | 2027 french language wall calendar | 0 | 5 | 81 |
+| wall calendar lang calendars 2027 | 0 | 5 | 9 |
+| lang puppy 2027 | 0 | 5 | 9 |
 | 2027 wall calendar with holidays | 0 | 4 | 6 |
-| freshcalendars weekly | 0 | 4 | 4 |
 | freshcalenders.com | 0 | 4 | 3 |
+| freshcalendars weekly | 0 | 4 | 4 |
 | https://shop.freshcalendars.com/products/ensight-2027-appointment-book-15-minute-slots-8-5-x-11-in-floral | 2 | 4 | 2 |
-| advent calendar journal set | 0 | 4 | 5 |
-| harry potter hogwarts 24 day premium advent calendar | 0 | 4 | 10 |
 | fresh calendar shops | 0 | 4 | 2 |
+| harry potter hogwarts 24 day premium advent calendar | 0 | 4 | 10 |
+| advent calendar journal set | 0 | 4 | 5 |

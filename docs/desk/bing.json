@@ -1,13 +1,7 @@
 {
- "generatedAt": "2026-12-31T17:12:31.653Z",
+ "generatedAt": "2027-01-01T09:15:45.130Z",
  "site": "https://freshcalendars.com/",
  "daily": [
-  {
-   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-   "Clicks": 3,
-   "Date": "/Date(1756598400000)/",
-   "Impressions": 5581
-  },
   {
    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
    "Clicks": 1,
@@ -2917,6 +2911,12 @@
    "Clicks": 634,
    "Date": "/Date(1798502400000)/",
    "Impressions": 43512
+  },
+  {
+   "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+   "Clicks": 747,
+   "Date": "/Date(1798588800000)/",
+   "Impressions": 52216
   }
  ],
  "queries": [
@@ -4145,19 +4145,19 @@
    "ctr": 0.10526315789473684
   },
   {
-   "key": "2028 calendar printable free",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 324,
-   "position": 9,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "printable advent calendar 2026",
    "clicks": 2,
    "impressions": 36,
    "posW": 108,
    "position": 3,
+   "ctr": 0.05555555555555555
+  },
+  {
+   "key": "2028 calendar printable free",
+   "clicks": 2,
+   "impressions": 36,
+   "posW": 324,
+   "position": 9,
    "ctr": 0.05555555555555555
   },
   {
@@ -4169,19 +4169,19 @@
    "ctr": 0.08333333333333333
   },
   {
-   "key": "national popcorn day 2027",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 288,
-   "position": 8,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "asda christmas 2026 opening hours",
    "clicks": 2,
    "impressions": 36,
    "posW": 180,
    "position": 5,
+   "ctr": 0.05555555555555555
+  },
+  {
+   "key": "national popcorn day 2027",
+   "clicks": 2,
+   "impressions": 36,
+   "posW": 288,
+   "position": 8,
    "ctr": 0.05555555555555555
   },
   {
@@ -4489,19 +4489,19 @@
    "ctr": 0.10526315789473684
   },
   {
-   "key": "ihsa football finals",
-   "clicks": 2,
-   "impressions": 18,
-   "posW": 36,
-   "position": 2,
-   "ctr": 0.1111111111111111
-  },
-  {
    "key": "cbs holiday schedule 2026",
    "clicks": 2,
    "impressions": 18,
    "posW": 54,
    "position": 3,
+   "ctr": 0.1111111111111111
+  },
+  {
+   "key": "ihsa football finals",
+   "clicks": 2,
+   "impressions": 18,
+   "posW": 36,
+   "position": 2,
    "ctr": 0.1111111111111111
   },
   {
@@ -4625,6 +4625,14 @@
    "ctr": 0.35714285714285715
   },
   {
+   "key": "john lewis opening times christmas",
+   "clicks": 2,
+   "impressions": 14,
+   "posW": 42,
+   "position": 3,
+   "ctr": 0.14285714285714285
+  },
+  {
    "key": "governor moore christmas eve holiday",
    "clicks": 2,
    "impressions": 14,
@@ -4638,14 +4646,6 @@
    "impressions": 14,
    "posW": 84,
    "position": 6,
-   "ctr": 0.14285714285714285
-  },
-  {
-   "key": "john lewis opening times christmas",
-   "clicks": 2,
-   "impressions": 14,
-   "posW": 42,
-   "position": 3,
    "ctr": 0.14285714285714285
   },
   {
@@ -4761,19 +4761,19 @@
    "ctr": 0.18181818181818182
   },
   {
-   "key": "connections december 7 2026",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 44,
-   "position": 4,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "2027 calender with weeks",
    "clicks": 2,
    "impressions": 11,
    "posW": 11,
    "position": 1,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "connections december 7 2026",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 44,
+   "position": 4,
    "ctr": 0.18181818181818182
   },
   {
@@ -4985,19 +4985,19 @@
    "ctr": 0.5
   },
   {
-   "key": "2027 savings challenge jamaican money",
-   "clicks": 3,
-   "impressions": 4,
-   "posW": 24,
-   "position": 6,
-   "ctr": 0.75
-  },
-  {
    "key": "baha'i calendar 2027",
    "clicks": 3,
    "impressions": 4,
    "posW": 4,
    "position": 1,
+   "ctr": 0.75
+  },
+  {
+   "key": "2027 savings challenge jamaican money",
+   "clicks": 3,
+   "impressions": 4,
+   "posW": 24,
+   "position": 6,
    "ctr": 0.75
   },
   {
@@ -5017,14 +5017,6 @@
    "ctr": 0.75
   },
   {
-   "key": "chiefs schedule 2026-2027 season printable calendar",
-   "clicks": 3,
-   "impressions": 3,
-   "posW": 3,
-   "position": 1,
-   "ctr": 1
-  },
-  {
    "key": "ces 2027 keynote",
    "clicks": 3,
    "impressions": 3,
@@ -5033,19 +5025,19 @@
    "ctr": 1
   },
   {
+   "key": "chiefs schedule 2026-2027 season printable calendar",
+   "clicks": 3,
+   "impressions": 3,
+   "posW": 3,
+   "position": 1,
+   "ctr": 1
+  },
+  {
    "key": "weekly calendar 2027 number of weeks",
    "clicks": 2,
    "impressions": 3,
    "posW": 3,
    "position": 1,
-   "ctr": 0.6666666666666666
-  },
-  {
-   "key": "when are the sens games in germany 2026",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 9,
-   "position": 3,
    "ctr": 0.6666666666666666
   },
   {
@@ -5073,6 +5065,14 @@
    "ctr": 0.6666666666666666
   },
   {
+   "key": "when are the sens games in germany 2026",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 9,
+   "position": 3,
+   "ctr": 0.6666666666666666
+  },
+  {
    "key": "bentalls kingston christmas opening times",
    "clicks": 2,
    "impressions": 3,
@@ -5089,7 +5089,7 @@
    "ctr": 1.3333333333333333
   },
   {
-   "key": "n. a. i. a. national championship football game",
+   "key": "coop boxing day",
    "clicks": 3,
    "impressions": 3,
    "posW": 9,
@@ -5097,7 +5097,7 @@
    "ctr": 1
   },
   {
-   "key": "coop boxing day",
+   "key": "n. a. i. a. national championship football game",
    "clicks": 3,
    "impressions": 3,
    "posW": 9,
@@ -5121,6 +5121,14 @@
    "ctr": 1.5
   },
   {
+   "key": "week number 2027 calendar",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 2,
+   "position": 1,
+   "ctr": 1
+  },
+  {
    "key": "calendar 2027 with cw format",
    "clicks": 2,
    "impressions": 2,
@@ -5129,7 +5137,15 @@
    "ctr": 1
   },
   {
-   "key": "week number 2027 calendar",
+   "key": "2027 pdf",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 238,
+   "position": 119,
+   "ctr": 1
+  },
+  {
+   "key": "is thare free car parking over xmas",
    "clicks": 2,
    "impressions": 2,
    "posW": 2,
@@ -5145,19 +5161,11 @@
    "ctr": 1
   },
   {
-   "key": "is thare free car parking over xmas",
+   "key": "wrc calendar 2027 download",
    "clicks": 2,
    "impressions": 2,
    "posW": 2,
    "position": 1,
-   "ctr": 1
-  },
-  {
-   "key": "2027 pdf",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 238,
-   "position": 119,
    "ctr": 1
   },
   {
@@ -5169,7 +5177,7 @@
    "ctr": 1
   },
   {
-   "key": "wrc calendar 2027 download",
+   "key": "calendar tjx marshalls wood",
    "clicks": 2,
    "impressions": 2,
    "posW": 2,
@@ -5182,14 +5190,6 @@
    "impressions": 2,
    "posW": 4,
    "position": 2,
-   "ctr": 1
-  },
-  {
-   "key": "calendar tjx marshalls wood",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 2,
-   "position": 1,
    "ctr": 1
   },
   {
@@ -5233,19 +5233,19 @@
    "ctr": 3
   },
   {
-   "key": "calendar 2027 in calendar weeks",
-   "clicks": 2,
-   "impressions": 1,
-   "posW": 3,
-   "position": 3,
-   "ctr": 2
-  },
-  {
    "key": "lidlopeninghoursforchristmas2026",
    "clicks": 2,
    "impressions": 1,
    "posW": 1,
    "position": 1,
+   "ctr": 2
+  },
+  {
+   "key": "calendar 2027 in calendar weeks",
+   "clicks": 2,
+   "impressions": 1,
+   "posW": 3,
+   "position": 3,
    "ctr": 2
   },
   {
@@ -6979,7 +6979,7 @@
    "ctr": 0.12403100775193798
   },
   {
-   "key": "https://freshcalendars.com/news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/",
+   "key": "https://freshcalendars.com/news/swiss-chalet-festive-special-2026-scratch-and-win-december-27/",
    "clicks": 6,
    "impressions": 128,
    "posW": 768,
@@ -6987,7 +6987,7 @@
    "ctr": 0.046875
   },
   {
-   "key": "https://freshcalendars.com/news/swiss-chalet-festive-special-2026-scratch-and-win-december-27/",
+   "key": "https://freshcalendars.com/news/planets-visible-december-2026-night-sky-calendar-geminids-solstice/",
    "clicks": 6,
    "impressions": 128,
    "posW": 768,
@@ -7236,24 +7236,6 @@
   }
  ],
  "crawl": [
-  {
-   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
-   "AllOtherCodes": 720,
-   "BlockedByRobotsTxt": 150,
-   "Code2xx": 5949,
-   "Code301": 259,
-   "Code302": 58,
-   "Code4xx": 46,
-   "Code5xx": 1,
-   "ConnectionTimeout": 0,
-   "ContainsMalware": 0,
-   "CrawledPages": 9018,
-   "CrawlErrors": 45,
-   "Date": "/Date(1795996800000)/",
-   "DnsFailures": 0,
-   "InIndex": 5323,
-   "InLinks": 516
-  },
   {
    "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
    "AllOtherCodes": 749,
@@ -7775,6 +7757,24 @@
    "DnsFailures": 0,
    "InIndex": 16410,
    "InLinks": 5478
+  },
+  {
+   "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+   "AllOtherCodes": 2382,
+   "BlockedByRobotsTxt": 1070,
+   "Code2xx": 18308,
+   "Code301": 1711,
+   "Code302": 56,
+   "Code4xx": 28,
+   "Code5xx": 1,
+   "ConnectionTimeout": 0,
+   "ContainsMalware": 0,
+   "CrawledPages": 12740,
+   "CrawlErrors": 30,
+   "Date": "/Date(1798675200000)/",
+   "DnsFailures": 0,
+   "InIndex": 16643,
+   "InLinks": 5671
   }
  ],
  "failed": []
