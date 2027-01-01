@@ -1,9 +1,9 @@
 ---
 title: "Scottish Premiership January 2027 Fixtures: 8 Live TV Games, Times"
-description: "Scottish Premiership January 2027: Rangers v Celtic is noon UK on Jan. 3. Month table in UK and ET time, 8 live TV games and a free printable PDF."
+description: "Scottish Premiership January 2027: Rangers v Celtic is noon UK on Jan. 3. All 27 games in UK and ET time, 8 live on TV, and a free printable PDF."
 type: news
 publishedAt: "2026-12-27T06:45:00-05:00"
-updatedAt: "2026-12-27T06:45:00-05:00"
+updatedAt: "2027-01-01T05:31:26-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["scottish premiership fixtures january 2027", "spfl fixtures january 2027", "scottish premiership on tv january 2027", "rangers celtic january 3 2027 kick off"]
@@ -49,11 +49,11 @@ hero:
 summary:
   - "Eight January 2027 games have a live TV pick from the Scottish Professional Football League (SPFL): five on Sky Sports and three on Premier Sports."
   - "Rangers v Celtic is Sunday, Jan. 3 at 12 noon UK time (7 a.m. ET) on Sky Sports."
-  - "The midweek round includes Celtic v Hibernian at 7:45 p.m. UK and St Johnstone v Rangers at 8 p.m. UK on Wednesday, Jan. 13."
+  - "Three games fill the midweek: Dundee United v Heart of Midlothian on Jan. 12, then Celtic v Hibernian and St Johnstone v Rangers on Jan. 13."
   - "Aberdeen v Rangers is Friday, Jan. 29 at 8 p.m. UK (3 p.m. ET) on Sky Sports."
 faq:
   - q: "Is there a Scottish Premiership round on the weekend of Jan. 16?"
-    a: "No. That weekend belongs to the Scottish Cup fourth round, and the league's next games in this list are on Jan. 23."
+    a: "No. Scottish Cup fourth round ties run from Friday, Jan. 15 to Monday, Jan. 18, and the next league games are on Jan. 23."
   - q: "When do Celtic and Rangers play on the road late in January?"
     a: "Celtic are at St Mirren on Sunday, Jan. 24 at 3 p.m. UK, and Rangers are at Aberdeen on Friday, Jan. 29 at 8 p.m. UK. Sky Sports has both."
   - q: "Can the January kick-off times change?"
@@ -83,6 +83,26 @@ sources:
     url: "https://www.motherwellfc.co.uk/2026/06/18/2026-27-premiership-fixtures-confirmed/"
     publisher: "Motherwell FC"
     date: "2026-06-18"
+  - title: "Premiership fixtures"
+    url: "https://spfl.co.uk/league/premiership/fixtures"
+    publisher: "Scottish Professional Football League (SPFL)"
+    date: "2027-01-01"
+  - title: "Matches Archive"
+    url: "https://www.dundeefc.co.uk/matches/"
+    publisher: "Dundee FC"
+    date: "2027-01-01"
+  - title: "Falkirk FC fixtures"
+    url: "https://www.falkirkfc.co.uk/"
+    publisher: "Falkirk FC"
+    date: "2027-01-01"
+  - title: "Scottish Premiership - Scores & Fixtures - Football - BBC Sport"
+    url: "https://www.bbc.co.uk/sport/football/scottish-premiership/scores-fixtures/2027-01"
+    publisher: "BBC Sport"
+    date: "2027-01-01"
+  - title: "Scottish Premiership Scores & Fixtures - This Month's Schedule of Football Matches"
+    url: "https://www.skysports.com/scottish-premiership-fixtures"
+    publisher: "Sky Sports"
+    date: "2027-01-01"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -101,37 +121,41 @@ downloads:
 draft: false
 ---
 
-**Rangers host Celtic on Sunday, Jan. 3, 2027 at 12 noon UK time (7 a.m. ET) on Sky Sports, one of eight January Scottish Premiership games with a live TV pick from the Scottish Professional Football League (SPFL).** Five of the eight are on Sky Sports and three on Premier Sports. The league plays rounds on Jan. 2-3, Jan. 9, Jan. 12-13, Jan. 23-24 and Jan. 29-31.
+**Rangers host Celtic on Sunday, Jan. 3, 2027 at 12 noon UK time (7 a.m. ET) on Sky Sports, one of eight January Scottish Premiership games with a live TV pick from the Scottish Professional Football League (SPFL).** Five of the eight are on Sky Sports and three on Premier Sports. The league has 27 games in the month: rounds on Jan. 2-3, Jan. 9, Jan. 23-24 and Jan. 29-31, plus three midweek games on Jan. 12-13.
 
 ## Scottish Premiership fixtures in January 2027, with UK and ET kick-off times
 
-UK times are Greenwich Mean Time (GMT), and Eastern Time (ET) is five hours behind. The home club is named first, and each match links to an official page behind its row. "Not listed" means the SPFL pages used here show no TV pick. Each round has six games; pairings and times still unconfirmed are counted in one row per round.
+UK times are Greenwich Mean Time (GMT), and Eastern Time (ET) is five hours behind. The home club is named first, and each match links to its source. "Not listed" means no TV pick has been listed. All 27 January games are here. Aberdeen v Heart of Midlothian, Dundee United v Heart of Midlothian, St Johnstone v Dundee United and Celtic v Falkirk come from [BBC Sport](https://www.bbc.co.uk/sport/football/scottish-premiership/scores-fixtures/2027-01) and [Sky Sports](https://www.skysports.com/scottish-premiership-fixtures), which agree.
 
 | Match | Date | UK (GMT) | ET | UK TV |
 |---|---|---|---|---|
 | [Dundee v Dundee United](https://www.spfl.co.uk/news/festive-period-tv-selections) | Sat., Jan. 2 | 12:30 | 7:30 a.m. | Sky Sports |
+| [Falkirk v Hibernian](https://spfl.co.uk/league/premiership/fixtures) | Sat., Jan. 2 | 15:00 | 10 a.m. | Not listed |
 | [Heart of Midlothian v Kilmarnock](https://kilmarnockfc.co.uk/news/2026-27-scottish-premiership-fixtures-in-full/) | Sat., Jan. 2 | 15:00 | 10 a.m. | Not listed |
 | [Motherwell v St Johnstone](https://www.motherwellfc.co.uk/2026/06/18/2026-27-premiership-fixtures-confirmed/) | Sat., Jan. 2 | 15:00 | 10 a.m. | Not listed |
 | [Rangers v Celtic](https://www.spfl.co.uk/news/festive-period-tv-selections) | Sun., Jan. 3 | 12:00 | 7 a.m. | Sky Sports |
 | [St Mirren v Aberdeen](https://www.spfl.co.uk/news/festive-period-tv-selections) | Sun., Jan. 3 | 14:30 | 9:30 a.m. | Premier Sports |
-| 1 other game | Jan. 2-3 | Not confirmed | Not confirmed | Not confirmed |
+| [Aberdeen v Heart of Midlothian](https://www.bbc.co.uk/sport/football/scottish-premiership/scores-fixtures/2027-01) | Sat., Jan. 9 | 15:00 | 10 a.m. | Not listed |
+| [Celtic v Dundee](https://www.dundeefc.co.uk/matches/) | Sat., Jan. 9 | 15:00 | 10 a.m. | Not listed |
 | [Kilmarnock v St Mirren](https://kilmarnockfc.co.uk/news/2026-27-scottish-premiership-fixtures-in-full/) | Sat., Jan. 9 | 15:00 | 10 a.m. | Not listed |
 | [Hibernian v Motherwell](https://www.motherwellfc.co.uk/2026/06/18/2026-27-premiership-fixtures-confirmed/) | Sat., Jan. 9 | 15:00 | 10 a.m. | Not listed |
+| [St Johnstone v Falkirk](https://www.falkirkfc.co.uk/) | Sat., Jan. 9 | 15:00 | 10 a.m. | Not listed |
 | [Dundee United v Rangers](https://www.rangers.co.uk/fixture/list/65) | Sat., Jan. 9 | 17:30 | 12:30 p.m. | Not announced |
-| 3 other games | Jan. 9 | Not confirmed | Not confirmed | Not confirmed |
+| [Dundee United v Heart of Midlothian](https://www.bbc.co.uk/sport/football/scottish-premiership/scores-fixtures/2027-01) | Tue., Jan. 12 | 19:45 | 2:45 p.m. | Not listed |
 | [Celtic v Hibernian](https://www.spfl.co.uk/news/william-hill-premiership-fixture-update-51491) | Wed., Jan. 13 | 19:45 | 2:45 p.m. | Not listed |
 | [St Johnstone v Rangers](https://www.spfl.co.uk/news/william-hill-premiership-fixture-update-51491) | Wed., Jan. 13 | 20:00 | 3 p.m. | Sky Sports |
-| 4 other games | Jan. 12-13 | Not confirmed | Not confirmed | Not confirmed |
 | [Rangers v St Johnstone](https://www.rangers.co.uk/fixture/list/65) | Sat., Jan. 23 | 15:00 | 10 a.m. | Not listed |
 | [Hibernian v Kilmarnock](https://kilmarnockfc.co.uk/news/2026-27-scottish-premiership-fixtures-in-full/) | Sat., Jan. 23 | 15:00 | 10 a.m. | Not listed |
 | [Motherwell v Dundee United](https://www.motherwellfc.co.uk/2026/06/18/2026-27-premiership-fixtures-confirmed/) | Sat., Jan. 23 | 15:00 | 10 a.m. | Not listed |
+| [Dundee v Aberdeen](https://www.dundeefc.co.uk/matches/) | Sat., Jan. 23 | 15:00 | 10 a.m. | Not listed |
 | [Falkirk v Heart of Midlothian](https://spfl.co.uk/news/latest-live-tv-selections-51541) | Sat., Jan. 23 | 17:45 | 12:45 p.m. | Premier Sports |
 | [St Mirren v Celtic](https://spfl.co.uk/news/latest-live-tv-selections-51541) | Sun., Jan. 24 | 15:00 | 10 a.m. | Sky Sports |
-| 1 other game | Jan. 23-24 | Not confirmed | Not confirmed | Not confirmed |
 | [Aberdeen v Rangers](https://spfl.co.uk/news/latest-live-tv-selections-51541) | Fri., Jan. 29 | 20:00 | 3 p.m. | Sky Sports |
 | [Kilmarnock v Motherwell](https://kilmarnockfc.co.uk/news/2026-27-scottish-premiership-fixtures-in-full/) | Sat., Jan. 30 | 15:00 | 10 a.m. | Not listed |
+| [Dundee v Hibernian](https://www.dundeefc.co.uk/matches/) | Sat., Jan. 30 | 15:00 | 10 a.m. | Not listed |
+| [St Johnstone v Dundee United](https://www.bbc.co.uk/sport/football/scottish-premiership/scores-fixtures/2027-01) | Sat., Jan. 30 | 15:00 | 10 a.m. | Not listed |
 | [Heart of Midlothian v St Mirren](https://spfl.co.uk/news/latest-live-tv-selections-51541) | Sat., Jan. 30 | 17:45 | 12:45 p.m. | Premier Sports |
-| 3 other games | Jan. 29-31 | Not confirmed | Not confirmed | Not confirmed |
+| [Celtic v Falkirk](https://www.bbc.co.uk/sport/football/scottish-premiership/scores-fixtures/2027-01) | Sun., Jan. 31 | 15:00 | 10 a.m. | Not listed |
 
 ## Which Scottish Premiership games are live on TV in January 2027?
 
@@ -152,11 +176,11 @@ The picks come from three SPFL announcements: [festive games](https://www.spfl.c
 
 The Old Firm game starts at 12 noon UK time on Sunday, Jan. 3, according to both the SPFL and the [Rangers fixture list](https://www.rangers.co.uk/fixture/list/65). That is 7 a.m. ET. Each club's full month is in the [Rangers January 2027 fixtures](/news/rangers-fixtures-january-2027-kick-off-times-tv/) and [Celtic January 2027 fixtures](/news/celtic-fixtures-january-2027-kick-off-times-tv/).
 
-## Jan. 9 and the Jan. 13 midweek games
+## Jan. 9 and the Jan. 12-13 midweek games
 
-Dundee United v Rangers kicks off at 5:30 p.m. UK on Saturday, Jan. 9, with TV not announced. On Wednesday, Jan. 13, Celtic meet Hibernian at 7:45 p.m. UK and Rangers visit St Johnstone at 8 p.m. UK, live on Sky Sports.
+Dundee United v Rangers kicks off at 5:30 p.m. UK on Saturday, Jan. 9, with TV not announced. Only three games are played midweek. Dundee United host Heart of Midlothian at 7:45 p.m. UK (2:45 p.m. ET) on Tuesday, Jan. 12. On Wednesday, Jan. 13, Celtic meet Hibernian at 7:45 p.m. UK and Rangers visit St Johnstone at 8 p.m. UK, live on Sky Sports. The SPFL says both Wednesday games were [postponed because of the Premier Sports Cup final](https://www.spfl.co.uk/news/william-hill-premiership-fixture-update-51491) on Dec. 13.
 
-No league round falls on the weekend of Jan. 16, when the [Scottish Cup fourth round](/news/scottish-cup-fourth-round-2027-fixtures-tv-kick-off-times/) is played. The games before this month are in the [festive fixtures list](/news/scottish-premiership-festive-fixtures-2026-kick-off-times-tv/).
+No league round falls on the weekend of Jan. 16: [Scottish Cup fourth round](/news/scottish-cup-fourth-round-2027-fixtures-tv-kick-off-times/) ties run from Friday, Jan. 15 to Monday, Jan. 18. The games before this month are in the [festive fixtures list](/news/scottish-premiership-festive-fixtures-2026-kick-off-times-tv/).
 
 ## Scottish Premiership January 2027 fixtures printable PDF
 

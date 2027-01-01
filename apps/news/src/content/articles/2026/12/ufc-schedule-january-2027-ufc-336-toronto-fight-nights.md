@@ -3,7 +3,7 @@ title: "UFC Schedule January 2027: Three Events, UFC 336 Jan. 30 in Toronto"
 description: "Ultimate Fighting Championship (UFC) January 2027: Jan. 16, Jan. 23 and UFC 336 in Toronto Jan. 30. Main cards 8 p.m. ET, with PT times and a printable."
 type: news
 publishedAt: "2026-12-16T06:10:00-05:00"
-updatedAt: "2026-12-16T06:10:00-05:00"
+updatedAt: "2027-01-01T05:27:42-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["ufc schedule january 2027", "ufc events january 2027", "ufc 336 date time", "ufc 336 toronto start time", "ufc 336 van vs kape"]
@@ -41,19 +41,19 @@ sources:
   - title: "UFC Fight Night: Rodriguez vs Garcia"
     url: "https://www.ufc.com/event/ufc-fight-night-january-16-2027"
     publisher: "UFC"
-    date: "2026-12-16"
+    date: "2027-01-01"
   - title: "UFC Fight Night: Bonfim vs Brady"
     url: "https://www.ufc.com/event/ufc-fight-night-january-23-2027"
     publisher: "UFC"
-    date: "2026-12-16"
+    date: "2027-01-01"
   - title: "UFC 336: Van vs Kape"
     url: "https://www.ufc.com/event/ufc-336"
     publisher: "UFC"
-    date: "2026-12-16"
+    date: "2027-01-01"
   - title: "UFC schedule 2027"
     url: "https://www.paramountplus.com/sneak-peak/ufc-schedule-fights-events-2027/"
     publisher: "Paramount+"
-    date: "2026-12-14"
+    date: "2026-12-28"
   - title: "Paramount and UFC expand partnership in Canada beginning in 2027"
     url: "https://www.ufc.com/news/paramount-and-ufc-expand-partnership-canada-beginning-2027"
     publisher: "UFC"
@@ -65,7 +65,7 @@ sources:
   - title: "UFC events"
     url: "https://www.ufc.com/events"
     publisher: "UFC"
-    date: "2026-12-16"
+    date: "2027-01-01"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -84,7 +84,7 @@ assets:
     group: ufc-january-2027
     title: "UFC Schedule January 2027: Fight Night Sheet"
     subtitle: "Three events on Jan. 16, 23 and 30 with prelims and main card times in four US time zones"
-    note: "Source: UFC.com event pages for Jan. 16, Jan. 23 and UFC 336 (read Dec. 16, 2026). Cards and times can change."
+    note: "Source: UFC.com event pages for Jan. 16, Jan. 23 and UFC 336 (read Jan. 1, 2027). Cards and times can change."
     description: "A one-page sheet of the three UFC events in January 2027 with prelims and main card start times in ET, CT, MT and PT, plus a pick column."
     alt: "Printable UFC schedule for January 2027 with start times for the Jan. 16, Jan. 23 and Jan. 30 events"
     data:
@@ -111,7 +111,7 @@ downloads:
 draft: false
 ---
 
-**The Ultimate Fighting Championship (UFC) lists three events for January 2027, all on Saturdays: Jan. 16 in Dallas, Jan. 23 in Las Vegas and UFC 336: Van vs. Kape on Jan. 30 in Toronto, with every main card at 8 p.m. ET on Paramount+, according to UFC.com.** Times below are from the event pages read on Dec. 16, 2026; Pacific Time (PT) is our conversion.
+**The Ultimate Fighting Championship (UFC) lists three events for January 2027, all on Saturdays: Jan. 16 in Dallas, Jan. 23 in Las Vegas and UFC 336: Van vs. Kape on Jan. 30 in Toronto, with every main card at 8 p.m. ET on Paramount+, according to UFC.com.** Times below are from the event pages read on Jan. 1, 2027; Pacific Time (PT) is our conversion.
 
 ## UFC events in January 2027: dates, venues and times
 
@@ -135,15 +135,63 @@ UFC.com lists the main cards at 8:00 PM EST and the prelims at 5:00 PM EST on Ja
 | UFC 336 prelims, Jan. 30 | 6:00 p.m. | 5:00 p.m. | 3:00 p.m. |
 | UFC 336 main card, Jan. 30 | 8:00 p.m. | 7:00 p.m. | 5:00 p.m. |
 
-Paramount+ (UFC schedule 2027 page, Dec. 14, 2026) gives main cards as "8 PM ET/5 PM PT".
+Paramount+ (UFC schedule 2027 page, Dec. 28, 2026) gives main cards as "8 PM ET/5 PM PT".
 
 ## Who is on the January 2027 cards?
 
-- **Jan. 16, Dallas:** UFC.com lists Yair Rodriguez vs. Steve Garcia, a featherweight bout, as the main event. Daniel Rodriguez vs. Roberto Soldić, a welterweight bout, is also on the main card.
-- **Jan. 23, Las Vegas:** Sean Brady vs. Gabriel Bonfim, a welterweight bout, is the main event. Pat Sabatini vs. Vinicius Oliveira is also on the card.
-- **Jan. 30, Toronto:** Joshua Van vs. Manel Kape for the flyweight title is the main event. Carlos Prates vs. Michael Morales for the interim welterweight title is the co-main event.
+As of Jan. 1, 2027, UFC.com lists 13 bouts for Dallas, 13 for Las Vegas and nine so far for UFC 336. The Jan. 23 and UFC 336 event pages do not yet split the main card from the prelims. Cards can change, and no odds or predictions are given here.
 
-This page gives no odds or predictions, and fight cards can change.
+### Jan. 16 fight card, Dallas
+
+| Bout | Weight class | Segment |
+|---|---|---|
+| Yair Rodriguez vs. Steve Garcia | Featherweight | Main card (main event) |
+| Daniel Rodriguez vs. Roberto Soldić | Welterweight | Main card |
+| Chidi Njokuani vs. Ignacio Bahamondes | Welterweight | Main card |
+| Geoff Neal vs. Chris Curtis | Welterweight | Main card |
+| Diego Ferreira vs. MarQuel Mederos | Lightweight | Main card |
+| Magomed Zaynukov vs. Piero Guaylupo | Lightweight | Main card |
+| Steven Asplund vs. Gokhan Saricam | Heavyweight | Prelims |
+| Gilbert Urbina vs. Robert Valentin | Middleweight | Prelims |
+| Ryan Spann vs. Louie Sutherland | Heavyweight | Prelims |
+| Alden Coria vs. Michael Aljarouj | Flyweight | Prelims |
+| Kennedy Nzechukwu vs. Elisha Ellison | Heavyweight | Prelims |
+| Sam Hughes vs. Karolina Kowalkiewicz | Women's strawweight | Prelims |
+| John Garza vs. Toshiomi Kazama | Bantamweight | Prelims |
+
+### Jan. 23 fight card, Las Vegas
+
+| Bout | Weight class | Segment |
+|---|---|---|
+| Sean Brady vs. Gabriel Bonfim | Welterweight | Main event |
+| Pat Sabatini vs. Vinicius Oliveira | Featherweight | Not yet listed |
+| Curtis Blaydes vs. Tyrell Fortune | Heavyweight | Not yet listed |
+| Neil Magny vs. Daniil Donchenko | Welterweight | Not yet listed |
+| Azamat Bekoev vs. Eric McConico | Middleweight | Not yet listed |
+| Yadier del Valle vs. Ezra Elliot | Featherweight | Not yet listed |
+| Damian Piwowarczyk vs. Felipe Franco | Light heavyweight | Not yet listed |
+| Trent Miller vs. Nick Klein | Middleweight | Not yet listed |
+| Ramon Taveras vs. Roman Puga | Featherweight | Not yet listed |
+| Jamall Emmers vs. Ramiro Jimenez | Featherweight | Not yet listed |
+| Anna Melisano vs. Marina Spasić | Women's strawweight | Not yet listed |
+| Ty Miller vs. Christopher Alvidrez | Welterweight | Not yet listed |
+| Smilla Sundell vs. Melissa Mullins | Women's bantamweight | Not yet listed |
+
+### UFC 336 fight card, Toronto
+
+| Bout | Weight class | Segment |
+|---|---|---|
+| Joshua Van vs. Manel Kape | Flyweight title | Main event |
+| Carlos Prates vs. Michael Morales | Interim welterweight title | Co-main event |
+| Gable Steveson vs. Terrance Chatman | Heavyweight | Not yet listed |
+| Lance Gibson Jr. vs. Michael Johnson | Lightweight | Not yet listed |
+| Marc-Andre Barriault vs. Tresean Gore | Middleweight | Not yet listed |
+| Serhiy Sidey vs. Louis Lee Scott | Bantamweight | Not yet listed |
+| Tanner Boser vs. José Montanha | Heavyweight | Not yet listed |
+| Cam Nelson vs. Sean Clancy Jr. | Welterweight | Not yet listed |
+| Julien Leblanc vs. Vlasto Čepo | Middleweight | Not yet listed |
+
+Meridian Hall in Toronto hosts two UFC 336 fan events that UFC.com marks "Open to the public": the press conference on Thu., Jan. 28, 2027, at 5 p.m. and the ceremonial weigh-in on Fri., Jan. 29, at 4 p.m. The event page prints no time zone; Toronto is on Eastern Time.
 
 ## How do you watch UFC 336 and the other January events?
 
@@ -153,7 +201,7 @@ For UFC 336 in Toronto, UFC.com news (June 4, 2026) says the expanded partnershi
 
 ## What comes after January 2027?
 
-UFC.com lists UFC Fight Night: Salkilld vs Saint Denis in Sydney on Sat., Feb. 6, 2027, with the main card at 8 p.m. ET, and UFC 337: Strickland vs Imavov at Kia Center in Orlando on Feb. 20. Mark them on the [February 2027 printable calendar](/february-calendars.html). UFC.com lists UFC 335 as the last 2026 numbered event, on Dec. 12; read the [UFC 335 start time story](/news/ufc-335-oliveira-lopes-december-12-start-time/) for that card, and the [boxing schedule for December 2026](/news/boxing-schedule-december-2026-fight-dates-times/) for other fights this month. For pro wrestling, see the [World Wrestling Entertainment (WWE) events in December 2026](/news/wwe-events-december-2026-dates-start-times/).
+UFC.com lists UFC Fight Night: Salkilld vs Saint Denis in Sydney on Sat., Feb. 6, 2027, with the main card at 8 p.m. ET, and UFC 337: Strickland vs Imavov 2, a middleweight title bout, at Kia Center in Orlando on Feb. 20. Mark them on the [February 2027 printable calendar](/february-calendars.html). UFC.com lists UFC 335 as the last 2026 numbered event, on Dec. 12, 2026; read the [UFC 335 start time story](/news/ufc-335-oliveira-lopes-december-12-start-time/) for that card, and the [boxing schedule for December 2026](/news/boxing-schedule-december-2026-fight-dates-times/) for other fights that month. For pro wrestling, see the [World Wrestling Entertainment (WWE) events in December 2026](/news/wwe-events-december-2026-dates-start-times/).
 
 ## Free UFC fight night sheet for January 2027
 
