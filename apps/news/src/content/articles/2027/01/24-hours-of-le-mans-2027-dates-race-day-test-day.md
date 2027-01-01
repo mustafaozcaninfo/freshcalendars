@@ -46,7 +46,7 @@ internalLinks:
     label: "June printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [french-open-2027-dates-roland-garros-schedule-tickets, rolex-24-2027-dates-daytona-nbc-tv-january-28-31, indycar-schedule-2027-17-races-indy-500-may-30]
+related: [imsa-schedule-2027-11-races-rolex-24-petit-le-mans, rolex-24-2027-dates-daytona-nbc-tv-january-28-31, indycar-schedule-2027-17-races-indy-500-may-30]
 draft: false
 assets:
   overlay: false
