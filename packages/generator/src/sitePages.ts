@@ -167,15 +167,7 @@ function familyClass(family: SeoMeta["calendar"]["family"]): string {
 
 function metaTags(meta: SeoMeta, opts: { howTo?: boolean } = {}): string {
   const og = meta.openGraph.images[0]!;
-  const faqLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: meta.faq.map((f) => ({
-      "@type": "Question",
-      name: f.q,
-      acceptedAnswer: { "@type": "Answer", text: f.a },
-    })),
-  };
+  // No FAQPage node: the FAQ is visible text only, the same rule /news/ follows (CLAUDE.md).
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -215,7 +207,14 @@ function metaTags(meta: SeoMeta, opts: { howTo?: boolean } = {}): string {
         width: 512,
         height: 512,
       },
+      // The same contact and policy pages the /news/ Organization node names (apps/news/src/lib/seo.ts),
+      // so both halves of the site describe one publisher.
+      contactPoint: { "@type": "ContactPoint", contactType: "editorial", email: "info@freshcalendars.com", url: "https://freshcalendars.com/page/contact/", availableLanguage: "en" },
       sameAs: SOCIAL_PROFILES.map(([, url]) => url),
+      publishingPrinciples: "https://freshcalendars.com/news/editorial-policy/",
+      correctionsPolicy: "https://freshcalendars.com/news/corrections-policy/",
+      masthead: "https://freshcalendars.com/news/masthead/",
+      ownershipFundingInfo: "https://freshcalendars.com/news/about/#who-publishes-fresh-calendars-news",
     },
     // No SearchAction: the site has no search page for it to point at.
   };
@@ -303,7 +302,6 @@ ${hreflang}
 <script type="application/ld+json">${JSON.stringify(websiteLd)}</script>
 <script type="application/ld+json">${JSON.stringify(breadcrumbLd)}</script>
 ${imageLd.length ? `<script type="application/ld+json">${JSON.stringify(imageLd)}</script>` : ""}
-${meta.faq.length ? `<script type="application/ld+json">${JSON.stringify(faqLd)}</script>` : ""}
 ${howToLd ? `<script type="application/ld+json">${JSON.stringify(howToLd)}</script>` : ""}
 ${(meta.extraLd ?? []).map((ld) => `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`).join("\n")}
 `;

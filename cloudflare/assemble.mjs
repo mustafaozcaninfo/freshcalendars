@@ -129,6 +129,8 @@ for (const rel of files.filter((f) => f.endsWith("/index.html"))) {
   const target = legacyRedirect(page);
   if (target) redirectLines.push(`${page} ${target} 301`);
 }
+// The asset router answers these two with a temporary 307; they are permanent.
+redirectLines.push("/index.html / 301", "/news /news/ 301");
 redirectLines.push(
   `/news/_astro/* ${CDN}/news/_astro/:splat 301`,
   `/assets/* ${CDN}/assets/:splat 301`,
