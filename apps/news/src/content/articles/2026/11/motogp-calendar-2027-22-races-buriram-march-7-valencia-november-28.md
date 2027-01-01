@@ -121,7 +121,7 @@ internalLinks:
     label: "March printable calendar"
   - href: "/april-calendars.html"
     label: "April printable calendar"
-related: [f1-calendar-2027-race-dates-sprint-weekends-printable, indycar-schedule-2027-17-races-indy-500-may-30, tour-de-france-2027-route-stages-dates-edinburgh-july-2]
+related: [f1-calendar-2027-race-dates-sprint-weekends-printable, indycar-schedule-2027-17-races-indy-500-may-30, worldsbk-calendar-2027-12-rounds-phillip-island-february-19]
 draft: false
 downloads:
   - group: "MotoGP Calendar 2027 printables"
