@@ -82,7 +82,7 @@ internalLinks:
     label: "Printable yearly calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [indycar-schedule-2027-17-races-indy-500-may-30, rolex-24-2027-dates-daytona-nbc-tv-january-28-31, sports-on-tv-today-february-21-2027]
+related: [indycar-schedule-2027-17-races-indy-500-may-30, rolex-24-2027-dates-daytona-nbc-tv-january-28-31, nhra-schedule-2027-20-races-winternationals-february-18]
 draft: false
 downloads:
   - group: "NASCAR Cup Series Schedule 2027 printables"

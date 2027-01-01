@@ -77,7 +77,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [new-on-netflix-january-2027-release-dates, the-twin-netflix-release-date-january-1-2027, criminal-prime-video-release-date-january-13-2027]
+related: [new-on-netflix-january-2027-release-dates, the-twin-netflix-release-date-january-1-2027, poser-netflix-release-date-january-7-2027]
 downloads:
   - group: "3 Body Problem Season 2 Watch Guide 2027 printables"
     title: "3 Body Problem Season 2 Watch Guide 2027"
