@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2027-01-01T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2027-01-01T17:22 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 95% (62 of 65 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 95% (63 of 66 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -336,22 +336,21 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 65 that are 7 to 21 days old): 87 Submitted and indexed, 3 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 66 that are 7 to 21 days old): 87 Submitted and indexed, 3 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-crossword-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/waffle-answer-hints-today-december-13-2026-1787/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/wordle-hint-answer-today-december-15-2026-2005/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/nyt-mini-crossword-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 21 days old
+- not indexed: /news/nyt-midi-crossword-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-connections-sports-edition-hints-answers-december-13-2026-811/ (Excluded by ‘noindex’ tag), 19 days old
 
 ## Sitemaps
 
-- /news/sitemap.xml: 0 errors, 0 warnings, 2,427 URLs submitted, last read 2027-01-01
-- /sitemap.xml: 0 errors, 0 warnings, 7,940 URLs submitted, last read 2026-12-31
+- /news/sitemap.xml: 0 errors, 0 warnings, 2,587 URLs submitted, last read 2027-01-01
+- /sitemap.xml: 0 errors, 0 warnings, 7,911 URLs submitted, last read 2026-12-31
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-31
-- /news/news-sitemap.xml: 0 errors, 0 warnings, 188 URLs submitted, last read 2026-12-31
+- /news/news-sitemap.xml: 0 errors, 0 warnings, 231 URLs submitted, last read 2027-01-01
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- what-calendar-year-is-the-same-as-2027 (changed 2026-12-15): before 0 clicks, 1,119 impressions, CTR 0%, position 8.7; after 2 clicks, 1,889 impressions, CTR 0.11%, position 8.7
 - college-spring-break-2027-dates-universities (changed 2026-12-16): before 3 clicks, 1,069 impressions, CTR 0.28%, position 19.9; after: not yet (13 of 15 days)
 - omaha-public-schools-calendar-2026-27-breaks (changed 2026-12-21): before 0 clicks, 171 impressions, CTR 0%, position 20.8; after: not yet (8 of 15 days)
 - whats-open-new-years-eve-new-years-day-2027 (changed 2026-12-28): before 0 clicks, 724 impressions, CTR 0%, position 23.1; after: not yet (1 of 15 days)
