@@ -1,9 +1,9 @@
 ---
-title: "Sports on TV Today, Jan. 1, 2027: 3 CFP Quarterfinals, Rose Parade"
+title: "Sports on TV Today, Jan. 1, 2027: 3 CFP Quarterfinals, Leeds-Everton"
 description: "Jan. 1, 2027: Cotton Bowl noon ET, Peach 4 p.m., Rose 8 p.m., plus Leeds-Everton on USA Network. Times in four U.S. zones and a free printable."
 type: news
 publishedAt: "2026-12-21T17:11:00-05:00"
-updatedAt: "2026-12-21T17:11:00-05:00"
+updatedAt: "2026-12-31T19:20:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["sports on TV today", "sports on TV Friday January 1 2027", "New Year's Day 2027 sports on TV", "bowl games on TV today January 1", "printable sports TV schedule"]
@@ -18,22 +18,20 @@ assets:
     slug: sports-on-tv-friday-january-1-2027
     group: sports-tv-2027
     title: "Sports on TV Friday, Jan. 1, 2027"
-    subtitle: "Rose Parade, CFP quarterfinals, darts and Premier League in ET, CT, MT and PT"
-    note: "Source: ESPN Press Room (June 1, 2026); Tournament of Roses; Alexandra Palace; Premier League; Leeds United; NBC Sports; CBS Sports (Dec. 20, 2026). Time-zone conversions are ours. Times can change."
-    description: "A sports on TV sheet for Friday, Jan. 1, 2027: the Rose Parade, three bowl quarterfinals, darts and Leeds United v Everton with ET, CT, MT and PT times."
-    alt: "Printable sports on TV sheet for Friday, Jan. 1, 2027, listing the Rose Parade, bowls, darts and soccer with times in four zones"
+    subtitle: "Times in ET, CT, MT and PT. Rose Parade: Sat., Jan. 2, 11 a.m. ET, NBC"
+    note: "Source: ESPN Press Room (June 1, 2026); Tournament of Roses and NBC Insider (Dec. 31, 2026); Alexandra Palace; Premier League; Leeds United; NBC Sports; CBS Sports (Dec. 20, 2026). Time-zone conversions are ours. Times can change."
+    description: "A sports on TV sheet for Friday, Jan. 1, 2027: three bowl quarterfinals, darts and Leeds United v Everton with ET, CT, MT and PT times."
+    alt: "Printable sports on TV sheet for Friday, Jan. 1, 2027, listing bowls, darts and soccer with times in four zones"
     data:
       pick: "My pick"
       events:
         - { start: "2027-01-01T12:30+00:00", tz: "Europe/London", title: "World Darts quarterfinals (2 matches)", detail: "Alexandra Palace, London; U.S. TV not confirmed", channel: "Sky Sports (UK)", airing: live, src: 11, quote: "Friday 1 January 2027  12:30pm  Quarter-Finals x2" }
-        - { start: "2027-01-01T08:00-08:00", title: "138th Rose Parade presented by Honda", detail: "Pasadena, Calif.; TV networks not confirmed", airing: live, src: 4, quote: "The Rose Parade presented by Honda begins at 8 a.m. on January 1, 2027." }
         - { start: "2027-01-01T12:00-05:00", title: "Cotton Bowl: No. 3 Notre Dame vs. No. 11 Iowa", detail: "AT&T Stadium, Arlington, Texas", channel: "TNT, truTV, HBO Max", airing: live, src: 1, quote: "TNT Sports will broadcast CFP Quarterfinals on Wednesday, Dec. 30 at 7:30 p.m. and Friday, Jan. 1 at noon." }
         - { start: "2027-01-01T19:00+00:00", tz: "Europe/London", title: "World Darts quarterfinals (2 matches)", detail: "Alexandra Palace, London; U.S. TV not confirmed", channel: "Sky Sports (UK)", airing: live, src: 11, quote: "Friday 1 January 2027  7pm  Quarter-Finals x2" }
         - { start: "2027-01-01T20:00+00:00", tz: "Europe/London", title: "Leeds United v Everton", detail: "Elland Road, Leeds", channel: "USA Network", airing: live, src: 12, quote: ["Friday 1 January", "20:00 Leeds v Everton (Sky Sports)", "we welcome Everton to Elland Road on New Year's Day, scheduled for an 8pm kick off under the lights."] }
         - { start: "2027-01-01T16:00-05:00", title: "Peach Bowl: No. 1 Georgia vs. No. 8 BYU", detail: "Mercedes-Benz Stadium, Atlanta", channel: "ABC, ESPN", airing: live, src: 1, quote: "ESPN will broadcast CFP Quarterfinals on Friday, Jan. 1 at 4 p.m. (ABC & ESPN) and 8 p.m. (ESPN)." }
         - { start: "2027-01-01T20:00-05:00", title: "Rose Bowl: No. 4 Wake Forest vs. No. 5 Texas", detail: "Rose Bowl, Pasadena, Calif.", channel: "ESPN", airing: live, src: 1, quote: "ESPN will broadcast CFP Quarterfinals on Friday, Jan. 1 at 4 p.m. (ABC & ESPN) and 8 p.m. (ESPN)." }
       unconfirmed:
-        - { label: "Rose Parade TV networks", why: "Not confirmed for 2027 as of Dec. 21, 2026" }
         - { label: "National NBA games", why: "Not confirmed as of Dec. 21, 2026" }
         - { label: "U.S. TV for World Darts", why: "Not confirmed as of Dec. 21, 2026" }
 hero:
@@ -49,7 +47,6 @@ hero:
 summary:
   - "Friday, Jan. 1, 2027 has three College Football Playoff (CFP) quarterfinals: Cotton Bowl at noon Eastern Time (ET), Peach Bowl at 4 p.m. and Rose Bowl at 8 p.m."
   - "Leeds United v Everton kicks off at 3 p.m. ET on USA Network, per NBC Sports."
-  - "The Rose Parade begins at 8 a.m. Pacific Time, 11 a.m. ET; its 2027 TV networks are not confirmed."
   - "The National Hockey League (NHL) has five games, all on regional TV only."
 faq:
   - q: "Who plays in the Rose Bowl on Jan. 1, 2027?"
@@ -108,6 +105,14 @@ sources:
     url: "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
     publisher: "Premier League"
     date: "2026-10-19"
+  - title: "Weather Updates"
+    url: "https://tournamentofroses.com/weather-updates/"
+    publisher: "Tournament of Roses"
+    date: "2026-12-31"
+  - title: "Everything to Know About the 2027 Rose Parade"
+    url: "https://www.nbc.com/nbc-insider/everything-to-know-about-the-2027-rose-parade"
+    publisher: "NBC Insider"
+    date: "2026-12-31"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -119,9 +124,9 @@ related: [college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-ros
 downloads:
   - group: "Sports on TV Friday printables"
     title: "Sports on TV Friday, Jan. 1, 2027"
-    description: "A sports on TV sheet for Friday, Jan. 1, 2027: the Rose Parade, three bowl quarterfinals, darts and Leeds United v Everton with ET, CT, MT and PT times."
+    description: "A sports on TV sheet for Friday, Jan. 1, 2027: three bowl quarterfinals, darts and Leeds United v Everton with ET, CT, MT and PT times."
     preview: ../../../../assets/news/sports-tv-2027/sports-on-tv-friday-january-1-2027.png
-    alt: "Printable sports on TV sheet for Friday, Jan. 1, 2027, listing the Rose Parade, bowls, darts and soccer with times in four zones"
+    alt: "Printable sports on TV sheet for Friday, Jan. 1, 2027, listing bowls, darts and soccer with times in four zones"
     pdf: "/news/downloads/sports-tv-2027/sports-on-tv-friday-january-1-2027.pdf"
     png: "/news/downloads/sports-tv-2027/sports-on-tv-friday-january-1-2027.png"
     pages: 1
@@ -133,7 +138,6 @@ draft: false
 | ET | CT | MT | PT | Event | TV |
 |---|---|---|---|---|---|
 | 7:30 a.m. | 6:30 a.m. | 5:30 a.m. | 4:30 a.m. | [World Darts: two quarterfinals, Alexandra Palace](https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/) | Sky Sports (UK); U.S. not confirmed |
-| 11 a.m. | 10 a.m. | 9 a.m. | 8 a.m. | [138th Rose Parade, Pasadena](https://www.tournamentofroses.com/rose-parade/) | Not confirmed |
 | noon | 11 a.m. | 10 a.m. | 9 a.m. | [Cotton Bowl: Notre Dame vs. Iowa](https://espnpressroom.com/press-release/2026-27-cfp-broadcast-schedule-revealed/) | TNT, truTV, HBO Max |
 | 2 p.m. | 1 p.m. | noon | 11 a.m. | [World Darts: two quarterfinals, Alexandra Palace](https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/) | Sky Sports (UK); U.S. not confirmed |
 | 2 p.m. | 1 p.m. | noon | 11 a.m. | [NHL: Panthers at Predators](https://api-web.nhle.com/v1/schedule/2027-01-01) | Regional only |
@@ -159,9 +163,13 @@ NBC Sports and CBS Sports both reported these matchups on Dec. 20, 2026.
 
 The Cotton Bowl airs on TNT, truTV and HBO Max. ESPN's June 3, 2026 [bowl slate](https://espnpressroom.com/press-release/espn-unveils-32-game-college-football-bowl-season-slate-for-2026-27-season/) has no other bowl on Jan. 1. The Dec. 30 game is covered with the other [CFP quarterfinals](/news/college-football-playoff-quarterfinals-2026-27-fiesta-cotton-peach-rose/).
 
-## Rose Parade start time on Jan. 1
+## Rose Parade moves to Saturday, Jan. 2
 
-"The Rose Parade presented by Honda begins at 8 a.m. on January 1, 2027," the Tournament of Roses says. That is 11 a.m. ET. TV networks for the 2027 parade are not confirmed. Our [Rose Parade 2027 guide](/news/rose-parade-2027-date-start-time-by-time-zone-route-floatfest/) has the route and times by zone.
+The Tournament of Roses postponed the 138th Rose Parade on Wednesday, Dec. 30, 2026, because of the storm. It has now [confirmed the new date](https://tournamentofroses.com/weather-updates/): Saturday, Jan. 2, 2027, at 8 a.m. PT (11 a.m. ET).
+
+NBC and Peacock carry the parade live on Saturday from 11 a.m. to 1 p.m. ET, [NBC Insider](https://www.nbc.com/nbc-insider/everything-to-know-about-the-2027-rose-parade) reported on Dec. 31. On Friday, Jan. 1, NBC re-airs the 2026 parade from 11 a.m. to 1 p.m. ET.
+
+The Rose Bowl Game, Texas vs. Wake Forest, stays on Friday, Jan. 1 at 5 p.m. PT (8 p.m. ET). Closures and the full channel list are in the [Rose Parade status report](/news/is-the-rose-parade-canceled-2027-rain-status/).
 
 ## Leeds United v Everton on USA Network
 
@@ -189,4 +197,4 @@ The World Junior Championship runs Dec. 26 to Jan. 5, and [NHL.com](https://www.
 
 ## Printable New Year's Day TV sheet
 
-The free printable has the Rose Parade, the three bowl quarterfinals, both darts sessions and Leeds United v Everton with four time zones and a pick column. Keep it beside the [January 2027 printable calendar](/january-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html), and check [New Year's Day](/when-is/new-years-day/) for the holiday itself.
+The free printable has the three bowl quarterfinals, both darts sessions and Leeds United v Everton with four time zones and a pick column. Keep it beside the [January 2027 printable calendar](/january-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html), and check [New Year's Day](/when-is/new-years-day/) for the holiday itself.

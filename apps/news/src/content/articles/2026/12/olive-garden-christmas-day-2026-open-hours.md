@@ -1,12 +1,12 @@
 ---
-title: "Is Olive Garden Open on Christmas Day 2026? Closed Dec. 25"
-description: "Olive Garden's questions page says it closed at 8 p.m. Dec. 24 and is closed Dec. 25; no year printed. Dec. 24-26 table, 2025 reports, a printable."
+title: "Is Olive Garden Open on New Year's Day 2027? Yes, Normal Hours"
+description: "Olive Garden will be open normal hours on Jan. 1, 2027, Today.com reported. Hours can vary by restaurant; Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-01T06:40:00-05:00"
-updatedAt: "2026-12-25T03:26:00-05:00"
+updatedAt: "2026-12-31T15:28:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is olive garden open on christmas day 2026", "olive garden christmas eve hours", "olive garden closed christmas", "olive garden christmas 2026"]
+keywords: ["is olive garden open on new year's day 2027", "is olive garden open on christmas day 2026", "olive garden christmas eve hours", "olive garden closed christmas", "olive garden christmas 2026"]
 assets:
   overlay: true
   kicker: "Olive Garden, Christmas 2026"
@@ -22,12 +22,12 @@ assets:
     description: "One-page Olive Garden Christmas 2026 planner: the questions page's Dec. 24 and 25 hours, what newsrooms reported for 2025, and a check list for your restaurant."
     alt: "Printable Olive Garden Christmas 2026 planner with the 2025 Christmas Day closing, Christmas Eve status and blank lines for your restaurant's hours"
     data:
-      holiday: { date: "2026-12-25", name: "Christmas Day", src: 6, quote: "Friday, December 25" }
+      holiday: { date: "2026-12-25", name: "Christmas Day", src: 8, quote: "Friday, December 25" }
       status:
-        - { name: "Christmas Eve, Dec. 24, 2026", status: limited, detail: "Questions page banner: closed at 8 p.m.", src: 5, quote: "We will close at 8 p.m. on Thursday, December 24, and be closed on Friday, December 25." }
-        - { name: "Christmas Day, Dec. 25, 2026", status: closed, detail: "Questions page banner: closed", src: 5, quote: "We will close at 8 p.m. on Thursday, December 24, and be closed on Friday, December 25." }
-        - { name: "Christmas Day 2025 (2025 report)", status: closed, detail: "All restaurants nationwide closed Dec. 25, 2025", src: 1, quote: "closing all its restaurants nationwide on both Thanksgiving day, Nov. 27, and Christmas Day, Dec. 25." }
-        - { name: "Christmas Eve 2025 (2025 report)", status: open, detail: "FOX6 Milwaukee: open; some restaurants may close earlier", src: 3, quote: "Olive Garden is open on Christmas Eve but will be closed on Christmas Day." }
+        - { name: "Christmas Eve, Dec. 24, 2026", status: limited, detail: "Questions page banner: closed at 8 p.m.", src: 7, quote: "We will close at 8 p.m. on Thursday, December 24, and be closed on Friday, December 25." }
+        - { name: "Christmas Day, Dec. 25, 2026", status: closed, detail: "Questions page banner: closed", src: 7, quote: "We will close at 8 p.m. on Thursday, December 24, and be closed on Friday, December 25." }
+        - { name: "Christmas Day 2025 (2025 report)", status: closed, detail: "All restaurants nationwide closed Dec. 25, 2025", src: 3, quote: "closing all its restaurants nationwide on both Thanksgiving day, Nov. 27, and Christmas Day, Dec. 25." }
+        - { name: "Christmas Eve 2025 (2025 report)", status: open, detail: "FOX6 Milwaukee: open; some restaurants may close earlier", src: 5, quote: "Olive Garden is open on Christmas Eve but will be closed on Christmas Day." }
       fill: ["My restaurant", "Dec. 26 hours"]
       unconfirmed:
         - { label: "Year of the questions page banner", why: "The banner prints no year; weekdays match 2026" }
@@ -44,11 +44,13 @@ hero:
     author: "Harrison Keely"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Hkeely"
 summary:
+  - "Olive Garden restaurants will be open normal hours on Friday, Jan. 1, 2027, Today.com and NBC Miami reported; hours can vary by restaurant."
   - "Olive Garden's questions page says it closed at 8 p.m. on Thursday, Dec. 24 and is closed on Friday, Dec. 25; the banner prints no year, and the weekdays match 2026."
   - "In 2025, the Sarasota Herald-Tribune and IBTimes UK reported that Olive Garden closed all its U.S. restaurants on Christmas Day, Dec. 25."
-  - "Darden Restaurants reported that it owned and operated 949 U.S. Olive Garden restaurants as of May 31, 2026."
   - "Olive Garden's frequently asked questions page says it serves the dinner menu all day on Saturdays, Sundays and holidays."
 faq:
+  - q: "Is Olive Garden open on New Year's Day 2027?"
+    a: "Yes, according to Today.com and NBC Miami, which both reported that Olive Garden restaurants will be open normal hours on Jan. 1. Hours can vary by restaurant, so check yours in the store locator."
   - q: "Is Olive Garden open on Christmas Eve 2026?"
     a: "Olive Garden's questions page said it would close at 8 p.m. on Thursday, December 24; the banner prints no year, but the weekday matches 2026. For 2025, FOX6 Milwaukee reported Olive Garden open on Christmas Eve, and IBTimes UK said some restaurants may close earlier. Neither gave a closing time."
   - q: "Who runs Olive Garden restaurants?"
@@ -58,6 +60,14 @@ faq:
   - q: "How do I check my Olive Garden's hours?"
     a: "Look up your restaurant on olivegarden.com and read its hours for Dec. 26. If the listing shows ordinary hours, call the restaurant."
 sources:
+  - title: "61 Restaurants Open on New Year's Day Because You Probably Won't Feel Like Cooking"
+    url: "https://www.today.com/food/holidays/restaurants-open-new-years-day-2027-holiday-hours-rcna612260"
+    publisher: "Today.com"
+    date: "2026-12-31"
+  - title: "61 restaurants open on New Year's Day because you probably won't feel like cooking"
+    url: "https://www.nbcmiami.com/news/national-international/restaurants-open-new-years-day/3905573/"
+    publisher: "NBC Miami"
+    date: "2026-12-30"
   - title: "Olive Garden closed on Thanksgiving and Christmas Day"
     url: "https://www.yahoo.com/news/articles/olive-garden-closed-thanksgiving-wont-120941681.html"
     publisher: "Sarasota Herald-Tribune"
@@ -99,9 +109,20 @@ downloads:
 draft: false
 ---
 
-**Olive Garden's [frequently asked questions page](https://olivegarden.com/faqs) says: "We will close at 8 p.m. on Thursday, December 24, and be closed on Friday, December 25."** The banner prints no year; the weekdays match 2026, so the year is inferred. Olive Garden also closed every restaurant on Christmas Day 2025, per the Sarasota Herald-Tribune and IBTimes UK.
+**Olive Garden restaurants will be open normal hours on New Year's Day, Friday, Jan. 1, 2027, Today.com reported.** NBC Miami reported the same.
+
+## Olive Garden New Year's Day 2027 hours
+
+| Date | What was reported |
+|---|---|
+| Thursday, Dec. 31, 2026 | The reports quoted here give no New Year's Eve hours |
+| Friday, Jan. 1, 2027 | Open normal hours (Today.com, NBC Miami) |
+
+Hours can vary by restaurant, so confirm yours with the store locator on olivegarden.com.
 
 ## Olive Garden hours Dec. 24-26, 2026
+
+**Olive Garden's [frequently asked questions page](https://olivegarden.com/faqs) says: "We will close at 8 p.m. on Thursday, December 24, and be closed on Friday, December 25."** The banner prints no year; the weekdays match 2026, so the year is inferred. Olive Garden also closed every restaurant on Christmas Day 2025, per the Sarasota Herald-Tribune and IBTimes UK.
 
 | Date | Day | 2026 status | What newsrooms reported for 2025 |
 |---|---|---|---|

@@ -61,6 +61,11 @@ function verifyYearMath() {
   assert.equal(schoolYearStartYear(mid), 2026);
   assert.equal(schoolYearSpanLabel(2026), "2026-2027");
 
+  // Dec 25: the yearly hubs turn a week early, the December page does not
+  assert.equal(resolvePlanningYear(new Date(2026, 11, 24)), 2026);
+  assert.equal(resolvePlanningYear(new Date(2026, 11, 25)), 2027);
+  assert.equal(resolveMonthYear(12, new Date(2026, 11, 25)), 2026);
+
   // Jan 1 flip
   const jan1 = new Date(2027, 0, 1);
   assert.equal(resolvePlanningYear(jan1), 2027);
@@ -102,22 +107,30 @@ async function verifyThisWeek() {
 }
 
 async function verifyLiveYears() {
-  const now = new Date();
+  const now = resolveBakeToday(new Date());
   const y = resolvePlanningYear(now);
+  // The year in the H1 and the <title>, not anywhere in the page: every page names several years.
+  const heads = (html) => [/<h1[^>]*>([\s\S]*?)<\/h1>/, /<title>([^<]*)/].map((re) => re.exec(html)?.[1] ?? "");
+  const leads = (html, year) => heads(html).every((t) => t.includes(String(year)));
+
+  const home = await (await fetch(`${BASE}/`)).text();
+  if (!heads(home)[0].includes(`${y} and ${y + 1}`)) fail(`homepage H1 is not for ${y} and ${y + 1}`);
+  else ok(`homepage leads with ${y}`);
+
   const next = y + 1;
   const janY = resolveMonthYear(1, now);
 
-  // Homepage / yearly hubs mention planning year in HTML
+  // Yearly hubs lead with the planning year
   const yearly = await (await fetch(`${BASE}/printable-calendars.html`)).text();
-  if (!yearly.includes(String(y))) fail(`yearly hub missing planning year ${y}`);
+  if (!leads(yearly, y)) fail(`yearly hub missing planning year ${y}`);
   else ok(`yearly hub shows ${y}`);
 
   const nextPage = await (await fetch(`${BASE}/printable-yearly-calendar.html`)).text();
-  if (!nextPage.includes(String(next))) fail(`next-year hub missing ${next}`);
+  if (!leads(nextPage, next)) fail(`next-year hub missing ${next}`);
   else ok(`next-year hub shows ${next}`);
 
   const jan = await (await fetch(`${BASE}/january-calendars.html`)).text();
-  if (!jan.includes(String(janY))) fail(`january page missing resolved year ${janY}`);
+  if (!leads(jan, janY)) fail(`january page missing resolved year ${janY}`);
   else ok(`january evergreen → ${janY}`);
 
   // CDN assets for Y and Y+1 classic yearly
@@ -189,8 +202,10 @@ async function verifyCacheHeaders() {
 async function main() {
   const only = process.env.SMOKE_ONLY || "";
   if (only === "week") {
-    console.log("=== This-week smoke ===");
+    console.log("=== This-week and year smoke ===");
     await verifyThisWeek();
+    // Daily, so a missed turn on Dec 25 is known that day and not at Monday's health run.
+    await verifyLiveYears();
     if (fails) {
       console.error(`\nWeek smoke FAILED (${fails})`);
       process.exit(1);

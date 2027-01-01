@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2026-12-31T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2026-12-31T17:11 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 92% (60 of 65 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 91% (59 of 65 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -336,26 +336,24 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 65 that are 7 to 21 days old): 85 Submitted and indexed, 5 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 65 that are 7 to 21 days old): 84 Submitted and indexed, 6 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/nyt-connections-sports-edition-hints-answers-december-10-2026-808/ (Excluded by ‘noindex’ tag), 21 days old
-- not indexed: /news/nyt-spelling-bee-hints-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/nyt-strands-hints-answers-december-13-2026-1015/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-pips-hints-answers-december-14-2026/ (Excluded by ‘noindex’ tag), 18 days old
-- not indexed: /news/nyt-letter-boxed-answer-hints-december-20-2026/ (Excluded by ‘noindex’ tag), 12 days old
+- not indexed: /news/nyt-midi-crossword-answers-december-11-2026/ (Excluded by ‘noindex’ tag), 21 days old
+- not indexed: /news/nyt-mini-crossword-answers-december-12-2026/ (Excluded by ‘noindex’ tag), 20 days old
+- not indexed: /news/nyt-crossword-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 19 days old
+- not indexed: /news/blossom-word-game-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/wordle-hint-answer-today-december-15-2026-2005/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/nyt-letter-boxed-answer-hints-december-18-2026/ (Excluded by ‘noindex’ tag), 15 days old
 
 ## Sitemaps
 
-- /sitemap.xml: 0 errors, 0 warnings, 7,975 URLs submitted, last read 2026-12-30
+- /sitemap.xml: 0 errors, 0 warnings, 7,938 URLs submitted, last read 2026-12-31
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-28
 - /news/news-sitemap.xml: 0 errors, 0 warnings, 152 URLs submitted, last read 2026-12-30
-- /news/sitemap.xml: 0 errors, 0 warnings, 2,299 URLs submitted, last read 2026-12-31
+- /news/sitemap.xml: 0 errors, 0 warnings, 2,391 URLs submitted, last read 2026-12-31
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- morrisons-christmas-opening-hours-2026-boxing-day (changed 2026-12-14): before 16 clicks, 1,193 impressions, CTR 1.34%, position 10.4; after 2 clicks, 677 impressions, CTR 0.3%, position 20.5
-- toby-carvery-christmas-menu-2026 (changed 2026-12-14): before 0 clicks, 336 impressions, CTR 0%, position 12.5; after 0 clicks, 95 impressions, CTR 0%, position 17.4
-- social-security-cola-2027-scams-increase-chart (changed 2026-12-14): before 0 clicks, 8 impressions, CTR 0%, position 5.6; after 0 clicks, 17 impressions, CTR 0%, position 7
 - what-calendar-year-is-the-same-as-2027 (changed 2026-12-15): before 0 clicks, 1,119 impressions, CTR 0%, position 8.7; after: not yet (13 of 15 days)
 - college-spring-break-2027-dates-universities (changed 2026-12-16): before 3 clicks, 1,069 impressions, CTR 0.28%, position 19.9; after: not yet (12 of 15 days)
 - omaha-public-schools-calendar-2026-27-breaks (changed 2026-12-21): before 0 clicks, 171 impressions, CTR 0%, position 20.8; after: not yet (7 of 15 days)

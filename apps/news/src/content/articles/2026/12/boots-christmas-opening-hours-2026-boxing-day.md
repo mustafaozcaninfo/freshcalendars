@@ -1,12 +1,12 @@
 ---
-title: "Boots Christmas Opening Hours 2026: New Year's Day Branch List"
-description: "Fri., Jan. 1: 24 Boots pharmacies on National Health Service (NHS) lists we read are open; no chain-wide hours. Branches, plus Jan. 4 in Highland."
+title: "Is Boots Open on New Year's Day 2027? Selected Branches Only"
+description: "Selected Boots pharmacies open Fri., Jan. 1, 2027; no chain-wide hours are announced. A 24-branch list and Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-03T18:38:00-05:00"
-updatedAt: "2026-12-30T07:24:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
-keywords: ["boots christmas opening times 2026", "boots new year's day opening hours", "boots boxing day opening hours", "is boots open on christmas day", "pharmacies open christmas day 2026 uk"]
+keywords: ["is boots open on new year's day", "boots new year's day opening hours", "boots christmas opening times 2026", "boots boxing day opening hours", "is boots open on christmas day"]
 dateline: "London"
 assets:
   overlay: true
@@ -19,7 +19,7 @@ assets:
     group: boots-christmas-hours-2026
     title: "Boots Christmas Hours 2026-27: Dec. 24 to Jan. 4"
     subtitle: "New Year's Day, Jan. 4 in Scotland, the earlier festive dates and bank holidays"
-    note: "Source: GOV.UK bank holidays; Retail Times (Dec. 9, 2026) and The Pharmacist (Dec. 14, 2026); Boots UK newsroom (Dec. 2025); Central BID Birmingham (Dec. 7, 2026); NHS lists for the Isle of Wight, Hampshire, Lincolnshire, Leicester, Norfolk and Suffolk, Greater Manchester, Nottinghamshire and Highland; Stockwell Road Surgery. Chain-wide store hours not announced. Weekdays are computed; checked Dec. 30, 2026."
+    note: "Source: GOV.UK bank holidays; Retail Times (Dec. 9, 2026) and The Pharmacist (Dec. 14, 2026); Boots UK newsroom (Dec. 2025); Central BID Birmingham (Dec. 7, 2026); NHS lists for the Isle of Wight, Hampshire, Lincolnshire, Leicester, Norfolk and Suffolk, Greater Manchester, Nottinghamshire, Highland and Grampian; Stockwell Road Surgery. Chain-wide store hours not announced. Weekdays are computed; checked Dec. 31, 2026."
     description: "One-page Boots Christmas hours card for 2026-27: Dec. 17 prescription date, Dec. 24 to Jan. 4 dates, bank holidays, and a line for your store's hours."
     alt: "Printable Boots Christmas hours 2026-27 table listing Dec. 24, Christmas Day, Boxing Day substitute, New Year's Eve and Jan. 4 in Scotland"
     data:
@@ -49,7 +49,7 @@ assets:
         - cells: { date: "Fri., Jan. 1, 2027, New Year's Day", status: "No chain-wide hours; 24 open on NHS lists read; Birmingham High St.: 10 a.m. to 6 p.m.", last: "GP practices closed (Boots release); Boots Online Doctor on a reduced service" }
           src: 13
           quote: "January 1 – New Year's Day – 10am – 6pm"
-        - cells: { date: "Mon., Jan. 4, 2027, Scotland only", status: "No chain-wide hours; NHS Highland lists 17 Boots branches open", last: "No Boots hours published" }
+        - cells: { date: "Mon., Jan. 4, 2027, Scotland only", status: "No chain-wide hours; NHS Highland and Grampian list 34 Boots branches open", last: "No Boots hours published" }
           src: 17
           quote: "Pharmacies will be closed on the festive season public holidays except for the following"
       note: "Write your Boots store's hours for each day here once it posts them."
@@ -68,12 +68,13 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Boots_at_Castlepoint.jpg"
     author: "Dorsetdude"
 summary:
+  - "Selected Boots stores open on New Year's Day 2027, Retail Times reported, and the Gazette Herald reported that selected opticians will open too."
   - "On Friday, Jan. 1, 2027, 24 Boots pharmacies on the National Health Service (NHS) area lists we read are open, and three single-store listings add London and Birmingham. Boots has announced no chain-wide hours, and 24 is not a national total."
-  - "NHS Highland lists 17 Boots branches open on Monday, Jan. 4, a bank holiday in Scotland."
+  - "NHS Highland and NHS Grampian list 17 Boots branches each, 34 in all, as open on Monday, Jan. 4, a bank holiday in Scotland. That is two health boards, not a national total."
   - "Retail Times (Dec. 9, 2026) and The Pharmacist (Dec. 14, 2026) reported that over 750 Boots pharmacies would stay open over the 2026 festive bank holidays, on one or more of the days. NHS England rotas for Hampshire and the Isle of Wight listed 19 Boots branches for Monday, Dec. 28."
 faq:
   - q: "Is Boots open on New Year's Day 2027?"
-    a: "Some branches are. Boots has announced no chain-wide hours. National Health Service (NHS) area lists for parts of England and the Highlands name individual pharmacies, such as Stockport, Grantham and Nairn, and their hours differ, so check the branch before you go."
+    a: "Yes, at selected branches. The Gazette Herald reported that Boots says selected opticians will open too, and Retail Times reported a reduced Boots Online Doctor service. Branch hours differ and no chain-wide times are announced, so check your store on boots.com."
   - q: "Was Boots open on Christmas Day 2026?"
     a: "Boots has published no chain-wide list of hours. Retail Times (Dec. 9, 2026) reported that over 750 Boots pharmacies would stay open over the festive period, with selected pharmacies open on one or more of the bank holidays, so not every store was due to open. Retail Times also reported that Boots Opticians and Online Doctor would be closed on Christmas Day. A National Health Service (NHS) England South East rota listed Boots branches in Alton, Andover and Ringwood as open for three hours on Dec. 25."
   - q: "What were Boots Boxing Day opening hours 2026?"
@@ -158,6 +159,17 @@ sources:
   - title: "Bank holiday pharmacy opening times"
     url: "https://notts.icb.nhs.uk/your-health/pharmacy/"
     publisher: "NHS Nottingham and Nottinghamshire Integrated Care Board"
+  - title: "NHS Grampian public holiday opening hours"
+    url: "https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/pages/public-holiday-opening-hours"
+    publisher: "Community Pharmacy Scotland"
+    date: "2026-12-11"
+  - title: "Boots issues Christmas deadline warning to anyone with a repeat prescription"
+    url: "https://www.gazetteherald.co.uk/news/26805606.boots-christmas-repeat-prescription-deadline-patients/"
+    publisher: "Gazette Herald"
+  - title: "750+ Boots pharmacies open during Christmas holidays for patient support"
+    url: "https://www.pharmacy.biz/boots-pharmacies-open-christmas-holidays/"
+    publisher: "Pharmacy Business"
+    date: "2025-12-09"
 internalLinks:
   - href: "/when-is/uk-boxing-day/"
     label: "When is Boxing Day in the UK?"
@@ -186,7 +198,19 @@ downloads:
 draft: false
 ---
 
-**On Friday, Jan. 1, 2027, 24 Boots pharmacies on the National Health Service (NHS) area lists we read are open.** Boots has announced no chain-wide hours, and 24 is not a national total. Three single-store listings are added below; hours can change, so call first.
+**Selected Boots stores will be open on New Year's Day, Friday, Jan. 1, 2027, Retail Times reported on Dec. 9, 2026.**
+
+On the National Health Service (NHS) area lists we read, 24 Boots pharmacies are open that day. Boots has announced no chain-wide hours, and 24 is not a national total. Three single-store listings are added below; hours can change, so call first.
+
+## Boots New Year's Day 2027 opening times
+
+| Date | Boots opening |
+|---|---|
+| Thu., Dec. 31, 2026 | No chain-wide hours; Birmingham High Street (one store) listed 8 a.m. to 7 p.m. |
+| Fri., Jan. 1, 2027 | Selected stores open; chain-wide hours not announced |
+| Sat., Jan. 2, 2027 | Chain-wide hours not posted; some Scottish branches are listed [below](#which-boots-branches-open-in-scotland-on-monday-jan-4) |
+
+Hours vary by branch, so check yours on boots.com.
 
 ## Boots branches open on New Year's Day, Jan. 1, 2027
 
@@ -220,11 +244,13 @@ draft: false
 | Birmingham, 66 High Street (single listing) | 10 a.m. to 6 p.m. | [Birmingham Business Improvement District (BID)](https://www.centralbid.co.uk/birmingham-christmas-shopping-2026-and-new-year-sale-opening-times/) |
 | Birmingham New Street Station, no pharmacy (single listing) | 8 a.m. to 8 p.m. | [Central BID](https://www.centralbid.co.uk/birmingham-christmas-shopping-2026-and-new-year-sale-opening-times/) |
 
+All 17 Boots branches on [NHS Grampian's festive hours list](#boots-in-nhs-grampian-on-jan-2-and-jan-4) are listed as closed on Jan. 1.
+
 The Lincolnshire, Leicestershire, Nottinghamshire, and Norfolk and Suffolk lists come from NHS Integrated Care Boards (ICBs). NHS Greater Manchester says other pharmacies may be open but have not told it. Lincolnshire's list says "some opening times may be subject to change." The Knaresborough entry comes from an NHS practice's list covering Harrogate and Knaresborough, correct as at Dec. 22. Birmingham's hours come from the BID's Christmas listing.
 
 ## Which Boots branches open in Scotland on Monday, Jan. 4?
 
-Jan. 4 is a bank holiday in Scotland. NHS Highland's [pharmacy list](https://www.nhshighland.scot.nhs.uk/your-services/in-person-services-and-locations/pharmacies/), last updated Dec. 29, 2026, says pharmacies close on festive public holidays except those it names, and it names 17 Boots branches. It is one health board's list, and Boots has announced no chain-wide hours.
+Jan. 4 is a bank holiday in Scotland. NHS Highland's [pharmacy list](https://www.nhshighland.scot.nhs.uk/your-services/in-person-services-and-locations/pharmacies/), last updated Dec. 29, 2026, says pharmacies close on festive public holidays except those it names, and it names 17 Boots branches. NHS Grampian's list, further down, adds 17 more, for 34 across the two health boards. Boots has announced no chain-wide hours.
 
 | Boots branch | Mon., Jan. 4 hours |
 |---|---|
@@ -248,9 +274,35 @@ Jan. 4 is a bank holiday in Scotland. NHS Highland's [pharmacy list](https://www
 
 On Saturday, Jan. 2, the same list names three Boots branches: Inverness Eastgate, 10 a.m. to 5 p.m.; Inverness Retail Park, 10 a.m. to 6 p.m.; and Helensburgh, 11 a.m. to 4 p.m.
 
+### Boots in NHS Grampian on Jan. 2 and Jan. 4
+
+NHS Grampian's [festive hours page](https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/pages/public-holiday-opening-hours) on Community Pharmacy Scotland, last updated Dec. 11, 2026, has a [2026-27 spreadsheet](https://www.communitypharmacy.scot.nhs.uk/nhs-grampian/wp-content/uploads/sites/10/Festive-Hours-26-27-Rev-9-1.xlsx) listing 17 Boots branches. All 17 open on Monday, Jan. 4, and five open on Saturday, Jan. 2. Most also list a lunch closure of 30 to 60 minutes between 12:30 and 2:30 p.m.; Bon Accord and Garthdee list none.
+
+| Boots branch | Sat., Jan. 2 | Mon., Jan. 4 |
+|---|---|---|
+| Aberdeen, Bon Accord | 9 a.m. to 6 p.m. | 10 a.m. to 5 p.m. |
+| Aberdeen, Garthdee | 9 a.m. to 7 p.m. | 10 a.m. to 6 p.m. |
+| Aberdeen, Union Square | 10 a.m. to 7 p.m. | 9 a.m. to 8 p.m. |
+| Aberdeen, Dyce | Closed | 9 a.m. to 7 p.m. |
+| Aberdeen, Foresterhill Health Centre | Closed | 8:30 a.m. to 6 p.m. |
+| Aberdeen, Mannofield | Closed | 8:45 a.m. to 5:45 p.m. |
+| Aberdeen, Mastrick | Closed | 9 a.m. to 5:30 p.m. |
+| Aberdeen, Scotstown | Closed | 9 a.m. to 6 p.m. |
+| Elgin, High Street (Moray) | 10 a.m. to 5 p.m. | 9 a.m. to 5:30 p.m. |
+| Springfield (Moray) | 10 a.m. to 6 p.m. | 9 a.m. to 6 p.m. |
+| Glassgreen (Moray) | Closed | 9 a.m. to 6 p.m. |
+| Forres (Moray) | Closed | 8:30 a.m. to 6 p.m. |
+| Fraserburgh (Aberdeenshire) | Closed | 9 a.m. to 5:30 p.m. |
+| Inverurie (Aberdeenshire) | Closed | 9 a.m. to 5:30 p.m. |
+| Peterhead (Aberdeenshire) | Closed | 9 a.m. to 5:30 p.m. |
+| Stonehaven (Aberdeenshire) | Closed | 9 a.m. to 5:30 p.m. |
+| Turriff (Aberdeenshire) | Closed | 9 a.m. to 5:30 p.m. |
+
+With NHS Highland's 17, the two health boards list 34 Boots branches as open on Jan. 4, and together they name eight for Jan. 2 (three Highland, five Grampian). Neither figure is a national total.
+
 ## Boots pharmacy dates from Christmas Eve 2026 to Jan. 4
 
-For pharmacies, Retail Times (Dec. 9, 2026) quotes Boots: "Selected Boots pharmacies will be open on one or more of the festive bank holidays." Boots' newsroom had posted no 2026 festive hours release that we could find as of Dec. 30, so the chain-wide figures come from the two trade titles. Weekdays and bank holidays come from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays). The 2026 column carries what Retail Times and The Pharmacist report, plus Central BID Birmingham's hours for one listed store, Boots High Street; the 2025 column is what Boots said last year, not a 2026 promise.
+For pharmacies, Retail Times (Dec. 9, 2026) quotes Boots: "Selected Boots pharmacies will be open on one or more of the festive bank holidays." Boots' newsroom had posted no 2026 festive hours release that we could find as of Dec. 31, so the chain-wide figures come from the two trade titles. Weekdays and bank holidays come from the [GOV.UK bank holiday list](https://www.gov.uk/bank-holidays). The 2026 column carries what Retail Times and The Pharmacist report, plus Central BID Birmingham's hours for one listed store, Boots High Street; the 2025 column is what Boots said last year, not a 2026 promise.
 
 | Date | Bank holiday | What Boots said for 2025 | 2026 status |
 |---|---|---|---|
@@ -261,7 +313,7 @@ For pharmacies, Retail Times (Dec. 9, 2026) quotes Boots: "Selected Boots pharma
 | Mon., Dec. 28 | Was the Boxing Day substitute day | No hours published | No chain-wide hours were announced; Birmingham High Street (one store) was listed for 10 a.m. to 6 p.m. |
 | Thu., Dec. 31, New Year's Eve | No | No hours published | Chain-wide hours not announced; Birmingham High Street (one store): 8 a.m. to 7 p.m. |
 | Fri., Jan. 1, 2027, New Year's Day | Yes | General practitioner (GP) practices closed; Boots Online Doctor on a reduced service | Chain-wide hours not announced; Retail Times: selected pharmacies open on one or more of the festive bank holidays, Online Doctor on a reduced service; Birmingham High Street (one store): 10 a.m. to 6 p.m. |
-| Mon., Jan. 4, 2027 | Scotland only (2nd January substitute day) | No hours published | No chain-wide hours; NHS Highland lists 17 branches open |
+| Mon., Jan. 4, 2027 | Scotland only (2nd January substitute day) | No hours published | No chain-wide hours; NHS Highland and NHS Grampian list 34 branches open |
 
 ## Boots bank holiday hours in the Isle of Wight, Portsmouth and Southampton
 
@@ -338,7 +390,7 @@ Boxing Day 2026 was Saturday, Dec. 26. GOV.UK listed the substitute bank holiday
 
 For England, Community Pharmacy England (CPE), in its 2026 bank-holiday briefing 004/26, says that when Boxing Day falls on a Saturday it is a normal working day for opening hours: "Pharmacies must open for any core and supplementary hours on 26th December as the bank holiday is allocated on another day." For pharmacies, Retail Times quotes Boots: "Selected Boots pharmacies will be open on one or more of the festive bank holidays." Boots published no chain-wide list of which would open on Dec. 26 or Dec. 28. For supermarkets on the same days, see the [Sainsbury's](/news/sainsburys-christmas-opening-hours-2026-boxing-day/) and [Tesco](/news/tesco-christmas-opening-hours-2026-boxing-day/) hours stories.
 
-The [NHS listing for Boots, 107 Victoria Street, London SW1E 6RA](https://www.nhs.uk/services/pharmacy/boots/XFQT75/contact-details-and-opening-times), last confirmed Dec. 26, 2026, is a single-store example. It showed 9 a.m. to 6 p.m. on Sat., Dec. 26, and shows 11 a.m. to 5 p.m. on Fri., Jan. 1, 2027. These hours apply to that store only.
+The [NHS listing for Boots, 107 Victoria Street, London SW1E 6RA](https://www.nhs.uk/services/pharmacy/boots/XFQT75/contact-details-and-opening-times), last confirmed Dec. 29, 2026, is a single-store example. It showed 9 a.m. to 6 p.m. on Sat., Dec. 26, and shows 11 a.m. to 5 p.m. on Fri., Jan. 1, 2027. These hours apply to that store only.
 
 ## Boots in Birmingham: High Street and New Street Station hours
 

@@ -98,7 +98,7 @@ These apply to federally regulated employers such as banks, airlines, railways, 
 
 Thanksgiving Day 2027 falls on Monday, Oct. 11. October 1, 2027 is a Friday, so the second Monday is the 11th. Canada.ca has not posted its 2027 public holiday list yet; its current list gives Monday, Oct. 12 for 2026.
 
-Thanksgiving is a general holiday under the federal code, but provinces set their own lists. New Brunswick lists eight paid public holidays, and Thanksgiving Day is not on the list. Nova Scotia lists six paid holidays (New Year's Day, Nova Scotia Heritage Day, Good Friday, Canada Day, Labour Day and Christmas Day) and treats Thanksgiving as a retail closing day. Check your own province's employment standards office.
+Thanksgiving is a general holiday under the federal code, but provinces set their own lists. New Brunswick lists eight paid public holidays, and Thanksgiving Day is not on the list. [Nova Scotia lists six paid holidays](/news/nova-scotia-holidays-2027/) (New Year's Day, Nova Scotia Heritage Day, Good Friday, Canada Day, Labour Day and Christmas Day) and treats Thanksgiving as a retail closing day. Check your own province's employment standards office.
 
 ## When a holiday falls on a weekend
 

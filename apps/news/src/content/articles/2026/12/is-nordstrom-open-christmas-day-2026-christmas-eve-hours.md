@@ -1,12 +1,12 @@
 ---
-title: "Is Nordstrom Open on Christmas Day 2026? Listed Closed Dec. 25"
-description: "Yahoo Shopping lists Nordstrom and Rack closed Dec. 25, 2026; two reports said most stores close by 6 p.m. Dec. 24. Rack returns to Jan. 18; free card."
+title: "Is Nordstrom Open on New Year's Day 2027? Many Stores, to 6 p.m."
+description: "Many Nordstrom stores open 10 or 11 a.m. to 6 p.m. on Jan. 1, 2027, Today.com reported. Hours vary by store; Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-22T08:52:00-05:00"
-updatedAt: "2026-12-25T03:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is nordstrom open on christmas day 2026", "nordstrom christmas eve hours 2026", "is nordstrom rack open christmas eve", "nordstrom rack holiday return policy 2026"]
+keywords: ["is nordstrom open on new year's day 2027", "is nordstrom open on christmas day 2026", "nordstrom christmas eve hours 2026", "is nordstrom rack open christmas eve", "nordstrom rack holiday return policy 2026"]
 assets:
   overlay: true
   kicker: "Nordstrom, Christmas 2026"
@@ -56,11 +56,13 @@ hero:
     author: "Lenina Libera"
     authorUrl: "https://commons.wikimedia.org/w/index.php?title=User:Lenina_Libera&action=edit&redlink=1"
 summary:
+  - "Today.com reported that many Nordstrom stores will be open from 10 or 11 a.m. to 6 p.m. on New Year's Day, Friday, Jan. 1, 2027; hours can vary by store."
   - "Yahoo Shopping lists both chains as closed on Christmas Day, Friday, Dec. 25."
   - "Yahoo Shopping and Syracuse.com both reported that most Nordstrom and Nordstrom Rack stores close by 6 p.m. on Thursday, Dec. 24, 2026."
   - "Eligible Nordstrom Rack purchases made 10/5/26 to 12/24/26 can be returned until 1/18/27 or 40 days after purchase, whichever is later."
-  - "Nordstrom has not posted chain-wide holiday hours on its own site, so check your store's page."
 faq:
+  - q: "Is Nordstrom open on New Year's Day 2027?"
+    a: "Today.com reported on Dec. 31, 2026 that many Nordstrom stores will be open from 10 or 11 a.m. to 6 p.m. on Jan. 1. Hours can vary by store, so confirm yours with the store locator."
   - q: "What time does Nordstrom Rack open on Christmas Eve 2026?"
     a: "Syracuse.com listed 9 a.m. for Nordstrom Rack and 8 a.m. for Nordstrom on Dec. 24, and said hours vary by store."
   - q: "Is Nordstrom open on Dec. 26, 2026?"
@@ -70,6 +72,10 @@ faq:
   - q: "Can I still get a Nordstrom Rack order by Christmas with standard shipping?"
     a: "The standard shipping cutoffs have passed: 11:59 p.m. Pacific Time on Dec. 19, and 11 a.m. local time on Dec. 21 for four metro areas."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "Christmas Eve and Christmas Day 2026 store hours: When do Target, Walmart, Best Buy, CVS and more stores open?"
     url: "https://shopping.yahoo.com/general/article/christmas-eve-and-christmas-day-2026-store-hours-when-do-target-walmart-best-buy-cvs-and-more-stores-open-151604482.html"
     publisher: "Yahoo Shopping"
@@ -108,9 +114,20 @@ downloads:
 draft: false
 ---
 
-**Yahoo Shopping lists Nordstrom and Nordstrom Rack as closed on Christmas Day, Friday, Dec. 25, 2026.** For Christmas Eve, Thursday, Dec. 24, Yahoo Shopping and Syracuse.com both reported that most stores close by 6 p.m. Nordstrom has not posted chain-wide holiday hours on its own site; check your store's page.
+**Many Nordstrom stores will be open from 10 or 11 a.m. to 6 p.m. on New Year's Day, Friday, Jan. 1, 2027, Today.com reported.** Hours can vary by store.
+
+## Nordstrom New Year's Day 2027 hours
+
+| Day | Nordstrom hours reported by Today.com |
+|---|---|
+| New Year's Eve, Thu., Dec. 31, 2026 | Many stores: 10 or 11 a.m. to 6 p.m. |
+| New Year's Day, Fri., Jan. 1, 2027 | Many stores: 10 or 11 a.m. to 6 p.m. |
+
+Confirm your store's hours with the Nordstrom store locator before you go.
 
 ## Nordstrom and Nordstrom Rack holiday hours and return dates
+
+**Yahoo Shopping lists Nordstrom and Nordstrom Rack as closed on Christmas Day, Friday, Dec. 25, 2026.** For Christmas Eve, Thursday, Dec. 24, Yahoo Shopping and Syracuse.com both reported that most stores close by 6 p.m. Nordstrom has not posted chain-wide holiday hours on its own site; check your store's page.
 
 | Date | Nordstrom | Nordstrom Rack |
 |---|---|---|

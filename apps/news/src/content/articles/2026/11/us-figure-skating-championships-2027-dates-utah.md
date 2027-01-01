@@ -3,7 +3,7 @@ title: "U.S. Figure Skating Championships 2027: Jan. 7-10 Schedule in Utah"
 description: "U.S. Figure Skating Championships 2027: Jan. 7-10 in Utah, eight session times, Alysa Liu's Jan. 9 special performance, TV and tickets."
 type: news
 publishedAt: "2026-11-04T18:20:00-05:00"
-updatedAt: "2026-12-29T23:34:00-05:00"
+updatedAt: "2026-12-31T15:28:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["us figure skating championships 2027", "us nationals figure skating 2027", "figure skating championships 2027 tickets", "us figure skating championships 2027 tv"]
@@ -19,27 +19,27 @@ assets:
     group: us-figure-skating-championships-2027
     title: "U.S. Figure Skating Championships 2027 Viewing Card"
     subtitle: "Jan. 7-10 in Utah: session times, channels and what is not yet announced"
-    note: "Source: U.S. Figure Skating event page (Dec. 29, 2026) and releases; NBC Sports release of Sept. 17, 2026. Times are Mountain Time."
+    note: "Source: U.S. Figure Skating event page (Dec. 31, 2026), tentative schedule (Dec. 14) and releases; NBC Sports release of Sept. 17, 2026. Times are Mountain Time."
     description: "A viewing card for the 2027 U.S. Figure Skating Championships, Jan. 7-10 in Utah, with session times, NBC Sports channels and what is not yet announced."
     alt: "Viewing card for the 2027 U.S. Figure Skating Championships with dates, channels and open items"
     data:
       events:
         - { date: "2027-01-04", time: TBA, title: "NBC Sports live coverage starts", channel: "NBC, NBCSN", stream: "Peacock", src: 4, quote: "On Jan. 4-10, NBC Sports presents live coverage of the 2027 Prevagen U.S. Figure Skating Championships." }
         - { date: "2027-01-05", time: TBA, title: "2027 U.S. Figure Skating Championships, Maverik Center", detail: "Event dates on the watch schedule, Jan. 5-10", src: 2, quote: "Jan 5 (Tue) - Jan 10 (Sun)" }
-        - { date: "2027-01-06", time: TBA, title: "Championship official practices", src: 7, quote: "Wednesday, Jan. 6 Championship Official Practices" }
+        - { start: "2027-01-06T10:00-07:00", tz: "America/Denver", title: "Championship official practices", src: 10, quote: ["Jan 6, 2027", "Championship Women Practice Group A 10:00 AM – 10:35 AM"] }
         - { start: "2027-01-07T12:55-07:00", tz: "America/Denver", title: "Championship pairs short program", detail: "Session 1", airing: live, src: 7, quote: "Thursday, Jan. 7 Session 1 – 12:55 p.m. – Championship Pairs Short Program" }
         - { start: "2027-01-07T15:05-07:00", tz: "America/Denver", title: "Championship rhythm dance", detail: "Session 2", airing: live, src: 7, quote: ["Thursday, Jan. 7", "Session 2 – 3:05 p.m. – Championship Rhythm Dance"] }
         - { start: "2027-01-07T19:10-07:00", tz: "America/Denver", title: "Championship women's short program", detail: "Session 3", airing: live, src: 7, quote: ["Thursday, Jan. 7", "Session 3 – 7:10 p.m. – Championship Women's Short Program"] }
         - { start: "2027-01-08T14:00-07:00", tz: "America/Denver", title: "Men's short (Group 1), women's free (Group 1)", detail: "Session 4", airing: live, src: 7, quote: ["Friday, Jan. 8", "Session 4 – 2 p.m. – Championship Men's Short Program (Group 1) & Championship Women's Free Skate (Group 1)"] }
         - { start: "2027-01-08T17:10-07:00", tz: "America/Denver", title: "Men's short, women's free (Groups 2 and 3)", detail: "Session 5, medal event", airing: live, src: 8, quote: ["Friday, Jan. 8", "Championship Men's Short Program (Groups 2 & 3) & Championship Women's Free Skate (Groups 2 & 3)/Awards: 5:10 p.m."] }
         - { start: "2027-01-09T13:25-07:00", tz: "America/Denver", title: "Championship free dance", detail: "Session 6, medal event", airing: live, src: 8, quote: ["Saturday, Jan. 9", "Championship Free Dance/Awards: 1:25 p.m."] }
-        - { start: "2027-01-09T18:00-07:00", tz: "America/Denver", title: "Alysa Liu performance, championship pairs free skate", detail: "Session 7, medal event", airing: live, src: 8, quote: ["Saturday, Jan. 9", "Alysa Liu Special Performance/Championship Pairs Free Skate/Awards: 6 p.m."] }
+        - { start: "2027-01-09T18:00-07:00", tz: "America/Denver", title: "Alysa Liu performance, championship pairs free skate", detail: "Session 7, medal event; Liu skates about 6:25 p.m. MT", airing: live, src: 8, quote: ["Saturday, Jan. 9", "Alysa Liu Special Performance/Championship Pairs Free Skate/Awards: 6 p.m."] }
         - { start: "2027-01-10T12:45-07:00", tz: "America/Denver", title: "Championship men's free skate", detail: "Session 8, medal event", airing: live, src: 7, quote: ["Sunday, Jan. 10", "Session 8 (Medal Event) – 12:45 p.m. – Championship Men's Free Skate"] }
         - { date: "2027-02-22", time: TBA, title: "2027 U.S. Synchronized Skating Championships, Henderson, Nevada", detail: "Feb. 22-27", src: 1, quote: "the 2027 U.S. Synchronized Skating Championships will travel to Henderson, Nevada, February 22-27, 2027." }
       fill: { title: "My skating week", labels: ["Where I watch", "with whom"] }
       unconfirmed:
         - { label: "Channel for each event", why: "NBC lists NBC, Peacock and NBCSN for Jan. 4-10 only" }
-        - { label: "Team selection for Worlds and Four Continents", why: "No official statement found as of Dec. 29, 2026" }
+        - { label: "Team selection for Worlds and Four Continents", why: "No official statement found as of Dec. 31, 2026" }
 hero:
   src: ../../../../assets/news/us-figure-skating-championships-2027-dates-utah/us-figure-skating-championships-2027-dates-utah.webp
   alt: "Exterior of the Maverik Center in the Salt Lake City area, host of the 2027 U.S. Figure Skating Championships"
@@ -64,7 +64,7 @@ faq:
   - q: "What TV channel shows the 2027 U.S. Figure Skating Championships?"
     a: "NBC Sports lists NBC, Peacock and NBCSN for Jan. 4-10, 2027. Which session is on which channel is not yet announced."
   - q: "What time do the 2027 U.S. Figure Skating Championships sessions start?"
-    a: "U.S. Figure Skating lists eight sessions in Mountain Time, from 12:55 p.m. on Thursday, Jan. 7 to 12:45 p.m. on Sunday, Jan. 10. Its event page says all times are Mountain Time and subject to change, so 12:55 p.m. MT on Jan. 7 is 2:55 p.m. ET."
+    a: "U.S. Figure Skating lists eight sessions in Mountain Time, from 12:55 p.m. on Thursday, Jan. 7 to 12:45 p.m. on Sunday, Jan. 10. Its event page says all times are Mountain Time and subject to change, so 12:55 p.m. MT on Jan. 7 is 2:55 p.m. ET. A tentative schedule plans the Jan. 7 night session to finish about 9:52 p.m. MT (11:52 p.m. ET)."
   - q: "How much are 2027 U.S. Figure Skating Championships tickets?"
     a: "All-session tickets cost $1,500, $1,000, $600 or $300 depending on the section, including taxes and fees, per U.S. Figure Skating. Sales opened March 26, 2026. Single-session tickets for championship-level events went on sale Oct. 1, 2026."
 sources:
@@ -99,11 +99,15 @@ sources:
   - title: "2027 Prevagen U.S. Figure Skating Championships"
     url: "https://usfigureskating.org/feature/2027USChamps"
     publisher: "U.S. Figure Skating"
-    date: "2026-12-29"
+    date: "2026-12-31"
   - title: "U.S. Figure Skating to Host Fan Fest Presented by Utah Sports Commission"
     url: "https://usfigureskating.org/news/2026/12/22/press-releases-us-figure-skating-to-host-fan-fest-presented-by-utah-sports-commission.aspx"
     publisher: "U.S. Figure Skating"
     date: "2026-12-22"
+  - title: "2027 Prevagen U.S. Figure Skating Championships, Maverik Center, Tentative Schedule"
+    url: "https://usfigureskating.org/documents/2026/12/15/2027_Maverik_Center_Matrix_Schedule.pdf"
+    publisher: "U.S. Figure Skating"
+    date: "2026-12-14"
 downloads:
   - group: "U.S. Figure Skating Championships 2027 Viewing Card printables"
     title: "U.S. Figure Skating Championships 2027 Viewing Card"
@@ -128,7 +132,7 @@ U.S. Figure Skating's own watch schedule lists the event in "Salt Lake City, Uta
 
 ## What we know and what is not yet announced
 
-| Question | Answer as of Dec. 29, 2026 | Source |
+| Question | Answer as of Dec. 31, 2026 | Source |
 |---|---|---|
 | Dates | Tue., Jan. 5 to Sun., Jan. 10, 2027 on the watch schedule; competition Jan. 7-10 | U.S. Figure Skating |
 | Venue | Maverik Center, West Valley City (the watch schedule says Salt Lake City, Utah) | NBC Sports, U.S. Figure Skating |
@@ -142,25 +146,27 @@ NBC Sports adds "All times Eastern, check local listings, subject to change." It
 
 ## Session schedule: Jan. 6 to Jan. 10, 2027
 
-U.S. Figure Skating's event page lists these sessions and says "All times Mountain Time; Subject to change". The fourth column is our conversion to Eastern Time (ET), 2 hours ahead of Mountain Time. Session numbers follow U.S. Figure Skating's Oct. 1 release.
+U.S. Figure Skating's event page lists these sessions and says "All times Mountain Time; Subject to change". The planned finishes come from the federation's tentative schedule dated Dec. 14, 2026, also in Mountain Time, and can move. Times in Eastern Time (ET), 2 hours ahead, are our conversion. Session numbers follow U.S. Figure Skating's Oct. 1 release.
 
-| Date | Session | Time | In ET | Event |
-|---|---|---|---|---|
-| Wed., Jan. 6 | Practices | Not listed | Not listed | Championship official practices |
-| Thu., Jan. 7 | 1 | 12:55 p.m. | 2:55 p.m. | Championship pairs short program |
-| Thu., Jan. 7 | 2 | 3:05 p.m. | 5:05 p.m. | Championship rhythm dance |
-| Thu., Jan. 7 | 3 | 7:10 p.m. | 9:10 p.m. | Championship women's short program |
-| Fri., Jan. 8 | 4 | 2 p.m. | 4:00 p.m. | Men's short program (Group 1) and women's free skate (Group 1) |
-| Fri., Jan. 8 | 5 (medal event) | 5:10 p.m. | 7:10 p.m. | Men's short program (Groups 2 and 3) and women's free skate (Groups 2 and 3) |
-| Sat., Jan. 9 | 6 (medal event) | 1:25 p.m. | 3:25 p.m. | Championship free dance |
-| Sat., Jan. 9 | 7 (medal event) | 6 p.m. | 8 p.m. | Alysa Liu special performance and championship pairs free skate |
-| Sun., Jan. 10 | 8 (medal event) | 12:45 p.m. | 2:45 p.m. | Championship men's free skate |
+| Date | Session | Start (MT) | Start (ET) | Planned finish, MT (ET) | Event |
+|---|---|---|---|---|---|
+| Wed., Jan. 6 | Practices | 10 a.m. | Noon | 6:45 p.m. (8:45 p.m. ET) | Championship official practices |
+| Thu., Jan. 7 | 1 | 12:55 p.m. | 2:55 p.m. | 2:53 p.m. (4:53 p.m. ET) | Championship pairs short program |
+| Thu., Jan. 7 | 2 | 3:05 p.m. | 5:05 p.m. | 5:17 p.m. (7:17 p.m. ET) | Championship rhythm dance |
+| Thu., Jan. 7 | 3 | 7:10 p.m. | 9:10 p.m. | 9:52 p.m. (11:52 p.m. ET) | Championship women's short program |
+| Fri., Jan. 8 | 4 | 2 p.m. | 4:00 p.m. | 3:57 p.m. (5:57 p.m. ET) | Men's short program (Group 1) and women's free skate (Group 1) |
+| Fri., Jan. 8 | 5 (medal event) | 5:10 p.m. | 7:10 p.m. | 9:12 p.m. (11:12 p.m. ET) | Men's short program (Groups 2 and 3) and women's free skate (Groups 2 and 3) |
+| Sat., Jan. 9 | 6 (medal event) | 1:25 p.m. | 3:25 p.m. | 4:17 p.m. (6:17 p.m. ET) | Championship free dance |
+| Sat., Jan. 9 | 7 (medal event) | 6 p.m. | 8 p.m. | 9:15 p.m. (11:15 p.m. ET) | Alysa Liu special performance and championship pairs free skate |
+| Sun., Jan. 10 | 8 (medal event) | 12:45 p.m. | 2:45 p.m. | 4:17 p.m. (6:17 p.m. ET) | Championship men's free skate |
+
+The women's event ends Friday night, Jan. 8, two days before the men's on Jan. 10. Liu's Saturday slot is planned for about 6:25 p.m. MT (8:25 p.m. ET). At the Jan. 6 practices, women skate 10 a.m. to noon and 4:45-6:45 p.m., pairs 12:15-2:15 p.m. and ice dance 2:30-4:30 p.m. Mountain Time. Men have no practice that day; theirs is Thursday, Jan. 7, 6:15-8:15 a.m.
 
 Championship practice and competition are all at the Maverik Center. The event page lists no sessions for Jan. 4 or Jan. 5. Juvenile, intermediate, novice and junior practices and competition are at the Salt Lake City Sports Complex, Jan. 10-14, 2027. The page also says the new U.S. Figure Skating Development Team Championships for juvenile, intermediate and novice skaters run Jan. 10-14, 2027 there. For comparison, the 2026 championships in St. Louis had junior and novice events on Jan. 5-6 at a separate rink and the championship events on Jan. 7-10 at Enterprise Center, per a U.S. Figure Skating release of Jan. 2, 2026.
 
 ## What time will it be in Utah, and what time on the East Coast?
 
-Utah is in the Mountain Time (MT) zone, which is 2 hours behind Eastern Time (ET) in January. U.S. Figure Skating's event page gives the session times in Mountain Time, so 12:55 p.m. on Jan. 7 is 2:55 p.m. ET. The ET column is our conversion, not a listed time. NBC Sports says its own times are Eastern.
+Utah is in the Mountain Time (MT) zone, which is 2 hours behind Eastern Time (ET) in January. U.S. Figure Skating's event page gives the session times in Mountain Time, so 12:55 p.m. on Jan. 7 is 2:55 p.m. ET. The ET times in the session table are our conversion, not listed times. NBC Sports says its own times are Eastern.
 
 ## How to watch the 2027 U.S. Figure Skating Championships
 
@@ -177,7 +183,7 @@ U.S. Figure Skating put all-session tickets on sale at 12 p.m. ET on Thursday, M
 | P2 | $600 |
 | P3 | $300 |
 
-The event page says single-session, all-session and weekend tickets for championship-level competition are on sale. Single-session tickets went on sale Oct. 1, 2026, for the eight sessions above plus the Jan. 6 official practices. Prices vary by session and are on U.S. Figure Skating's ticket page, which we did not copy here. For junior through juvenile events, the Oct. 1 release said tickets would go on sale in late November and the event page says "in the fall of 2026". No on-sale notice had turned up as of Dec. 29.
+The event page says single-session, all-session and weekend tickets for championship-level competition are on sale. Single-session tickets went on sale Oct. 1, 2026, for the eight sessions above plus the Jan. 6 official practices. Prices vary by session and are on U.S. Figure Skating's ticket page, which we did not copy here. For junior through juvenile events, the Oct. 1 release said tickets would go on sale in late November and the event page says "in the fall of 2026". No on-sale notice had turned up as of Dec. 31.
 
 ## Fan Fest at the Gallivan Center, Jan. 9-10
 
@@ -188,7 +194,9 @@ Fan Fest Presented by the Utah Sports Commission is "Free and open to the public
 | Sat., Jan. 9 | 10 a.m.-4 p.m. | Noon-1:30 p.m.: panel conversation with Olympic champion Alysa Liu, then an autograph session (free for the first 150 fans). 2-3 p.m.: on-ice performances by Olympians Mariah Bell and Ashley Cain. Public skating noon to midnight. |
 | Sun., Jan. 10 | 10 a.m.-7:30 p.m. | 5:30 p.m.: U.S. Championships Closing Party with the newly minted U.S. medalists. Public skating noon to 10 p.m. |
 
-The hours above are the release's. The event page lists shorter ones: 11:30 a.m.-4 p.m. Saturday and 3-7:30 p.m. Sunday.
+The hours above are the release's. The event page lists shorter ones: 11:30 a.m.-4 p.m. Saturday and 3-7:30 p.m. Sunday. It also puts the Liu panel and autographs at 12:15-1:30 p.m., where the release says noon.
+
+The event page lists other off-ice events. A ticketed live show of The Runthrough Podcast with Adam Rippon, Ashley Wagner and Sarah Hughes is set for 10:30 a.m. Saturday and 10 a.m. Sunday. The U.S. Figure Skating Hall of Fame Induction Ceremony is Saturday, Jan. 9, in the Regency Ballroom at the Hyatt Regency Salt Lake City, with a reception at about 9:30 p.m. and the ceremony at about 10 p.m., for $175 per person.
 
 ## After Utah: the road to Worlds
 

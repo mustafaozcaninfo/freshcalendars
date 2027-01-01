@@ -1,12 +1,12 @@
 ---
-title: "Is Tractor Supply Open on Christmas Day 2026? Closed; Eve Till 6 p.m."
-description: "Tractor Supply is closed Christmas Day, Dec. 25, 2026, and open 7 a.m. to 6 p.m. Dec. 24. New Year hours, the 2024 schedule beside 2026 and a printable."
+title: "Is Tractor Supply Open New Year's Day 2027? Yes, 9 a.m. to 6 p.m."
+description: "Tractor Supply is open New Year's Day, Jan. 1, 2027, 9 a.m. to 6 p.m. Its schedule does not post Jan. 2 hours. Christmas-week hours are below."
 type: news
 publishedAt: "2026-12-02T08:45:00-05:00"
-updatedAt: "2026-12-02T08:45:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is tractor supply open on christmas day 2026", "tractor supply christmas eve hours 2026", "tractor supply new year's day hours 2027", "tractor supply holiday hours 2026"]
+keywords: ["is tractor supply open new year's day", "tractor supply new year's day hours 2027", "is tractor supply open on christmas day 2026", "tractor supply christmas eve hours 2026", "tractor supply holiday hours 2026"]
 assets:
   overlay: true
   kicker: "Tractor Supply, Christmas 2026"
@@ -53,17 +53,17 @@ hero:
     author: "Harrison Keely"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Hkeely"
 summary:
+  - "Tractor Supply is open New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 6 p.m.; its holiday schedule does not list Saturday, Jan. 2."
   - "Tractor Supply's 2026 holiday hours list Christmas Eve, Thursday, Dec. 24, as 7 a.m. to 6 p.m. and Christmas Day, Friday, Dec. 25, as closed."
-  - "New Year's Eve, Thursday, Dec. 31, is 8 a.m. to 6 p.m. and New Year's Day, Friday, Jan. 1, 2027, is 9 a.m. to 6 p.m."
+  - "New Year's Eve, Thursday, Dec. 31, is 8 a.m. to 6 p.m."
   - "The four schedules match the hours Tractor Supply listed for Dec. 24, Dec. 25, Dec. 31 and Jan. 1 in 2024."
-  - "Saturday, Dec. 26 is not listed in the company's Nov. 19, 2026 release."
 faq:
+  - q: "Is Tractor Supply open on New Year's Day 2027?"
+    a: "Yes. The company's holiday schedule reads \"Friday, Jan. 1, New Year's Day: 9 a.m. to 6 p.m.\""
   - q: "Is Tractor Supply open on Christmas Day 2026?"
     a: "No. The company lists Friday, Dec. 25, 2026 as closed."
   - q: "What time does Tractor Supply close on Christmas Eve 2026?"
     a: "At 6 p.m. on Thursday, Dec. 24. Stores open at 7 a.m."
-  - q: "Is Tractor Supply open on New Year's Day 2027?"
-    a: "Yes, from 9 a.m. to 6 p.m. on Friday, Jan. 1, 2027."
   - q: "Is the Tractor Supply Customer Solutions Center open on Christmas Day?"
     a: "No. The release says the Customer Solutions Center is closed on Easter Sunday and Christmas Day."
   - q: "Is Tractor Supply open on Dec. 26, 2026?"
@@ -105,7 +105,19 @@ downloads:
 draft: false
 ---
 
-**Tractor Supply stores are closed on Christmas Day, Friday, Dec. 25, 2026, and open 7 a.m. to 6 p.m. on Christmas Eve, Thursday, Dec. 24, according to the company's Nov. 19 release.** New Year's Eve runs 8 a.m. to 6 p.m. and New Year's Day, Jan. 1, 2027, 9 a.m. to 6 p.m.
+**Yes, Tractor Supply is open on New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 6 p.m., according to Tractor Supply Company's Nov. 19, 2026 holiday release.**
+
+## Tractor Supply New Year's Day 2027 hours
+
+| Date | Store hours |
+|---|---|
+| Thursday, Dec. 31, 2026, New Year's Eve | 8 a.m. to 6 p.m. |
+| Friday, Jan. 1, 2027, New Year's Day | 9 a.m. to 6 p.m. |
+| Saturday, Jan. 2, 2027 | Not posted |
+
+Tractor Supply has not published Saturday, Jan. 2 hours in its holiday schedule, so check your store.
+
+The same schedule listed Christmas Day, Friday, Dec. 25, 2026, as closed and Christmas Eve, Thursday, Dec. 24, as 7 a.m. to 6 p.m.
 
 ## Tractor Supply hours, Dec. 24 to Jan. 1, with 2024 beside them
 

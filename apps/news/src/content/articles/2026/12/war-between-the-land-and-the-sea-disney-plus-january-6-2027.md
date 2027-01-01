@@ -72,7 +72,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [the-wanted-man-apple-tv-premiere-january-6-2027, midseason-tv-premiere-dates-2027-every-network-show, the-pitt-season-3-premiere-january-7-9pm-et-hbo-max]
+related: [the-wanted-man-apple-tv-premiere-january-6-2027, midseason-tv-premiere-dates-2027-every-network-show, spider-man-friendly-neighborhood-season-2-disney-plus-january-13-2027]
 downloads:
   - group: "War Between the Land and the Sea Checklist 2027 printables"
     title: "War Between the Land and the Sea Checklist 2027"

@@ -3,7 +3,7 @@ title: "Celtic Fixtures January 2027: 8 Games, Old Firm Jan. 3 at Noon"
 description: "Celtic play 8 games in January 2027, starting at Rangers on Jan. 3. UK, ET and PT kick-offs for all eight, UK TV and a free printable PDF."
 type: news
 publishedAt: "2026-12-26T19:00:00-05:00"
-updatedAt: "2026-12-27T09:23:00-05:00"
+updatedAt: "2026-12-31T15:28:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["celtic fixtures january 2027", "celtic fixtures", "celtic kick off times january", "celtic europa league january 2027 kick off"]
@@ -52,12 +52,12 @@ faq:
   - q: "Where do Celtic play Union SG?"
     a: "At Den Dreef in Leuven on Thursday, Jan. 28, 2027, at 21:00 CET (20:00 UK, 3 p.m. ET). It is matchday 8, the last of the Europa League league phase."
   - q: "What is Celtic's last game before January?"
-    a: "Dundee United v Celtic on Wednesday, Dec. 30, 2026 at 19:45 UK time (2:45 p.m. ET)."
+    a: "A 2-1 win at Dundee United on Wednesday, Dec. 30, 2026, according to the SPFL."
 sources:
   - title: "Celtic Football Club Fixtures"
     url: "https://www.spfl.co.uk/clubs/celtic/fixtures"
     publisher: "Scottish Professional Football League (SPFL)"
-    date: "2026-12-26"
+    date: "2026-12-31"
   - title: "Festive period TV selections"
     url: "https://www.spfl.co.uk/news/festive-period-tv-selections"
     publisher: "Scottish Professional Football League (SPFL)"
@@ -101,6 +101,14 @@ sources:
     url: "https://spfl.co.uk/news/latest-live-tv-selections-51541"
     publisher: "Scottish Professional Football League (SPFL)"
     date: "2026-11-27"
+  - title: "Celtic Football Club Results"
+    url: "https://www.spfl.co.uk/clubs/celtic/results"
+    publisher: "Scottish Professional Football League (SPFL)"
+    date: "2026-12-31"
+  - title: "William Hill Premiership table"
+    url: "https://www.spfl.co.uk/league/premiership/table"
+    publisher: "Scottish Professional Football League (SPFL)"
+    date: "2026-12-31"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -140,11 +148,13 @@ All Scottish fixtures are subject to change for television.
 
 Rangers host Celtic at Ibrox on Sunday, Jan. 3 at 12 noon UK time. Rangers' June 18, 2026 fixture release had the match on Saturday, Jan. 2, and the SPFL's TV selections of Aug. 26 put it on Sunday. Our [Old Firm derby guide](/news/old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky/) has the time in other cities.
 
+Rangers lead Celtic by four points going into the derby, 51 to 47 with both on 20 games, in the SPFL table updated Dec. 31, 2026. By simple arithmetic, a Celtic win would cut the gap to one point and a Rangers win would stretch it to seven.
+
 ## Celtic's other Premiership games in January
 
 Dundee visit Celtic Park on Saturday, Jan. 9 at 15:00. Hibernian follow on Wednesday, Jan. 13 at 19:45, a time the SPFL set in its Nov. 3, 2026 fixture update. Falkirk are the visitors on Sunday, Jan. 31 at 15:00. The one away league game after the derby is at St Mirren on Sunday, Jan. 24, also at 15:00, live on Sky Sports per the SPFL's TV selections of Nov. 27, 2026.
 
-The times for Jan. 13 and 31 come from match pages on tntsports.co.uk. A TV channel for the Hibernian, Falkirk and Dundee games is not yet announced.
+The SPFL fixtures page and match pages on tntsports.co.uk list the times for Jan. 13 and 31. A TV channel for the Hibernian, Falkirk and Dundee games is not yet announced.
 
 ## Motherwell v Celtic in the Scottish Cup
 
@@ -156,4 +166,4 @@ Marseille come to Celtic Park on Thursday, Jan. 21, and Celtic visit Union SG at
 
 ## Celtic January 2027 fixtures printable PDF
 
-The free sheet lists all eight games with UK, ET, Central, Mountain and Pacific times, the three TV picks and a score box. Before January, Celtic play at Dundee United on Wednesday, Dec. 30 at 19:45 (2:45 p.m. ET); the [festive Premiership fixtures](/news/scottish-premiership-festive-fixtures-2026-kick-off-times-tv/) cover that round. Across town, see [Rangers' January 2027 fixtures](/news/rangers-fixtures-january-2027-kick-off-times-tv/). Keep the sheet with the [January 2027 printable calendar](/january-calendars.html) or note the dates on a [printable yearly calendar](/printable-yearly-calendar.html).
+The free sheet lists all eight games with UK, ET, Central, Mountain and Pacific times, the three TV picks and a score box. Celtic won 2-1 at Dundee United on Wednesday, Dec. 30, the SPFL results page shows; the [festive Premiership fixtures](/news/scottish-premiership-festive-fixtures-2026-kick-off-times-tv/) cover that round. Across town, see [Rangers' January 2027 fixtures](/news/rangers-fixtures-january-2027-kick-off-times-tv/). Keep the sheet with the [January 2027 printable calendar](/january-calendars.html) or note the dates on a [printable yearly calendar](/printable-yearly-calendar.html).

@@ -42,6 +42,22 @@
   function load(){add('https://www.googletagmanager.com/gtag/js?id='+id);add('https://www.clarity.ms/tag/'+cl);}
   function later(){'requestIdleCallback' in window?requestIdleCallback(load,{timeout:1500}):setTimeout(load,200);}
   document.readyState==='complete'?later():addEventListener('load',later);
+  /* Clarity custom tags (docs: clarity('set',key,value)), so the dashboard, heatmaps and recordings can be
+     filtered by them: "shop_page" the kind of page, "shop_price" whether a product page shows a price, and on a
+     retailer click "shop_click_place" where the button was. No personal data. */
+  function tag(k,v){try{clarity('set',k,v);}catch(x){}}
+  var P=location.pathname,kind=P==='/'?'home':(P.match(/^\/(products|categories|articles|search)(?=\/|$)/)||[0,'other'])[1];
+  tag('shop_page',kind);
+  function price(){var p=document.querySelector('.fs-pp-price');if(kind==='products')tag('shop_price',p&&/\$\s?\d/.test(p.textContent)?'shown':'none');}
+  document.readyState==='complete'?price():addEventListener('load',price);
+  function place(a,e){
+    if(a.closest('.cr-dock'))return'sticky bar';
+    if(a.closest('.fs-pp-offers'))return e.isTrusted?'product button':'product picture';
+    if(a.closest('table'))return'table';
+    if(a.closest('.prose'))return a.closest('.fs-cb')?'guide button':'guide picture';
+    if(a.closest('.group'))return'card';
+    return a.closest('.fs-cb')&&kind==='articles'?'guide button':'other';
+  }
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('[data-fs-out],a[href*="/out/"]');
     if(!a)return;
@@ -49,8 +65,11 @@
     try{if(a.dataset.fsOut)u=atob(a.dataset.fsOut);}catch(x){}
     u=u.split('?')[0];
     var m=(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,40);
-    gtag('event','affiliate_click',{link_url:u,merchant:((u+' '+m).match(/amazon|ebay|walmart|etsy|aliexpress/i)||[''])[0].toLowerCase(),link_text:m,page_path:location.pathname,transport_type:'beacon'});
+    var g=a.querySelector('img[alt]'); if(g)m=(g.alt.trim()+' '+m).trim().slice(0,40); /* the main button names its shop only in a logo */
+    var w=place(a,e);
+    gtag('event','affiliate_click',{click_place:w,link_url:u,merchant:((u+' '+m).match(/amazon|ebay|walmart|etsy|aliexpress/i)||[''])[0].toLowerCase(),link_text:m,page_path:location.pathname,transport_type:'beacon'});
     try{clarity('event','affiliate_click');}catch(x){}
+    tag('shop_click_place',w);
   },true);
 })();
 </script>

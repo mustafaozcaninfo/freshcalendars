@@ -247,7 +247,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [longhorn-steakhouse-menu-prices-2027, hawksmoor-menu-prices-2027, gbk-menu-prices-2027]
+related: [longhorn-steakhouse-menu-prices-2027, hawksmoor-menu-prices-2027, mandarin-buffet-prices-2027]
 downloads:
   - group: "Chuck's Roadhouse Menu Prices 2027 PDF printables"
     title: "Chuck's Roadhouse Menu Prices 2027 PDF"

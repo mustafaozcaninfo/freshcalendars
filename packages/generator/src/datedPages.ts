@@ -13,7 +13,7 @@
  */
 import {
   buildMonthGrid, cdnUrl, holidayDefBySlug, holidayWhenIsPath, holidaysForMonth, holidaysForYear, monthNumberToName, monthNumberToSlug,
-  resolveAllMonthYears, resolveHoliday, resolvePlanningYear, type ResolvedHoliday, type SeoMeta,
+  datedYears, monthHref, monthYearPath, resolveAllMonthYears, resolveHoliday, resolvePlanningYear, type ResolvedHoliday, type SeoMeta, yearHref, yearPath,
 } from "@freshcalendars/engine";
 import { breadcrumbNavHtml, esc } from "@freshcalendars/site-chrome";
 import { YEARLY_VARIANTS } from "./catalog.js";
@@ -39,27 +39,9 @@ export type DatedPage = {
 const DAY = 864e5;
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const ORIGIN = "https://freshcalendars.com";
-/** Years with studio printables: gen.ts draws the planning year and the four after it. */
-export const DATED_YEARS = 5;
-export function datedYears(today: Date): number[] {
-  const first = resolvePlanningYear(today);
-  return Array.from({ length: DATED_YEARS }, (_, i) => first + i);
-}
-export const monthYearPath = (year: number, month: number) => `/${monthNumberToSlug(month)}-${year}-calendar/`;
-export const yearPath = (year: number) => `/${year}-calendar/`;
 const isLeap = (y: number) => (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
 
-/** The page to link for a month of a year: the evergreen page while it shows that year, else the dated one. */
-export function monthHref(year: number, month: number, today: Date): string | null {
-  if (resolveAllMonthYears(today)[month] === year) return `/${monthNumberToSlug(month)}-calendars.html`;
-  return datedYears(today).includes(year) ? monthYearPath(year, month) : null;
-}
-export function yearHref(year: number, today: Date): string | null {
-  const planning = resolvePlanningYear(today);
-  if (year === planning) return "/printable-calendars.html";
-  if (year === planning + 1) return "/printable-yearly-calendar.html";
-  return datedYears(today).includes(year) ? yearPath(year) : null;
-}
+export { datedYears, monthHref, monthYearPath, yearHref, yearPath };
 
 const crumbs = (...rest: [string, string][]) => [{ name: "Home", url: `${ORIGIN}/` }, ...rest.map(([name, p]) => ({ name, url: `${ORIGIN}${p}` }))];
 const shell = (cls: string, crumb: { name: string; url: string }[], inner: string) => `<section class="concept-wrap tools-page dated-page ${cls}">${breadcrumbNavHtml(crumb)}${inner}</section>`;

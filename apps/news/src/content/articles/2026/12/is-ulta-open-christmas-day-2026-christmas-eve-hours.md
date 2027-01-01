@@ -1,12 +1,12 @@
 ---
-title: "Is Ulta Open on Christmas Day 2026? Not Announced; Returns to Jan. 31"
-description: "Ulta Beauty has not posted Dec. 24-26, 2026 hours. Returns for Nov. 1-Dec. 31 buys run to Jan. 31, 2027. Last year's Eve hours, a table and a card."
+title: "Is Ulta Open on New Year's Day 2027? Yes, 10 a.m. to 6 p.m."
+description: "Ulta is open 10 a.m. to 6 p.m. on Jan. 1, 2027, Today.com reported. Hours can vary by store; Christmas-week details and holiday returns are below."
 type: news
 publishedAt: "2026-12-05T14:41:00-05:00"
-updatedAt: "2026-12-22T02:48:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is ulta open on christmas day 2026", "ulta christmas eve hours 2026", "ulta hours dec 26 2026", "ulta holiday return policy 2026"]
+keywords: ["is ulta open on new year's day 2027", "ulta new year's day hours 2027", "is ulta open on christmas day 2026", "ulta christmas eve hours 2026", "ulta holiday return policy 2026"]
 assets:
   overlay: true
   kicker: "Ulta Beauty, Christmas 2026"
@@ -53,11 +53,13 @@ hero:
     author: "TaurusEmerald"
     authorUrl: "https://commons.wikimedia.org/wiki/User:TaurusEmerald"
 summary:
+  - "Today.com reported that Ulta will be open from 10 a.m. to 6 p.m. on New Year's Day, Friday, Jan. 1, 2027; hours can vary by store."
   - "Ulta Beauty has not posted store hours for Dec. 24, 25 or 26, 2026; none appeared on its pages on Dec. 5, 2026."
   - "Eligible Ulta Beauty purchases made Nov. 1 to Dec. 31, 2026 can be returned through Jan. 31, 2027, a Sunday, according to Ulta's returns page."
   - "For Christmas Eve 2025, Yahoo and Axios listed Ulta at 7 a.m. to 6 p.m.; no reliable source covers Christmas Day or Dec. 26, 2025."
-  - "Same Day Delivery cutoffs follow your local store's closing time, shown at checkout."
 faq:
+  - q: "Is Ulta open on New Year's Day 2027?"
+    a: "Yes. According to Today.com on Dec. 31, 2026, Ulta stores open at 10 a.m. and close at 6 p.m. on Jan. 1. Check your own store in the locator, since hours can differ."
   - q: "Is Ulta open on Christmas Day 2026?"
     a: "Ulta Beauty has not announced it. No Ulta page listed Dec. 25, 2026 hours on Dec. 5, 2026, and no reliable source covers Christmas Day 2025, so check your store page."
   - q: "What time does Ulta close on Christmas Eve 2026?"
@@ -67,6 +69,10 @@ faq:
   - q: "How long do I have to return Ulta holiday purchases?"
     a: "Eligible purchases made Nov. 1 to Dec. 31, 2026 can be returned through Jan. 31, 2027, according to Ulta's returns page."
 sources:
+  - title: "What Stores Are Open For New Year's 2027? See Holiday Hours"
+    url: "https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319"
+    publisher: "Today.com"
+    date: "2026-12-31"
   - title: "Ulta Beauty returns"
     url: "https://www.ulta.com/returns"
     publisher: "Ulta Beauty Guest Services"
@@ -106,6 +112,16 @@ downloads:
     pages: 1
 draft: false
 ---
+
+**Yes, Ulta is open on New Year's Day 2027: Today.com reported on Dec. 31, 2026 that stores will be open from 10 a.m. to 6 p.m. on Friday, Jan. 1, though hours can vary by store.**
+
+## Ulta Beauty New Year's Day 2027 hours
+
+| Day | Ulta hours, as reported by Today.com |
+|---|---|
+| Fri., Jan. 1, 2027, New Year's Day | 10 a.m. to 6 p.m. |
+
+Confirm your store's hours in the [Ulta store locator](https://www.ulta.com/stores) before you go.
 
 **Ulta Beauty has not announced its Christmas 2026 store hours: none for Dec. 24, 25 or 26 appeared on its pages on Dec. 5, 2026.** What it has posted is a return window: eligible purchases made Nov. 1 to Dec. 31, 2026 can be returned through Jan. 31, 2027, according to [Ulta's returns page](https://www.ulta.com/returns).
 

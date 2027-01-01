@@ -1,13 +1,13 @@
 ---
-title: "M&S New Year Opening Times 2027: 6 of 7 Stores Shut Jan. 1"
-description: "Marks & Spencer (M&S) lists six of seven stores checked as closed Jan. 1, 2027. Store table for Dec. 31 to Jan. 4 and a free printable."
+title: "Is M&S Open New Year's Day 2027? 6 of 7 Stores Checked Closed"
+description: "Six of seven Marks & Spencer (M&S) stores checked are closed Jan. 1, 2027. Dec. 31 closing times, Jan. 2 hours by store and a free printable."
 type: news
 publishedAt: "2026-12-28T06:50:00-05:00"
-updatedAt: "2026-12-28T06:50:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "London"
-keywords: ["m&s new year opening times", "m&s new year's day opening times 2027", "is m&s open on new year's day", "marks and spencer new year's eve opening hours"]
+keywords: ["is m&s open on new year's day", "marks and spencer new year opening times", "m&s opening times new year's day", "is m&s open on 2nd january", "m&s new year's eve closing time"]
 assets:
   overlay: true
   kicker: "M&S New Year hours, Jan. 1, 2027"
@@ -78,6 +78,10 @@ faq:
     a: "Yes. The Frankley M5 South Moto Simply Food page lists 8 a.m. to 10 p.m. Fish 4 News also reported opening hours for the Birmingham New Street station store."
   - q: "Is M&S in Scotland open on Jan. 4, 2027?"
     a: "The Glasgow Silverburn page lists 9 a.m. to 9 p.m. on Monday, Jan. 4, a substitute bank holiday in Scotland."
+  - q: "Is M&S Longbridge open on New Year's Day 2027?"
+    a: "No. The Longbridge, Birmingham, store page lists Jan. 1 as closed, with 8 a.m. to 6 p.m. on Dec. 31 and 8 a.m. to 8 p.m. on Jan. 2."
+  - q: "Is M&S open on 2nd January 2027?"
+    a: "All seven store pages checked list hours for Saturday, Jan. 2. Marble Arch lists 8 a.m. to 10 p.m. and Glasgow Silverburn 9 a.m. to 7 p.m."
 sources:
   - title: "M&S store page: Marble Arch, London"
     url: "https://www.marksandspencer.com/stores/marble-arch-0770"
@@ -153,7 +157,7 @@ downloads:
 draft: false
 ---
 
-**Six of seven Marks & Spencer (M&S) stores checked are closed on New Year's Day, Friday, Jan. 1, 2027, according to their own M&S store pages, read on Dec. 28, 2026.** The exception is the Simply Food shop at Moto's Frankley M5 South motorway services, which lists 8 a.m. to 10 p.m.
+**Six of seven Marks & Spencer (M&S) stores checked are closed on New Year's Day, Friday, Jan. 1, 2027, and those six close at 6 p.m. or 7 p.m. on New Year's Eve, Thursday, Dec. 31.** The hours come from each store's own M&S page, read on Dec. 28, 2026. The exception on Jan. 1 is the Simply Food shop at Moto's Frankley M5 South motorway services, which lists 8 a.m. to 10 p.m.
 
 ## M&S New Year hours at seven stores, Dec. 31 to Jan. 4
 
@@ -169,13 +173,13 @@ draft: false
 
 The six closed stores cover London, York, Birmingham, Scotland, Northern Ireland and Wales. A [free printable](#print-the-m-s-new-year-hours-sheet) carries the same seven rows.
 
-## New Year's Eve closing times at M&S
+## What time M&S closes on New Year's Eve 2026
 
 Thursday, Dec. 31 has no single closing time in these listings. Marble Arch and Belfast list 7 p.m. York, Longbridge, Glasgow Silverburn and Cardiff Queen Street list 6 p.m. All six open at 8 a.m. Frankley's motorway store runs 9 a.m. to 8 p.m.
 
 No national M&S statement on 2026-27 New Year hours was found on its newsroom or help pages, so the branch page is the thing to go by.
 
-## Saturday, Jan. 2 and Scotland's Jan. 4 holiday
+## M&S opening times on 2nd January 2027 and Scotland's Jan. 4 holiday
 
 All seven stores list opening hours on Jan. 2. Among the six that close on Jan. 1, Marble Arch has the longest Saturday, 8 a.m. to 10 p.m., and Glasgow Silverburn opens latest, at 9 a.m.
 

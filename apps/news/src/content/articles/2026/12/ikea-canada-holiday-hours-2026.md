@@ -1,12 +1,12 @@
 ---
-title: "IKEA Canada Holiday Hours 2026: All 16 Stores Closed Christmas Day"
-description: "All 16 IKEA Canada store pages list Christmas Day closed. Hours for Dec. 24, 26, 31 and Jan. 1, store by store in one table, plus a printable."
+title: "Is IKEA Canada Open New Year's Day 2027? Only Calgary, Edmonton"
+description: "IKEA Canada on Jan. 1, 2027: Calgary and Edmonton list 10 a.m. to 6 p.m., the other 14 stores list closed. Christmas-week hours for all 16 are below."
 type: news
 publishedAt: "2026-12-06T19:20:00-05:00"
-updatedAt: "2026-12-22T23:29:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
-keywords: ["ikea holiday hours 2026 canada", "is ikea open on boxing day 2026", "ikea christmas eve hours canada", "ikea new year's day hours"]
+keywords: ["is ikea canada open new year's day", "ikea holiday hours 2026 canada", "is ikea open on boxing day 2026", "ikea christmas eve hours canada"]
 dateline: "Toronto"
 assets:
   overlay: true
@@ -115,7 +115,7 @@ sources:
   - title: "IKEA North York store opening hours"
     url: "https://www.ikea.com/ca/en/stores/north-york/"
     publisher: "IKEA Canada"
-    date: "2026-12-22"
+    date: "2026-12-31"
   - title: "IKEA Etobicoke store opening hours"
     url: "https://www.ikea.com/ca/en/stores/etobicoke/"
     publisher: "IKEA Canada"
@@ -123,11 +123,11 @@ sources:
   - title: "IKEA Toronto Downtown store opening hours"
     url: "https://www.ikea.com/ca/en/stores/toronto-downtown/"
     publisher: "IKEA Canada"
-    date: "2026-12-22"
+    date: "2026-12-31"
   - title: "IKEA Vaughan store opening hours"
     url: "https://www.ikea.com/ca/en/stores/vaughan/"
     publisher: "IKEA Canada"
-    date: "2026-12-22"
+    date: "2026-12-31"
   - title: "IKEA Burlington store opening hours"
     url: "https://www.ikea.com/ca/en/stores/burlington/"
     publisher: "IKEA Canada"
@@ -143,7 +143,7 @@ sources:
   - title: "IKEA Boucherville store opening hours"
     url: "https://www.ikea.com/ca/en/stores/boucherville/"
     publisher: "IKEA Canada"
-    date: "2026-12-22"
+    date: "2026-12-31"
   - title: "IKEA Montreal store opening hours"
     url: "https://www.ikea.com/ca/en/stores/montreal/"
     publisher: "IKEA Canada"
@@ -163,11 +163,11 @@ sources:
   - title: "IKEA Calgary store opening hours"
     url: "https://www.ikea.com/ca/en/stores/calgary/"
     publisher: "IKEA Canada"
-    date: "2026-12-22"
+    date: "2026-12-31"
   - title: "IKEA Edmonton store opening hours"
     url: "https://www.ikea.com/ca/en/stores/edmonton/"
     publisher: "IKEA Canada"
-    date: "2026-12-22"
+    date: "2026-12-31"
   - title: "IKEA Coquitlam store opening hours"
     url: "https://www.ikea.com/ca/en/stores/coquitlam/"
     publisher: "IKEA Canada"
@@ -204,7 +204,9 @@ downloads:
 draft: false
 ---
 
-**All 16 IKEA stores in Canada list Christmas Day (Friday, Dec. 25, 2026) as closed, according to each store's own page on ikea.com/ca, read on Dec. 22, 2026.** IKEA Canada says it has [16 stores across the country](https://www.ikea.com/ca/en/customer-service/knowledge/articles/5fegef48-eb52-4f8c-g4bf-0492bbce3g4e.html), and each one posts its own holiday hours, so the table below reads all 16. Times are local to each store.
+**IKEA Canada's Calgary and Edmonton stores are open from 10 a.m. to 6 p.m. on New Year's Day (Friday, Jan. 1, 2027), and the other 14 stores list closed, according to each store's own page on ikea.com/ca.** All 16 pages were read on Dec. 22, 2026. On Dec. 31, the Calgary and Edmonton pages still showed those hours, and North York, Vaughan, Toronto Downtown and Boucherville still listed Jan. 1 as closed. All 16 stores also listed Christmas Day (Friday, Dec. 25) as closed.
+
+IKEA Canada says it has [16 stores across the country](https://www.ikea.com/ca/en/customer-service/knowledge/articles/5fegef48-eb52-4f8c-g4bf-0492bbce3g4e.html), and each one posts its own holiday hours, so the table below reads all 16. Times are local to each store.
 
 ## IKEA Canada store hours, Dec. 24 to Jan. 1
 

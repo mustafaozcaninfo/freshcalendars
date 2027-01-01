@@ -1,9 +1,9 @@
 ---
-title: "Westfield London Christmas Opening Hours 2026: Boxing Day From 8am"
+title: "Is Westfield London Open New Year's Day 2027? Yes, 12pm to 9pm"
 description: "Westfield London opens 8am to 10pm on Boxing Day, Sat., Dec. 26, 2026 and shuts Dec. 25. Day-by-day table to Jan. 1, Stratford's John Lewis, printable."
 type: news
 publishedAt: "2026-12-06T12:48:00-05:00"
-updatedAt: "2026-12-27T13:23:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["westfield london christmas opening hours 2026", "westfield boxing day opening times 2026", "westfield london new year's day opening hours", "westfield stratford christmas opening hours"]
@@ -136,7 +136,7 @@ downloads:
 draft: false
 ---
 
-**Westfield London in Shepherd's Bush opens from 8am to 10pm on Boxing Day, Saturday, Dec. 26, 2026, and is closed on Christmas Day, Friday, Dec. 25, according to its official Christmas and New Year opening hours page.** The table below runs day by day from Monday, Dec. 21 to Friday, Jan. 1, 2027, adds the bank holidays from GOV.UK, and a free printable card holds the same hours.
+**Westfield London is open from 12pm to 9pm on New Year's Day, Friday, Jan. 1, 2027, according to Westfield's official Christmas and New Year opening hours page for the Shepherd's Bush centre.** On New Year's Eve, Thursday, Dec. 31, its hours are 10am to 6pm, and individual shops, restaurants and venues may differ. Over Christmas, the centre listed Friday, Dec. 25 as closed and 8am to 10pm for Boxing Day, Saturday, Dec. 26.
 
 ## Westfield London opening hours, Dec. 21 to Jan. 1
 

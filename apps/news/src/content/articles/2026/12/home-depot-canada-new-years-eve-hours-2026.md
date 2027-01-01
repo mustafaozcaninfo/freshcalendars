@@ -1,13 +1,13 @@
 ---
-title: "Home Depot Canada New Year's Eve Hours: Stores Close 5 p.m. Dec. 31"
-description: "Six Home Depot Canada stores checked in five provinces close 5 p.m. on New Year's Eve, Dec. 31. Jan. 1 hours not yet posted. Free printable."
+title: "Home Depot Hours New Year's Eve, Canada: 6 Stores Close 5 p.m."
+description: "At six Home Depot Canada stores checked, New Year's Eve closing time is 5 p.m. Dec. 31. Opening times by store, New Year's Day status, free printable."
 type: news
 publishedAt: "2026-12-29T18:53:00-05:00"
-updatedAt: "2026-12-29T18:53:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 dateline: "Toronto"
-keywords: ["home depot canada new year's eve hours", "is home depot open on new year's day canada", "home depot hours december 31 canada", "home depot canada holiday hours"]
+keywords: ["home depot hours new year's eve", "home depot new year's eve hours canada", "home depot new years hours", "home depot new year's day hours canada", "home depot canada holiday hours"]
 assets:
   overlay: true
   kicker: "Home Depot Canada, New Year's Eve 2026"
@@ -136,9 +136,9 @@ downloads:
 draft: false
 ---
 
-**Home Depot Canada stores checked close at 5 p.m. on New Year's Eve, Thursday, Dec. 31, 2026, according to their own pages on the company's store finder, read Dec. 29, 2026.** Five of the six open at 7 a.m.; Laval opens at 8 a.m. Hours for Friday, Jan. 1 are not yet posted.
+**On New Year's Eve, Thursday, Dec. 31, 2026, the six Home Depot Canada stores checked close at 5 p.m., according to their own pages on the company's store finder, read Dec. 29, 2026.** Five of the six open at 7 a.m.; Laval opens at 8 a.m. Hours for Friday, Jan. 1 are not yet posted.
 
-## Home Depot Canada hours on Dec. 31 at six stores
+## Home Depot New Year's Eve hours in Canada: closing time at six stores
 
 | Store | Province | Thu., Dec. 31 | Fri., Jan. 1 |
 |---|---|---|---|
@@ -151,7 +151,7 @@ draft: false
 
 Each store page shows the line "December 31 (New Year's Eve)" under "Upcoming Holiday Hours". A [free printable](#print-the-home-depot-canada-new-years-eve-sheet) has the same six rows.
 
-## Home Depot Canada on New Year's Day 2027
+## Home Depot New Year's Day hours in Canada for 2027
 
 None of the six store pages showed hours for Jan. 1 or Jan. 2, 2027 when read on Dec. 29. The company's [Holiday Store Hours page](https://www.homedepot.ca/en/home/holiday-store-hours.html) says: "The Home Depot Canada stores will have modified store hours for the following holidays:". New Year's Eve and New Year's Day are both on that list. The page asks shoppers to check back a few days before a holiday or to use the Store Finder.
 

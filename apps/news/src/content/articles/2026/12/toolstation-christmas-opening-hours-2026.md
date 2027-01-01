@@ -1,12 +1,12 @@
 ---
-title: "Toolstation Christmas Hours 2026: Boxing Day Closed, Dec. 28 8am-5pm"
-description: "Toolstation stores are closed Dec. 25, Dec. 26 and Jan. 1, open 7am-4pm Dec. 24 and 31, and 8am-5pm Mon., Dec. 28. Day-by-day hours to print."
+title: "Is Toolstation Open New Year's Day 2027? No, Closed Jan. 1"
+description: "No, Toolstation lists stores as closed on Fri., Jan. 1, 2027, with standard opening on Sat., Jan. 2. Christmas-week store hours are below."
 type: news
 publishedAt: "2026-12-10T12:50:00-05:00"
-updatedAt: "2026-12-25T03:05:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
-keywords: ["toolstation christmas opening times 2026", "toolstation opening hours boxing day 2026", "is toolstation open on new year's day", "toolstation christmas eve hours"]
+keywords: ["is toolstation open new year's day", "toolstation new year's day 2027 opening times", "toolstation christmas opening times 2026", "toolstation opening hours boxing day 2026", "toolstation christmas eve hours"]
 dateline: "London"
 assets:
   overlay: true
@@ -65,19 +65,23 @@ hero:
     author: "Andy Li"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Onthewings"
 summary:
-  - "Toolstation's Christmas page, read Dec. 25, 2026, now posts 2026 Christmas and New Year store hours and delivery times."
+  - "Toolstation lists stores as closed on New Year's Day, Fri., Jan. 1, 2027, with standard opening on Sat., Jan. 2."
   - "Stores are closed on Fri., Dec. 25, Sat., Dec. 26 and Fri., Jan. 1, 2027, and open 7am to 4pm on Thu., Dec. 24 and Thu., Dec. 31."
   - "On Mon., Dec. 28, the bank holiday, stores open 8am to 5pm; Sun., Dec. 27 and Sat., Jan. 2 are standard opening."
 faq:
   - q: "Is Toolstation open on Boxing Day 2026?"
     a: "No. Toolstation's Christmas page lists stores as closed on Saturday, Dec. 26, 2026. On Monday, Dec. 28, the bank holiday, stores open 8am to 5pm."
-  - q: "Is Toolstation open on New Year's Day?"
-    a: "No. Toolstation's page lists stores as closed on Friday, Jan. 1, 2027. On Saturday, Jan. 2 it lists standard opening."
+  - q: "Is Toolstation open on New Year's Day 2027?"
+    a: "No. Toolstation's holiday page shows stores and the contact centre as closed on Friday, Jan. 1, 2027. Orders can be placed at any time, with standard delivery and next-day collection on Monday, Jan. 4."
   - q: "What time does Toolstation close on Christmas Eve?"
     a: "Stores were open 7am to 4pm on Thursday, Dec. 24, 2026, per Toolstation's Christmas page. New Year's Eve, Thursday, Dec. 31, is also 7am to 4pm."
   - q: "Do all Toolstation stores keep the posted Christmas hours?"
     a: "No. Toolstation says some stores may have standard or Christmas opening hours that differ from its table, and stores in Wickes sites have individual times."
 sources:
+  - title: "Toolstation holiday opening and delivery times, Christmas and New Year 2026"
+    url: "https://www.toolstation.com/news/article/christmas-opening-and-delivery-times-2022"
+    publisher: "Toolstation"
+    date: "2026-12-31"
   - title: "Christmas & New Year 2026 Opening & Delivery Times | Toolstation"
     url: "https://www.toolstation.com/christmas-new-year-opening-hours-delivery-times"
     publisher: "Toolstation"
@@ -114,9 +118,21 @@ downloads:
 draft: false
 ---
 
-**Toolstation, the tool retailer owned by Travis Perkins plc, lists 2026 Christmas and New Year store hours on its Christmas page, read Dec. 25, 2026: closed Dec. 25, Dec. 26 and Jan. 1, open 8am to 5pm on Mon., Dec. 28.** The page is titled "Christmas and New Year 2026 Opening Hours and Delivery Times". Christmas Eve and New Year's Eve are 7am to 4pm.
+**Toolstation stores are closed on New Year's Day, Friday, Jan. 1, 2027, according to Toolstation's own holiday opening and delivery times page.**
+
+## Toolstation New Year's Day 2027 opening times
+
+| Date | Store hours | Contact centre |
+|---|---|---|
+| Thursday, Dec. 31, 2026 | 7am to 4pm | 09:00 to 17:00 |
+| Friday, Jan. 1, 2027 | Closed | Closed |
+| Saturday, Jan. 2, 2027 | Standard opening | Closed |
+
+The times are from [Toolstation's holiday page](https://www.toolstation.com/news/article/christmas-opening-and-delivery-times-2022). Orders can be placed at any time on all three days, with standard delivery and next-day collection on Monday, Jan. 4, 2027. Toolstation says "some stores may have standard or Christmas opening hours that differ to our times listed above", and stores in Wickes sites have individual times.
 
 ## Toolstation Christmas hours, day by day
+
+Toolstation, the tool retailer owned by Travis Perkins plc, lists 2026 Christmas and New Year store hours on its Christmas page, read Dec. 25, 2026: closed Dec. 25, Dec. 26 and Jan. 1, open 8am to 5pm on Mon., Dec. 28. The page is titled "Christmas and New Year 2026 Opening Hours and Delivery Times". Christmas Eve and New Year's Eve are 7am to 4pm.
 
 The hours below are from [Toolstation's Christmas page](https://www.toolstation.com/christmas-new-year-opening-hours-delivery-times). Weekdays are computed.
 

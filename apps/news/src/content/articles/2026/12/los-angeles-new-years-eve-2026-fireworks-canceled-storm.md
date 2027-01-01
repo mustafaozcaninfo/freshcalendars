@@ -3,6 +3,7 @@ title: "Los Angeles New Year's Eve 2026 Fireworks: Marina del Rey Canceled"
 description: "Los Angeles New Year's Eve 2026: Marina del Rey fireworks and the Grand Park countdown are canceled for weather. Long Beach ticket prices and listing."
 type: news
 publishedAt: "2026-12-31T00:42:00-05:00"
+updatedAt: "2026-12-31T19:22:00-05:00"
 authors: [christina-gerland]
 category: holidays
 keywords: ["los angeles new year's eve 2026 fireworks time", "marina del rey new year's eve fireworks canceled", "grand park new year's eve 2026", "long beach new year's eve fireworks 2026"]
@@ -19,15 +20,15 @@ assets:
       - ["Canceled", "Marina del Rey show"]
       - ["Canceled", "Grand Park countdown"]
       - ["Midnight", "Queen Mary listing"]
-      - ["8 a.m. Jan. 1", "Rose Parade, per CBS"]
+      - ["8 a.m. Jan. 2", "Rose Parade, new date"]
   printable:
     kit: holiday-planner
     slug: los-angeles-new-years-eve-2026-event-status
     group: new-years-2026
     title: "Los Angeles New Year's Eve 2026: Event Status"
     subtitle: "Canceled events and open questions for Thursday, Dec. 31"
-    note: "Source: Los Angeles County Department of Beaches and Harbors; Grand Park; The Queen Mary; CBS News Los Angeles."
-    description: "A one-page status sheet for New Year's Eve 2026 in Los Angeles County: two canceled events and two items not yet confirmed."
+    note: "Source: Los Angeles County Department of Beaches and Harbors; Grand Park; The Queen Mary; CBS News Los Angeles; Tournament of Roses."
+    description: "A one-page status sheet for New Year's Eve 2026 in Los Angeles County: two canceled events, the Rose Parade's new date and one item not yet confirmed."
     alt: "Printable status sheet for Los Angeles New Year's Eve 2026 fireworks and countdown events"
     data:
       holiday:
@@ -38,9 +39,9 @@ assets:
       status:
         - { name: "Marina del Rey fireworks", status: closed, detail: "Canceled: Fireworks & Glow Party, Burton Chace Park", src: "https://beaches.lacounty.gov/burton-chace-park/", quote: "CANCELED: MARINA DEL REY NEW YEAR'S EVE FIREWORKS & GLOW PARTY" }
         - { name: "Grand Park countdown", status: closed, detail: "Canceled: no midnight countdown on-site", src: "https://www.grandparkla.org/nyela", quote: "There will be no live music, programming, or midnight countdown on-site." }
+        - { name: "Rose Parade, Saturday, Jan. 2", status: open, detail: "New date: 8 a.m. PT, moved from Friday, Jan. 1", src: "https://tournamentofroses.com/weather-updates/", quote: "the 2027 Rose Parade® will take place on Saturday, January 2, at 8 a.m. PST." }
       unconfirmed:
         - { label: "Queen Mary midnight fireworks", why: "Listed on its page; no official weather statement found" }
-        - { label: "Rose Parade", why: "CBS: 8 a.m. Friday, Jan. 1; storm decision not confirmed" }
 hero:
   src: ../../../../assets/news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/los-angeles-new-years-eve-2026-fireworks-canceled-storm.jpg
   alt: "Marina del Rey Fireworks Canceled: a list card with Canceled Marina del Rey show, Canceled Grand Park countdown, Midnight Queen Mary listing"
@@ -49,7 +50,7 @@ hero:
 downloads:
   - group: "Los Angeles New Year's Eve 2026 printables"
     title: "Los Angeles New Year's Eve 2026: Event Status"
-    description: "A one-page status sheet for New Year's Eve 2026 in Los Angeles County: two canceled events and two items not yet confirmed."
+    description: "A one-page status sheet for New Year's Eve 2026 in Los Angeles County: two canceled events, the Rose Parade's new date and one item not yet confirmed."
     preview: ../../../../assets/news/new-years-2026/los-angeles-new-years-eve-2026-event-status.png
     alt: "Printable status sheet for Los Angeles New Year's Eve 2026 fireworks and countdown events"
     pdf: "/news/downloads/new-years-2026/los-angeles-new-years-eve-2026-event-status.pdf"
@@ -78,6 +79,10 @@ sources:
   - title: "New Year's Eve Celebrations in Long Beach"
     url: "https://www.queenmary.com/new-years-eve-celebrations.htm"
     publisher: "The Queen Mary"
+  - title: "Weather Updates"
+    url: "https://tournamentofroses.com/weather-updates/"
+    publisher: "Tournament of Roses"
+    date: "2026-12-31"
 internalLinks:
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
@@ -115,10 +120,10 @@ The page gave no hours and carried no weather notice when read on Dec. 31. No of
 
 [CBS News Los Angeles](https://www.cbsnews.com/losangeles/news/significant-southern-california-atmospheric-river-storm-new-years-iconic-events-limbo/) reported on Dec. 30 that a "significant" atmospheric river was expected to peak Thursday evening into early Friday, with 5.22 inches of rain projected for Long Beach. Those forecast details come from one newsroom and are not confirmed by an official page.
 
-The same report put the Rose Parade at 8 a.m. on Friday, Jan. 1, 2027, and said a final decision on the weather was expected by Wednesday, Dec. 30. The outcome is not confirmed. For Friday's broadcasts, see the [New Year's Day TV schedule](/news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/).
+The Rose Parade has moved off Friday, Jan. 1. The [Tournament of Roses](https://tournamentofroses.com/weather-updates/) announced on Dec. 31 that the 2027 parade will take place on Saturday, Jan. 2, at 8 a.m. PST (11 a.m. ET). Closures and TV are in the [Rose Parade weather status](/news/is-the-rose-parade-canceled-2027-rain-status/). For Friday's broadcasts, see the [New Year's Day TV schedule](/news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/).
 
 ## Midnight on television
 
 Anyone staying in can check the hosts and hours for [New Year's Rockin' Eve on ABC](/news/new-years-rockin-eve-2027-time-hosts-abc-disney-plus/). Midnight Pacific time arrives at 3 a.m. Eastern. Shows elsewhere are in the list of [New Year's Eve fireworks times in large U.S. cities](/news/new-years-eve-fireworks-2026-times-by-city/). Dates around the holiday are on the pages for [New Year's Eve](/when-is/new-years-eve/) and [New Year's Day](/when-is/new-years-day/), and on the [January 2027 printable calendar](/january-calendars.html).
 
-A free one-page printable covers the Marina del Rey fireworks, Grand Park countdown, the Queen Mary midnight fireworks and the Rose Parade, with the two canceled events marked "Closed" and columns headed "Status", "Place or service" and "Detail".
+A free one-page printable covers the Marina del Rey fireworks, Grand Park countdown, the Queen Mary midnight fireworks and the Rose Parade's new Jan. 2 date, with the two canceled events marked "Closed" and columns headed "Status", "Place or service" and "Detail".

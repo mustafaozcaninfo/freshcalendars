@@ -1,9 +1,9 @@
 ---
-title: "Trafford Centre Christmas Opening Hours 2026: New Year's Eve 9am-5pm"
+title: "Is Trafford Centre Open New Year's Day 2027? Yes, 12pm to 6pm"
 description: "Trafford Centre hours: New Year's Eve 9am-5pm, New Year's Day 12pm-6pm, Jan. 2 10am-9pm. Dec. 29 to Jan. 4 table and a free printable."
 type: news
 publishedAt: "2026-12-06T12:48:00-05:00"
-updatedAt: "2026-12-29T03:24:49-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [christina-gerland]
 category: uk-canada
 keywords: ["trafford centre christmas opening hours 2026", "trafford centre boxing day opening times", "trafford centre new year's day opening hours", "trafford centre late night shopping christmas 2026"]
@@ -122,7 +122,7 @@ downloads:
 draft: false
 ---
 
-**The Trafford Centre in Manchester opens 9am to 5pm on New Year's Eve, Thursday, Dec. 31, 2026, according to its [Plan Your Visit page](https://traffordcentre.co.uk/plan-my-visit).** New Year's Day is 12pm to 6pm and Saturday, Jan. 2 is 10am to 9pm.
+**The Trafford Centre in Manchester is open on New Year's Day, Friday, Jan. 1, 2027, from 12pm to 6pm, according to the Trafford Centre's [Plan Your Visit page](https://traffordcentre.co.uk/plan-my-visit).** New Year's Eve, Thursday, Dec. 31, 2026, is 9am to 5pm, and Saturday, Jan. 2 is 10am to 9pm.
 
 ## Trafford Centre opening times, Dec. 29, 2026 to Jan. 4, 2027
 

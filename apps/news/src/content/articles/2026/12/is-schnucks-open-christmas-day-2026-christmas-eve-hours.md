@@ -1,12 +1,12 @@
 ---
-title: "Is Schnucks Open on Christmas Day 2026? Closed Last Year"
-description: "Schnucks has not posted 2026 holiday hours. In 2025 it closed Dec. 25 and closed at 5:30 p.m. Dec. 24. Five-day table and a printable hours card."
+title: "Is Schnucks Open on New Year's Day 2027? Yes, 9 a.m. to 10 p.m."
+description: "Schnucks lists Friday, Jan. 1, 2027 hours of 9 a.m. to 10 p.m. at its Webster Groves store. Jan. 2 is not posted. Christmas-week 2025 hours are below."
 type: news
 publishedAt: "2026-12-03T21:40:00-05:00"
-updatedAt: "2026-12-03T21:40:00-05:00"
+updatedAt: "2026-12-31T15:33:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
-keywords: ["is schnucks open on christmas day 2026", "schnucks christmas eve hours 2026", "schnucks new year's day hours", "schnucks holiday hours"]
+keywords: ["is schnucks open new year's day", "is schnucks open on christmas day 2026", "schnucks christmas eve hours 2026", "schnucks new year's day hours", "schnucks holiday hours"]
 assets:
   overlay: true
   kicker: "Schnucks, Christmas 2026"
@@ -59,17 +59,17 @@ hero:
     author: "Mike Kalasnik from Fort Mill, USA"
     authorUrl: "https://www.flickr.com/people/10542402@N06"
 summary:
-  - "Schnucks had not posted Christmas 2026 hours as of Dec. 3, 2026, so Dec. 24, 25, 26 and 31 and Jan. 1 are not yet announced."
+  - "Schnucks' Webster Groves store page lists 9 a.m. to 10 p.m. for Friday, Jan. 1, 2027, and 6 a.m. to 8 p.m. for Thursday, Dec. 31, 2026."
   - "In its Dec. 10, 2025 notice, Schnucks said stores closed at 5:30 p.m. on Christmas Eve and were closed on Christmas Day."
-  - "For 2025 the company also listed an 8 p.m. close on New Year's Eve and a 9 a.m. open on New Year's Day."
+  - "For Dec. 31, 2025, the company listed an 8 p.m. close, and for Jan. 1, 2026, a 9 a.m. open."
   - "Schnucks said it operated 113 stores in Missouri, Illinois and Indiana in Dec. 2025."
 faq:
   - q: "Is Schnucks open on Christmas Day 2026?"
     a: "Not announced. Schnucks' own 2025 notice listed Dec. 25 as closed, which is last year's schedule, not a 2026 confirmation."
   - q: "What time does Schnucks close on Christmas Eve 2026?"
     a: "No 2026 time is posted. In 2025, Schnucks said stores would close at 5:30 p.m. on Christmas Eve."
-  - q: "What are Schnucks' New Year's Day hours?"
-    a: "No 2026 hours are posted. For 2025, Schnucks listed an open time of 9 a.m. on Jan. 1."
+  - q: "Is Schnucks open on New Year's Day 2027?"
+    a: "Yes. The official Webster Groves store page lists 9 a.m. to 10 p.m. on Friday, Jan. 1, 2027, and the Belleville News-Democrat reported the same hours for the Belleville store. Check your own store's listing."
   - q: "Does the Schnucks pharmacy have holiday hours?"
     a: "No pharmacy holiday hours were published for 2025 or 2026 in the sources read for this story."
 sources:
@@ -84,6 +84,16 @@ sources:
   - title: "Schnucks store locations"
     url: "https://schnucks.com/locations"
     publisher: "Schnucks Markets"
+  - title: "Schnucks Webster Groves - Grocery Store in St. Louis, MO"
+    url: "https://schnucks.com/locations/mo-st-louis-136"
+    publisher: "Schnucks Markets"
+  - title: "Schnucks homepage holiday notice"
+    url: "https://schnucks.com/"
+    publisher: "Schnucks Markets"
+  - title: "Christmas Eve & Christmas Day grocery store hours in Belleville and metro-east"
+    url: "https://www.yahoo.com/news/articles/christmas-eve-christmas-day-grocery-105100163.html"
+    publisher: "Belleville News-Democrat (on Yahoo)"
+    date: "2026-12-23"
 internalLinks:
   - href: "/when-is/christmas-eve/"
     label: "When is Christmas Eve?"
@@ -104,6 +114,18 @@ downloads:
 draft: false
 ---
 
+**Schnucks is open on New Year's Day, Friday, Jan. 1, 2027, from 9 a.m. to 10 p.m. at its Webster Groves store, according to the official Schnucks store page.**
+
+## Schnucks New Year's Day 2027 hours
+
+| Date | Schnucks Webster Groves hours |
+|---|---|
+| Thursday, Dec. 31, 2026 | 6 a.m. to 8 p.m. |
+| Friday, Jan. 1, 2027 | 9 a.m. to 10 p.m. |
+| Saturday, Jan. 2, 2027 | Not posted |
+
+The Belleville News-Democrat reported the same Dec. 31 and Jan. 1 hours for the store at 800 Carlyle Ave. in Belleville. The Schnucks home page also says all stores open at 9 a.m. on New Year's Day, in a notice that gives no year. Store listings can differ, so check the page for your store on the [Schnucks store locator](https://schnucks.com/locations).
+
 **Schnucks had not posted its 2026 holiday hours as of Dec. 3, 2026; in its own Dec. 10, 2025 notice, the St. Louis-based grocer said stores were closed on Christmas Day and closed at 5:30 p.m. on Christmas Eve.** Those are 2025 hours, not a 2026 schedule.
 
 ## Schnucks Christmas and New Year's hours, 2026 and 2025
@@ -113,8 +135,8 @@ draft: false
 | Thu., Dec. 24, Christmas Eve | Not yet announced | Wed., Dec. 24: close at 5:30 p.m. |
 | Fri., Dec. 25, Christmas Day | Not yet announced | Thu., Dec. 25: closed |
 | Sat., Dec. 26 | Not yet announced | Fri., Dec. 26: open at normal time |
-| Thu., Dec. 31, New Year's Eve | Not yet announced | Wed., Dec. 31: close at 8 p.m. |
-| Fri., Jan. 1, 2027, New Year's Day | Not yet announced | Thu., Jan. 1: open at 9 a.m. |
+| Thu., Dec. 31, New Year's Eve | 6 a.m. to 8 p.m. (Webster Groves) | Wed., Dec. 31: close at 8 p.m. |
+| Fri., Jan. 1, 2027, New Year's Day | 9 a.m. to 10 p.m. (Webster Groves) | Thu., Jan. 1: open at 9 a.m. |
 
 Times are local. The 2025 column is Schnucks' own list, and the weekdays moved a day later in 2026 because Christmas Day fell on a Thursday in 2025 and falls on a Friday in 2026. The date pages cover [Christmas Eve](/when-is/christmas-eve/) and [Christmas Day](/when-is/christmas-day/).
 
@@ -128,7 +150,7 @@ No 2026 time is posted for Thursday, Dec. 24. For 2025, Schnucks wrote: "Wednesd
 
 ## Schnucks New Year's Eve and New Year's Day hours
 
-Dec. 31, 2026 is a Thursday and Jan. 1, 2027 a Friday. For 2025, Schnucks listed "Wednesday, December 31 - Close at 8 p.m. (New Year's Eve)" and "Thursday, January 1 - Open at 9 a.m. (New Year's Day)." No 2026 times are posted.
+Dec. 31, 2026 is a Thursday and Jan. 1, 2027 a Friday. For 2025, Schnucks listed "Wednesday, December 31 - Close at 8 p.m. (New Year's Eve)" and "Thursday, January 1 - Open at 9 a.m. (New Year's Day)." The Webster Groves store page now lists 6 a.m. to 8 p.m. for Dec. 31 and 9 a.m. to 10 p.m. for Jan. 1.
 
 ## How do Schnucks' 2025 days line up with 2026?
 
@@ -150,9 +172,9 @@ The Dec. 10, 2025 release said: "Schnucks operates 113 stores, serving customers
 - Christmas Eve closing time
 - Christmas Day status
 - Saturday, Dec. 26 hours
-- New Year's Eve and New Year's Day hours
+- Saturday, Jan. 2, 2027 hours
 - Pharmacy holiday hours
 
 ## Print the Schnucks Christmas hours card
 
-The free printable puts the five dates, Schnucks' 2025 hours and a "My store" column on one US Letter page. Mark the dates on the [December 2026 printable calendar](/december-calendars.html). Other chains are in the [Hy-Vee Christmas hours story](/news/is-hy-vee-open-christmas-day-2026-christmas-eve-hours/), the [grocery stores open on Christmas 2026 list](/news/grocery-stores-open-christmas-day-2026-by-chain/) and the [Christmas store hours 2026 roundup](/news/christmas-eve-christmas-day-2026-store-hours/).
+The free printable, made on Dec. 3, 2026, puts the five dates, Schnucks' 2025 hours and a "My store" column on one US Letter page. Mark the dates on the [December 2026 printable calendar](/december-calendars.html). Other chains are in the [Hy-Vee Christmas hours story](/news/is-hy-vee-open-christmas-day-2026-christmas-eve-hours/), the [grocery stores open on Christmas 2026 list](/news/grocery-stores-open-christmas-day-2026-by-chain/) and the [Christmas store hours 2026 roundup](/news/christmas-eve-christmas-day-2026-store-hours/).

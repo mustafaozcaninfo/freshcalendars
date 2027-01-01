@@ -117,7 +117,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/canada-holidays/"
     label: "Canada holidays calendar"
-related: [whats-open-christmas-boxing-day-2026-canada-by-province, whats-open-new-years-day-2027-canada-by-province, christmas-new-year-trash-pickup-2026-by-city]
+related: [whats-open-christmas-boxing-day-2026-canada-by-province, whats-open-new-years-day-2027-canada-by-province, canada-christmas-tree-pickup-2027-by-city]
 draft: false
 assets:
   overlay: true
@@ -190,7 +190,7 @@ assets:
         - { label: "Vancouver, Edmonton, Winnipeg, Hamilton, Halifax, Laval, Gatineau, Barrie, Richmond Hill, London, Windsor, Durham Region, York Region", why: "No holiday garbage schedule posted or readable on Dec. 29, 2026" }
 ---
 
-**Toronto has no collection on New Year's Day, Friday, Jan. 1, 2027, and Friday routes move to Saturday, Jan. 2, according to the City of Toronto.** Saskatoon, Markham, Surrey and downtown Waterloo also collect on Saturday, Jan. 2, and Ottawa picks up the following day. Calgary moves Jan. 1 routes to Monday, Jan. 4, Quebec City resumes that Monday, Regina runs regular service and Peel Region has no changes, according to official pages read between Dec. 15 and Dec. 29, 2026.
+**Toronto has no collection on New Year's Day, Friday, Jan. 1, 2027, and Friday routes move to Saturday, Jan. 2, according to the City of Toronto.** Saskatoon, Markham, Surrey and downtown Waterloo also collect on Saturday, Jan. 2, and Ottawa picks up the following day. Calgary moves Jan. 1 routes to Monday, Jan. 4, Quebec City resumes that Monday, Regina runs regular service and Peel Region has no changes, according to official pages read between Dec. 15 and Dec. 29, 2026. For the tree, see [Christmas tree pickup 2027 in Canada](/news/canada-christmas-tree-pickup-2027-by-city/).
 
 ## Christmas and New Year's garbage rules in 14 Canadian cities
 

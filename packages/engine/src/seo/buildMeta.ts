@@ -14,7 +14,7 @@ import {
   type HolidayLocale,
 } from "../holidays/rules.js";
 import { monthNumberToName, monthSlugToNumber, type MonthSlug } from "../months.js";
-import { resolveMonthYear } from "../resolve.js";
+import { resolveFeaturedMonth, resolveMonthYear, resolvePlanningYear } from "../resolve.js";
 import {
   BLANK_VARIANT_IDS,
   BLANK_VARIANT_META,
@@ -268,7 +268,7 @@ export function buildMetaForEntry(
   const today = opts.today ?? new Date();
 
   if (entry.kind === "home") {
-    const curM = today.getMonth() + 1;
+    const curM = resolveFeaturedMonth(today).month;
     const curName = monthNumberToName(curM);
     return baseMeta({
       pageId: entry.pageId,
@@ -948,14 +948,14 @@ export function buildMetaForEntry(
     advertising: `Ads pay for ${SITE_NAME}, so the calendars stay free to download. Where AdSense units and Auto ads appear and which privacy controls you can use.`,
     disclosure: `${SITE_NAME} affiliate disclosure. How Amazon Associates and other advertising relationships work on this site and when a link may earn us a commission.`,
     "school-holidays": `Plan school holidays for the August to July year with the federal holidays in term time, the school year on one page and every month to print.`,
-    "daylight-savings": `US daylight saving time dates for ${today.getFullYear()} and ${today.getFullYear() + 1}. Clocks spring forward on the second Sunday of March and fall back on the first Sunday of November.`,
+    "daylight-savings": `US daylight saving time dates for ${resolvePlanningYear(today)} and ${resolvePlanningYear(today) + 1}. Clocks spring forward on the second Sunday of March and fall back on the first Sunday of November.`,
   };
   return baseMeta({
     pageId: entry.pageId,
     path: entry.path,
     title:
       key === "daylight-savings"
-        ? `Daylight Saving Time ${today.getFullYear()} and ${today.getFullYear() + 1}, US Clock Change Dates`
+        ? `Daylight Saving Time ${resolvePlanningYear(today)} and ${resolvePlanningYear(today) + 1}, US Clock Change Dates`
         : key === "school-holidays"
           ? `School Holidays Calendar for the August to July Year`
           : brandTitle(({ "privacy-policy": "Privacy Policy", "terms-of-use": "Terms of Use", contact: "Contact Us" } as Record<string, string>)[key] ?? labels[key]!),

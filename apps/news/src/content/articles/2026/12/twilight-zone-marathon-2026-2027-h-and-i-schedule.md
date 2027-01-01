@@ -1,12 +1,12 @@
 ---
-title: "Twilight Zone Marathon 2027: H&I, Dec. 31 at 8 p.m. ET to Jan. 2"
-description: "Heroes & Icons (H&I) starts its Twilight Zone marathon Dec. 31, 2026, at 8 p.m. ET. Every episode with its start time, plus a free printable guide."
+title: "Twilight Zone Marathon 2027 Schedule: H&I Starts Dec. 31, 8 p.m. ET"
+description: "Heroes & Icons (H&I) starts its Twilight Zone marathon Dec. 31 at 8 p.m. ET: 62 episode times to Jan. 2. Syfy had posted none as of Dec. 28."
 type: news
 publishedAt: "2026-12-28T10:52:00-05:00"
-updatedAt: "2026-12-28T10:52:00-05:00"
+updatedAt: "2026-12-31T15:25:00-05:00"
 authors: [jessica-hartwell]
 category: entertainment
-keywords: ["twilight zone marathon 2027 schedule", "twilight zone marathon new years 2026", "twilight zone marathon channel", "h&i twilight zone marathon"]
+keywords: ["twilight zone marathon 2027 schedule", "syfy twilight zone marathon 2027", "twilight zone new years marathon 2027", "twilight zone marathon 2026", "h&i twilight zone marathon"]
 assets:
   overlay: true
   kicker: "Twilight Zone marathon, Thu., Dec. 31"
@@ -110,7 +110,7 @@ faq:
   - q: "When does the marathon end?"
     a: "H&I's announcement gives no end time. Its schedule grids show the last Twilight Zone episode, He's Alive, at 5 a.m. ET on Saturday, Jan. 2, and Renegade at 6 a.m."
   - q: "Is there a Syfy Twilight Zone marathon for New Year's 2027?"
-    a: "Syfy had posted no 2026-27 Twilight Zone marathon on its show page as of Dec. 28, 2026."
+    a: "Syfy's show page for the series listed no 2026-27 marathon when checked on Dec. 28, 2026. H&I runs its own, starting Dec. 31."
 sources:
   - title: "Bring in the New Year with H&I's 'A Toast To Twilight' Marathon"
     url: "https://www.handitv.com/stories/bring-in-the-new-year-with-h-is-a-toast-to-twilight-marathon"
@@ -146,11 +146,15 @@ downloads:
 draft: false
 ---
 
-The Twilight Zone marathon on Heroes & Icons (H&I) starts Thursday, Dec. 31, 2026, at 8 p.m. ET, 7 p.m. Central, according to H&I's Dec. 21 announcement of "A Toast To Twilight." H&I says "the toast will continue all day on New Year's Day, January 1, 2027." Its schedule grids carry the episodes through the 5 a.m. ET slot on Saturday, Jan. 2.
+**The 2027 Twilight Zone New Year's marathon on Heroes & Icons (H&I) starts Thursday, Dec. 31, 2026, at 8 p.m. ET, 7 p.m. Central.** H&I announced "A Toast To Twilight" on Dec. 21 and says "the toast will continue all day on New Year's Day, January 1, 2027." Its schedule grids carry the episodes through the 5 a.m. ET slot on Saturday, Jan. 2.
 
 That makes 34 hours, from 8 p.m. Thursday to 6 a.m. Saturday, and 62 episode slots. Both figures are counted from the grids, since the announcement gives no end time. Times below are Eastern, from H&I's New York over-the-air listing (channel 9.4). Stations elsewhere may differ, so check your local H&I channel.
 
-## Twilight Zone episodes on New Year's Eve
+## Syfy Twilight Zone marathon 2027
+
+Syfy had posted no 2026-27 marathon on [its Twilight Zone page](https://www.syfy.com/the-twilight-zone) as of Dec. 28, 2026. The episode times below are for H&I only.
+
+## Twilight Zone marathon schedule for New Year's Eve
 
 | Date | Start (ET) | Episode |
 |---|---|---|
@@ -240,10 +244,6 @@ The episodes at 5, 6 and 7 a.m. each fill a one-hour slot, as does the 4 a.m. ep
 | Sat., Jan. 2 | 5 a.m. | He's Alive |
 
 He's Alive has a one-hour slot. Renegade follows at 6 a.m. ET.
-
-## Syfy's Twilight Zone marathon for 2026-27
-
-Syfy had posted no 2026-27 marathon on [its Twilight Zone page](https://www.syfy.com/the-twilight-zone) as of Dec. 28, 2026. The times on this page are for H&I only.
 
 ## Printable Twilight Zone marathon episode guide
 
