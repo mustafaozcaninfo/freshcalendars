@@ -726,6 +726,19 @@ function withSidebar(mainHtml: string, sideHtml: string): string {
 </div>`;
 }
 
+/**
+ * The page's top ad, as a labeled 300x250 inside the download panel: under the title, above the
+ * options and Download (owner's decision, Jan. 1, 2027). The old band under the panel sat 14-30% down
+ * the page, where 78% of January readers never scrolled (Clarity, December 2026). The option rows stay
+ * between the ad and the Download button, so a tap meant for one never lands on the other (AdSense
+ * placement policy: ads away from download links).
+ */
+function studioWithAd(studio: string, slot: string, label: string): string {
+  const at = studio.indexOf('<div class="studio-field"');
+  if (at < 0) throw new Error("studioWithAd: the download panel has no options");
+  return studio.slice(0, at) + adUnit(slot, label, "square") + studio.slice(at);
+}
+
 function downloadHero(meta: SeoMeta, _visualSrc: string, _eyebrow: string, lead: string): string {
   return calendarStudio(meta, lead);
 }
@@ -955,7 +968,7 @@ function renderHome(meta: SeoMeta, today: Date): string {
   const nextYearlyPng = cdnUrl(nextYearlyPaths.png);
   const nextYearlyPdf = cdnUrl(nextYearlyPaths.pdf);
 
-  const hero = homeConceptHero(today) + homeCalendarShelf(today) + volatile(homeNewsHtml(today));
+  const hero = homeConceptHero(today) + adBand(ADS.homeTop, "FreshCalendars_New_Index") + homeCalendarShelf(today) + volatile(homeNewsHtml(today));
 
   // Legacy index.php included rightmenu.php (sidebar slot 6770670949) alongside home units.
   const main = `
@@ -1006,8 +1019,6 @@ function renderHome(meta: SeoMeta, today: Date): string {
     </article>
   </div>
 </section>
-
-${adUnit(ADS.homeTop, "FreshCalendars_New_Index", "header")}
 
 <section class="section">
   <h2>${planningYear} &amp; ${nextPlanning} yearly calendars</h2>
@@ -1118,7 +1129,7 @@ function schoolYearMonths(today: Date): { label: string; href: string; year: num
 function renderGuidePage(entry: UrlEntry, meta: SeoMeta, today: Date): string {
   const g = entry.guide ?? "print";
   if (g === "weekly") {
-    const hero = calendarStudio(meta, "Free weekly planners for your schedule, priorities and habits. The sheets have no dates, so one print works for any week. Pick a design and a paper size.");
+    const hero = studioWithAd(calendarStudio(meta, "Free weekly planners for your schedule, priorities and habits. The sheets have no dates, so one print works for any week. Pick a design and a paper size."), ADS.blankTop, "FreshCalendars_Weekly_Top");
     const main = `
 ${variantGallery(meta, {
   heading: "Five weekly layouts",
@@ -1169,13 +1180,12 @@ ${faqSection(meta)}${shopBoxHtml("weekly")}`;
 </tr>`;
       })
       .join("");
-    const hero = `${downloadHero(
+    const hero = studioWithAd(downloadHero(
       meta,
       meta.download.png,
       "School year",
       `The ${esc(span)} school year on one page, August to July. Mark your district’s breaks by hand, then print each month below.`,
-    )}
-${adBand(ADS.inArticle, "FreshCalendars_School_Top")}`;
+    ), ADS.inArticle, "FreshCalendars_School_Top");
     const main = `
 <section class="section prose">
   <h2>${esc(label)} month pack</h2>
@@ -1236,11 +1246,10 @@ ${faqSection(meta)}${shopBoxHtml("school")}`;
     const nextAssets = monthlyVariantAssetPaths(nextY, nextSlug, "monday-start");
     const curPng = cdnUrl(curAssets.png);
     const nextPng = cdnUrl(nextAssets.png);
-    const hero = `${calendarStudio(meta,
+    const hero = studioWithAd(calendarStudio(meta,
       "Monthly calendars with weeks that run Monday to Sunday: this month and next month first, then every other month.",
       {year: curY, month: curM, start: "monday"},
-    )}
-${adBand(ADS.inArticle, "FreshCalendars_Monday_Top")}`;
+    ), ADS.inArticle, "FreshCalendars_Monday_Top");
     const main = `
 <section class="section">
   <h2>This month &amp; next</h2>
@@ -1421,15 +1430,14 @@ export function renderPageHtml(
     const isNext = entry.pageId === "yearly-next";
     const otherY = isNext ? y - 1 : y + 1;
     const otherHref = isNext ? "/printable-calendars.html" : "/printable-yearly-calendar.html";
-    const hero = `${downloadHero(
+    const hero = studioWithAd(downloadHero(
       meta,
       meta.download.png,
       isNext ? "Next year" : "Yearly calendar",
       isNext
         ? `Plan ahead with ${y} on one page: twelve small months in seven layouts.`
         : `All of ${y} on one page: twelve small months in seven layouts.`,
-    )}
-${adBand(ADS.yearTop, "Freshcalendars_New_Year", "header")}`;
+    ), ADS.yearTop, "Freshcalendars_New_Year");
     const main = `
 ${variantGallery(meta, {
   yearPosters: y,
@@ -1491,8 +1499,7 @@ ${faqSection(meta)}${shopBoxHtml("yearly")}`;
     const startDay = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][
       new Date(y, m - 1, 1).getDay()
     ]!;
-    const hero = `${downloadHero(meta, meta.download.png, "Monthly calendar", ed.lead(y))}
-${adBand(ADS.monthTop, "FreshCalendars_Month_New_Header", "header")}`;
+    const hero = studioWithAd(downloadHero(meta, meta.download.png, "Monthly calendar", ed.lead(y)), ADS.monthTop, "FreshCalendars_Month_New_Header");
     const main = `
 ${monthPager(m)}
 <section class="section"><h2>${name} ${y} calendar in eight designs</h2>${designCards(y, m)}</section>
@@ -1560,13 +1567,12 @@ ${faqSection(meta)}${shopBoxHtml(`monthly:${y}-${m}`)}`;
   }
 
   if (entry.kind === "blank") {
-    const hero = `${downloadHero(
+    const hero = studioWithAd(downloadHero(
       meta,
       meta.download.png,
       "Blank calendar",
       "Five blank month templates with empty date boxes: classic, Monday start, notes, landscape and kids. One print works for any month of any year.",
-    )}
-${adBand(ADS.blankTop, "FreshCalendars_Blank", "header")}`;
+    ), ADS.blankTop, "FreshCalendars_Blank");
     const main = `
 ${variantGallery(meta, {
   heading: "Five blank templates",
@@ -1607,13 +1613,12 @@ ${faqSection(meta)}`;
   }
 
   if (entry.kind === "blank-yearly") {
-    const hero = `${downloadHero(
+    const hero = studioWithAd(downloadHero(
       meta,
       meta.download.png,
       "Blank yearly calendar",
       "Twelve small months on one page with the month names printed and the date boxes empty, for any year you write in.",
-    )}
-${adBand(ADS.blankTop, "FreshCalendars_BlankYearly_Header")}`;
+    ), ADS.blankTop, "FreshCalendars_BlankYearly_Header");
     const main = `
 <section class="section prose">
   <h2>A year you fill in yourself</h2>

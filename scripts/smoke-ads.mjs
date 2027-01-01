@@ -33,7 +33,7 @@ const PAGES = [
   { path: "/printable-calendars.html", expect: [LEGACY.yearTop, LEGACY.yearMid, LEGACY.inArticle, LEGACY.sidebar] },
   { path: "/printable-yearly-calendar.html", expect: [LEGACY.yearTop, LEGACY.yearMid, LEGACY.inArticle, LEGACY.sidebar] },
   { path: "/blank-calendars.html", expect: [LEGACY.blankTop, LEGACY.blankMid, LEGACY.inArticle, LEGACY.sidebar] },
-  { path: "/printable-weekly-calendar.html", expect: [LEGACY.inArticle, LEGACY.homeMid, LEGACY.blankMid, LEGACY.sidebar] },
+  { path: "/printable-weekly-calendar.html", expect: [LEGACY.blankTop, LEGACY.homeMid, LEGACY.blankMid, LEGACY.sidebar] },
   { path: "/print-guide.html", expect: [LEGACY.inArticle, LEGACY.homeMid, LEGACY.blankMid, LEGACY.sidebar] },
   { path: "/holidays/", expect: [LEGACY.inArticle, LEGACY.holiday, LEGACY.sidebar] },
   { path: "/page/contact/", expect: [LEGACY.inArticle, LEGACY.homeMid, LEGACY.sidebar] },
@@ -53,7 +53,9 @@ function findPlaywright() {
 }
 
 // Source parity check
-const src = fs.readFileSync(path.join(ROOT, "packages/generator/src/sitePages.ts"), "utf8");
+// The unit IDs and the ad CSS moved from sitePages.ts to site-chrome.
+const src = ["packages/generator/src/sitePages.ts", "packages/site-chrome/src/index.ts"]
+  .map((f) => fs.readFileSync(path.join(ROOT, f), "utf8")).join("\n");
 for (const [k, slot] of Object.entries(LEGACY)) {
   if (!src.includes(slot)) {
     console.error(`FAIL source missing legacy slot ${k}=${slot}`);
@@ -100,7 +102,10 @@ for (const p of PAGES) {
   page.on("console", onConsole);
   page.on("pageerror", onPageError);
   await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
-  await page.waitForTimeout(4500);
+  // The ad code waits for the first scroll, tap or key (ADSENSE_JS).
+  await page.waitForTimeout(300);
+  await page.mouse.wheel(0, 300);
+  await page.waitForTimeout(2700);
   page.off("console", onConsole);
   page.off("pageerror", onPageError);
 

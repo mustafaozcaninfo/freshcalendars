@@ -561,4 +561,18 @@ html[data-theme=dark] .holiday-country-tabs a[aria-current=page]{background:var(
 .du-link a{font-weight:600}
 @media(max-width:900px){.tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .tool-today{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.tools-page .date-tools{grid-template-columns:minmax(0,1fr)} .tool-grid{grid-template-columns:minmax(0,1fr)} .tools-page>h2,.tool-more>h2{font-size:20px; margin-top:30px} .du-answer{padding:20px 18px} .tool-out>div{font-size:14px} .tool-table td,.tool-table th{padding:11px 10px}}
+/* Download panel with its ad (studioWithAd): year and format share a row, the other options take one line
+   each, and the two Download buttons sit side by side, so Download keeps the height it had without the ad */
+@media(min-width:641px){.studio-options{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:12px; max-width:460px; align-content:start}
+.studio-options>*{grid-column:1/-1}
+.studio-options>.studio-field,.studio-options>.studio-field+fieldset,.studio-options>.studio-primary,.studio-options>.studio-secondary{grid-column:auto}
+.studio-options fieldset,.studio-options>.studio-field{margin:0 0 10px}
+.studio-options legend{float:left; margin:0 10px 0 0; line-height:40px}
+.studio-options>.studio-primary,.studio-options>.studio-secondary{margin:0; width:100%; max-width:none}
+.studio-options>[data-studio-description]{order:1; margin:12px 0 0; max-width:none}.studio-options>.studio-status{order:2}}
+@media(min-width:641px) and (max-width:1023px){.studio-options>.studio-field,.studio-options>.studio-field+fieldset{grid-column:1/-1}
+.studio-options .option-row button{padding:8px 9px; font-size:13px}.studio-options .option-row{gap:6px}
+.studio-options>.studio-primary,.studio-options>.studio-secondary{padding-inline:8px; font-size:14px; white-space:nowrap}}
+.studio-options>.studio-field>label{margin:0}
+@media(max-width:640px){.calendar-detail .studio-preview{padding:8px}.calendar-detail .studio-preview>img{height:clamp(150px,21vh,200px)}}
 `;
