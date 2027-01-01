@@ -77,7 +77,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [hallmark-countdown-to-christmas-2026-schedule-printable, midseason-tv-premiere-dates-2027-every-network-show, new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour]
+related: [hallmark-countdown-to-christmas-2026-schedule-printable, midseason-tv-premiere-dates-2027-every-network-show, when-calls-the-heart-season-14-premiere-january-3-2027-hallmark]
 downloads:
   - group: "Hallmark Winter Escape 2027 Watch Schedule printables"
     title: "Hallmark Winter Escape 2027 Watch Schedule"

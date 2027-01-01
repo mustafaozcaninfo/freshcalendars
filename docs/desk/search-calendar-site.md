@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2027-01-01 (search desk, morning)
+
+- **Gate PASS; /news/ web 2,479 clicks and 553,597 impressions (Dec. 23-29) against 2,164 and 346,904 the week before (+15% clicks, +60% impressions).** Image 185 clicks on 74,673 impressions (clicks -4% on 192, impressions -4%); Discover still 0. Index sample 62 of 65 (95%); all 3 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,427 URLs). Manual actions and security issues need the owner's check.
+- Calendar site web 566 clicks and 75,012 impressions (Dec. 23-29) against 530 and 95,173 (+7% clicks, -21% impressions), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 31,834 at 6.7, 21 clicks, and "bank holiday dates" → /uk-holidays/ 2,375 at 7.1, 0 clicks, both answered by Google itself; no new template change. For the shop team, not this desk: "best alarm clock under $50" → shop /articles/sunrise-alarm-clocks-under-50 1,561 at 9.4, 1 click.
+- **Experiment file at 10**: what-calendar-year closed a win on the rule (0 → 2 clicks, position flat); 0 started. No brief filed; nothing for the manager to decide.
+
 ## 2026-12-31 (search desk, morning)
 
 - **Gate PASS; /news/ web 2,505 clicks and 560,750 impressions (Dec. 22-28) against 2,100 and 329,004 the week before (+19% clicks, +70% impressions).** Image 197 clicks on 74,705 impressions (clicks +2% on 193, impressions -5%); Discover still 0. Index sample 60 of 65 (92%); all 5 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,299 URLs). Manual actions and security issues need the owner's check in Search Console.
