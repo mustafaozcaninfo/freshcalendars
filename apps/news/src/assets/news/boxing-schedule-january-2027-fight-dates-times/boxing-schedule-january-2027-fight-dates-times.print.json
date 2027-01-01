@@ -1,9 +1,13 @@
 {
   "v": 3,
   "kit": "watch-guide",
-  "hash": "21bf0de16f1304a0",
+  "hash": "a7e091ceb8d83969",
   "files": [
     "/news/downloads/boxing-january-2027/boxing-schedule-january-2027-fight-calendar.pdf"
   ],
-  "computed": []
+  "computed": [
+    "6 p.m.",
+    "5 p.m.",
+    "4 p.m."
+  ]
 }
