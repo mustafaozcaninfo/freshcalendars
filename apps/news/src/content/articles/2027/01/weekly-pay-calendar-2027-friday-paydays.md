@@ -95,7 +95,7 @@ assets:
 
 ## Friday paydays by month in 2027
 
-The dates below are our computation: start on Friday, Jan. 1 and add seven days at a time.
+The rule is simple. The dates are our computation: start on Friday, Jan. 1 and add seven days at a time.
 
 | Month | Friday paydays | Checks | ISO weeks |
 |---|---|---|---|
@@ -116,13 +116,13 @@ Five months have five checks and seven have four, for a total of 53.
 
 ## What the 53rd payday on Dec. 31, 2027 changes
 
-A budget built on 52 checks leaves one out. The Dec. 31 payday belongs to 2027 by its date, and the next one on this cycle is Friday, Jan. 7, 2028.
+A budget built on 52 checks leaves one out. That matters. The Dec. 31 payday belongs to 2027 by its date, and the next one on this cycle is Friday, Jan. 7, 2028.
 
 The count also matters if a fixed yearly amount is split by paycheck. Dividing by 53 instead of 52 makes each share about 1.9% smaller, by our arithmetic. How an employer handles a 53-payday year is its own decision, so ask payroll which divisor it uses and on what date the Jan. 1 check is issued.
 
 ## Weekly pay calendar 2027: all 53 pay dates
 
-Here the pay week is the ISO week, Monday through Sunday, and the ending date is the Sunday after each Friday payday. Your employer may define its workweek differently, so compare this column with your pay stub.
+Here the pay week is the ISO week, Monday through Sunday, and the ending date is the Sunday after each Friday payday. Employers vary. Yours may define its workweek differently, so compare this column with your pay stub.
 
 | ISO week | Pay date (Friday) | Week ends (Sunday) |
 |---|---|---|
@@ -182,6 +182,6 @@ Here the pay week is the ISO week, Monday through Sunday, and the ending date is
 
 ## How the 2027 pay weeks are numbered
 
-ISO 8601 weeks start on Monday, and week 1 is the first week that has its Thursday in the new year. For 2027 that week begins Monday, Jan. 4, which is why the Jan. 1 payday still carries week 53 of 2026. The [2027 week numbers calendar](/news/week-numbers-2027-calendar-printable/) covers every week of the year.
+ISO 8601 weeks start on Monday, and week 1 is the first week that has its Thursday in the new year, which for 2027 means the week that begins Monday, Jan. 4, and that is why the Jan. 1 payday still carries week 53 of 2026. The [2027 week numbers calendar](/news/week-numbers-2027-calendar-printable/) covers every week of the year.
 
 On an every-other-week schedule instead, see the [three-paycheck months of 2027](/news/three-paycheck-months-2027-biweekly-payday-calendar/). For the year's day and weekday totals, see [how many weeks are in 2027](/news/how-many-weeks-in-2027-52-weeks-1-day/).
