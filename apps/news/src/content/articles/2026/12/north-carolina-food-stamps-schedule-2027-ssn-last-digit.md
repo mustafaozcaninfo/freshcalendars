@@ -46,7 +46,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, medicaid-work-requirements-january-2027-80-hours-who-is-exempt]
+related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, south-carolina-snap-schedule-2027-case-number-last-digit]
 assets:
   overlay: false
   kicker: "North Carolina EBT 2027"
