@@ -1,9 +1,9 @@
 ---
 title: "Tour de Ski 2027 Schedule: All 8 Stages, Jan. 1-10, With ET Times"
-description: "Tour de Ski 2027 runs Jan. 1-10 in Les Rousses, Oberstdorf and Val di Fiemme. Every stage start in CET and ET, plus UK times and a free printable PDF."
+description: "Tour de Ski 2027 runs Jan. 1-10 in Les Rousses, Oberstdorf and Val di Fiemme. Every stage start in CET and ET, free U.S. YouTube stream and printable PDF."
 type: news
 publishedAt: "2026-12-30T06:10:00-05:00"
-updatedAt: "2026-12-30T06:10:00-05:00"
+updatedAt: "2027-01-01T03:35:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["tour de ski 2027 schedule", "tour de ski 2026-27 schedule", "tour de ski start times", "tour de ski les rousses oberstdorf val di fiemme"]
@@ -20,13 +20,13 @@ hero:
     authorUrl: "https://web.archive.org/web/20161025200745/http://www.panoramio.com/user/4411052?with_photo_id=87097953"
 summary:
   - "Les Rousses has three stages Jan. 1-3, Oberstdorf two on Jan. 5-6 and Val di Fiemme three on Jan. 8-10."
-  - "Starts run from 4:25 a.m. to 9:40 a.m. ET; Jan. 4 and Jan. 7 are rest days."
+  - "Starts run from 2:30 a.m. to 9:40 a.m. ET; Jan. 4 and Jan. 7 are rest days."
   - "The Final Climb to Alpe Cermis is on Sun., Jan. 10: men at 6:35 a.m. ET, women at 9:40 a.m. ET."
 faq:
   - q: "Where is the 2027 Tour de Ski held?"
     a: "Les Rousses in France, Oberstdorf in Germany and Val di Fiemme in Italy."
   - q: "What channel shows the 2027 Tour de Ski in the U.S.?"
-    a: "The U.S. broadcast is not yet announced by FIS or U.S. Ski & Snowboard."
+    a: "Every stage streams live and free on the Ski & Snowboard World Cup channel on YouTube and stays up to watch later, FasterSkier reported."
   - q: "When are the rest days?"
     a: "Monday, Jan. 4, and Thursday, Jan. 7, both used for rest and travel."
 sources:
@@ -61,6 +61,18 @@ sources:
     url: "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
     publisher: "SVT"
     date: "2026-09-18"
+  - title: "The Tour de Ski Starts Friday Without Jessie Diggins"
+    url: "https://fasterskier.com/2026/12/tour-de-ski-2027-preview"
+    publisher: "FasterSkier"
+    date: "2026-12-30"
+  - title: "Tour de Ski oggi in tv, Sprint tc Les Rousses 2027: orari, startlist, italiani in gara"
+    url: "https://www.oasport.it/2027/01/tour-de-ski-oggi-sprint-tc-les-rousses-2027-orari-tv-startlist-italiani-in-gara/"
+    publisher: "OA Sport"
+    date: "2027-01-01"
+  - title: "FIS Launches Free 24/7 World Cup Streaming Channel for the U.S. and Canada"
+    url: "https://snowbrains.com/fis-launches-free-ski-snowboard-world-cup-streaming-channel/"
+    publisher: "SnowBrains"
+    date: "2026-10-22"
 downloads:
   - group: "Tour de Ski 2027 Schedule PDF printables"
     title: "Tour de Ski 2027 Schedule PDF: All 8 Stages"
@@ -87,7 +99,7 @@ assets:
     group: tour-de-ski-2027
     title: "Tour de Ski 2027 Schedule PDF: All 8 Stages"
     subtitle: "Jan. 1-10, 2027, with CET, UK and ET start times"
-    note: "Source: OA Sport (Dec. 28, 2026) and Sports Infos, ski-nordique.net (Dec. 23, 2026). UK and ET times are our conversions from CET."
+    note: "Source: OA Sport (Jan. 1, 2027, for the Jan. 1 times; Dec. 28, 2026) and Sports Infos, ski-nordique.net (Dec. 23, 2026). UK and ET times are our conversions from CET."
     description: "A printable Tour de Ski 2027 schedule: all 8 stages with CET, UK and ET start times for women and men, plus rest days."
     alt: "Tour de Ski 2027 schedule printable listing all 8 stages with CET, UK and ET start times"
     data:
@@ -100,8 +112,10 @@ assets:
         - { key: et, label: "ET" }
       highlight: et
       rows:
-        - {"cells": {"date": "Fri., Jan. 1", "stage": "1, Les Rousses", "race": "Sprint classic 1.3 km qualification, women and men", "cet": "11:45", "uk": "10:45", "et": "5:45 a.m."}, "src": 7, "quote": "Venerdì 1° gennaio 2027 – Les Rousses (Francia) | 11.45 Qualificazioni 1.3 km sprint tc femminile e maschile"}
-        - {"cells": {"date": "Fri., Jan. 1", "stage": "1, Les Rousses", "race": "Sprint classic finals, women and men", "cet": "14:15", "uk": "13:15", "et": "8:15 a.m."}, "src": 7, "quote": "Venerdì 1° gennaio 2027 – Les Rousses (Francia) | 14.15 Finali 1.3 km sprint tc femminile e maschile"}
+        - {"cells": {"date": "Fri., Jan. 1", "stage": "1, Les Rousses", "race": "Classic sprint qual., women", "cet": "08:30", "uk": "07:30", "et": "2:30 a.m."}, "src": 10, "quote": "8.30 Qualificazioni sprint tc femminile"}
+        - {"cells": {"date": "Fri., Jan. 1", "stage": "1, Les Rousses", "race": "Classic sprint qual., men", "cet": "08:53", "uk": "07:53", "et": "2:53 a.m."}, "src": 10, "quote": "8.53 Qualificazioni sprint tc maschile"}
+        - {"cells": {"date": "Fri., Jan. 1", "stage": "1, Les Rousses", "race": "Classic sprint finals, women", "cet": "10:00", "uk": "09:00", "et": "4 a.m."}, "src": 10, "quote": "10.00 Finali sprint tc femminile"}
+        - {"cells": {"date": "Fri., Jan. 1", "stage": "1, Les Rousses", "race": "Classic sprint finals, men", "cet": "10:30", "uk": "09:30", "et": "4:30 a.m."}, "src": 10, "quote": "10.30 Finali sprint tc maschile"}
         - {"cells": {"date": "Sat., Jan. 2", "stage": "2, Les Rousses", "race": "20 km mass start classic, women", "cet": "10:25", "uk": "09:25", "et": "4:25 a.m."}, "src": 7, "quote": "Sabato 2 gennaio 2027 – Les Rousses (Francia) | 10.25 20 km con partenza in linea tc femminile"}
         - {"cells": {"date": "Sat., Jan. 2", "stage": "2, Les Rousses", "race": "20 km mass start classic, men", "cet": "14:15", "uk": "13:15", "et": "8:15 a.m."}, "src": 7, "quote": "Sabato 2 gennaio 2027 – Les Rousses (Francia) | 14.15 20 km con partenza in linea tc maschile"}
         - {"cells": {"date": "Sun., Jan. 3", "stage": "3, Les Rousses", "race": "15 km pursuit free, women", "cet": "13:20", "uk": "12:20", "et": "7:20 a.m."}, "src": 7, "quote": "Domenica 3 gennaio 2027 – Les Rousses (Francia) | 13.20 15 km pursuit tl femminile"}
@@ -112,24 +126,28 @@ assets:
         - {"cells": {"date": "Wed., Jan. 6", "stage": "5, Oberstdorf", "race": "5 km heat mass start free, women", "cet": "13:00", "uk": "12:00", "et": "7 a.m."}, "src": 7, "quote": "Mercoledì 6 gennaio 2027 – Oberstdorf (Germania) | 13.00 5 km con partenza in linea in batterie tl femminile"}
         - {"cells": {"date": "Wed., Jan. 6", "stage": "5, Oberstdorf", "race": "5 km heat mass start free, men", "cet": "15:30", "uk": "14:30", "et": "9:30 a.m."}, "src": 7, "quote": "Mercoledì 6 gennaio 2027 – Oberstdorf (Germania) | 15.30 5 km con partenza in linea in batterie tl maschile"}
         - {"cells": {"date": "Thu., Jan. 7", "stage": "Rest day", "race": "Rest and travel"}, "src": 7, "quote": "Giovedì 7 gennaio 2027 – Riposo e trasferimento"}
-        - {"cells": {"date": "Fri., Jan. 8", "stage": "6, Val di Fiemme", "race": "15 km skiathlon (7.5 classic + 7.5 free), women", "cet": "13:00", "uk": "12:00", "et": "7 a.m."}, "src": 7, "quote": "Venerdì 8 gennaio 2027 – Val di Fiemme (Italia) | 13.00 15 km skiathlon (7.5 km tc + 7.5 km tl) femminile"}
-        - {"cells": {"date": "Fri., Jan. 8", "stage": "6, Val di Fiemme", "race": "15 km skiathlon (7.5 classic + 7.5 free), men", "cet": "15:30", "uk": "14:30", "et": "9:30 a.m."}, "src": 7, "quote": "Venerdì 8 gennaio 2027 – Val di Fiemme (Italia) | 15.30 15 km skiathlon (7.5 km tc + 7.5 km tl) maschile"}
+        - {"cells": {"date": "Fri., Jan. 8", "stage": "6, Val di Fiemme", "race": "15 km skiathlon, women", "cet": "13:00", "uk": "12:00", "et": "7 a.m."}, "src": 7, "quote": "Venerdì 8 gennaio 2027 – Val di Fiemme (Italia) | 13.00 15 km skiathlon (7.5 km tc + 7.5 km tl) femminile"}
+        - {"cells": {"date": "Fri., Jan. 8", "stage": "6, Val di Fiemme", "race": "15 km skiathlon, men", "cet": "15:30", "uk": "14:30", "et": "9:30 a.m."}, "src": 7, "quote": "Venerdì 8 gennaio 2027 – Val di Fiemme (Italia) | 15.30 15 km skiathlon (7.5 km tc + 7.5 km tl) maschile"}
         - {"cells": {"date": "Sat., Jan. 9", "stage": "7, Val di Fiemme", "race": "Sprint free 1.5 km qualification, women and men", "cet": "12:30", "uk": "11:30", "et": "6:30 a.m."}, "src": 7, "quote": "Sabato 9 gennaio 2027 – Val di Fiemme (Italia) | 12.30 Qualificazioni 1.5 km sprint tl femminile e maschile"}
         - {"cells": {"date": "Sat., Jan. 9", "stage": "7, Val di Fiemme", "race": "Sprint free finals, women and men", "cet": "15:00", "uk": "14:00", "et": "9 a.m."}, "src": 7, "quote": "Sabato 9 gennaio 2027 – Val di Fiemme (Italia) | 15.00 Finali 1.5 km sprint tl femminile e maschile"}
-        - {"cells": {"date": "Sun., Jan. 10", "stage": "8, Val di Fiemme", "race": "10 km Final Climb mass start free to Alpe Cermis, men", "cet": "12:35", "uk": "11:35", "et": "6:35 a.m."}, "src": 7, "quote": "Domenica 10 gennaio 2027 – Val di Fiemme (Italia) | 12.35 10 km Final Climb con partenza in linea ed arrivo sul Cermis tl maschile"}
-        - {"cells": {"date": "Sun., Jan. 10", "stage": "8, Val di Fiemme", "race": "10 km Final Climb mass start free to Alpe Cermis, women", "cet": "15:40", "uk": "14:40", "et": "9:40 a.m."}, "src": 7, "quote": "Domenica 10 gennaio 2027 – Val di Fiemme (Italia) | 15.40 10 km Final Climb con partenza in linea ed arrivo sul Cermis tl femminile"}
+        - {"cells": {"date": "Sun., Jan. 10", "stage": "8, Val di Fiemme", "race": "10 km Final Climb free to Alpe Cermis, men", "cet": "12:35", "uk": "11:35", "et": "6:35 a.m."}, "src": 7, "quote": "Domenica 10 gennaio 2027 – Val di Fiemme (Italia) | 12.35 10 km Final Climb con partenza in linea ed arrivo sul Cermis tl maschile"}
+        - {"cells": {"date": "Sun., Jan. 10", "stage": "8, Val di Fiemme", "race": "10 km Final Climb free to Alpe Cermis, women", "cet": "15:40", "uk": "14:40", "et": "9:40 a.m."}, "src": 7, "quote": "Domenica 10 gennaio 2027 – Val di Fiemme (Italia) | 15.40 10 km Final Climb con partenza in linea ed arrivo sul Cermis tl femminile"}
 ---
 
-**The 2027 Tour de Ski runs from Friday, Jan. 1 to Sunday, Jan. 10, with eight stages in France, Germany and Italy, according to the calendar of the [International Ski and Snowboard Federation (FIS)](https://www.fis-ski.com/DB/cross-country/calendar-results.html?sectorcode=CC&seasoncode=2027&categorycode=WC).** The first start is at 11:45 Central European Time (CET), or 5:45 a.m. ET, in Les Rousses.
+**The 2027 Tour de Ski runs from Friday, Jan. 1 to Sunday, Jan. 10, with eight stages in France, Germany and Italy, according to the calendar of the [International Ski and Snowboard Federation (FIS)](https://www.fis-ski.com/DB/cross-country/calendar-results.html?sectorcode=CC&seasoncode=2027&categorycode=WC).** The first start, in Les Rousses, was moved to 8:30 Central European Time (CET), or 2:30 a.m. ET on Jan. 1. [FasterSkier](https://fasterskier.com/2026/12/tour-de-ski-2027-preview) reported that the wind forecast led FIS to move sprint qualification up by more than three hours.
+
+In the U.S., every stage streams live and free on the Ski & Snowboard World Cup channel on YouTube and stays up to watch later, FasterSkier reported. The channel shows cross-country World Cup events held outside the United States with English commentary and needs no subscription, [according to SnowBrains](https://snowbrains.com/fis-launches-free-ski-snowboard-world-cup-streaming-channel/) (Oct. 22, 2026).
 
 ## Tour de Ski 2027 schedule and start times
 
-FIS does not give start times on the pages cited here. The times below match in two newsroom schedules, from [Sports Infos on ski-nordique.net](https://www.ski-nordique.net/tour-de-ski-2027-le-programme-complet-des-rousses-a-lalpe-cermis-johannes-hosflot-klaebo-remet-son-titre-en-jeu/) (Dec. 23, 2026) and [OA Sport](https://www.oasport.it/2026/12/calendario-tour-de-ski-2027-orari-e-programma-delle-8-tappe-dove-vederle-in-tv-e-streaming/) (Dec. 28, 2026). Both give race times in Central European Time. UK time (one hour behind CET), ET (six hours behind) and Pacific Time, or PT (nine hours behind), are our conversions.
+FIS does not give start times on the pages cited here. The Jan. 1 sprint times come from [OA Sport's race-day listing](https://www.oasport.it/2027/01/tour-de-ski-oggi-sprint-tc-les-rousses-2027-orari-tv-startlist-italiani-in-gara/) (Jan. 1, 2027); the original timetable had sessions at 11:45 and 14:15 CET. Times for Jan. 2-10 match in schedules from [Sports Infos on ski-nordique.net](https://www.ski-nordique.net/tour-de-ski-2027-le-programme-complet-des-rousses-a-lalpe-cermis-johannes-hosflot-klaebo-remet-son-titre-en-jeu/) (Dec. 23, 2026), [OA Sport](https://www.oasport.it/2026/12/calendario-tour-de-ski-2027-orari-e-programma-delle-8-tappe-dove-vederle-in-tv-e-streaming/) (Dec. 28, 2026) and FasterSkier (Dec. 30, 2026). UK time (one hour behind CET), ET (six hours behind) and Pacific Time, or PT (nine hours behind), are our conversions.
 
 | Date (2027) | Stage, venue | Race | CET | UK | ET | PT |
 |---|---|---|---|---|---|---|
-| Fri., Jan. 1 | 1, Les Rousses | Sprint classic 1.3 km qualification, women and men | 11:45 | 10:45 | 5:45 a.m. | 2:45 a.m. |
-| Fri., Jan. 1 | 1, Les Rousses | Sprint classic finals, women and men | 14:15 | 13:15 | 8:15 a.m. | 5:15 a.m. |
+| Fri., Jan. 1 | 1, Les Rousses | Sprint classic 1.3 km qualification, women | 08:30 | 07:30 | 2:30 a.m. | 11:30 p.m. Thu., Dec. 31 |
+| Fri., Jan. 1 | 1, Les Rousses | Sprint classic 1.3 km qualification, men | 08:53 | 07:53 | 2:53 a.m. | 11:53 p.m. Thu., Dec. 31 |
+| Fri., Jan. 1 | 1, Les Rousses | Sprint classic finals, women | 10:00 | 09:00 | 4 a.m. | 1 a.m. |
+| Fri., Jan. 1 | 1, Les Rousses | Sprint classic finals, men | 10:30 | 09:30 | 4:30 a.m. | 1:30 a.m. |
 | Sat., Jan. 2 | 2, Les Rousses | 20 km mass start classic, women | 10:25 | 09:25 | 4:25 a.m. | 1:25 a.m. |
 | Sat., Jan. 2 | 2, Les Rousses | 20 km mass start classic, men | 14:15 | 13:15 | 8:15 a.m. | 5:15 a.m. |
 | Sun., Jan. 3 | 3, Les Rousses | 15 km pursuit free, women | 13:20 | 12:20 | 7:20 a.m. | 4:20 a.m. |
@@ -151,15 +169,15 @@ A free PDF with the same stages in CET, UK and ET is on this page.
 
 ## What time the Tour de Ski starts in the U.S.
 
-Every race falls in the U.S. morning, on the same date as in Europe. In Eastern Time the earliest start is the women's 20 km on Saturday, Jan. 2, at 4:25 a.m. The latest are the women's races on Tuesday, Jan. 5, and Sunday, Jan. 10, at 9:40 a.m. On the West Coast the same races run from 1:25 a.m. to 6:40 a.m.
+In Eastern Time, every start falls between 2:30 a.m. and 9:40 a.m. on the race date. The earliest is the women's sprint qualification on Friday, Jan. 1. The latest are the women's races on Tuesday, Jan. 5, and Sunday, Jan. 10, at 9:40 a.m.
 
-The two sprint days have two sessions each. On Jan. 1, qualification is at 5:45 a.m. ET and the finals at 8:15 a.m. ET. On Jan. 9 in Val di Fiemme, qualification is at 6:30 a.m. ET and the finals at 9 a.m. ET.
+On the West Coast, the Jan. 1 sprint qualification falls on the evening of Thursday, Dec. 31: 11:30 p.m. for women and 11:53 p.m. for men, with finals at 1 a.m. and 1:30 a.m. on Jan. 1. From Jan. 2 to Jan. 10, Pacific starts run from 1:25 a.m. to 6:40 a.m.
 
-The U.S. broadcast is not yet announced by FIS or U.S. Ski & Snowboard.
+Each of the two sprint days has qualification and finals. Jan. 1 has separate starts for women and men, shown in the table. On Jan. 9 in Val di Fiemme, qualification is at 6:30 a.m. ET and the finals at 9 a.m. ET.
 
 ## Tour de Ski start times in the UK and Central Europe
 
-Viewers in Britain get daytime racing. The earliest start is 09:25 UK time on Jan. 2 (10:25 CET), and the latest are 14:40 UK time (15:40 CET) on Jan. 5 and Jan. 10. On the sprint days, qualification is at 10:45 UK time on Jan. 1 and 11:30 on Jan. 9, with finals at 13:15 and 14:00.
+Viewers in Britain get morning and afternoon racing. The earliest start is the women's sprint qualification at 07:30 UK time (08:30 CET) on Jan. 1, and the latest are 14:40 UK time (15:40 CET) on Jan. 5 and Jan. 10. The Jan. 1 schedule has men qualifying at 07:53 UK time, then the women's finals at 09:00 and the men's at 09:30. On Jan. 9, qualification is at 11:30 and the finals at 14:00.
 
 ## Les Rousses stages, Jan. 1-3
 
@@ -175,6 +193,6 @@ Italy closes the Tour with three stages: the 15 km skiathlon (half classic, half
 
 ## Who won the last Tour de Ski
 
-Jessie Diggins (USA) [won the 2025-26 women's overall title](https://www.fis-ski.com/cross-country/news/2025-26/stadlober-caps-perfect-week-with-tour-de-ski-s-climber-prize-and-overall-podium), per FIS. Johannes Høsflot Klæbo of Norway took the men's title, [a record fifth Tour win](https://www.fis-ski.com/cross-country/news/2025-26/olympic-selection-beckons-for-stenshagen-after-winning-final-climb) as of January 2026.
+Jessie Diggins (USA) [won the 2025-26 women's overall title](https://www.fis-ski.com/cross-country/news/2025-26/stadlober-caps-perfect-week-with-tour-de-ski-s-climber-prize-and-overall-podium), per FIS. Johannes Høsflot Klæbo of Norway took the men's title, [a record fifth Tour win](https://www.fis-ski.com/cross-country/news/2025-26/olympic-selection-beckons-for-stenshagen-after-winning-final-climb) as of January 2026. Diggins retired at the end of last season and is not starting this Tour, according to FasterSkier.
 
 To plan the early alarms, mark the stages on a [January 2027 printable calendar](/january-calendars.html) or a [printable weekly calendar](/printable-weekly-calendar.html). The [X Games League winter dates](/news/x-games-league-2027-winter-schedule-aspen-calgary-ruka-dates/) cover another winter ski calendar.

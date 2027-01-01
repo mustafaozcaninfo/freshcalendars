@@ -1,9 +1,9 @@
 ---
 title: "January 2027 School Holidays: All 36 Districts Closed Jan. 18"
-description: "January 2027 school holidays in 36 districts: all close Jan. 18 for Martin Luther King Jr. (MLK) Day and 22 are off Jan. 4. Return dates and workdays."
+description: "January 2027 school holidays in 36 districts: all close Jan. 18 for Martin Luther King Jr. (MLK) Day and 23 are off Jan. 4. Return dates and workdays."
 type: news
 publishedAt: "2026-11-04T13:03:00-05:00"
-updatedAt: "2026-11-14T17:01:00-05:00"
+updatedAt: "2027-01-01T03:40:00-05:00"
 authors: [aaron-kessler]
 category: school-calendars
 keywords: ["january 2027 school holidays", "no school january 2027", "when do students go back to school after winter break 2027", "mlk day 2027 schools closed"]
@@ -18,7 +18,7 @@ assets:
     group: january-2027-school-holidays
     title: "January 2027 School Days Off by District"
     subtitle: "Winter break end, first day back and other January days listed on 36 district calendars"
-    note: "Source: the 2026-27 official calendars of the 36 districts listed, as of Nov. 4, 2026. Check your own school's calendar."
+    note: "Source: the 2026-27 official calendars of the 36 districts, rechecked Jan. 1, 2027 where the calendar loaded, the other five as of Nov. 4, 2026. Check your school's calendar."
     description: "Table of January 2027 school days off in 36 U.S. districts: winter break end, first day back and Jan. 18 MLK Day, with staff days and early release."
     alt: "Printable table of January 2027 school days off by district, with winter break end, first day back and staff days"
     landscape: true
@@ -34,41 +34,43 @@ assets:
         - { cells: { district: "Austin Independent School District, Texas", ends: "Jan. 4", back: "Not printed", other: "Jan. 4 staff development, student holiday" }, src: 2 }
         - { cells: { district: "Baltimore County, Md.", ends: "Jan. 1", back: "Not printed", other: "Jan. 15 early dismissal (3 hours); Jan. 19 professional development day" }, src: 3 }
         - { cells: { district: "Broward County, Fla.", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 employee planning, no school for students" }, src: 4 }
-        - { cells: { district: "Charlotte-Mecklenburg, N.C.", ends: "Jan. 1", back: "Not printed", other: "Jan. 22 teacher workdays" }, src: 5 }
+        - { cells: { district: "Charlotte-Mecklenburg, N.C.", ends: "Jan. 1", back: "Not printed", other: "Jan. 22 teacher workday" }, src: 5 }
         - { cells: { district: "Chicago, Ill.", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 and Jan. 29 professional development days, no school for students" }, src: 6 }
         - { cells: { district: "Clark County, Nev.", ends: "Jan. 1", back: "Tue., Jan. 5", other: "Jan. 4 staff development day, no school for students" }, src: 7 }
         - { cells: { district: "Cobb County, Ga.", ends: "Jan. 4", back: "Not printed", other: "Break runs through Jan. 4 (holiday break and staff workdays)" }, src: 8 }
         - { cells: { district: "Cypress-Fairbanks Independent School District, Texas", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 professional day" }, src: 9 }
-        - { cells: { district: "Dallas Independent School District, Texas", ends: "Jan. 4", back: "Not printed", other: "Jan. 5 professional development day, student status not stated" }, src: 10 }
+        - { cells: { district: "Dallas Independent School District, Texas", ends: "Jan. 4", back: "Not printed", other: "Jan. 5 professional development day, student status not given" }, src: 10 }
         - { cells: { district: "DeKalb County, Ga.", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 post/pre-planning day, students do not report" }, src: 11 }
         - { cells: { district: "Denver, Colo.", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 planning day" }, src: 12 }
         - { cells: { district: "District of Columbia Public Schools", ends: "Jan. 1", back: "Not printed", other: "Jan. 26 half-day records and professional development, no school for students" }, src: 13, quote: "Jan. 26: R/PD Half-Day Records & Half-Day PD / No School for Students" }
         - { cells: { district: "Fairfax County, Va.", ends: "Jan. 3", back: "Not printed", other: "Jan. 28 two-hour early release; Jan. 29 teacher workday, student holiday" }, src: 14 }
-        - { cells: { district: "Fort Worth Independent School District, Texas", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 staff day, no students" }, src: 15 }
+        - { cells: { district: "Fort Worth Independent School District, Texas", ends: "Jan. 1", back: "Tue., Jan. 5", other: "Jan. 4 staff day, no students" }, src: 15 }
         - { cells: { district: "Fulton County, Ga.", ends: "Jan. 1", back: "Tue., Jan. 5", other: "Jan. 4 teacher workday, student holiday" }, src: 16 }
         - { cells: { district: "Gwinnett County, Ga.", ends: "Jan. 1", back: "Tue., Jan. 5", other: "Jan. 4 teacher planning, student holiday" }, src: 17 }
-        - { cells: { district: "Hawaii public schools", ends: "Jan. 1", back: "Tue., Jan. 5", other: "Jan. 4 teacher workday, no students" }, src: 18, quote: "2nd Semester: January 5, 2027 - May 31, 2027" }
+        - { cells: { district: "Hawaii public schools", ends: "Jan. 1", back: "Tue., Jan. 5", other: "Jan. 4 teacher workday, no students" }, src: 18, quote: "2nd Semester: January 5, 2027 - May 27, 2027" }
         - { cells: { district: "Houston Independent School District, Texas", ends: "Jan. 1 (New Year's Day)", back: "Not printed", other: "Jan. 4 staff professional development, no classes" }, src: 19 }
         - { cells: { district: "Jefferson County, Ky. (Louisville)", ends: "Jan. 1", back: "Not printed", other: "None listed" }, src: 20 }
         - { cells: { district: "Katy Independent School District, Texas", ends: "Jan. 1", back: "Tue., Jan. 5", other: "Jan. 4 campus day, no students" }, src: 21 }
-        - { cells: { district: "Lee County, Fla.", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 professional duty day (remote)" }, src: 22 }
-        - { cells: { district: "Los Angeles Unified, Calif.", ends: "Fri., Jan. 8", back: "Mon., Jan. 11", other: "Jan. 11 second semester begins" }, src: 23 }
-        - { cells: { district: "Memphis-Shelby County, Tenn.", ends: "Jan. 4 (students out)", back: "Not printed", other: "Jan. 1-4 winter break, students out" }, src: 24 }
+        - { cells: { district: "Lee County, Fla.", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 professional duty day (remote), no school for students" }, src: 22 }
+        - { cells: { district: "Los Angeles Unified, Calif.", ends: "Fri., Jan. 8", back: "Mon., Jan. 11", other: "Jan. 11 second semester begins; some schools may not have students that day" }, src: 23 }
+        - { cells: { district: "Memphis-Shelby County, Tenn.", ends: "Jan. 4 (students out)", back: "Tue., Jan. 5", other: "Jan. 1-4 winter break, students out" }, src: 24 }
         - { cells: { district: "Metro Nashville, Tenn.", ends: "Jan. 1 (New Year's Day, district closed)", back: "Not printed", other: "Jan. 4 stockpiled professional development day, students do not report" }, src: 25 }
         - { cells: { district: "Montgomery County, Md.", ends: "Not printed", back: "Not printed", other: "Jan. 25 grading and planning, no school for students" }, src: 26 }
         - { cells: { district: "New York City", ends: "Jan. 1", back: "Not printed", other: "None listed" }, src: 27 }
         - { cells: { district: "Northside Independent School District, Texas", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 student holiday, teacher planning" }, src: 28 }
         - { cells: { district: "Orange County, Fla.", ends: "Jan. 1", back: "Tue., Jan. 5", other: "Jan. 4 teacher workday, student holiday" }, src: 29 }
-        - { cells: { district: "Palm Beach County, Fla.", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 duty day for staff, student status not stated" }, src: 30 }
+        - { cells: { district: "Palm Beach County, Fla.", ends: "Jan. 1", back: "Not printed", other: "Jan. 4 duty day for staff, student status not given" }, src: 30 }
         - { cells: { district: "Philadelphia, Pa.", ends: "Dec. 31", back: "Not printed", other: "Jan. 15 and Jan. 29 closed for students (staff development; report card conferences)" }, src: 31 }
-        - { cells: { district: "Polk County, Fla.", ends: "Jan. 1 (New Year's Day)", back: "Not printed", other: "Jan. 4-5 no school for students; Jan. 15 early dismissal (150 minutes)" }, src: 32 }
+        - { cells: { district: "Polk County, Fla.", ends: "Jan. 1 (New Year's Day)", back: "Wed., Jan. 6", other: "Jan. 4-5 no students (Jan. 5 storm make-up if needed); Jan. 15 early dismissal, 150 min" }, src: 32 }
         - { cells: { district: "Prince George's County, Md.", ends: "Dec. 31", back: "Not printed", other: "Jan. 22 early dismissal for students" }, src: 33 }
-        - { cells: { district: "San Diego Unified, Calif.", ends: "Jan. 4", back: "Not printed", other: "Jan. 4 non-instructional day, no school" }, src: 34 }
+        - { cells: { district: "San Diego Unified, Calif.", ends: "Jan. 1 (holiday)", back: "Not printed", other: "Jan. 4 non-instructional day, no school" }, src: 34 }
         - { cells: { district: "Seattle, Wash.", ends: "Jan. 1", back: "Not printed", other: "Jan. 28 day between semesters" }, src: 35 }
         - { cells: { district: "Wake County, N.C. (traditional calendar)", ends: "Jan. 1", back: "Not printed", other: "Jan. 19 teacher workday" }, src: 36 }
       note:
         - "Jan. 18, 2027 (MLK Day): schools closed in all 36 districts listed."
         - "Not printed means the calendar does not name the first day back."
+        - "Memphis-Shelby County's calendar is pending approval by the Tennessee Department of Education."
+        - "Los Angeles Unified: if a school picks Jan. 11 as a Pupil Free Day, June 7 becomes an instructional day."
       unconfirmed:
         - { label: "Hillsborough County, Fla. and Miami-Dade County, Fla.", why: "not confirmed on the district sites as of Nov. 4, 2026" }
 hero:
@@ -83,16 +85,16 @@ hero:
     author: "CBP Photography"
 summary:
   - "All 36 U.S. school districts we checked close for students on Monday, Jan. 18, 2027, Martin Luther King Jr. (MLK) Day."
-  - "22 of the 36 also keep students home on Monday, Jan. 4; 12 list no Jan. 4 closure and 2 do not say whether students are off."
-  - "Only seven calendars print a first day back: Clark County, Fulton County, Gwinnett County, Hawaii, Katy and Orange County on Tuesday, Jan. 5, and Los Angeles Unified on Monday, Jan. 11."
+  - "23 of the 36 also keep students home on Monday, Jan. 4; 12 list no Jan. 4 closure and 1, Palm Beach County, does not say whether students are off."
+  - "Ten calendars print a first day back: Clark County, Fort Worth, Fulton County, Gwinnett County, Hawaii, Katy, Memphis-Shelby County and Orange County on Tuesday, Jan. 5, Polk County on Wednesday, Jan. 6, and Los Angeles Unified on Monday, Jan. 11."
   - "Other January days off range from early release on Jan. 15 to student-free days on Jan. 25, 26 and 29."
 faq:
   - q: "Is there school on Jan. 18, 2027?"
     a: "No, not in any of the 36 districts in our table. Jan. 18, 2027 is Martin Luther King Jr. Day, and each district's official calendar lists it as a closure."
   - q: "Are schools closed on Jan. 4, 2027?"
-    a: "For students, yes in 22 of the 36 districts we checked, either because winter break runs through Jan. 4 or because of a staff day. 12 list no closure that day, and Lee County and Palm Beach County do not say whether students are off."
+    a: "For students, yes in 23 of the 36 districts we checked, either because winter break runs through Jan. 4 or because of a staff or other non-student day. 12 list no closure that day, and Palm Beach County does not say whether students are off."
   - q: "When do students go back to school after winter break 2027?"
-    a: "It depends on the district. Los Angeles Unified prints Monday, Jan. 11 for the start of the second semester. Clark County, Fulton County, Gwinnett County, Hawaii, Katy and Orange County print Tuesday, Jan. 5. The other calendars in our table do not name a first day back."
+    a: "It depends on the district. Los Angeles Unified prints Monday, Jan. 11 for the start of the second semester. Clark County, Fort Worth, Fulton County, Gwinnett County, Hawaii, Katy, Memphis-Shelby County and Orange County print Tuesday, Jan. 5, and Polk County, Fla. prints Wednesday, Jan. 6. The other calendars in our table do not name a first day back."
   - q: "Which districts have no school in late January 2027?"
     a: "Montgomery County, Md. on Jan. 25, the District of Columbia on Jan. 26, and Chicago, Fairfax County and Philadelphia on Jan. 29 each list a day without students. Seattle lists Jan. 28 as a day between semesters."
 sources:
@@ -227,11 +229,11 @@ downloads:
 draft: false
 ---
 
-All 36 U.S. school districts we checked close for students on Monday, Jan. 18, 2027, Martin Luther King Jr. (MLK) Day, and 22 of them also keep students home on Monday, Jan. 4, according to each district's official 2026-27 calendar. Only seven calendars print a first day back after winter break; the rest list the break and the days off, so the table below says "Not printed" rather than guess.
+All 36 U.S. school districts we checked close for students on Monday, Jan. 18, 2027, Martin Luther King Jr. (MLK) Day, and 23 of them also keep students home on Monday, Jan. 4, according to each district's official 2026-27 calendar. Only 10 calendars print a first day back after winter break; the rest list the break and the days off, so the table below says "Not printed" rather than guess.
 
 ## January 2027 school days off by district
 
-Each row comes from the district's own published calendar, checked as of Nov. 4, 2026, and links to our story on that district's full year. Calendars can be amended, so check your school's before you book travel. Katy Independent School District (ISD) and the other Texas districts are named in full.
+Each row comes from the district's own published calendar, rechecked on Jan. 1, 2027, and links to our story on that district's full year. Calendars can be amended, so check your school's before you book travel. The rows for Baltimore County, Prince George's County, DeKalb County, Northside and Palm Beach County are as of Nov. 4, 2026, because those calendars did not load on Jan. 1. Katy Independent School District (ISD) and the other Texas districts are named in full.
 
 | District | Winter break ends | First day back (printed) | Jan. 18 | Other January days listed |
 |---|---|---|---|---|
@@ -239,58 +241,59 @@ Each row comes from the district's own published calendar, checked as of Nov. 4,
 | [Austin Independent School District, Texas](/news/austin-isd-calendar-2026-27-holidays-breaks/) | Jan. 4 | Not printed | Closed | Jan. 4 staff development, student holiday |
 | [Baltimore County, Md.](/news/baltimore-county-public-schools-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 15 early dismissal (3 hours); Jan. 19 professional development day |
 | [Broward County, Fla.](/news/broward-county-school-calendar-2026-27/) | Jan. 1 | Not printed | Closed | Jan. 4 employee planning, no school for students |
-| [Charlotte-Mecklenburg, N.C.](/news/charlotte-mecklenburg-schools-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed (also a listed weather make-up day) | Jan. 22 teacher workdays |
+| [Charlotte-Mecklenburg, N.C.](/news/charlotte-mecklenburg-schools-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed (also a listed weather make-up day) | Jan. 22 teacher workday |
 | [Chicago, Ill.](/news/chicago-public-schools-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 4 and Jan. 29 professional development days, no school for students |
 | [Clark County, Nev.](/news/clark-county-school-district-calendar-2026-27-breaks/) | Jan. 1 | Tue., Jan. 5 | Closed | Jan. 4 staff development day, no school for students |
 | [Cobb County, Ga.](/news/cobb-county-school-calendar-2026-27-breaks-holidays/) | Jan. 4 | Not printed | Closed | Break runs through Jan. 4 (holiday break and staff workdays) |
 | [Cypress-Fairbanks Independent School District, Texas](/news/cypress-fairbanks-isd-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 4 professional day |
-| [Dallas Independent School District, Texas](/news/dallas-isd-calendar-2026-27-holidays-breaks/) | Jan. 4 | Not printed | Closed | Jan. 5 professional development day, student status not stated |
+| [Dallas Independent School District, Texas](/news/dallas-isd-calendar-2026-27-holidays-breaks/) | Jan. 4 | Not printed | Closed | Jan. 5 professional development day, student status not given |
 | [DeKalb County, Ga.](/news/dekalb-county-school-district-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 4 post/pre-planning day, students do not report |
 | [Denver, Colo.](/news/denver-public-schools-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 4 planning day |
 | [District of Columbia Public Schools](/news/dcps-calendar-2026-27-dc-public-schools-breaks/) | Jan. 1 | Not printed | Closed | Jan. 26 half-day records and professional development, no school for students |
 | [Fairfax County, Va.](/news/fairfax-county-public-schools-calendar-2026-27-breaks/) | Jan. 3 | Not printed | Closed | Jan. 28 two-hour early release; Jan. 29 teacher workday, student holiday |
-| [Fort Worth Independent School District, Texas](/news/fort-worth-isd-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 4 staff day, no students |
+| [Fort Worth Independent School District, Texas](/news/fort-worth-isd-calendar-2026-27-breaks/) | Jan. 1 | Tue., Jan. 5 | Closed | Jan. 4 staff day, no students |
 | [Fulton County, Ga.](/news/fulton-county-schools-calendar-2026-27-breaks/) | Jan. 1 | Tue., Jan. 5 | Closed | Jan. 4 teacher workday, student holiday |
 | [Gwinnett County, Ga.](/news/gwinnett-county-schools-calendar-2026-27-breaks/) | Jan. 1 | Tue., Jan. 5 | Closed | Jan. 4 teacher planning, student holiday |
 | [Hawaii public schools](/news/hawaii-public-schools-calendar-2026-27-breaks/) | Jan. 1 | Tue., Jan. 5 | Closed | Jan. 4 teacher workday, no students |
 | [Houston Independent School District, Texas](/news/houston-isd-calendar-2026-27-holidays-breaks/) | Jan. 1 (New Year's Day) | Not printed | Closed | Jan. 4 staff professional development, no classes |
 | [Jefferson County, Ky. (Louisville)](/news/jcps-calendar-2026-27-jefferson-county-public-schools-breaks/) | Jan. 1 | Not printed | Closed | None listed |
 | [Katy Independent School District, Texas](/news/katy-isd-calendar-2026-27-breaks/) | Jan. 1 | Tue., Jan. 5 | Closed | Jan. 4 campus day, no students |
-| [Lee County, Fla.](/news/lee-county-schools-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 4 professional duty day (remote) |
-| [Los Angeles Unified, Calif.](/news/lausd-calendar-2026-27-winter-break-spring-break/) | Fri., Jan. 8 | Mon., Jan. 11 | Closed | Jan. 11 second semester begins |
-| [Memphis-Shelby County, Tenn.](/news/memphis-shelby-county-schools-calendar-2026-27-breaks/) | Jan. 4 (students out) | Not printed | Closed | Jan. 1-4 winter break, students out |
+| [Lee County, Fla.](/news/lee-county-schools-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 4 professional duty day (remote), no school for students |
+| [Los Angeles Unified, Calif.](/news/lausd-calendar-2026-27-winter-break-spring-break/) | Fri., Jan. 8 | Mon., Jan. 11 | Closed | Jan. 11 second semester begins; some schools may not have students that day |
+| [Memphis-Shelby County, Tenn.](/news/memphis-shelby-county-schools-calendar-2026-27-breaks/) | Jan. 4 (students out) | Tue., Jan. 5 | Closed | Jan. 1-4 winter break, students out |
 | [Metro Nashville, Tenn.](/news/metro-nashville-public-schools-calendar-2026-27-breaks/) | Jan. 1 (New Year's Day, district closed) | Not printed | Closed | Jan. 4 stockpiled professional development day, students do not report |
 | [Montgomery County, Md.](/news/montgomery-county-public-schools-calendar-2026-27-breaks/) | Not printed | Not printed | Closed | Jan. 25 grading and planning, no school for students |
 | [New York City](/news/nyc-public-schools-calendar-2026-27-breaks-holidays/) | Jan. 1 | Not printed | Closed | None listed |
 | [Northside Independent School District, Texas](/news/northside-isd-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 4 student holiday, teacher planning |
 | [Orange County, Fla.](/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/) | Jan. 1 | Tue., Jan. 5 | Closed | Jan. 4 teacher workday, student holiday |
-| [Palm Beach County, Fla.](/news/palm-beach-county-school-calendar-2026-27/) | Jan. 1 | Not printed | Closed | Jan. 4 duty day for staff, student status not stated |
+| [Palm Beach County, Fla.](/news/palm-beach-county-school-calendar-2026-27/) | Jan. 1 | Not printed | Closed | Jan. 4 duty day for staff, student status not given |
 | [Philadelphia, Pa.](/news/philadelphia-school-district-calendar-2026-27-holidays/) | Dec. 31 | Not printed | Closed | Jan. 15 and Jan. 29 closed for students (staff development; report card conferences) |
-| [Polk County, Fla.](/news/polk-county-public-schools-calendar-2026-27-breaks/) | Jan. 1 (New Year's Day) | Not printed | Closed | Jan. 4-5 no school for students; Jan. 15 early dismissal (150 minutes) |
+| [Polk County, Fla.](/news/polk-county-public-schools-calendar-2026-27-breaks/) | Jan. 1 (New Year's Day) | Wed., Jan. 6 | Closed | Jan. 4-5 no school for students (Jan. 5 storm make-up day as needed); Jan. 15 early dismissal (150 minutes) |
 | [Prince George's County, Md.](/news/prince-georges-county-public-schools-calendar-2026-27-breaks/) | Dec. 31 | Not printed | Closed | Jan. 22 early dismissal for students |
-| [San Diego Unified, Calif.](/news/san-diego-unified-calendar-2026-27-breaks/) | Jan. 4 | Not printed | Closed | Jan. 4 non-instructional day, no school |
+| [San Diego Unified, Calif.](/news/san-diego-unified-calendar-2026-27-breaks/) | Jan. 1 (holiday) | Not printed | Closed | Jan. 4 non-instructional day, no school |
 | [Seattle, Wash.](/news/seattle-public-schools-calendar-2026-27-breaks/) | Jan. 1 | Not printed | Closed | Jan. 28 day between semesters |
 | [Wake County, N.C. (traditional calendar)](/news/wake-county-public-schools-calendar-2026-27-traditional/) | Jan. 1 | Not printed | Closed | Jan. 19 teacher workday |
 
-Notes on the table: Jan. 1, 2027 is a Friday, and Jan. 2 and 3 are the weekend. Philadelphia and Prince George's County list their breaks as ending Dec. 31. Cobb County's Important Dates page prints the end of its break as "Friday January 4", but Jan. 4, 2027 is a Monday, so we show it as Monday, Jan. 4. Wake County's dates are for its traditional calendar. Memphis-Shelby County lists "Jan. 1-4 Winter Break (Students Out)".
+Notes on the table: Jan. 1, 2027 is a Friday, and Jan. 2 and 3 are the weekend. Philadelphia and Prince George's County list their breaks as ending Dec. 31. Cobb County's Important Dates page prints the end of its break as "Friday January 4", but Jan. 4, 2027 is a Monday, so we show it as Monday, Jan. 4. Wake County's dates are for its traditional calendar. Memphis-Shelby County lists "Jan. 1-4 Winter Break (Students Out)," and its calendar says it is pending approval by the Tennessee Department of Education. At Los Angeles Unified, some schools may not have students on Monday, Jan. 11: if a school picks that day as a Pupil Free Day, Monday, June 7 becomes an instructional day.
 
 ## Who is off on Monday, Jan. 4, 2027?
 
-Jan. 4 is the first Monday of 2027, and the calendars split three ways. Students are off in 22 of the 36 districts, either because the break runs through Jan. 4 or because the day is a staff day.
+Jan. 4 is the first Monday of 2027, and the calendars split three ways. Students are off in 23 of the 36 districts, either because the break runs through Jan. 4 or because the day is a staff or other non-student day.
 
-**Closed to students (22):** [Austin Independent School District, Texas](/news/austin-isd-calendar-2026-27-holidays-breaks/); [Broward County, Fla.](/news/broward-county-school-calendar-2026-27/); [Chicago, Ill.](/news/chicago-public-schools-calendar-2026-27-breaks/); [Clark County, Nev.](/news/clark-county-school-district-calendar-2026-27-breaks/); [Cobb County, Ga.](/news/cobb-county-school-calendar-2026-27-breaks-holidays/); [Cypress-Fairbanks Independent School District, Texas](/news/cypress-fairbanks-isd-calendar-2026-27-breaks/); [Dallas Independent School District, Texas](/news/dallas-isd-calendar-2026-27-holidays-breaks/); [DeKalb County, Ga.](/news/dekalb-county-school-district-calendar-2026-27-breaks/); [Denver, Colo.](/news/denver-public-schools-calendar-2026-27-breaks/); [Fort Worth Independent School District, Texas](/news/fort-worth-isd-calendar-2026-27-breaks/); [Fulton County, Ga.](/news/fulton-county-schools-calendar-2026-27-breaks/); [Gwinnett County, Ga.](/news/gwinnett-county-schools-calendar-2026-27-breaks/); [Hawaii public schools](/news/hawaii-public-schools-calendar-2026-27-breaks/); [Houston Independent School District, Texas](/news/houston-isd-calendar-2026-27-holidays-breaks/); [Katy Independent School District, Texas](/news/katy-isd-calendar-2026-27-breaks/); [Los Angeles Unified, Calif.](/news/lausd-calendar-2026-27-winter-break-spring-break/); [Memphis-Shelby County, Tenn.](/news/memphis-shelby-county-schools-calendar-2026-27-breaks/); [Metro Nashville, Tenn.](/news/metro-nashville-public-schools-calendar-2026-27-breaks/); [Northside Independent School District, Texas](/news/northside-isd-calendar-2026-27-breaks/); [Orange County, Fla.](/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/); [Polk County, Fla.](/news/polk-county-public-schools-calendar-2026-27-breaks/); [San Diego Unified, Calif.](/news/san-diego-unified-calendar-2026-27-breaks/).
+**Closed to students (23):** [Austin Independent School District, Texas](/news/austin-isd-calendar-2026-27-holidays-breaks/); [Broward County, Fla.](/news/broward-county-school-calendar-2026-27/); [Chicago, Ill.](/news/chicago-public-schools-calendar-2026-27-breaks/); [Clark County, Nev.](/news/clark-county-school-district-calendar-2026-27-breaks/); [Cobb County, Ga.](/news/cobb-county-school-calendar-2026-27-breaks-holidays/); [Cypress-Fairbanks Independent School District, Texas](/news/cypress-fairbanks-isd-calendar-2026-27-breaks/); [Dallas Independent School District, Texas](/news/dallas-isd-calendar-2026-27-holidays-breaks/); [DeKalb County, Ga.](/news/dekalb-county-school-district-calendar-2026-27-breaks/); [Denver, Colo.](/news/denver-public-schools-calendar-2026-27-breaks/); [Fort Worth Independent School District, Texas](/news/fort-worth-isd-calendar-2026-27-breaks/); [Fulton County, Ga.](/news/fulton-county-schools-calendar-2026-27-breaks/); [Gwinnett County, Ga.](/news/gwinnett-county-schools-calendar-2026-27-breaks/); [Hawaii public schools](/news/hawaii-public-schools-calendar-2026-27-breaks/); [Houston Independent School District, Texas](/news/houston-isd-calendar-2026-27-holidays-breaks/); [Katy Independent School District, Texas](/news/katy-isd-calendar-2026-27-breaks/); [Lee County, Fla.](/news/lee-county-schools-calendar-2026-27-breaks/); [Los Angeles Unified, Calif.](/news/lausd-calendar-2026-27-winter-break-spring-break/); [Memphis-Shelby County, Tenn.](/news/memphis-shelby-county-schools-calendar-2026-27-breaks/); [Metro Nashville, Tenn.](/news/metro-nashville-public-schools-calendar-2026-27-breaks/); [Northside Independent School District, Texas](/news/northside-isd-calendar-2026-27-breaks/); [Orange County, Fla.](/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/); [Polk County, Fla.](/news/polk-county-public-schools-calendar-2026-27-breaks/); [San Diego Unified, Calif.](/news/san-diego-unified-calendar-2026-27-breaks/).
 
 **No Jan. 4 closure listed (12):** [Anne Arundel County, Md.](/news/anne-arundel-county-public-schools-calendar-2026-27-breaks/); [Baltimore County, Md.](/news/baltimore-county-public-schools-calendar-2026-27-breaks/); [Charlotte-Mecklenburg, N.C.](/news/charlotte-mecklenburg-schools-calendar-2026-27-breaks/); [District of Columbia Public Schools](/news/dcps-calendar-2026-27-dc-public-schools-breaks/); [Fairfax County, Va.](/news/fairfax-county-public-schools-calendar-2026-27-breaks/); [Jefferson County, Ky. (Louisville)](/news/jcps-calendar-2026-27-jefferson-county-public-schools-breaks/); [Montgomery County, Md.](/news/montgomery-county-public-schools-calendar-2026-27-breaks/); [New York City](/news/nyc-public-schools-calendar-2026-27-breaks-holidays/); [Philadelphia, Pa.](/news/philadelphia-school-district-calendar-2026-27-holidays/); [Prince George's County, Md.](/news/prince-georges-county-public-schools-calendar-2026-27-breaks/); [Seattle, Wash.](/news/seattle-public-schools-calendar-2026-27-breaks/); [Wake County, N.C. (traditional calendar)](/news/wake-county-public-schools-calendar-2026-27-traditional/). These calendars name no closure that day, but that is not a printed return date.
 
-**Not clear for students (2):** [Lee County, Fla.](/news/lee-county-schools-calendar-2026-27-breaks/); [Palm Beach County, Fla.](/news/palm-beach-county-school-calendar-2026-27/). Lee County lists Jan. 4 as a remote professional duty day, and Palm Beach County lists a duty day for staff without saying whether students attend.
+**Not clear for students (1):** [Palm Beach County, Fla.](/news/palm-beach-county-school-calendar-2026-27/). Palm Beach County lists a duty day for staff without saying whether students attend.
 
-Of the 22, the break itself runs through Jan. 4 in Austin, Cobb County, Dallas, Memphis-Shelby County and San Diego Unified, and Los Angeles Unified is on recess until Jan. 8. In the others, Jan. 4 is a staff, planning or professional development day with no students.
+Of the 23, the break itself runs through Jan. 4 in Austin, Cobb County, Dallas and Memphis-Shelby County, and Los Angeles Unified is on recess until Jan. 8. In the others, Jan. 4 is a day without students, such as a staff, planning, professional development or non-instructional day.
 
 ## When do students go back after winter break?
 
-Seven calendars name the first day back:
+Ten calendars name the first day back:
 
-- **Tuesday, Jan. 5:** [Clark County](/news/clark-county-school-district-calendar-2026-27-breaks/) ("Classes Resume"), [Fulton County](/news/fulton-county-schools-calendar-2026-27-breaks/) (first day of second semester), [Gwinnett County](/news/gwinnett-county-schools-calendar-2026-27-breaks/) (begins second semester), [Hawaii public schools](/news/hawaii-public-schools-calendar-2026-27-breaks/) (students' second semester begins), [Katy ISD](/news/katy-isd-calendar-2026-27-breaks/) (first day of spring semester) and [Orange County](/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/) (begins second semester).
+- **Tuesday, Jan. 5:** [Clark County](/news/clark-county-school-district-calendar-2026-27-breaks/) ("Classes Resume"), [Fort Worth ISD](/news/fort-worth-isd-calendar-2026-27-breaks/) (first day of spring semester), [Fulton County](/news/fulton-county-schools-calendar-2026-27-breaks/) (first day of second semester), [Gwinnett County](/news/gwinnett-county-schools-calendar-2026-27-breaks/) (begins second semester), [Hawaii public schools](/news/hawaii-public-schools-calendar-2026-27-breaks/) (students' second semester begins), [Katy ISD](/news/katy-isd-calendar-2026-27-breaks/) (first day of spring semester), [Memphis-Shelby County](/news/memphis-shelby-county-schools-calendar-2026-27-breaks/) ("Students Return") and [Orange County](/news/orange-county-public-schools-calendar-2026-27-breaks-holidays/) (begins second semester).
+- **Wednesday, Jan. 6:** [Polk County](/news/polk-county-public-schools-calendar-2026-27-breaks/) ("Students return after winter break"), after Jan. 5, listed as a storm make-up day as needed.
 - **Monday, Jan. 11:** [Los Angeles Unified](/news/lausd-calendar-2026-27-winter-break-spring-break/), where the second semester begins after a recess that runs from Dec. 21 through Jan. 8, the latest end of any break in the table.
 
 For the other districts, no return day is printed in the sources we read. Dallas lists Jan. 5 as a professional development day without saying whether students attend. For the full winter break picture, including Thanksgiving, see our [winter break 2026 table for 39 districts](/news/winter-break-2026-school-districts-dates/).
@@ -308,7 +311,7 @@ Several calendars list days without students or early release later in the month
 | Fri., Jan. 15 | Polk County: early dismissal (150 minutes). Baltimore County: early dismissal (3 hours). Philadelphia: closed for students (staff development). |
 | Tue., Jan. 19 | Anne Arundel County and Wake County: teacher workday. Baltimore County: professional development day. |
 | Wed., Jan. 20 | Anne Arundel County: semester break. |
-| Fri., Jan. 22 | Charlotte-Mecklenburg: teacher workdays. Prince George's County: early dismissal for students. |
+| Fri., Jan. 22 | Charlotte-Mecklenburg: teacher workday. Prince George's County: early dismissal for students. |
 | Mon., Jan. 25 | Montgomery County: grading and planning, no school for students. |
 | Tue., Jan. 26 | District of Columbia: half-day records and half-day professional development, no school for students. |
 | Thu., Jan. 28 | Seattle: day between semesters. Fairfax County: two-hour early release. |
