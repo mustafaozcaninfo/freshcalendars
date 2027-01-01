@@ -1,8 +1,8 @@
 ---
-title: "Is the Rose Parade Canceled? No, It Runs Saturday, Jan. 2, 2027"
+title: "Is the Rose Parade Canceled? No: Saturday, Jan. 2 at 8 a.m. PT"
 description: "The 2027 Rose Parade runs Saturday, Jan. 2 at 8 a.m. PT (11 a.m. ET). Status table: TV, Colorado Boulevard closure, camping, Floatfest and tickets."
 type: news
-updatedAt: "2026-12-31T17:42:00-05:00"
+updatedAt: "2027-01-01T00:36:00-05:00"
 publishedAt: "2026-12-31T14:04:00-05:00"
 authors: [christina-gerland]
 category: holidays
@@ -110,6 +110,10 @@ sources:
     url: "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
     publisher: "FOX 11 Los Angeles"
     date: "2026-12-30"
+  - title: "Rose Parade 2027: How To Watch, New Start Time, Parade Route"
+    url: "https://patch.com/california/los-angeles/rose-parade-2027-how-watch-new-start-time-parade-route-what-know"
+    publisher: "Patch"
+    date: "2026-12-31"
 internalLinks:
   - href: "/when-is/new-years-day/"
     label: "When is New Year's Day?"

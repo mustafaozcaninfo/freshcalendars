@@ -369,8 +369,10 @@ check("07-ENTITY-IDS", "One consistent Organization entity (@id, name, logo) acr
   const orgs = new Set(urls.map((u) => JSON.stringify(nodes(html[u]).find((n) => n["@id"] === "https://freshcalendars.com/#organization") ?? null)));
   return orgs.size === 1 && !orgs.has("null") ? [] : [`${orgs.size} different Organization nodes`];
 });
-check("07-SAMEAS", "sameAs only for verified profiles (none claimed yet) (§07 l.2148)", () =>
-  each(urls, (u, h) => { const s = nodes(h).flatMap((n) => n.sameAs ?? []); return s.length ? `sameAs: ${s.join(" ")}` : null; }));
+// The publisher's own profiles, confirmed by the site owner on 2027-01-01 (site-chrome SOCIAL_PROFILES).
+const OWN_PROFILES = new Set(["https://www.facebook.com/freshcalendars/", "https://www.pinterest.com/freshcalendarscom/"]);
+check("07-SAMEAS", "sameAs only for profiles the owner confirmed as ours (Facebook, Pinterest) (§07 l.2148)", () =>
+  each(urls, (u, h) => { const s = nodes(h).flatMap((n) => n.sameAs ?? []).filter((x) => !OWN_PROFILES.has(x)); return s.length ? `sameAs: ${s.join(" ")}` : null; }));
 // A Person is accepted only when its author file records the publisher's confirmation (confirmedAt).
 const authorsDir = path.join(ROOT, "apps/news/src/content/authors");
 const confirmedPeople = new Set(

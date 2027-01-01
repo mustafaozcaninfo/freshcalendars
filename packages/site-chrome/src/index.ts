@@ -947,6 +947,16 @@ export const NEWS_SITEMAPS = ["/news/sitemap.xml", "/news/post-sitemap.xml", "/n
 /** The Fresh Calendars Shop (planners and journals; an affiliate storefront), linked from the menu and footer. */
 export const SHOP_URL = "https://shop.freshcalendars.com/";
 
+/**
+ * The publisher's own social profiles (confirmed by the site owner, 2027-01-01): linked from the
+ * footer with rel="me" and listed as the Organization's sameAs on both sites. The audit's 07-SAMEAS
+ * holds the same list; a profile goes in only when the owner confirms it is ours.
+ */
+export const SOCIAL_PROFILES: [string, string][] = [
+  ["Facebook", "https://www.facebook.com/freshcalendars/"],
+  ["Pinterest", "https://www.pinterest.com/freshcalendarscom/"],
+];
+
 export type ChromeOpts = {
   /** Show the News nav/footer links. Off for the calendar site until /news/ launches. */
   news?: boolean;
@@ -1013,9 +1023,9 @@ export function siteFooterHtml(today: Date = new Date(), opts: ChromeOpts = {}):
     ["Calendars", [["All calendars", "/calendars/"], ["Monthly calendars", "/monthly-calendars/"], [`${y} yearly calendar`, "/printable-calendars.html"], [`${y + 1} yearly calendar`, "/printable-yearly-calendar.html"], ["Weekly planners", "/printable-weekly-calendar.html"], ["Blank calendars", "/blank-calendars.html"]]],
     ["Holidays & planning", [["US holidays", "/holidays/"], ["UK holidays", "/uk-holidays/"], ["Canada holidays", "/canada-holidays/"], ["School calendars", "/printable-school-calendar.html"], ["Date calculators", "/calendar-tools/"], ["Days until a holiday", "/days-until/"], ["Printing guide", "/print-guide.html"]]],
     ["Explore", [["Classroom guides", "/guides/classroom-printable-calendars.html"], ["Monday-start calendars", "/printable-monday-start-calendar.html"], ...(opts.news ? [["Calendar news", "/news/"], ["News printables", "/news/printables/"], ["Editorial policy", "/news/editorial-policy/"]] as [string,string][] : []), ["Shop", SHOP_URL], ["RSS feed", "/feed.xml"]]],
-    ["Fresh Calendars", [["About us", "/page/about/"], ["Contact", "/page/contact/"], ["Privacy", "/page/privacy-policy/"], ["Terms of use", "/page/terms-of-use/"], ["Advertising", "/page/advertising/"], ["Disclosure", "/page/disclosure/"]]],
+    ["Fresh Calendars", [["About us", "/page/about/"], ["Contact", "/page/contact/"], ["Privacy", "/page/privacy-policy/"], ["Terms of use", "/page/terms-of-use/"], ["Advertising", "/page/advertising/"], ["Disclosure", "/page/disclosure/"], ...SOCIAL_PROFILES]],
   ];
-  return `<footer class="site-footer-bar"><div class="concept-wrap"><div class="footer-grid"><div class="footer-brand"><a class="brand-wordmark" href="/"><span>fresh</span>calendars</a><p>Plan brighter days with free calendars, practical printables and useful dates for home, school and work.</p></div>${groups.map(([title, links]) => `<section><h2>${title}</h2><nav aria-label="Footer ${title}">${links.map(([label, href]) => `<a href="${href}">${label}</a>`).join("")}</nav></section>`).join("")}</div><div class="footer-bottom"><p>© ${today.getFullYear()} Fresh Calendars. Made for your next plan.</p><nav aria-label="Site information"><a href="/sitemap.xml">Sitemap</a><a href="/page/privacy-policy/">Privacy</a><a href="/page/terms-of-use/">Terms</a></nav></div></div></footer>`;
+  return `<footer class="site-footer-bar"><div class="concept-wrap"><div class="footer-grid"><div class="footer-brand"><a class="brand-wordmark" href="/"><span>fresh</span>calendars</a><p>Plan brighter days with free calendars, practical printables and useful dates for home, school and work.</p></div>${groups.map(([title, links]) => `<section><h2>${title}</h2><nav aria-label="Footer ${title}">${links.map(([label, href]) => `<a href="${href}"${SOCIAL_PROFILES.some(([, u]) => u === href) ? ' rel="me noopener"' : ""}>${label}</a>`).join("")}</nav></section>`).join("")}</div><div class="footer-bottom"><p>© ${today.getFullYear()} Fresh Calendars. Made for your next plan.</p><nav aria-label="Site information"><a href="/sitemap.xml">Sitemap</a><a href="/page/privacy-policy/">Privacy</a><a href="/page/terms-of-use/">Terms</a></nav></div></div></footer>`;
 }
 
 /** HTML head fragment: favicons + Apple + PWA (theme-color stays in SEO meta). */
