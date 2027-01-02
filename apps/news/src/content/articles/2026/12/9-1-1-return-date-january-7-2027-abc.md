@@ -100,7 +100,7 @@ Before the break, ABC's episode list shows six episodes of 9-1-1 in Season 10, r
 
 ## 9-1-1: Nashville return date and time
 
-9-1-1: Nashville comes back the same night, Thursday, Jan. 7, at 9 p.m. ET and Pacific. It is the midseason return of its second season, which also had six episodes before the break.
+[9-1-1: Nashville comes back](/news/9-1-1-nashville-return-date-january-7-2027-abc/) the same night, Thursday, Jan. 7, at 9 p.m. ET and Pacific. It is the midseason return of its second season, which also had six episodes before the break.
 
 [Grey's Anatomy returns at 10 p.m. ET](/news/greys-anatomy-return-date-january-7-2027-abc/) for the rest of Season 23. Anyone watching all three live on the East Coast starts at 8 p.m. and stays through the 10 p.m. hour.
 

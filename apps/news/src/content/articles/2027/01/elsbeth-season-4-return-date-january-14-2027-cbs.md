@@ -132,7 +132,7 @@ Some outside listings, including TV Guide and Give Me My Remote, show Elsbeth on
 
 ## Georgie & Mandy, Ghosts and Matlock around Elsbeth
 
-Georgie & Mandy's First Marriage opens Jan. 14 with episodes 10 and 11 of its third season, at 8 and 8:30 p.m., per [CBS's episode list](https://www.paramountpressexpress.com/cbs-entertainment/shows/georgie-mandys-first-marriage/episodes/). [TVLine reported](https://www.tvline.com/2316765/cbs-midseason-schedule-2027-premiere-dates/) the double winter premiere on Nov. 16. Episode 12 airs alone a week later, at 8 p.m., ahead of the [Ghosts Season 6 premiere at 8:30 p.m.](/news/ghosts-season-6-premiere-january-21-2027-cbs/)
+[Georgie & Mandy's First Marriage](/news/georgie-mandys-first-marriage-return-date-january-14-2027-cbs/) opens Jan. 14 with episodes 10 and 11 of its third season, at 8 and 8:30 p.m., per [CBS's episode list](https://www.paramountpressexpress.com/cbs-entertainment/shows/georgie-mandys-first-marriage/episodes/). [TVLine reported](https://www.tvline.com/2316765/cbs-midseason-schedule-2027-premiere-dates/) the double winter premiere on Nov. 16. Episode 12 airs alone a week later, at 8 p.m., ahead of the [Ghosts Season 6 premiere at 8:30 p.m.](/news/ghosts-season-6-premiere-january-21-2027-cbs/)
 
 CBS's other January returns include [Naval Criminal Investigative Service (NCIS) on Tuesday, Jan. 12](/news/ncis-return-date-january-12-2027-cbs/). Other networks are on the list of [2027 midseason TV premiere dates](/news/midseason-tv-premiere-dates-2027-every-network-show/).
 
