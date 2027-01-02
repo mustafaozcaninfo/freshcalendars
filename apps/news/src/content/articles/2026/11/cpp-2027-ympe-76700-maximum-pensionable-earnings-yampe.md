@@ -188,4 +188,4 @@ Print the [January 2027 calendar](/january-calendars.html) or the [yearly calend
 
 ## Which other Canadian 2027 payroll figures are out?
 
-Related Canadian money dates: see the [Employment Insurance premium rate and maximum for 2027](/news/ei-premium-rate-2027-maximum-insurable-earnings-canada/), the [RRSP deadline for 2027](/news/rrsp-deadline-2027-march-1-canada-tax-season-dates/) and the [benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb/).
+Related Canadian money dates: see the [Employment Insurance premium rate and maximum for 2027](/news/ei-premium-rate-2027-maximum-insurable-earnings-canada/), the [RRSP deadline for 2027](/news/rrsp-deadline-2027-march-1-canada-tax-season-dates/) and the [benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-2027-cpp-oas-ccb/).

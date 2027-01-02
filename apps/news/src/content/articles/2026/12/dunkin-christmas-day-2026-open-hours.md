@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/dunkin-christmas-2026/dunkin-christmas-2026-hours-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Many Dunkin' locations will be open on New Year's Day, Friday, Jan. 1, 2027, Today.com reported on Dec. 31, 2026.**

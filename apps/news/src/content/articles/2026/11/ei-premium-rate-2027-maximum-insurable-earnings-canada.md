@@ -192,4 +192,4 @@ The Canada Pension Plan (CPP) payroll page, "CPP contribution rates, maximums an
 | Employee and employer contribution rate | 5.95% | 5.75% |
 | Maximum employee contribution | $4,230.45 | $4,209.00 |
 
-For other dates that shape the new year, see the [Registered Retirement Savings Plan (RRSP) deadline for 2027](/news/rrsp-deadline-2027-march-1-canada-tax-season-dates/), the [benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb/) and [Canada's federal holidays in 2027](/news/canada-statutory-holidays-2027-federal-general-holidays/).
+For other dates that shape the new year, see the [Registered Retirement Savings Plan (RRSP) deadline for 2027](/news/rrsp-deadline-2027-march-1-canada-tax-season-dates/), the [benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-2027-cpp-oas-ccb/) and [Canada's federal holidays in 2027](/news/canada-statutory-holidays-2027-federal-general-holidays/).

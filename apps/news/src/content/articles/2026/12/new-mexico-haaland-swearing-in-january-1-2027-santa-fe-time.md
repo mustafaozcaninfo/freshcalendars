@@ -85,6 +85,7 @@ assets:
         - { label: "Doors time", why: "10:30 a.m. and 11 a.m. both appear in the sources" }
         - { label: "Reception location", why: "Capitol Rotunda in one report, to be announced elsewhere" }
 draft: false
+noindex: true
 ---
 
 **Deb Haaland's swearing-in time is 12 p.m. Mountain time (2 p.m. ET) on Friday, Jan. 1, 2027, in Santa Fe.** The [transition office's announcement](https://haalandtransition.com/governor-elect-deb-haaland-announces-inaugural-swearing-in-ceremony) gives the date and noon start for the governor-elect's ceremony. The [Eventbrite listing](https://www.eventbrite.com/e/governor-elect-deb-haalands-swearing-in-ceremony-tickets-2005827465946) specifies Mountain Standard Time.

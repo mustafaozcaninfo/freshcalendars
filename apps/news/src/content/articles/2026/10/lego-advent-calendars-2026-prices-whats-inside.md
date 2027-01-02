@@ -63,6 +63,7 @@ internalLinks:
     label: "When is Christmas Eve"
 related: [advent-calendar-2026-dates-free-printable, aldi-advent-calendars-2026-in-stores-date, lego-christmas-delivery-2026-next-day-order-by-december-22]
 draft: false
+noindex: true
 ---
 
 **LEGO has five advent calendars for 2026, priced from $34.99 to $44.99** on LEGO.com: City and Friends at the lower price, and Star Wars, Marvel and Disney Princess at the higher one. All five went on sale Sept. 1, and each has 24 doors to open from Tuesday, Dec. 1 to Christmas Eve. Harry Potter fans will be disappointed: there is no Harry Potter calendar this year.

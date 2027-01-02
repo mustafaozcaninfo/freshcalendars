@@ -96,6 +96,7 @@ assets:
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     description: "One-page list of U.S. Catholic holy days of obligation from November 2026 to December 2027, with weekdays and what each date means."
     alt: "Printable list of U.S. Catholic holy days of obligation from November 2026 to December 2027 with weekdays and status"
+noindex: true
 ---
 
 All Saints Day 2026 fell on **Sunday, Nov. 1**, and the United States Conference of Catholic Bishops (USCCB) lists Nov. 1, the solemnity of All Saints, among the holy days of obligation in the United States. Because it was a Sunday, the Saturday or Monday exemption did not apply, and Mass was required anyway.

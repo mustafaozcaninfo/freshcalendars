@@ -95,6 +95,7 @@ downloads:
     png: "/news/downloads/christmas-shipping-2026/old-navy-christmas-order-deadline-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 Old Navy's last order time for delivery by Thursday, Dec. 24, 2026, is 11:59 a.m. PT (2:59 p.m. ET) on Tuesday, Dec. 22, using $25 Priority Shipping, according to the company's customer service shipping page, read Dec. 21.

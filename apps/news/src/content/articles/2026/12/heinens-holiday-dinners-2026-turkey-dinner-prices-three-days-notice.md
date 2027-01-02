@@ -109,6 +109,7 @@ downloads:
     png: "/news/downloads/heinens-holiday-2026/heinens-holiday-dinners-2026-order-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Heinen's complete turkey dinners cost $89.99 to $169.99 on the grocer's own pages, read Dec. 19, 2026, and each needs "three days advance notice."** Heinen's does not call them Christmas dinners: the pages say "Complete Turkey Dinners" and "Holiday Butcher Shop Selections," so a search for Heinen's Christmas dinner lands on these. The table below adds a price per person, computed from each listed price.

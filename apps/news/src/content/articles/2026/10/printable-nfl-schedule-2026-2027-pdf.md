@@ -670,7 +670,7 @@ The 16 Week 18 games have no day or time yet. NFL.com says Week 18 days and time
 
 ## Full schedule week by week
 
-Times are Eastern Time. Played games show the final score in the Final column, winner first, through Week 13. Games after Sunday, Nov. 1, are in Eastern Standard Time, after the clocks fell back; see [when daylight saving time ends](/news/daylight-saving-time-ends-november-1-2026/). TV lists the English-language national broadcast; ESPN games are often also on ABC and ESPN2, and Spanish-language channels are left out. "Vs." marks a neutral-site game.
+Times are Eastern Time. Played games show the final score in the Final column, winner first, through Week 13. Games after Sunday, Nov. 1, are in Eastern Standard Time, after the clocks fell back; see [when daylight saving time ends](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/). TV lists the English-language national broadcast; ESPN games are often also on ABC and ESPN2, and Spanish-language channels are left out. "Vs." marks a neutral-site game.
 
 <!-- nfl-weeks:start -->
 

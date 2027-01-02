@@ -58,7 +58,7 @@ internalLinks:
     label: "Printable yearly calendar"
   - href: "/january-calendars.html"
     label: "January printable calendar"
-related: [business-days-november-december-2026-working-days-calendar, federal-holidays-2027-observed-dates-list, how-many-business-days-in-a-year]
+related: [working-days-2027-business-days-by-month-federal-nyse, federal-holidays-2027-observed-dates-list, how-many-business-days-in-a-year]
 assets:
   overlay: true
   kicker: "Invoice due dates · 2027"
@@ -218,4 +218,4 @@ The SBA article, titled "How Net 30 Accounts Help Conserve Business Cash Flow" a
 
 ## Print the 2027 net terms holiday sheet
 
-The one-page printable lists the invoice date for each 2027 non-business day at net 15, 30, 60 and 90 days, with tick boxes to mark the ones you have checked. Put the due dates on a [printable yearly calendar](/printable-yearly-calendar.html) or a monthly page such as the [January printable calendar](/january-calendars.html), and add the dates from the [business days in November and December 2026](/news/business-days-november-december-2026-working-days-calendar/) guide for invoices you are sending now.
+The one-page printable lists the invoice date for each 2027 non-business day at net 15, 30, 60 and 90 days, with tick boxes to mark the ones you have checked. Put the due dates on a [printable yearly calendar](/printable-yearly-calendar.html) or a monthly page such as the [January printable calendar](/january-calendars.html), and add the dates from the [business days in November and December 2026](/news/working-days-2027-business-days-by-month-federal-nyse/) guide for invoices you are sending now.

@@ -156,7 +156,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [november-2026-meteor-showers-taurids-leonids, playstation-plus-november-2026-games-dead-island-2-tomb-raider-monster-train-2, pokemon-go-december-2026-events-calendar-community-day-dec-12-13]
+related: [meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, playstation-plus-november-2026-games-dead-island-2-tomb-raider-monster-train-2, pokemon-go-december-2026-events-calendar-community-day-dec-12-13]
 draft: false
 noindex: true
 ---
@@ -236,7 +236,7 @@ The official GO Battle League page lists these cups, which begin and end at 1 p.
 
 ## What else runs in mid-November?
 
-Minior Leonids started Nov. 14 at 5 p.m. and ends tonight, Nov. 19, at 11:59 p.m. local time, and the page puts the sky effect at 5 to 9 p.m. local time every day. For the real meteor shower, see our [November 2026 meteor showers guide](/news/november-2026-meteor-showers-taurids-leonids/).
+Minior Leonids started Nov. 14 at 5 p.m. and ends tonight, Nov. 19, at 11:59 p.m. local time, and the page puts the sky effect at 5 to 9 p.m. local time every day. For the real meteor shower, see our [November 2026 meteor showers guide](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/).
 
 Dynamax Trails, featuring Eternamax Eternatus, had early access on Saturday, Nov. 14, at 10 a.m. local time for Trainers who claimed Rank 1 rewards on GO Pass: Into the Wild. The event started Monday, Nov. 16, at 10 a.m. and runs to Monday, Nov. 23, 2026, at 8 p.m. local time, and its GO Pass rewards expire Wednesday, Nov. 25, at 8 p.m. local time.
 

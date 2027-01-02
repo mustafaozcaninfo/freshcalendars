@@ -121,6 +121,7 @@ downloads:
     pdf: "/news/downloads/year-end-2026/year-end-money-deadlines-checklist-2026-ink.pdf"
     png: "/news/downloads/year-end-2026/year-end-money-deadlines-checklist-2026-ink.png"
     pages: 1
+noindex: true
 ---
 
 **Thursday, Dec. 31, 2026 is the date most year-end money moves are due, according to the Internal Revenue Service (IRS).** That covers a Required Minimum Distribution (RMD) for the year and cash gifts to charity. Other items, such as Individual Retirement Account (IRA) contributions, wait until April 2027. The dated table and a printable checklist below separate the two groups.

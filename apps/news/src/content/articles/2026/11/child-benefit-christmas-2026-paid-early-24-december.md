@@ -137,6 +137,7 @@ assets:
       unconfirmed:
         - { label: "DWP Christmas and New Year 2026 benefit payment dates", why: "Not published as of 4 November 2026" }
         - { label: "HMRC Child Benefit helpline Christmas hours", why: "Not confirmed; check the GOV.UK enquiries page" }
+noindex: true
 ---
 
 **Child Benefit due on Monday 28 December 2026 is paid early, on Thursday 24 December**, according to the GOV.UK table of Child Benefit payment dates around bank holidays. A payment due on Tuesday 29 December is paid on Wednesday 30 December in Northern Ireland (NI) only. GOV.UK is the official UK government site, and the payments come from HM Revenue and Customs (HMRC). It sets the dates beside the bank holidays, works out the four-week amounts and carries a printable sheet.

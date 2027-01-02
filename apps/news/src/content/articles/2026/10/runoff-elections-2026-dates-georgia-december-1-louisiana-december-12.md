@@ -164,6 +164,7 @@ downloads:
     png: "/news/downloads/election-2026/runoff-election-dates-2026-georgia-louisiana-mississippi.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Georgia's General Election Runoff, if one was required, was Tuesday, Dec. 1, 2026, according to georgia.gov, and Louisiana's second round is Saturday, Dec. 12, according to the Louisiana Secretary of State.** Mississippi also listed Dec. 1 as a runoff day for judge and school board races. Every deadline below comes from those state calendars, and a runoff happens only if no race on the ballot is decided on Nov. 3 under the state's rules. As of Saturday, Nov. 7, Louisiana's 5th and 6th Congressional Districts are headed to the Dec. 12 runoff, according to the Rapides Parish Journal, the Lake Charles TV station (KPLC), the Alexandria TV station (KALB) and a Baton Rouge TV station (WBRZ). Georgia's U.S. Senate race was decided on Nov. 3 without a runoff, The Current and CBS News reported, while Atlanta News First reported that state House District 151 went to Dec. 1. Austin and Corpus Christi also hold local runoffs on Saturday, Dec. 12, according to each city. Neither Georgia's nor Louisiana's election office had posted a runoff list we could open, and results stay unofficial until counties certify.

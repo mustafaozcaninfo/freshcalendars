@@ -95,6 +95,7 @@ downloads:
     png: "/news/downloads/peets-holiday-2026/peets-holiday-menu-2026-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Peet's Coffee holiday menu began Nov. 4, 2026, with Iced Peppermint Bark Matcha and Sparkling Black Cherry Energy as the two drinks Peet's calls new, according to the company's Nov. 4 release on PR Newswire and its holiday page.** The menu is available for a limited time at participating coffeebars nationwide and through the Peetnik Rewards app. Peet's gave no prices, no end date and no launch time.

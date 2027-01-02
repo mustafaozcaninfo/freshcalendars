@@ -104,6 +104,7 @@ internalLinks:
     label: "January 2027 printable calendar"
 related: [is-target-open-christmas-day-2026-christmas-eve-hours, target-holiday-return-policy-2026-january-24, usps-holiday-shipping-deadlines-2026]
 draft: false
+noindex: true
 ---
 
 **From Sunday, Dec. 13, 2026, Target ran dated holiday sales through Dec. 24: 30% off kids' and baby sweaters, and up to 50% off tech, kitchen appliances and floorcare.** The dates come from Target's holiday shopping fact sheet, updated Dec. 10, 2026, and its "Last-Minute Holiday Shopping at Target" page, also updated Dec. 10.

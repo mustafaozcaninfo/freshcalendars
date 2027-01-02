@@ -102,6 +102,7 @@ downloads:
     png: "/news/downloads/lunds-byerlys-christmas-2026/lunds-byerlys-christmas-dinner-2026-prices.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Lunds & Byerlys Holiday Dinners shop, read Dec. 19, 2026, lists in-store pickup on Wednesday, Dec. 23 or Thursday, Dec. 24, and says there are no cancellations on orders after Monday, Dec. 21.** Lunds & Byerlys is a Minnesota grocery chain. Its Turkey Dinner for 8-10 is $239.99, about $24.00 to $30.00 per person by our math. Prices are as listed on the shop page on Dec. 19 and may change.

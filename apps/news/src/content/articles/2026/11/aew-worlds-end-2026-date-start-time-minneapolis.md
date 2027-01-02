@@ -145,6 +145,7 @@ downloads:
     png: "/news/downloads/aew-worlds-end-2026/aew-watch-guide-nov-2026-jan-2027.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **All Elite Wrestling (AEW) lists Worlds End for Saturday, Dec. 19, 2026, at Target Center in Minneapolis, at 6:00 p.m. Central Time (CT), which is 7 p.m. ET and 4 p.m. Pacific Time (PT), according to AEW's events page.** AEW has not announced the card, the price, the platforms or a pre-show time. Below: every AEW and Ring of Honor (ROH) show listed from Nov. 21 to Jan. 6, 2027, with Eastern and Pacific conversions, and a printable watch guide.

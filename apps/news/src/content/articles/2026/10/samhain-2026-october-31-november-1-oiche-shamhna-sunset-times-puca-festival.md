@@ -124,7 +124,7 @@ Irish Standard Time ended Oct. 25, so Dublin was on Greenwich Mean Time (GMT) on
 | Chicago | 7:22 a.m. | 5:46 p.m. | Central Daylight Time (CDT) |
 | Los Angeles | 7:12 a.m. | 6:01 p.m. | Pacific Daylight Time (PDT) |
 
-U.S. clocks fell back at 2 a.m. on Sunday, Nov. 1, so U.S. sunsets that day came earlier on the clock. Our [daylight saving time ends Nov. 1 story](/news/daylight-saving-time-ends-november-1-2026/) has the details, and the [Halloween 2026 sunset and trick-or-treat times](/news/halloween-2026-saturday-sunset-trick-or-treat-times/) story covers U.S. cities.
+U.S. clocks fell back at 2 a.m. on Sunday, Nov. 1, so U.S. sunsets that day came earlier on the clock. Our [daylight saving time ends Nov. 1 story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the details, and the [Halloween 2026 sunset and trick-or-treat times](/news/halloween-2026-saturday-sunset-trick-or-treat-times/) story covers U.S. cities.
 
 ## How do Samhain, All Saints Day and All Souls Day line up?
 

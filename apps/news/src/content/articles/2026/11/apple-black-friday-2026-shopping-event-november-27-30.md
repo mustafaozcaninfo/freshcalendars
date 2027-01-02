@@ -119,6 +119,7 @@ downloads:
     png: "/news/downloads/apple-black-friday-2026/apple-black-friday-2026-gift-card-amounts.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Apple's Black Friday 2026 event began Nov. 27 and runs through Nov. 30, 2026 in the U.S., with gift cards of $25 to $300 on eligible products, according to the terms Apple posted on apple.com, which we read on Nov. 25.** The terms give the start as 12:00 a.m. Pacific Time (PT) on Nov. 27 and the end as 11:59 p.m. PT on Nov. 30, so the event is running now. The table below lists every eligible model with its gift card, and the terms hold two limits most coverage skips.

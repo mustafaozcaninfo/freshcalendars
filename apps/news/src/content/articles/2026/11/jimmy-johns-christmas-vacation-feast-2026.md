@@ -80,6 +80,7 @@ downloads:
     png: "/news/downloads/jimmy-johns-christmas-vacation-2026/jimmy-johns-christmas-vacation-feast-2026-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Jimmy John's Christmas Vacation Feast starts Monday, Nov. 23, 2026, at participating Jimmy John's locations nationwide, according to a Nov. 18 story on the Inspire Brands newsroom.** Inspire Brands is Jimmy John's parent company. Guests order through the Jimmy John's app or jimmyjohns.com. The tables below list what is in each item and the dates Jimmy John's gave, from Chicago's light display on Saturday, Nov. 21 to Saturday, Dec. 26.

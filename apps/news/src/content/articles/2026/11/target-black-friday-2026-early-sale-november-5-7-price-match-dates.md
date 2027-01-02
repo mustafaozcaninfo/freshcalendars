@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/black-friday-2026/target-holiday-deals-calendar-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Target's Black Friday sales event runs Sunday, Nov. 22, through Sunday, Nov. 29, 2026, according to the company's Nov. 17 press release.** Target says guests can save up to 50% on thousands of top gifts, and new Black Friday weekend deals drop Nov. 26-29. Target Circle 360 members got 24 hours of early access to select deals from Wednesday, Nov. 25, at 2 a.m. Central Time (CT). Stores were closed Thanksgiving Day, Thursday, Nov. 26, and opened at 6 a.m. local time on Black Friday, Nov. 27, and the Holiday Price Match and Deal of the Day run to Dec. 24. Early Black Friday deals ran Nov. 5-7. Target's Cyber Monday deals start Monday, Nov. 30 at 2 a.m. CT, with savings of up to 50% across thousands of items, according to its fact sheet updated Nov. 27. Target's 2026 dates sit beside last year's below, and a one-page printable lists them.

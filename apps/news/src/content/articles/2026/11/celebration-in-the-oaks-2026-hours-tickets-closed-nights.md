@@ -103,6 +103,7 @@ assets:
         - { label: "Value Night hours", why: "the park lists nightly hours by weekday only" }
         - { label: "Nights with Christmas Hours of 5 to 10 p.m.", why: "the event site names no dates" }
       fill: ["Night I picked", "Ticket bought"]
+noindex: true
 ---
 
 **Celebration in the Oaks runs Nov. 27, 2026, through Jan. 1, 2027, in New Orleans City Park and is closed Dec. 7, 14, 24 and 31**, according to the park's event site, read Nov. 26. Hours are 6 to 10 p.m. Central Time (CT) Monday to Thursday, 5 to 10 p.m. Friday and Saturday and 5 to 9 p.m. Sunday. Eastern Time (ET) is one hour later.

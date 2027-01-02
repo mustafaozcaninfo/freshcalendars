@@ -85,6 +85,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/hallmark-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/hallmark-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Hallmark's last Rush shipping order for Christmas is Monday, Dec. 21, 2026, according to the banner on Hallmark's Shipping & Delivery page, read Dec. 20, 2026. The Standard Ground (Tuesday, Dec. 15) and Expedited (Saturday, Dec. 19) order-by dates have passed.

@@ -111,6 +111,7 @@ assets:
         - { date: "2027-06-01", cells: { "What happens": "Second half due (2027 only)", "Source": "Yellowstone County" }, src: 3, quote: "2nd Half - May 31st (2027 ONLY: June 1st)" }
       unconfirmed:
         - { label: "Other counties' 2026 dates", why: "Only four county pages were read; others follow the statute unless their treasurer posts a later date" }
+noindex: true
 ---
 
 **Montana first-half property taxes are due by 5 p.m. on Monday, Nov. 30, 2026, or within 30 days after the tax notice is postmarked, whichever is later, under Montana Code Annotated (MCA) 15-16-102.** Two counties post later 2026 dates: Yellowstone County lists Thursday, Dec. 3, and Gallatin County lists Monday, Dec. 7.

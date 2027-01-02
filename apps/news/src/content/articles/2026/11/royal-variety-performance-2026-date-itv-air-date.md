@@ -125,6 +125,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [strictly-come-dancing-2026-final-date-19-december-remaining-weeks, im-a-celebrity-2026-start-date-monday-16-november-itv, sports-personality-of-the-year-2026-date-time-december-13]
 draft: false
+noindex: true
 ---
 
 The Royal Variety Performance 2026 is on Friday, Nov. 20 at the Royal Albert Hall in London, the Royal Variety Charity says, with the show starting at 7:30 p.m. GMT (2:30 p.m. ET). The broadcast date on Independent Television (ITV) is not yet announced; WhatsOnStage and The Irish News both report only that it will air in December.

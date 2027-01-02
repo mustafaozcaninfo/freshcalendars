@@ -132,6 +132,7 @@ assets:
     alt: "Early application deadline tracker 2026 with tick boxes for Nov. 1 deadlines"
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
 draft: false
+noindex: true
 ---
 
 **Sunday, Nov. 1, 2026, was the Early Decision (ED) and Early Action (EA) deadline at 10 of the 12 schools below, according to each admissions office.** Duke was the exception at Monday, Nov. 2, and the University of California (UC) takes applications for the whole month, until Monday, Nov. 30. U.S. clocks also fell back one hour at 2 a.m. on Nov. 1.
@@ -180,7 +181,7 @@ UC Admissions lists "November 1 - 30: Fall 2027 admission application filing per
 
 ## Did the clocks change on deadline night?
 
-Yes. Daylight Saving Time (DST) ended at 2 a.m. on Sunday, Nov. 1, 2026, and clocks fell back one hour, so an 11:59 p.m. deadline that night was in standard time. For a student whose deadline is in Eastern Time (ET), nothing changed. Check the clock on your device and the time the portal shows. See [when daylight saving time ends in 2026](/news/daylight-saving-time-ends-november-1-2026/).
+Yes. Daylight Saving Time (DST) ended at 2 a.m. on Sunday, Nov. 1, 2026, and clocks fell back one hour, so an 11:59 p.m. deadline that night was in standard time. For a student whose deadline is in Eastern Time (ET), nothing changed. Check the clock on your device and the time the portal shows. See [when daylight saving time ends in 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/).
 
 ## What could not be confirmed?
 

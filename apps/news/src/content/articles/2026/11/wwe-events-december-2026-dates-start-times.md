@@ -287,6 +287,7 @@ downloads:
     png: "/news/downloads/wwe-december-2026/wwe-december-2026-watch-guide.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **World Wrestling Entertainment (WWE) lists Wrestlepalooza: Perth for Saturday, Dec. 12, 2026, at 7:30 p.m. local time at the Royal Automobile Club (RAC) Arena in Perth, and the John Cena Classic for Monday, Dec. 14, at 7:30 p.m. in Orlando, according to WWE's event pages.** WWE's show pages give the U.S. stream times as 7 a.m. Eastern Time (ET) on ESPN for Wrestlepalooza and 8 p.m. ET on Netflix for the Cena show. Below: every confirmed December date with its venue and time, how to watch, and a printable watch guide.

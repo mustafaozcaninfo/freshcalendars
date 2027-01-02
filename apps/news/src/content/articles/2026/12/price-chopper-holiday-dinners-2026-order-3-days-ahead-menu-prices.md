@@ -136,6 +136,7 @@ downloads:
     png: "/news/downloads/price-chopper-holiday-dinners-2026/price-chopper-holiday-dinners-2026-menu-prices.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Price Chopper and Market 32 say to "place your online dinner order at least 3 days in advance" for a holiday dinner, per the chain's Holiday Dinner Catering page read Dec. 19, 2026.** The page lists three dinners but no prices. The prices are on the separate Market 32 holiday menu, which lists items from $14.99 to $49.99, so this story adds up a price per person from it and counts the order-by dates.

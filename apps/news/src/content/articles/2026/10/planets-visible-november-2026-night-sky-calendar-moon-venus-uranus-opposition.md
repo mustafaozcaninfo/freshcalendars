@@ -88,7 +88,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/daylight-savings/"
     label: "When does daylight saving time end"
-related: [planets-visible-december-2026-night-sky-calendar-geminids-solstice, november-2026-meteor-showers-taurids-leonids, moon-phase-tonight-october-27-november-2026-moon-calendar]
+related: [planets-visible-december-2026-night-sky-calendar-geminids-solstice, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, moon-phase-tonight-october-27-november-2026-moon-calendar]
 downloads:
   - group: "November 2026 Night Sky Calendar printables"
     title: "November 2026 Night Sky Calendar"
@@ -158,11 +158,11 @@ Saturn is in the evening sky, 151° from the Sun on Nov. 1 and 120° by Nov. 30,
 
 Opposition means Earth sits between the Sun and Uranus, so the planet is up all night. Uranus reaches it at about 6 p.m. EST on Wednesday, Nov. 25 (about 23:00 UTC), when it is 179.85° from the Sun in the sky. It is in Taurus near the Pleiades, at magnitude 5.6.
 
-That brightness is at the limit of naked-eye visibility from very dark sites; binoculars from dark skies are the realistic tool. The timing is awkward: the Beaver Moon is full on Nov. 24 and still nearly full on Nov. 25, so its glare washes out faint objects. For the full moon details see our [Beaver Moon and Cold Moon guide](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/), and for every phase of the month the [moon phase calendar for late October and November](/news/moon-phase-tonight-october-27-november-2026-moon-calendar/).
+That brightness is at the limit of naked-eye visibility from very dark sites; binoculars from dark skies are the realistic tool. The timing is awkward: the Beaver Moon is full on Nov. 24 and still nearly full on Nov. 25, so its glare washes out faint objects. For the full moon details see our [Beaver Moon and Cold Moon guide](/news/supermoons-2027-dates-times-january-february/), and for every phase of the month the [moon phase calendar for late October and November](/news/moon-phase-tonight-october-27-november-2026-moon-calendar/).
 
 ## What else is in the sky this month?
 
-The Southern Taurids peak on the night of Nov. 4-5, the Northern Taurids on Nov. 11-12 and the Leonids on Nov. 16-17, according to the American Meteor Society; NASA's November guide says the Southern Taurids peak around Nov. 5 and the Northern Taurids around Nov. 12, with the Leonids in the early mornings of Nov. 17 and 18 after the Moon sets. The details are in our [November 2026 meteor shower guide](/news/november-2026-meteor-showers-taurids-leonids/).
+The Southern Taurids peak on the night of Nov. 4-5, the Northern Taurids on Nov. 11-12 and the Leonids on Nov. 16-17, according to the American Meteor Society; NASA's November guide says the Southern Taurids peak around Nov. 5 and the Northern Taurids around Nov. 12, with the Leonids in the early mornings of Nov. 17 and 18 after the Moon sets. The details are in our [November 2026 meteor shower guide](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/).
 
 Before dawn on Tue., Nov. 24, the nearly full Moon passes in front of stars of the Pleiades as seen from the western United States, by our calculation with the open-source [Astronomy Engine](https://github.com/cosinekitty/astronomy). In Denver, Maia is hidden from about 5:22 to 6:04 a.m. Mountain Standard Time (MST); in Salt Lake City from 5:21 to 6:01 a.m. MST; in Seattle from 4:05 to 4:55 a.m. Pacific Standard Time (PST). Los Angeles sees only the fainter Taygeta, from 4:14 to 4:52 a.m. PST. From the East the Moon has set or the sky is light. Binoculars help next to such a bright Moon. Looking ahead, the [December 2026 printable calendar](/december-calendars.html) has room to add next month's sky events.
 

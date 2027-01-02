@@ -119,7 +119,7 @@ Game 7 uses Eastern Standard Time (EST), Central Standard Time (CST), Mountain S
 
 U.S. clocks fall back at 2 a.m. local time on Sunday, Nov. 1. Game 7 was set for 6 p.m. JST that day, which is 09:00 UTC. By then Eastern time would already have gone back, so it would have been 4 a.m. EST, and 1 a.m. PST on the West Coast. The sweep made it unnecessary.
 
-Our [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/) story covers the change itself.
+Our [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) story covers the change itself.
 
 ## How did SoftBank win the series?
 

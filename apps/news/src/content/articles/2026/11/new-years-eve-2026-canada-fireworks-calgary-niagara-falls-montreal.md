@@ -128,6 +128,7 @@ assets:
       unconfirmed:
         - { label: "Toronto 2026 program and free transit", why: "The City of Toronto and the TTC had not announced them as of Nov. 24, 2026" }
         - { label: "Montreal ticket price", why: "Not stated on the Old Port page" }
+noindex: true
 ---
 
 Niagara Falls Tourism lists two fireworks shows at 9pm and midnight on Thursday, Dec. 31, 2026, while the City of Calgary and the Old Port of Montréal list midnight fireworks, according to each organizer's event page. Calgary's event is free and starts at 7 p.m. Below: the three cities side by side, what Toronto has and has not said, and what midnight in each place is on another coast.

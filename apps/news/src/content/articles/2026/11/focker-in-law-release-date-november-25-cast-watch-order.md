@@ -83,6 +83,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed, hunger-games-sunrise-on-the-reaping-release-date-november-20-rewatch-countdown]
 draft: false
+noindex: true
 ---
 
 **Focker-in-Law opens in U.S. theaters Wednesday, Nov. 25, 2026, according to Universal Pictures' official movie site, and it is the fourth Meet the Parents film.** Universal's page title reads "Focker In-Law | Showtimes & Tickets | November 25, 2026." Below are the four films by U.S. release date, the cast and a free plan to rewatch three of them, one a night, ending the evening before.

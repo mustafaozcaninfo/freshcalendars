@@ -106,6 +106,7 @@ downloads:
     png: "/news/downloads/dongzhi-festival-2026/dongzhi-festival-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dongzhi, the Chinese winter solstice festival, falls on Tuesday, Dec. 22, 2026, according to the Hong Kong Observatory (HKO), which lists "Winter Solstice" on that date in its 2026 calendar table.** The solstice itself is at 4:50 a.m. Hong Kong Time (HKT) that day. In the U.S. zones from Eastern to Pacific the same moment is Monday afternoon, Dec. 21, so the two dates describe one event. The table below converts it for each zone.

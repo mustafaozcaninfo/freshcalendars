@@ -90,6 +90,7 @@ downloads:
     png: "/news/downloads/old-navy-black-friday-2026/old-navy-black-friday-2026-sale-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Old Navy's Black Friday 2026 sale started Nov. 23 and goes through Dec. 1, according to the retailer's "Black Friday and Cyber Monday Deals 2026" page, which we read on Nov. 17.** That is nine days, from a Monday to a Tuesday. Old Navy's page gave no Thanksgiving status and no store hours. The calendar below marks each day, and a one-page printable follows.

@@ -155,7 +155,7 @@ The NHL listed 10 games for Saturday, Oct. 31, 2026, from 1:00 p.m. to 10:00 p.m
 | 8:00 p.m. | Columbus Blue Jackets at Dallas Stars | None listed |
 | 10:00 p.m. | Calgary Flames at Colorado Avalanche | SN |
 
-The NHL's data listed no U.S. national TV for Saturday. The U.S. clocks fall back one hour at 2 a.m. local time on Sunday, Nov. 1, so Saturday's times are not affected; our [daylight saving time story](/news/daylight-saving-time-ends-november-1-2026/) has the details.
+The NHL's data listed no U.S. national TV for Saturday. The U.S. clocks fall back one hour at 2 a.m. local time on Sunday, Nov. 1, so Saturday's times are not affected; our [daylight saving time story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the details.
 
 ## Printable NHL schedule and score sheet
 

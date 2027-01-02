@@ -110,6 +110,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [fa-cup-first-round-2026-27-fixtures-tv-picks-kickoff-times, premiership-rugby-christmas-2026-fixtures-big-game-18-kick-off-times, six-nations-2027-fixtures-kick-off-times-uk-us-canada]
 draft: false
+noindex: true
 ---
 
 **The Nations Championship November series began Friday, Nov. 6, 2026, with Ireland v Argentina at 8:10pm Greenwich Mean Time (GMT), 3:10 p.m. Eastern Time (ET), a 42-12 Ireland win, according to Rugby Australia.** England v New Zealand is Saturday, Nov. 21, at 2:10pm GMT, 9:10 a.m. ET and 6:10 a.m. Pacific Time (PT). Finals Weekend follows on Nov. 27 to 29 at Allianz Stadium, Twickenham, which Scottish Rugby also lists.

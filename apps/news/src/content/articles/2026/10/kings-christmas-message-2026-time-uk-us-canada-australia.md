@@ -106,6 +106,7 @@ downloads:
     png: "/news/downloads/christmas-2026/kings-christmas-message-2026-time-by-city.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The King's 2026 Christmas message airs at 3 p.m. GMT on Friday, Dec. 25, 2026, which is 10 a.m. Eastern Time (ET), on BBC, Independent Television (ITV) and Sky News, according to Leading Britain's Conversation (LBC) (Dec. 22, 2026) and IBTimes UK (Dec. 20, 2026).** The Royal Family's website says "the time chosen was 3.00pm" for the Christmas Broadcast, though the 2026 details were not on the royal.uk pages we read. The table below converts 3 p.m. in London for cities in the U.S., Canada, Australia and New Zealand.

@@ -96,6 +96,7 @@ downloads:
     png: "/news/downloads/little-debbie-christmas-2026/little-debbie-christmas-2026-snack-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Little Debbie's 2026 Christmas snacks are rolling out to grocery, mass merchandise and convenience stores nationwide from mid-October through mid-December 2026, McKee Foods' Little Debbie said in an Oct. 13, 2026 release on PR Newswire.** That is a window, not one on-shelf date. The release names no store, no date for any single snack and no price, so what you find depends on when your store stocks it.

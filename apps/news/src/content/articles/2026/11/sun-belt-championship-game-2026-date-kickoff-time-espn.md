@@ -104,7 +104,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [mac-championship-game-2026-date-kickoff-time-ford-field, college-football-conference-championship-games-2026-schedule-times-tv, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
+related: [college-football-conference-championship-games-2026-schedule-times-tv, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
 draft: false
 noindex: true
 ---
@@ -152,7 +152,7 @@ In 2025, the game was Friday, Dec. 5, at 7 p.m. ET, with Troy at James Madison. 
 
 ## How does the Sun Belt game fit title weekend?
 
-The Mid-American Conference (MAC) plays the next day, as covered in our [MAC Championship Game story](/news/mac-championship-game-2026-date-kickoff-time-ford-field/). Our [conference championship games schedule](/news/college-football-conference-championship-games-2026-schedule-times-tv/) lists every league's game, and the [bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/) covers what follows. Bowl selection and any College Football Playoff berth for the Sun Belt champion are not covered by the sources used here.
+The Mid-American Conference (MAC) plays the next day, as covered in our [MAC Championship Game story](/news/college-football-conference-championship-games-2026-schedule-times-tv/). Our [conference championship games schedule](/news/college-football-conference-championship-games-2026-schedule-times-tv/) lists every league's game, and the [bowl schedule](/news/college-football-bowl-schedule-2026-27-dates-times-tv-cfp/) covers what follows. Bowl selection and any College Football Playoff berth for the Sun Belt champion are not covered by the sources used here.
 
 ## What is on the Sun Belt game-day card?
 

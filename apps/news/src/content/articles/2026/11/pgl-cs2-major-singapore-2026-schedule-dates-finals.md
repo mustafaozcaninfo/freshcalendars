@@ -106,6 +106,7 @@ downloads:
     pages: 2
 updatedAt: "2026-12-04T19:36:00-05:00"
 draft: false
+noindex: true
 ---
 
 **The Counter-Strike 2 (CS2) Major in Singapore runs Nov. 24 to Dec. 13, 2026, with 32 teams and a playoff at the Singapore Indoor Stadium on Dec. 10-13, according to the organizer's page at pglesports.com.** The organizer calls it the second CS2 Major of the year, with "three Swiss stages, one playoff." Below are the dates of each stage, the playoff start times in U.S., UK and Singapore time, ticket prices by day and a free printable stage calendar.

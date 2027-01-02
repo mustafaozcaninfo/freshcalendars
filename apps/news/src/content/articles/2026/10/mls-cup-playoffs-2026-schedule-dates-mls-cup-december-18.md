@@ -126,6 +126,7 @@ downloads:
     png: "/news/downloads/mls-playoffs-2026/mls-cup-playoffs-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Major League Soccer's (MLS) regular season ended on Decision Day, Saturday, Nov. 7, 2026 (Eastern Conference at 4 p.m. Eastern Time (ET), Western Conference at 7 p.m. ET), the playoffs began with Wild Card matches on Thursday, Nov. 19, and MLS Cup presented by Audi is on Friday, Dec. 18, according to the league's official playoff key dates.** MLS announced the schedule on Mar. 16, 2026, and says the dates are subject to change.

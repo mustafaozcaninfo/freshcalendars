@@ -114,6 +114,7 @@ assets:
         - { label: "Extension enacted after Dec. 8", why: "None enacted as of Dec. 10, 2026" }
         - { label: "Renewal grace for a December 2026 lapse", why: "FEMA had not issued a bulletin as of Dec. 10, 2026" }
         - { label: "Treasury borrowing cut", why: "Stated in a report for an earlier deadline, not confirmed for Dec. 11" }
+noindex: true
 ---
 
 **The National Flood Insurance Program (NFIP) loses its authority at 11:59 p.m. ET on Friday, Dec. 11, 2026 unless Congress extends it,** the Federal Emergency Management Agency (FEMA) says on its reauthorization page. As of Dec. 10, no extension has been enacted. The table below sets out what stops and what keeps working in a lapse, with the source for each row, and the second table lists every lapse since 2018.

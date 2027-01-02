@@ -87,6 +87,7 @@ downloads:
     png: "/news/downloads/tv-2026/maxton-hall-season-3-watch-tracker-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Maxton Hall Season 3 premieres Wednesday, Dec. 9, 2026 on Prime Video, according to Amazon, and its finale arrives Dec. 23.** Amazon's page, updated Nov. 9, 2026 with the trailer, says the final season has six episodes: two on Dec. 9, then two each week until the series finale. That puts episodes 3 and 4 on Dec. 16, a date computed from Amazon's schedule. Each drop is dated below, and the same dates sit on a one-page printable watch tracker.

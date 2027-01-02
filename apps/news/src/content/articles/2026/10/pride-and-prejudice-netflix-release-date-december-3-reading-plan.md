@@ -108,6 +108,7 @@ downloads:
     png: "/news/downloads/pride-and-prejudice-2026/pride-and-prejudice-reading-plan-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Netflix's six-part Pride and Prejudice series, written by Dolly Alderton and starring Emma Corrin and Jack Lowden, premieres Thursday, Dec. 3, 2026, Netflix Tudum said on Oct. 28, 2026; the trailer followed on Oct. 29.** Netflix's title page labels it a "Limited Series." Below are the cast, what Netflix has not yet announced, and a free 35-day plan to read the novel before the premiere.

@@ -149,6 +149,7 @@ assets:
           quote: ["November 21st, 2026–January 6th, 2027."]
       unconfirmed:
         - { label: "Fireworks times for Nov. 28, Dec. 12 and Dec. 19", why: "The schedule page had not posted them on Nov. 25, 2026" }
+noindex: true
 ---
 
 **The Natchitoches Christmas Festival lists its Festival of Lights Parade for Saturday, Dec. 5, 2026, at 1 p.m. Central Time (CT)**, which is 2 p.m. ET, and fireworks over Cane River Lake at 6 p.m. CT (7 p.m. ET). The festival's [schedule page](https://natchitocheschristmas.com/schedule) is the source for the times below. Mark the date on the [December 2026 printable calendar](/december-calendars.html).

@@ -95,6 +95,7 @@ downloads:
     png: "/news/downloads/bayou-classic-2026/bayou-classic-2026-week-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 53rd Bayou Classic, Southern vs. Grambling State, is Saturday, Nov. 28, 2026, with kickoff at 1 p.m. local time (CT, or 2 p.m. ET) at Caesars Superdome in New Orleans, according to the Superdome.** The stadium's event page also lists "a week of events featuring a parade, fan festival and battle of the bands," and tickets are on sale through Ticketmaster. The official Bayou Classic site says "All events are subject to change."

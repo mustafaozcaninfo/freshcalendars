@@ -131,6 +131,7 @@ downloads:
     pdf: "/news/downloads/christmas-bonus-2026/christmas-bonus-qualifying-benefits-checklist-2026-ink.pdf"
     png: "/news/downloads/christmas-bonus-2026/christmas-bonus-qualifying-benefits-checklist-2026-ink.png"
     pages: 1
+noindex: true
 ---
 
 The Christmas Bonus is a one-off tax-free £10 payment made "before Christmas", according to GOV.UK, the official UK government site. You do not need to claim it: GOV.UK says "you should get paid automatically". The Department for Work and Pensions (DWP) has not published a 2026 payment date or a 2026 qualifying week, so the rule, the dates it implies and the 24 benefits that count follow, with a printable checklist of the 24 benefits.

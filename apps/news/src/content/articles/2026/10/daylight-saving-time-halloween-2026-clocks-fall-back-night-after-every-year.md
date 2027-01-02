@@ -47,7 +47,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/daylight-savings/"
     label: "When does daylight saving time start and end?"
-related: [daylight-saving-time-ends-november-1-2026, halloween-2026-saturday-sunset-trick-or-treat-times, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
+related: [halloween-2026-saturday-sunset-trick-or-treat-times, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 downloads:
   - group: "Halloween and the Clock Change printables"
     title: "Halloween and the Clock Change, 2026 to 2040"
@@ -97,9 +97,10 @@ assets:
     inkSaver: true
     description: "Halloween weekday and the date clocks fall back for each year from 2026 to 2040, computed from the first Sunday of November rule."
     alt: "Printable list of Halloween weekdays and fall-back dates for each year from 2026 to 2040"
+noindex: true
 ---
 
-Daylight saving time (DST) ended at 2 a.m. local time on **Sunday, Nov. 1, 2026**, the night after Halloween, because 15 U.S. Code § 260a, the federal statute published by Cornell Law School's Legal Information Institute, ends it at "2 o'clock antemeridian on the first Sunday of November." Halloween was Saturday, Oct. 31, so the clocks did not change on Halloween itself. The Halloween angle and the history of the rule are here; the full 2026 guide, with time zones and the Senate bill, is in our [daylight saving time ends Nov. 1 story](/news/daylight-saving-time-ends-november-1-2026/).
+Daylight saving time (DST) ended at 2 a.m. local time on **Sunday, Nov. 1, 2026**, the night after Halloween, because 15 U.S. Code § 260a, the federal statute published by Cornell Law School's Legal Information Institute, ends it at "2 o'clock antemeridian on the first Sunday of November." Halloween was Saturday, Oct. 31, so the clocks did not change on Halloween itself. The Halloween angle and the history of the rule are here; the full 2026 guide, with time zones and the Senate bill, is in our [daylight saving time ends Nov. 1 story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/).
 
 ## Did clocks change on Halloween 2026?
 

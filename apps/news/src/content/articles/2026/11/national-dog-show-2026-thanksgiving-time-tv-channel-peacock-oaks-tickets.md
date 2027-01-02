@@ -157,6 +157,7 @@ downloads:
     png: "/news/downloads/national-dog-show-2026/national-dog-show-tv-sheet-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The National Dog Show airs from noon to 2 p.m. local time on NBC on Thanksgiving Day, Thursday, Nov. 26, 2026, in every U.S. time zone, according to the Dog Writers Association of America and the show's organizer.** NBC also airs a rerun of the 2025 Macy's Thanksgiving Day Parade at 8:30 a.m. that day, because the live 100th parade moved to Saturday, Nov. 28 for a High Wind Warning in New York City, NBCUniversal says. The group calls 2026 the show's silver anniversary, its 25th year. NBC10 Philadelphia, an NBC-owned station, reported the same Nov. 26 noon to 2 p.m. slot on Oct. 16, 2026, and the show's organizer, the Kennel Club of Philadelphia, lists the in-person hours and tickets on its site, as checked Nov. 13, 2026.

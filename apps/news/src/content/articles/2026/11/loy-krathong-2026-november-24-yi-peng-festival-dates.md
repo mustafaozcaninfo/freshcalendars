@@ -68,7 +68,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2026 printable yearly calendar"
-related: [dev-deepawali-2026-november-24-varanasi-time-us, guru-nanak-jayanti-2026-date-november-24-gurpurab-purnima-time-us, supermoon-2026-beaver-moon-cold-moon-geminids-solstice]
+related: [dev-deepawali-2026-november-24-varanasi-time-us, guru-nanak-jayanti-2026-date-november-24-gurpurab-purnima-time-us, supermoons-2027-dates-times-january-february]
 assets:
   overlay: true
   kicker: "Loy Krathong, Tue., Nov. 24, 2026"
@@ -171,4 +171,4 @@ Thai dates for 2027 and 2028 are not announced. USNO lists the next full moons a
 
 ## Plan around the night
 
-Nov. 24 is also the night of [Dev Deepawali in Varanasi](/news/dev-deepawali-2026-november-24-varanasi-time-us/) and [Guru Nanak Jayanti](/news/guru-nanak-jayanti-2026-date-november-24-gurpurab-purnima-time-us/), both tied to the same full moon. For the moon's name and time on other nights, see the [Beaver Moon story](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/). Mark the dates on a [November 2026 printable calendar](/november-calendars.html) or a [2026 yearly calendar](/printable-yearly-calendar.html); the printable in the downloads lists all nine festivals.
+Nov. 24 is also the night of [Dev Deepawali in Varanasi](/news/dev-deepawali-2026-november-24-varanasi-time-us/) and [Guru Nanak Jayanti](/news/guru-nanak-jayanti-2026-date-november-24-gurpurab-purnima-time-us/), both tied to the same full moon. For the moon's name and time on other nights, see the [Beaver Moon story](/news/supermoons-2027-dates-times-january-february/). Mark the dates on a [November 2026 printable calendar](/november-calendars.html) or a [2026 yearly calendar](/printable-yearly-calendar.html); the printable in the downloads lists all nine festivals.

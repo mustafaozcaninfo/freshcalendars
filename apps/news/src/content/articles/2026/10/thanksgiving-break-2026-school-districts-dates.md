@@ -436,6 +436,7 @@ downloads:
     png: "/news/downloads/thanksgiving-2026/thanksgiving-break-2026-school-districts.png"
     pages: 3
 draft: false
+noindex: true
 ---
 
 **Thanksgiving break 2026 runs Monday, Nov. 23 through Friday, Nov. 27 in most large U.S. school districts.** Of the 81 districts we checked, 52 give students the whole week off. Eighteen start the break on Wednesday, Nov. 25, and 11, including New York City and Chicago, close only on Thanksgiving Day and the Friday after.

@@ -110,6 +110,7 @@ assets:
         - { label: "Australia's Test squad", why: "Not announced as of Nov. 30, 2026" }
         - { label: "Lunch and tea times", why: "Not announced as of Nov. 30, 2026" }
 draft: false
+noindex: true
 ---
 
 **The Boxing Day Test between Australia and New Zealand starts Saturday, Dec. 26, 2026 at 10:30 a.m. local time at the Melbourne Cricket Ground (MCG), according to Cricket Australia's season schedule and the MCG's event page, which is 6:30 p.m. Eastern Time (ET) on Friday, Dec. 25 in the United States.** For readers in the U.K., Greenwich Mean Time (GMT), it is 11:30 p.m. the same Friday. The first table converts every day of the Test, and the Perth, Adelaide and Sydney Tests too. No scores or results are included.

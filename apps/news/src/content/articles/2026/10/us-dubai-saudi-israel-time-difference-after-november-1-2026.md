@@ -97,7 +97,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, us-india-time-difference-after-november-1-2026-ist-10-5-hours, uk-europe-clocks-go-back-october-25-2026-time-difference]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, us-india-time-difference-after-november-1-2026-ist-10-5-hours, uk-europe-clocks-go-back-october-25-2026-time-difference]
 draft: false
 noindex: true
 ---
@@ -119,7 +119,7 @@ Most do not. The IANA database lists these places on a fixed offset all year:
 
 Two places do change, and both already did. Israel (Jerusalem, Tel Aviv) follows the rule "Zion 2013 max Oct lastSun 2:00" in the IANA database, so winter time (UTC+2) began on Sunday, Oct. 25, 2026. Egypt (Cairo) follows "Egypt 2023 max Oct lastThu 24:00", so winter time (UTC+2) began at the midnight that ends Thursday, Oct. 29, 2026.
 
-The US side moved on Nov. 1. NIST says daylight saving time (DST) ran until 2 a.m. local time on that date, and the rule is set in 15 U.S.C. 260a. Eastern Time (ET) goes from UTC-4 to UTC-5. Arizona (apart from the Navajo Nation) and Hawaii do not change. Our [report on the US change](/news/daylight-saving-time-ends-november-1-2026/) has the full rule.
+The US side moved on Nov. 1. NIST says daylight saving time (DST) ran until 2 a.m. local time on that date, and the rule is set in 15 U.S.C. 260a. Eastern Time (ET) goes from UTC-4 to UTC-5. Arizona (apart from the Navajo Nation) and Hawaii do not change. Our [report on the US change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the full rule.
 
 ## How far ahead is Dubai, Riyadh or Tel Aviv of each US zone?
 

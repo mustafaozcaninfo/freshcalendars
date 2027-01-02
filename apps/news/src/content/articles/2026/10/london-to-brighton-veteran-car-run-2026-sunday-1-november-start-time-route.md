@@ -177,7 +177,7 @@ The 23 October release named the oldest entries as a pair of Peugeots from 1895 
 
 ## What is the time for readers in the United States?
 
-The run started on the same morning U.S. clocks fell back, Sunday 1 November at 2 a.m. local time. By our calculation, 6.53am GMT is 1:53 a.m. Eastern Standard Time (EST), after the change. Our [daylight saving time ends story](/news/daylight-saving-time-ends-november-1-2026/) has the U.S. details.
+The run started on the same morning U.S. clocks fell back, Sunday 1 November at 2 a.m. local time. By our calculation, 6.53am GMT is 1:53 a.m. Eastern Standard Time (EST), after the change. Our [daylight saving time ends story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the U.S. details.
 
 ## How does it fit with other UK dates?
 

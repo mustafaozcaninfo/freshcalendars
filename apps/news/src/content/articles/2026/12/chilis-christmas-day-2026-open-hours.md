@@ -99,6 +99,7 @@ downloads:
     png: "/news/downloads/chilis-christmas-2026/chilis-christmas-2026-hours-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Chili's is open on New Year's Day, Friday, Jan. 1, 2027, on regular hours, according to the holiday banner on Chili's own website, [chilis.com](https://www.chilis.com/), read Dec. 31, 2026.**

@@ -194,7 +194,7 @@ Macy's flagship windows debut on **Thursday, Nov. 19** and stay up through **Mon
 
 ## The marathon and the time change on Nov. 1
 
-The New York City Marathon was scheduled to start at **8 a.m. on Sunday, Nov. 1**, on Staten Island and finish in Central Park, according to New York Road Runners. Clocks fell back one hour at 2 a.m. that same morning, so the start was on Eastern Standard Time. Our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) has the details.
+The New York City Marathon was scheduled to start at **8 a.m. on Sunday, Nov. 1**, on Staten Island and finish in Central Park, according to New York Road Runners. Clocks fell back one hour at 2 a.m. that same morning, so the start was on Eastern Standard Time. Our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the details.
 
 ## Hanukkah, school recess and New Year's Eve
 

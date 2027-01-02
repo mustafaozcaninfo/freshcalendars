@@ -65,6 +65,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
 related: [medicare-advantage-open-enrollment-2027-january-1-march-31, aca-open-enrollment-2027-dates-november-1-january-15, medicare-part-d-2027-deductible-700-out-of-pocket-cap-2400]
 draft: false
+noindex: true
 ---
 
 **The Medicare open enrollment 2026 deadline is Monday, Dec. 7, the last day to change your Medicare coverage for 2027.** The date does not move. Enrollment started on Thursday, Oct. 15, it is the main window each year to change Medicare health and drug coverage, and any change made now takes effect on Jan. 1, 2027. The Centers for Medicare & Medicaid Services (CMS) scheduled a one-time $90 payment for about 20.8 million people in Original Medicare for October 2026, toward their Part B premium.

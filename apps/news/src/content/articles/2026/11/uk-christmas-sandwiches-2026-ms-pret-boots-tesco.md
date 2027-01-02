@@ -151,6 +151,7 @@ downloads:
     png: "/news/downloads/uk-christmas-sandwiches-2026/christmas-sandwiches-2026-whats-confirmed-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Tesco's Christmas meal deal has been on sale since Monday 12 October 2026 at £3.85 with a Clubcard, and Aldi's Christmas sandwiches began on Wednesday 14 October from £1.99, according to Retail Times, Grocery Gazette and BritBrief.** Neither chain has a newsroom page we could use, so each fact below rests on two newsrooms that agree. Greggs, which publishes its own list, and Costa both started on Thursday 22 October. Chains with only one report are in a separate table, with nothing printed for 2026.

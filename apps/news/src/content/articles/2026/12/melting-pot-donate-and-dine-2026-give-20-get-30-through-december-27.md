@@ -103,6 +103,7 @@ downloads:
     png: "/news/downloads/melting-pot-donate-and-dine-2026/melting-pot-donate-and-dine-2026-card-dates-and-rules.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Melting Pot gives a $30 Donate & Dine Card when you donate $20 to St. Jude Children's Research Hospital at any U.S. Melting Pot restaurant from Oct. 3 through Dec. 27, 2026, according to the chain's Donate & Dine page.** The card works for dining from Jan. 2 to Aug. 31, 2027.

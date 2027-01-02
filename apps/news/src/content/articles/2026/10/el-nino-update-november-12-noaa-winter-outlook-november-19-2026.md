@@ -123,6 +123,7 @@ assets:
     note: "Source: NOAA Climate Prediction Center, ENSO Diagnostic Discussion (Dec. 10, 2026) and Long-Lead Forecast Release Schedule for 2026."
     description: "NOAA Climate Prediction Center El Niño and outlook release dates from Nov. 5 to Dec. 17, 2026, with weekdays."
     alt: "Printable list of NOAA forecast release dates from Nov. 5 to Dec. 17, 2026"
+noindex: true
 ---
 
 **The National Oceanic and Atmospheric Administration (NOAA) Climate Prediction Center (CPC) issued its latest El Niño update on Thursday, Dec. 10, 2026, after its Nov. 12 update and its winter outlook update on Thursday, Nov. 19.** The Nov. 19 CPC discussion says "A strong El Nino continues and is forecast to persist through January-February-March 2027." The CPC's Dec. 10 El Niño-Southern Oscillation (ENSO) Diagnostic Discussion lists the ENSO Alert System Status as "El Niño Advisory" and says "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring." The Nov. 12 discussion had said "remaining greater than a 79% chance."

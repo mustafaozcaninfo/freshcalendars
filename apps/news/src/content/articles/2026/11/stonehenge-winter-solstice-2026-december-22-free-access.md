@@ -80,7 +80,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [winter-solstice-2026-december-21-shortest-day-sunset-times, ursid-meteor-shower-2026-peak-december-21-22-moonset-times, dongzhi-festival-2026-december-22-winter-solstice]
+related: [winter-solstice-2026-december-21-shortest-day-sunset-times, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, dongzhi-festival-2026-december-22-winter-solstice]
 downloads:
   - group: "Stonehenge Winter Solstice 2026 Morning Plan printables"
     title: "Stonehenge Winter Solstice 2026 Morning Plan"
@@ -99,6 +99,7 @@ downloads:
     png: "/news/downloads/stonehenge-winter-solstice-2026/stonehenge-winter-solstice-2026-morning-plan-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **English Heritage gives free access to Stonehenge on Tuesday 22 December 2026 to celebrate the winter solstice, with the car park opening at 5:15am and sunrise at 8:09am (approximate) Greenwich Mean Time (GMT), according to the charity's Winter Solstice 2026 page. Parking is sold out, and the car park has to be vacated by 11:00am.** The morning in order, the bus advice, the US Eastern Time (ET) equivalents for the livestream and the rules for visitors follow.
@@ -145,4 +146,4 @@ Last year's celebration was on Sunday 21 December 2025. In its release dated 22 
 
 ## Print the morning plan
 
-The one-page plan lists the five times above with ET equivalents and tick boxes. Mark 22 December on the [December 2026 printable calendar](/december-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html). The same night brings the Ursid meteor shower, covered in our [Ursids 2026 guide](/news/ursid-meteor-shower-2026-peak-december-21-22-moonset-times/).
+The one-page plan lists the five times above with ET equivalents and tick boxes. Mark 22 December on the [December 2026 printable calendar](/december-calendars.html) or the [printable weekly calendar](/printable-weekly-calendar.html). The same night brings the Ursid meteor shower, covered in our [Ursids 2026 guide](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/).

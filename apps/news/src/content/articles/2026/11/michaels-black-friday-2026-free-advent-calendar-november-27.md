@@ -100,6 +100,7 @@ downloads:
     png: "/news/downloads/michaels-black-friday-2026/michaels-black-friday-2026-sale-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Michaels says its ten-day Black Friday sale runs Friday, Nov. 20, through Sunday, Nov. 29, 2026, and that free "Countdown to Craftsmas" advent calendars go out at checkout starting Black Friday, Nov. 27, with 500 per store, according to its Nov. 10 release.** Cyber Week follows from Monday, Nov. 30, to Saturday, Dec. 5. The day-by-day calendar, the discounts by category, how the free calendar works and a printable follow.

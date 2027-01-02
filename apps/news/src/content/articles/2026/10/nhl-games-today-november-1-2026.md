@@ -105,7 +105,7 @@ We took the games, start times, arenas and TV listings from the league's schedul
 
 ## Times after the clock change
 
-The National Institute of Standards and Technology (NIST) says: "During 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." Every start on Sunday came after that switch, so every time on this page is Eastern Standard Time (EST). Our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) has the full details.
+The National Institute of Standards and Technology (NIST) says: "During 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." Every start on Sunday came after that switch, so every time on this page is Eastern Standard Time (EST). Our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the full details.
 
 Most of Arizona (the Navajo Nation excepted) and Hawaii do not change their clocks. From Nov. 1, Arizona is 2 hours behind Eastern Time instead of 3, and Hawaii is 5 hours behind instead of 6.
 

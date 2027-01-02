@@ -123,6 +123,7 @@ internalLinks:
     label: "When is Christmas Day?"
 related: [killington-cup-2026-world-cup-ski-race-times-tv, beaver-creek-birds-of-prey-2026-world-cup-race-times, ski-resort-opening-dates-2026-27-vail-breckenridge-park-city-whistler-aspen]
 draft: false
+noindex: true
 ---
 
 **The Epic Pass goes off sale after Sunday, Dec. 6, 2026, with an adult price of $1,245, according to a Vail Resorts release dated Nov. 16.** Vail's release says "December 6 is the last chance to purchase an Epic Pass for the 2026/27 season" and gives no time of day. From Nov. 17 that leaves 19 days.

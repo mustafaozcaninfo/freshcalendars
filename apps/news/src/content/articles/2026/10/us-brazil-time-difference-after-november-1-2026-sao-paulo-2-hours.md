@@ -106,7 +106,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, mexico-time-difference-after-november-1-2026-us-clocks-fall-back, sao-paulo-grand-prix-2026-schedule-race-time-by-time-zone]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, mexico-time-difference-after-november-1-2026-us-clocks-fall-back, sao-paulo-grand-prix-2026-schedule-race-time-by-time-zone]
 draft: false
 noindex: true
 ---
@@ -119,7 +119,7 @@ Every figure below is our own calculation from the Coordinated Universal Time (U
 
 No. Brazil has not observed daylight saving time (DST) since 2019. The time zone database that phones and computers use, kept by the Internet Assigned Numbers Authority (IANA), records a note dated April 25, 2019: "Brazil no longer has DST changes - decree signed today." The database links the text of Decree 9,772 on the Brazilian presidency's website. Its zone for São Paulo, America/Sao_Paulo, sits at UTC-3 all year.
 
-The U.S. side does change. NIST says that "during 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." Eastern Time (ET) goes from Eastern Daylight Time (EDT, UTC-4) to Eastern Standard Time (EST, UTC-5), and the other zones move the same way. See our [report on the U.S. change](/news/daylight-saving-time-ends-november-1-2026/) for the full rule.
+The U.S. side does change. NIST says that "during 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." Eastern Time (ET) goes from Eastern Daylight Time (EDT, UTC-4) to Eastern Standard Time (EST, UTC-5), and the other zones move the same way. See our [report on the U.S. change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) for the full rule.
 
 ## Brasília Time: which part of Brazil is 2 hours ahead of New York?
 

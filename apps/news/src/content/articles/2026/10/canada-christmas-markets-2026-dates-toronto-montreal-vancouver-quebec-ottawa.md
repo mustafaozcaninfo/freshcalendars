@@ -120,6 +120,7 @@ assets:
     note: "Source: The Distillery Winter Village; Vancouver Christmas Market; Tourisme Montréal; Visit Québec City; Ottawa Tourism."
     description: "A one-page list of the 2026 opening and closing dates of Christmas markets in Toronto, Montreal, Vancouver, Quebec City and Ottawa."
     alt: "Printable list of Canada Christmas market 2026 opening and closing dates for Toronto, Montreal, Vancouver, Quebec City and Ottawa."
+noindex: true
 ---
 
 **Toronto's Distillery Winter Village opens on Thursday, Nov. 12, 2026, Montreal's Grand Marché de Noël follows on Friday, Nov. 13 and the Vancouver Christmas Market opens on Monday, Nov. 16**, according to each market's official site and Tourisme Montréal. Quebec City's German Christmas Market opens Thursday, Nov. 19, and Ottawa Tourism lists its first Christmas market weekend as Nov. 20-22. The comparison table, a Distillery free-visit guide and a one-page printable are below.

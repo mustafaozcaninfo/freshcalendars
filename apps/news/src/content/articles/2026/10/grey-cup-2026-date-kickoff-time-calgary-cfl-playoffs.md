@@ -119,6 +119,7 @@ downloads:
     png: "/news/downloads/grey-cup-2026/cfl-playoffs-grey-cup-2026-timeline-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 <p class="callout">Montreal and Edmonton meet in the 113th Grey Cup on Sunday, Nov. 15, at 6 p.m. ET, the CFL said on Nov. 7. Riley Green performs at halftime and Sarah McLachlan sings the national anthem.</p>
@@ -160,7 +161,7 @@ Clocks fall back on Nov. 1, so on Nov. 15 the 6 p.m. ET start falls on standard 
 | Newfoundland Standard Time | Newfoundland | 7:30 p.m. |
 | Coordinated Universal Time (UTC) and Greenwich Mean Time (GMT) | United Kingdom | 11 p.m. |
 
-Saskatchewan does not change its clocks, so Regina is on Central Standard Time all year and also sees a 5 p.m. start. For the date the change happens, see our [daylight saving time guide](/when-is/daylight-savings/) and the [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/) story.
+Saskatchewan does not change its clocks, so Regina is on Central Standard Time all year and also sees a 5 p.m. start. For the date the change happens, see our [daylight saving time guide](/when-is/daylight-savings/) and the [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) story.
 
 ## Who is performing at the Grey Cup halftime show?
 

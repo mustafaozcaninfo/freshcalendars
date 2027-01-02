@@ -111,6 +111,7 @@ downloads:
     png: "/news/downloads/greggs-christmas-2026/greggs-christmas-menu-2026-fact-sheet-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Greggs says its 2026 Christmas menu was "in shop from 22nd October 2026", a Thursday, according to the bakery chain's "Fill your festive feeds" page.** The page lists six items, led by a Festive Bake with a new recipe. It gives no prices, so this story sticks to what Greggs has said and marks what it has not.

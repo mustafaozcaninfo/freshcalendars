@@ -105,6 +105,7 @@ downloads:
     png: "/news/downloads/st-andrew-christmas-novena-2026/st-andrew-christmas-novena-2026-tracker.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The St. Andrew Christmas Novena runs from the feast of St. Andrew on Nov. 30 to Christmas Eve, Dec. 24, with one short prayer repeated 15 times a day, according to the Catholic Review, the publication of the Archdiocese of Baltimore. The Archdiocese of Brisbane gives the same start: the novena "begins each year on the Feast of St Andrew, November 30." The United States Conference of Catholic Bishops (USCCB) lists the Feast of Saint Andrew, Apostle, on November 30.

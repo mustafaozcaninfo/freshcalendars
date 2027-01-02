@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/dennys-christmas-2026/dennys-christmas-2026-hours-table.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Most Denny's restaurants will be open 24 hours on New Year's Day, Friday, Jan. 1, 2027, Today.com reported on Dec. 31.**

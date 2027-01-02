@@ -89,6 +89,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/omaha-steaks-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/omaha-steaks-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Omaha Steaks' business-gifts site says direct food gifts ordered by 10 a.m. Central on Monday, Dec. 21, 2026 can ship second-day or overnight, with the standard-shipping cutoff already behind us. That deadline is 11 a.m. Eastern, 9 a.m. Mountain, 8 a.m. Pacific, 7 a.m. in Alaska and 6 a.m. in Hawaii. Digital e-certificates stay open through Wednesday, Dec. 23, according to the company's Holiday Gift Certificates page, read on Dec. 18, 2026.

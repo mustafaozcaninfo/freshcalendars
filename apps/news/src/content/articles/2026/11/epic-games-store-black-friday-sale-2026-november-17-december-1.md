@@ -108,6 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [steam-winter-sale-2026-dates-december-17-steam-sale-calendar-2027, playstation-black-friday-2026-ps-store-deals-november-4-30, xbox-black-friday-sale-2026-november-19-december-2]
 draft: false
+noindex: true
 ---
 
 **Epic's Black Friday sale on the Epic Games Store runs Nov. 17 to Dec. 1, 2026, according to Epic Games' "2026 Q4 Promotional Guide" for developers on its Unreal Engine forums.** The guide, posted Aug. 24, 2026, calls it a Premium Editions sale: "focused exclusively on Premium Editions - such as Deluxe, Gold, Premium, or similar versions." It also dates Epic's Holiday Sale (Dec. 10 to Jan. 7) and leaves a gap between the two sales. The dates, with weekdays and gaps computed, and a free printable calendar are below. From Saturday, Nov. 28, the Black Friday sale ends in 3 days.

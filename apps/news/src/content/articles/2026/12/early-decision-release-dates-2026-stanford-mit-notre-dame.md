@@ -167,7 +167,7 @@ downloads:
     pdf: "/news/downloads/early-decision-2026/early-decision-release-dates-2026.pdf"
     png: "/news/downloads/early-decision-2026/early-decision-release-dates-2026.png"
     pages: 1
-related: [early-decision-deadlines-2026-november-1-sunday-college-list-uc-november-30, fafsa-2027-28-open-now-deadlines-tax-year, sat-december-5-2026-test-day-checklist-score-release-december-18]
+related: [early-decision-deadlines-2026-november-1-sunday-college-list-uc-november-30, fafsa-2027-28-open-now-deadlines-tax-year, sat-act-test-dates-2026-27-registration-deadlines]
 draft: false
 ---
 
@@ -227,4 +227,4 @@ Until a school settles it, treat the earlier date as the one to be ready for.
 3. Watch for financial aid. WashU states its Dec. 11 and Dec. 23 dates cover "admission decisions and financial aid offers." The other pages checked do not say when aid offers arrive.
 4. Keep the regular deadlines in view. See the [regular decision deadlines list](/news/regular-decision-deadlines-2027-january-1-january-5-colleges/) and the [Free Application for Federal Student Aid (FAFSA) 2027-28 dates](/news/fafsa-2027-28-open-now-deadlines-tax-year/).
 
-The printable sheet lists the six exact-date rows and leaves open rows for the schools that have not posted a date. For the earlier filing dates, see the [early decision deadlines story](/news/early-decision-deadlines-2026-november-1-sunday-college-list-uc-november-30/), and for the next test date see the [SAT Dec. 5 checklist](/news/sat-december-5-2026-test-day-checklist-score-release-december-18/). The [December 2026 printable calendar](/december-calendars.html) has room to write in the dates as schools post them.
+The printable sheet lists the six exact-date rows and leaves open rows for the schools that have not posted a date. For the earlier filing dates, see the [early decision deadlines story](/news/early-decision-deadlines-2026-november-1-sunday-college-list-uc-november-30/), and for the next test date see the [SAT Dec. 5 checklist](/news/sat-act-test-dates-2026-27-registration-deadlines/). The [December 2026 printable calendar](/december-calendars.html) has room to write in the dates as schools post them.

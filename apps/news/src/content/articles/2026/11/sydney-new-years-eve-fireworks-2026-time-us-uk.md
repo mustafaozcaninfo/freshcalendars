@@ -120,6 +120,7 @@ faq:
     a: "The official live stream page says \"You can watch from anywhere in the world\" and shows the fireworks at 9pm and midnight Sydney time (5 a.m. and 8 a.m. ET). In Australia, the ABC TV and iview broadcast starts at 8.45pm Sydney time, which is 4:45 a.m. ET."
   - q: "Which Sydney fireworks show suits young children?"
     a: "The guide recommends the 9pm Calling Country fireworks, produced by We Are Warriors, for \"families with young children.\""
+noindex: true
 ---
 
 The City of Sydney says "fireworks light the harbour at 9pm and midnight" on New Year's Eve, which on Thursday, Dec. 31, 2026 is 5 a.m. ET for the 9pm show and 8 a.m. ET for the midnight show (10 a.m. and 1 p.m. Greenwich Mean Time, GMT). The times below are computed from Sydney's offset, not published by the city. For the date itself, see [when is New Year's Day](/when-is/new-years-day/).

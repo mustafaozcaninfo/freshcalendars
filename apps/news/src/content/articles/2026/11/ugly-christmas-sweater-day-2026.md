@@ -100,6 +100,7 @@ internalLinks:
     label: "printable weekly calendar"
 related: [christmas-jumper-day-2026-thursday-10-december-planner, december-2026-calendar-printable, giving-tuesday-2026-december-1-tax-deduction-charity-check]
 draft: false
+noindex: true
 ---
 
 Ugly Christmas Sweater Day 2026 falls on Friday, Dec. 18, the third Friday of December, a rule reported by CBS News Detroit and FOX 5 Atlanta. The day is an informal observance: we found no congressional resolution or proclamation for it. This story adds a computed date table through 2031, the difference from the UK's Christmas Jumper Day, two charity sweater runs and a free printable contest sheet.

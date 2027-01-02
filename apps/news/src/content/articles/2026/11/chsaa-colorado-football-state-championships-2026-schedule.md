@@ -137,6 +137,7 @@ downloads:
     png: "/news/downloads/chsaa-football-state-championships-2026/chsaa-football-state-championships-2026-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Colorado High School Activities Association (CHSAA) has crowned four of its seven 2026 football state champions: Idalia (6-Man), McClave (8-Man), Limon (1A) and Wellington (2A) won at Dutch Clark Stadium in Pueblo on Nov. 27 and 28. The 3A, 4A and 5A finals are Sat., Dec. 5 at Canvas Stadium in Fort Collins.** Dec. 5 kickoffs run from 10 a.m. to 6 p.m. Mountain Time (MT); Eastern Time (ET) is 2 hours later. Every game is in the table below, with a printable schedule after it.

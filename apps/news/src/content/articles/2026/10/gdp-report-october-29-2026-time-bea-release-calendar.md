@@ -78,7 +78,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [fomc-meeting-dates-2027-fed-schedule-december-2026, business-days-november-december-2026-working-days-calendar, stock-market-holidays-2027-nyse-closed-dates]
+related: [fomc-meeting-dates-2027-fed-schedule-december-2026, working-days-2027-business-days-by-month-federal-nyse, stock-market-holidays-2027-nyse-closed-dates]
 downloads:
   - group: "BEA Economic Release Calendar printables"
     title: "BEA Economic Release Calendar, Oct. to Dec. 2026"
@@ -207,4 +207,4 @@ Those come from the Bureau of Labor Statistics (BLS), not the BEA. The BLS dates
 
 ## How does this fit with the Fed calendar?
 
-The Federal Open Market Committee (FOMC) next meets Dec. 8-9, 2026; see the [FOMC meeting dates](/news/fomc-meeting-dates-2027-fed-schedule-december-2026/) story. For working days around the Nov. 25 and Dec. 23 releases, the [business days calendar for November and December 2026](/news/business-days-november-december-2026-working-days-calendar/) lists them, and the [NYSE holiday list](/news/stock-market-holidays-2027-nyse-closed-dates/) covers market closures.
+The Federal Open Market Committee (FOMC) next meets Dec. 8-9, 2026; see the [FOMC meeting dates](/news/fomc-meeting-dates-2027-fed-schedule-december-2026/) story. For working days around the Nov. 25 and Dec. 23 releases, the [business days calendar for November and December 2026](/news/working-days-2027-business-days-by-month-federal-nyse/) lists them, and the [NYSE holiday list](/news/stock-market-holidays-2027-nyse-closed-dates/) covers market closures.

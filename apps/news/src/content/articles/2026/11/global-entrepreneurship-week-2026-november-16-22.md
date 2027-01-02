@@ -76,6 +76,7 @@ downloads:
     png: "/news/downloads/global-entrepreneurship-week-2026/global-entrepreneurship-week-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 Global Entrepreneurship Week 2026 runs Monday, Nov. 16 to Sunday, Nov. 22, according to the Global Entrepreneurship Network, the organizer, whose page reads "Save the Date: Nov. 16-22, 2026." The week is seven days long, counting both ends. Below are each day with a live count from today, the figures the organizer has and has not published, and a free planner PDF.

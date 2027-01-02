@@ -102,6 +102,7 @@ downloads:
     png: "/news/downloads/lol-worlds-2026/lol-worlds-2026-schedule-bracket-tracker.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The League of Legends (LoL) World Championship 2026 ends Saturday, Nov. 14, with the Grand Final between Gen.G and Bilibili Gaming (BLG) at 2 p.m. Eastern Standard Time (EST) at Barclays Center in Brooklyn, New York.** Riot Games, which makes League of Legends and runs the event known as Worlds, set the schedule from the opening Play-In to the trophy lift. Below is every stage with its dates, start times and venues, how the Swiss and Knockout stages worked, the semifinal results, tickets, how to watch, and a free printable bracket tracker.

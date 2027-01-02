@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/yalda-night-2026/yalda-night-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Yalda Night 2026 is the night of Monday, Dec. 21 into Tuesday, Dec. 22, the last night of autumn, and the winter solstice that marks it falls at 20:50 Coordinated Universal Time (UTC) on Dec. 21, according to the U.S. Naval Observatory (USNO).** That is 3:50 p.m. ET on Monday in the United States and 12:20 a.m. on Tuesday, Dec. 22 in Tehran. Zone-by-zone times and Tehran's 14-hour night follow.

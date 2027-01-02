@@ -100,6 +100,7 @@ downloads:
     png: "/news/downloads/museums-on-us-december-2026/museums-on-us-partner-museums-by-city-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 Bank of America cardholders get free general admission at partner museums on **Saturday, Dec. 5, and Sunday, Dec. 6, 2026**, the next Museums on Us weekend on the bank's museum list. The program covers "the first full weekend of every month," Bank of America says, and four listed museums limit it to a single day.

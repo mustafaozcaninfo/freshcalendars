@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/powerball-2026/powerball-mega-millions-drawing-calendar-nov-dec-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Powerball drawing on Monday, Nov. 2, 2026, at 10:59 p.m. Eastern Time (ET) drew 7, 23, 29, 64 and 66 with Powerball 23 and Power Play 4x, and powerball.com lists no jackpot winner.** The jackpot was $804 million (cash value $344.6 million), up from the $793 million estimate on Nov. 1. The drawing was at 9:59 p.m. Central Time (CT), 8:59 p.m. Mountain Time (MT) and 7:59 p.m. Pacific Time (PT). Below are the results since, and the drawing dates for both national games through December.

@@ -112,7 +112,7 @@ NBC Insider said Inde Navarrette, a first-time host, led the Halloween episode. 
 
 NBC lists the show for "Saturdays at 11:30 p.m. ET on NBC and next day on Peacock." Each episode airs live on NBC, and Peacock carries it the following day. NBC gives no local times for other time zones, so check your local NBC listings.
 
-U.S. clocks fell back at 2 a.m. Sunday, Nov. 1, a few hours after the Halloween episode ended. See [when daylight saving time ends in 2026](/news/daylight-saving-time-ends-november-1-2026/).
+U.S. clocks fell back at 2 a.m. Sunday, Nov. 1, a few hours after the Halloween episode ended. See [when daylight saving time ends in 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/).
 
 ## Who are the SNL season 52 hosts and musical guests?
 

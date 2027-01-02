@@ -128,6 +128,7 @@ downloads:
     png: "/news/downloads/toby-carvery-christmas-menu-2026/toby-carvery-christmas-menu-2026-card-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Toby Carvery lists Christmas Day 2026 dining from £67.99 and a Boxing Day meal from just £27.79, according to the pub chain's own booking pages read on 21 November 2026.** Both are starting prices, and the chain says a deposit may be required at booking. Toby Carvery is part of Mitchells & Butlers. The pages publish no adult or child split, no dish list and no festive start or end dates.

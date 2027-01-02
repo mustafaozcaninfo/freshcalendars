@@ -87,6 +87,7 @@ downloads:
     png: "/news/downloads/dave-and-busters-holiday-2026/dave-and-busters-holiday-2026-gift-card-dates-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dave & Buster's gives a $10 Bonus Card with the purchase of a $50 gift card from Oct. 26 through Dec. 31, 2026, and the Bonus Cards expire Jan. 26, 2027, per the chain's gift cards page.** The dates below come from that page and the Dave & Buster's specials page, both read Dec. 15.

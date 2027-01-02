@@ -114,6 +114,7 @@ assets:
           quote: ["3.00pm on Thursday 24th December 2026", "3pm GMT (10:00 EST or 07:00 PST)"]
       unconfirmed:
         - { label: "Carols from King's on BBC Two", why: "2026 time not yet announced" }
+noindex: true
 ---
 
 **King's College, Cambridge says the Festival of Nine Lessons and Carols is at 3.00pm on Thursday 24th December 2026, which is 10 a.m. Eastern Time (ET) in New York, and that the ticket ballot closed at 9.00 am on Monday 16th November 2026.** The college's page says the service is broadcast live on British Broadcasting Corporation (BBC) Radio 4 and the BBC World Service. The table below converts the broadcast for 12 places, and a printable card keeps the dates in one place.

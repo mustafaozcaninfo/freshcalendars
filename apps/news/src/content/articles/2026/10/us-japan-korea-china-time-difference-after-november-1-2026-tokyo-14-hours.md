@@ -102,7 +102,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, us-philippines-time-difference-after-november-1-2026-manila-13-hours, us-india-time-difference-after-november-1-2026-ist-10-5-hours]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, us-philippines-time-difference-after-november-1-2026-manila-13-hours, us-india-time-difference-after-november-1-2026-ist-10-5-hours]
 draft: false
 noindex: true
 ---
@@ -117,7 +117,7 @@ No. The time zone database that phones and computers use, kept by the Internet A
 
 China officially uses one time zone nationwide, Beijing Time. The IANA file also notes Xinjiang time, which many people in western China use informally; this story uses Beijing Time.
 
-The U.S. side does change. NIST says that "during 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." Eastern Time (ET) goes from Eastern Daylight Time (EDT, UTC-4) to Eastern Standard Time (EST, UTC-5), and the other zones move the same way. Our [report on the U.S. change](/news/daylight-saving-time-ends-november-1-2026/) covers the full rule.
+The U.S. side does change. NIST says that "during 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." Eastern Time (ET) goes from Eastern Daylight Time (EDT, UTC-4) to Eastern Standard Time (EST, UTC-5), and the other zones move the same way. Our [report on the U.S. change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers the full rule.
 
 ## How far ahead of each U.S. zone are Tokyo, Seoul and Beijing?
 

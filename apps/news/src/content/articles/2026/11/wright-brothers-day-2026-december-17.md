@@ -124,6 +124,7 @@ downloads:
     png: "/news/downloads/wright-brothers-day-2026/wright-brothers-day-2026-flights-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Wright Brothers Day is Thursday, Dec. 17, 2026,** and the National Park Service (NPS) says fees are waived that day at Wright Brothers National Memorial in Kill Devil Hills, North Carolina. The date is set by federal law, and the day marks the first powered flights of 1903. Below are the four flights in seconds and feet, the dates through 2031, where to mark the day and a free one-page sheet.

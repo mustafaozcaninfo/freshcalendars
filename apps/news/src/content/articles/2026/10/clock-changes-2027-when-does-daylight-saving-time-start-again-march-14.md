@@ -59,7 +59,6 @@ internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
 related:
-  - daylight-saving-time-ends-november-1-2026
   - uk-europe-clocks-go-back-october-25-2026-time-difference
   - us-time-zones-explained-map-dot
 downloads:
@@ -94,7 +93,7 @@ assets:
     alt: "Printable list of 2027 clock changes in the U.S., UK, Europe and New South Wales"
 ---
 
-Daylight saving time (DST) starts again in the U.S. on Sunday, March 14, 2027, at 2 a.m. local time, under federal law. Clocks fell back at 2 a.m. on Sunday, Nov. 1, 2026, so most of the country is now on standard time for 133 days, until that March morning. [Title 15, section 260a of the U.S. Code](https://www.law.cornell.edu/uscode/text/15/260a) runs DST from "2 o'clock antemeridian on the second Sunday of March of each year" to "2 o'clock antemeridian on the first Sunday of November". That puts the 2027 end on Sunday, Nov. 7. The fall-back day itself has its own page: see our [Nov. 1, 2026 story](/news/daylight-saving-time-ends-november-1-2026/), which also covers where the Sunshine Protection Act stands. For the standing rule, see [when daylight saving time starts and ends each year](/when-is/daylight-savings/).
+Daylight saving time (DST) starts again in the U.S. on Sunday, March 14, 2027, at 2 a.m. local time, under federal law. Clocks fell back at 2 a.m. on Sunday, Nov. 1, 2026, so most of the country is now on standard time for 133 days, until that March morning. [Title 15, section 260a of the U.S. Code](https://www.law.cornell.edu/uscode/text/15/260a) runs DST from "2 o'clock antemeridian on the second Sunday of March of each year" to "2 o'clock antemeridian on the first Sunday of November". That puts the 2027 end on Sunday, Nov. 7. The fall-back day itself has its own page: see our Nov. 1, 2026 story, which also covers where the Sunshine Protection Act stands. For the standing rule, see [when daylight saving time starts and ends each year](/when-is/daylight-savings/).
 
 ## What are all the clock changes in 2027?
 

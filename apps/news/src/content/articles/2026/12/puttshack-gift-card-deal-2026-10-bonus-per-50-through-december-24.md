@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/puttshack-gift-card-deal-2026/puttshack-gift-card-deal-2026-bonus-rules-and-december-offers.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Puttshack gives a $10 bonus e-gift card for every $50 of gift cards bought online, through Thursday, Dec. 24, 2026, per its holidays page, read Dec. 17, 2026.** The indoor mini golf chain lists 20 U.S. venues, and the deal ends seven days after Dec. 17.

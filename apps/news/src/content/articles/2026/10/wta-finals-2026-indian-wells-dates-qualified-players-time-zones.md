@@ -181,7 +181,7 @@ The WTA's schedule guide lists the first singles match at 12 p.m. local time on 
 | 6 p.m. (example) | 9 p.m. | 2 a.m. next day | 3 a.m. next day | 1 p.m. next day |
 | 7 p.m. (example) | 10 p.m. | 3 a.m. next day | 4 a.m. next day | 2 p.m. next day |
 
-Only the 12 p.m. row is from the WTA; the other rows are conversion examples for later matches. The same gap applies to every day of the event. Our [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/) story covers the change, and the [daylight saving time page](/when-is/daylight-savings/) has the rule.
+Only the 12 p.m. row is from the WTA; the other rows are conversion examples for later matches. The same gap applies to every day of the event. Our [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) story covers the change, and the [daylight saving time page](/when-is/daylight-savings/) has the rule.
 
 ## How much is the WTA Finals 2026 prize money?
 

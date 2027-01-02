@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/giant-eagle-hours-2026/giant-eagle-christmas-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Giant Eagle has not announced its Christmas 2026 hours; in 2025, NewsNation and Today.com reported stores closing at 5 p.m. on Christmas Eve and pharmacies at 3 p.m., and USA Today listed Giant Eagle among the grocery stores closed on Christmas Day.** The 2025 reports are last year's schedule, not a 2026 promise.

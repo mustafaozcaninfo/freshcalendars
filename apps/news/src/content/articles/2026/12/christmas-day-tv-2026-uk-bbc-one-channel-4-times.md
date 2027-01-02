@@ -109,6 +109,7 @@ downloads:
     png: "/news/downloads/christmas-day-tv-2026/christmas-day-tv-2026-uk-viewing-planner-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **BBC One's schedule for Friday, Dec. 25, 2026 lists EastEnders (Part 1) at 7:40pm, Call the Midwife: Sisters in Arms at 8:10pm and Amandaland: The Ghost of Christmas Past at 9:10pm, UK time.** The British Broadcasting Corporation (BBC) schedules for BBC One and BBC Two and the Channel 4 TV guide were read on Dec. 16, 2026, and broadcasters can change them. UK time on Christmas Day is Greenwich Mean Time (GMT), five hours ahead of Eastern Time, so 7:40pm is 2:40 p.m. ET. The three channels are side by side below, with a free printable planner.

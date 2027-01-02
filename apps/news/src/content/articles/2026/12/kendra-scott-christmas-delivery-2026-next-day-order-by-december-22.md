@@ -99,6 +99,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/kendra-scott-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/kendra-scott-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Kendra Scott's last day to order for Christmas is Tue., Dec. 22, 2026: non-personalized pieces need Next Business Day shipping by 11:59 p.m. PT, which is 2:59 a.m. ET on Wed., Dec. 23. The cutoff is on the company's [Shipping & Returns page](https://www.kendrascott.com/shipping-returns.html), read Dec. 21. Two-Day orders close a day earlier.

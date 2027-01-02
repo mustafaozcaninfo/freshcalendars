@@ -119,6 +119,7 @@ downloads:
     png: "/news/downloads/ghsa-football-state-championships-2026/ghsa-football-state-championships-2026-game-schedule.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **The Georgia High School Association (GHSA) plays its eight football state championship games on Tuesday and Wednesday, Dec. 15-16, 2026, at Mercedes-Benz Stadium in Atlanta, four games a day, according to its state championship page.** The first final is Class A at 10:30 a.m. ET on Dec. 15 and the last is at 8 p.m. ET on Dec. 16. The flag football finals were a separate day, Tuesday, Dec. 8, at the same stadium. GHSA's state championship page lists all eight matchups.

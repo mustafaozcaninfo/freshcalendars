@@ -100,7 +100,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [college-football-conference-championship-games-2026-schedule-times-tv, big-ten-championship-game-2026-date-kickoff-time-fox-indianapolis, acc-championship-game-2026-noon-et-abc-charlotte]
+related: [college-football-conference-championship-games-2026-schedule-times-tv]
 downloads:
   - group: "SEC Championship Game 2026 Game-Day Card printables"
     title: "SEC Championship Game 2026 Game-Day Card, Dec. 5"
@@ -111,6 +111,7 @@ downloads:
     png: "/news/downloads/sec-championship-game-2026/sec-championship-game-2026-game-day-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Georgia and Texas meet in the 2026 Southeastern Conference (SEC) Championship Game on Saturday, Dec. 5, at 4 p.m. ET on ABC at Mercedes-Benz Stadium in Atlanta, according to ESPN's schedule of June 10, 2026.** The stadium's events page lists "SEC Championship: Georgia vs. Texas (2026)" on "December 5, 2026" with a "Kickoff time: 4:00 PM."

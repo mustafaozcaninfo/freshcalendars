@@ -53,7 +53,7 @@ internalLinks:
     label: "October 2026 printable calendar"
   - href: "/when-is/daylight-savings/"
     label: "When does daylight saving time end?"
-related: [beaver-moon-2026-moonrise-times-november-23-24-by-city, supermoon-2026-beaver-moon-cold-moon-geminids-solstice, moon-phase-tonight-december-2026-moon-calendar]
+related: [moon-phases-2027-full-moon-calendar, supermoons-2027-dates-times-january-february, moon-phase-tonight-december-2026-moon-calendar]
 assets:
   overlay: true
   kicker: "Moon phase · Sat., Nov. 14, 2026"
@@ -120,7 +120,7 @@ downloads:
 draft: false
 ---
 
-**On Saturday, Nov. 14, 2026, the Moon is a waxing crescent, 25% lit**, according to the U.S. Naval Observatory (USNO). In New York it rose at 11:29 a.m. and sets at 8:47 p.m., so it is up in the evening sky for a few hours after dark. First quarter comes at 6:48 a.m. Eastern Standard Time (EST) on Tuesday, Nov. 17. The new moon was early Monday, Nov. 9, and the full moon was early Monday, Oct. 26, at 12:12 a.m. Eastern Daylight Time (EDT); see our [Hunter's Moon story](/news/hunters-moon-october-2026-full-moon-time/) for that moment.
+**On Saturday, Nov. 14, 2026, the Moon is a waxing crescent, 25% lit**, according to the U.S. Naval Observatory (USNO). In New York it rose at 11:29 a.m. and sets at 8:47 p.m., so it is up in the evening sky for a few hours after dark. First quarter comes at 6:48 a.m. Eastern Standard Time (EST) on Tuesday, Nov. 17. The new moon was early Monday, Nov. 9, and the full moon was early Monday, Oct. 26, at 12:12 a.m. Eastern Daylight Time (EDT); see our [Hunter's Moon story](/news/moon-phases-2027-full-moon-calendar/) for that moment.
 
 The calendar below runs day by day from Oct. 27 to Nov. 30, 2026, using USNO data for New York City. It also handles the clock change: daylight saving time ends at 2 a.m. on Sunday, Nov. 1, so times through Oct. 31 are EDT and times from Nov. 1 are Eastern Standard Time (EST). The [daylight saving time page](/when-is/daylight-savings/) has the rule.
 
@@ -148,7 +148,7 @@ USNO gave the same 97% for Oct. 27 in London. Moonrise is local time, and the UK
 | Last quarter | 1:08 a.m. EST, Tue., Dec. 1 | 06:08, Dec. 1 |
 | New Moon | 12:52 a.m. EST, Wed., Dec. 9 | 00:52, Dec. 9 |
 
-November's full moon is commonly called the Beaver Moon. For its names and the other supermoon-season dates, see our [Beaver Moon and Cold Moon guide](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/).
+November's full moon is commonly called the Beaver Moon. For its names and the other supermoon-season dates, see our [Beaver Moon and Cold Moon guide](/news/supermoons-2027-dates-times-january-february/).
 
 ## Moon phases in November 2026: day-by-day calendar
 
@@ -213,4 +213,4 @@ Moonrise on Saturday, Oct. 31 was 10:59 p.m. EDT, and on Sunday, Nov. 1 it was 1
 
 ## Other sky dates this month
 
-The Taurid and Leonid meteor showers fall in November; our [November meteor showers guide](/news/november-2026-meteor-showers-taurids-leonids/) lists them. Mark the dates on the [October](/october-calendars.html) and [November](/november-calendars.html) printable calendars.
+The Taurid and Leonid meteor showers fall in November; our [November meteor showers guide](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/) lists them. Mark the dates on the [October](/october-calendars.html) and [November](/november-calendars.html) printable calendars.

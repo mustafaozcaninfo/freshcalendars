@@ -79,7 +79,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable 2027 yearly calendar"
-related: [legoland-annual-pass-holiday-sale-ends-january-3-2027, legoland-black-friday-2026-annual-pass-sale-ends-november-29, legoland-windsor-ticket-prices-2027]
+related: [legoland-annual-pass-holiday-sale-ends-january-3-2027, legoland-windsor-ticket-prices-2027]
 downloads:
   - group: "Legoland Florida Ticket Prices 2027 PDF printables"
     title: "Legoland Florida Ticket Prices 2027 PDF"
@@ -149,4 +149,4 @@ Check what each tier includes on the annual pass page before choosing one.
 
 If you hold a holiday sale ticket, mark Jan. 10 for the end of its listed validity and Feb. 28 for the last day of the free second-day window. The [January 2027 calendar](/january-calendars.html), the [February 2027 calendar](/february-calendars.html) and the [2027 yearly calendar](/printable-yearly-calendar.html) leave room for both.
 
-Earlier sale prices are in our report on the [Legoland holiday annual pass sale](/news/legoland-annual-pass-holiday-sale-ends-january-3-2027/) at three U.S. parks and on the [Legoland Black Friday 2026 sale](/news/legoland-black-friday-2026-annual-pass-sale-ends-november-29/).
+Earlier sale prices are in our report on the [Legoland holiday annual pass sale](/news/legoland-annual-pass-holiday-sale-ends-january-3-2027/) at three U.S. parks and on the [Legoland Black Friday 2026 sale](/news/legoland-annual-pass-holiday-sale-ends-january-3-2027/).

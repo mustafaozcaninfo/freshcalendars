@@ -125,6 +125,7 @@ assets:
       unconfirmed:
         - { label: "Manchester lights switch-on", why: "no 2026 event listed by Visit Manchester" }
         - { label: "Liverpool city centre switch-on", why: "not announced" }
+noindex: true
 ---
 
 **Belfast City Council listed the Christmas lights switch-on at Belfast City Hall for Saturday 14 November 2026, 6.30pm to 7.30pm, and Newcastle City Council set Thursday 12 November, 7pm, for its own switch-on**, while Visit Cardiff says Cardiff's lights were switched on from the same Thursday. Manchester's Christmas Markets already opened on Friday 6 November 2026, and no Manchester lights event is listed. The table has each date with the weekday, the place and the Eastern Time (ET) conversion, and a printable follows.

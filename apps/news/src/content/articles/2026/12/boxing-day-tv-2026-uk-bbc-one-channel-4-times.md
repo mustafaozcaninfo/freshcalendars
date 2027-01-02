@@ -121,6 +121,7 @@ downloads:
     png: "/news/downloads/boxing-day-tv-2026/boxing-day-tv-2026-uk-viewing-planner-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Channel 4's guide for Saturday, Dec. 26, 2026 lists The Big Fat Quiz of the Year 2026 (new) at 9pm, and the Premier League lists three televised Boxing Day games, at 12:30pm, 5:30pm and 8pm, UK time.** The British Broadcasting Corporation (BBC) schedules for BBC One and BBC Two and the Channel 4 TV guide were read on Dec. 19, 2026, and channels can change them. UK time on Boxing Day is Greenwich Mean Time (GMT), five hours ahead of Eastern Time, so 9pm is 4 p.m. ET. Football and television sit side by side in one table below, with a free printable planner.

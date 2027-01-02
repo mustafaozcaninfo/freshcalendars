@@ -130,6 +130,7 @@ downloads:
     png: "/news/downloads/petsmart-black-friday-2026/petsmart-black-friday-2026-offers-and-end-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **PetSmart's early Black Friday offers end Wednesday, Nov. 25, 2026, including an extra 20% off thousands of gifts online with code EARLYBF20, according to the retailer's November sale page.** PetSmart is based in Phoenix. A few offers run to Nov. 29, and free pet photos with Santa are set for Dec. 12-13. PetSmart has not posted what follows the early round from Nov. 26, so check its sale page after the deadline.

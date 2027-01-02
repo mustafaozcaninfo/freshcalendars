@@ -109,6 +109,7 @@ downloads:
     png: "/news/downloads/panera-holiday-2026/panera-holiday-menu-2026-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Panera Bread's 2026 holiday menu arrived the week of Nov. 5 with new Peppermint White Mocha and Pistachio White Mocha drinks, the company said in a Nov. 5, 2026 press release.** On Thursday, Dec. 3, 2026 only, the first 12 customers at each participating cafe who make an in-cafe purchase of $25 or more at the cashier can get a free Snowman Cup. The table below lists every item and form, and the checklist covers the free cup rules.

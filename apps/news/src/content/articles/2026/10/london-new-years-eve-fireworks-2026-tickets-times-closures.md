@@ -94,6 +94,7 @@ assets:
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     description: "One-page timeline for London's New Year's Eve fireworks 2026: ticket sale dates, gate times, midnight and the 12:30am finish."
     alt: "Printable timeline for the London New Year's Eve fireworks 2026 with ticket dates and gate times"
+noindex: true
 ---
 
 London's New Year's Eve fireworks on Thursday 31 December 2026 have tickets priced from £20 to £55, with entry from 8:00pm to 10:30pm, according to the Mayor of London's press release of 16 October 2026 and the London City Hall event page. The event ends at 12:30am on Friday 1 January 2027. Below: the price and gate table for each viewing area, the final ticket batch, and midnight in London converted for U.S. readers.

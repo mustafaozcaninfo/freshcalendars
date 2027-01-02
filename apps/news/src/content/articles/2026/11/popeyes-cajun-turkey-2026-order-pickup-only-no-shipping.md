@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/popeyes-turkey-2026/popeyes-cajun-turkey-thaw-heat-timeline-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Popeyes Louisiana Kitchen, Inc. says its 2026 Cajun-Style Turkey is pickup only at participating restaurants, and its turkey page now says "Digital ordering is closed."** Online ordering ran from Monday, Oct. 19 to Thursday, Nov. 19, and online order pickup began Oct. 23. Popeyes' questions page says "Popeyes is not offering Cajun-Style Turkey delivery or shipping in 2026." Popeyes describes the turkey as pre-cooked, so the job at home is to thaw, heat and serve; sides are not included.

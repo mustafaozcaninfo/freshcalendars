@@ -102,6 +102,7 @@ assets:
           quote: "December 14, 2026: Open Season ends."
       unconfirmed:
         - { label: "FSAFEDS 2027 election limit", why: "not on OPM FSA page as of Nov. 14, 2026" }
+noindex: true
 ---
 
 **The Office of Personnel Management (OPM) says the Federal Benefits Open Season for plan year 2027 runs from Monday, Nov. 9 through Monday, Dec. 14, 2026, four days from today.** The average Federal Employees Health Benefits (FEHB) enrollee share goes up 10.9% for 2027, after a 12.3% rise for 2026, according to OPM's Federal Benefits Open Season Highlights. Our free printable deadline grid puts the start and closing times on one page.

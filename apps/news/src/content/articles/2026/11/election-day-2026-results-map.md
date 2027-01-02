@@ -355,7 +355,7 @@ Georgia Secretary of State Brad Raffensperger acknowledged that about 1,000 earl
 <details>
 <summary>11:56 a.m. ET: Early voting passes 59 million ballots</summary>
 
-The University of Florida Election Lab's national tracker counted 59,343,704 early votes as of its 11:56 a.m. ET update: 32,021,431 cast in person and 27,322,273 mail ballots returned. Its data cover 48 states and the District of Columbia, not Alabama or New Hampshire, and the lab says not every state updates daily. Early votes are ballots cast, not results. See the [state-by-state early vote totals](/news/how-many-people-voted-early-2026-59-million-early-votes/). Source: [University of Florida Election Lab](https://election.lab.ufl.edu/early-vote/2026-early-voting/).
+The University of Florida Election Lab's national tracker counted 59,343,704 early votes as of its 11:56 a.m. ET update: 32,021,431 cast in person and 27,322,273 mail ballots returned. Its data cover 48 states and the District of Columbia, not Alabama or New Hampshire, and the lab says not every state updates daily. Early votes are ballots cast, not results. See the [state-by-state early vote totals](/news/2026-midterm-elections-whats-on-the-ballot-results-tracker/). Source: [University of Florida Election Lab](https://election.lab.ufl.edu/early-vote/2026-early-voting/).
 
 </details>
 
@@ -376,7 +376,7 @@ Scanners at most Westchester County polling sites stopped accepting ballots when
 <details>
 <summary>8:55 a.m. ET: Flooding moves polling places in eight Florida counties</summary>
 
-NBC News reports at least 21 polling locations were moved across eight Florida counties: Brevard, Broward, Highlands, Indian River, Martin, Okeechobee, Palm Beach and St. Lucie. Brevard County Supervisor of Elections Tim Bobanic moved 11 precincts to four new locations in Melbourne and Palm Bay because of flooding; the county's notice lists polls open from 7 a.m. to 7 p.m. and says more changes are possible. Voters should confirm their site with their county supervisor of elections; our [Election Day weather and polling place changes story](/news/election-day-2026-weather-forecast-polling-place-changes/) has the National Weather Service outlook. Sources: [Brevard County Supervisor of Elections](https://www.votebrevard.gov) and [NBC News](https://www.nbcnews.com/weather/floods/floods-severe-weather-beset-parts-us-election-day-rcna607186).
+NBC News reports at least 21 polling locations were moved across eight Florida counties: Brevard, Broward, Highlands, Indian River, Martin, Okeechobee, Palm Beach and St. Lucie. Brevard County Supervisor of Elections Tim Bobanic moved 11 precincts to four new locations in Melbourne and Palm Bay because of flooding; the county's notice lists polls open from 7 a.m. to 7 p.m. and says more changes are possible. Voters should confirm their site with their county supervisor of elections; our [Election Day weather and polling place changes story](/news/2026-midterm-elections-whats-on-the-ballot-results-tracker/) has the National Weather Service outlook. Sources: [Brevard County Supervisor of Elections](https://www.votebrevard.gov) and [NBC News](https://www.nbcnews.com/weather/floods/floods-severe-weather-beset-parts-us-election-day-rcna607186).
 
 </details>
 
@@ -741,7 +741,7 @@ Two one-page sheets below are built from the same data as the scoreboard above. 
 ## More 2026 election coverage
 
 - [2026 midterm elections: what is on the ballot, with a printable tracker](/news/2026-midterm-elections-whats-on-the-ballot-results-tracker/)
-- [What a midterm election is and what it decides](/news/what-is-a-midterm-election-2026-what-the-nov-3-vote-decides/)
+- [What a midterm election is and what it decides](/news/2026-midterm-elections-whats-on-the-ballot-results-tracker/)
 - [When will we know the results: how fast each state reports](/news/when-will-we-know-election-results-2026-midterms/)
 - [Election night TV schedule: how to watch the results](/news/election-night-2026-tv-schedule-how-to-watch-results/)
 - [Can I drop off my mail ballot on Election Day?](/news/can-i-drop-off-my-mail-in-ballot-on-election-day-2026/)

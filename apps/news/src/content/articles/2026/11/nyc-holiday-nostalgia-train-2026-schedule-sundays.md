@@ -98,6 +98,7 @@ downloads:
     png: "/news/downloads/nyc-holiday-nostalgia-train-2026/nyc-holiday-nostalgia-train-2026-ride-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The New York Transit Museum's Holiday Nostalgia Train runs five Sundays in 2026, Nov. 29 and Dec. 6, 13, 20 and 27, from 10 a.m. to 5 p.m., on the F and Q lines of the Metropolitan Transportation Authority (MTA) subway, according to the [museum's Holiday Nostalgia Rides page](https://www.nytransitmuseum.org/holidaynostalgiarides).** Trains leave 2 Av-Houston St uptown at 10 a.m., 12 p.m., 2 p.m. and 4 p.m., and leave 96 St-2 Av downtown at 11 a.m., 1 p.m., 3 p.m. and 5 p.m. Rides are free with your subway fare.

@@ -115,6 +115,7 @@ assets:
     note: "Source: U.S. Capitol Christmas Tree (uscapitolchristmastree.com), route announcement of Oct. 1, 2026; Architect of the Capitol (lighting: Wed., Dec. 2, 5 p.m., West Front Lawn). Times and venues: events page at uscapitolchristmastree.com."
     description: "One-page tracker of the 21 stops on the 2026 U.S. Capitol Christmas Tree tour, by date and town, with a Done box for each stop."
     alt: "Printable Capitol Christmas Tree 2026 tour tracker listing 21 stops from Grangeville, Idaho, to Joint Base Andrews, Maryland"
+noindex: true
 ---
 
 The 2026 U.S. Capitol Christmas Tree lighting ceremony begins at 5 p.m. ET on Wednesday, Dec. 2, on the West Front Lawn of the U.S. Capitol, according to the Architect of the Capitol (AOC). The tree arrived at the Capitol on Friday, Nov. 20, after a 21-stop tour that began Oct. 29 in Grangeville, Idaho; the last stop was scheduled for Thursday, Nov. 19, at Joint Base Andrews, Maryland (military ID access only). Below are the lighting and arrival dates, the 20 stops with times and venues, and a one-page printable tracker.

@@ -90,6 +90,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/cheryls-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/cheryls-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Cheryl's Cookies lists Wednesday, Dec. 23 as the last day to order Overnight shipping for arrival by Christmas Day, with a 3 p.m. ET (noon PT) cutoff, according to the "Holiday Order Cut-Off Dates" table on its shipping and delivery page, read Dec. 21, 2026. The table prints weekdays and no year; the weekdays match 2026.

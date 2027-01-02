@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/bob-evans-christmas-2026/bob-evans-christmas-2026-farmhouse-feast-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Bob Evans is closed on Christmas Day, Friday, Dec. 25, 2026, and open from 8 a.m. to 7 p.m. on Christmas Eve, Thursday, Dec. 24, according to the Bob Evans Restaurants Farmhouse Feast and Christmas pages read on Dec. 20, 2026.** The Farmhouse Feast page reads "Yes, all Bob Evans restaurants are open on Christmas Eve from 8 a.m. to 7 p.m." and "We're closed on Christmas Day." The Christmas page adds that the restaurants are open "for breakfast, lunch and dinner" on Christmas Eve and that "Delivery is available on Christmas Eve, but not on Christmas Day."

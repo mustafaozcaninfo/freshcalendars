@@ -69,7 +69,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [winter-solstice-2026-december-21-shortest-day-sunset-times, sunset-times-after-daylight-saving-time-ends-2026, daylight-saving-time-ends-november-1-2026]
+related: [winter-solstice-2026-december-21-shortest-day-sunset-times, sunset-times-after-daylight-saving-time-ends-2026, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 downloads:
   - group: "Polar Night Tracker printables"
     title: "Polar Night Tracker, Utqiagvik, Alaska, 2026-2027"
@@ -133,7 +133,7 @@ Fairbanks on Dec. 21 has sunrise at 10:58 a.m. and sunset at 2:40 p.m. Anchorage
 
 ## What changes when Alaska clocks fall back on Nov. 1?
 
-Alaska clocks move from Alaska Daylight Time back to AKST at 2 a.m. on Sunday, Nov. 1, 2026, according to the U.S. Department of Transportation's daylight saving time page. The Nov. 1 times above are already in AKST. In Utqiagvik the sun is up from 10:16 a.m. to 4:04 p.m. that day. For the national picture, read our [sunset times after the clock change](/news/sunset-times-after-daylight-saving-time-ends-2026/) and [daylight saving time ends Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) stories, or the guide to [when daylight saving time ends](/when-is/daylight-savings/).
+Alaska clocks move from Alaska Daylight Time back to AKST at 2 a.m. on Sunday, Nov. 1, 2026, according to the U.S. Department of Transportation's daylight saving time page. The Nov. 1 times above are already in AKST. In Utqiagvik the sun is up from 10:16 a.m. to 4:04 p.m. that day. For the national picture, read our [sunset times after the clock change](/news/sunset-times-after-daylight-saving-time-ends-2026/) and [daylight saving time ends Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) stories, or the guide to [when daylight saving time ends](/when-is/daylight-savings/).
 
 ## Will the polar night dates be the same next year?
 

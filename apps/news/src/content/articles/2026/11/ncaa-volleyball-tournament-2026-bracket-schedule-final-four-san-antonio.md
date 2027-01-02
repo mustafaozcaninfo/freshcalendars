@@ -114,6 +114,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [ncaa-mens-college-cup-2026-bracket-schedule-cary, ncaa-womens-college-cup-2026-bracket-schedule, college-football-bowl-schedule-2026-27-dates-times-tv-cfp]
 draft: false
+noindex: true
 ---
 
 **Louisville, Pitt, Wisconsin and Penn State are the 2026 National Collegiate Athletic Association (NCAA) women's volleyball semifinalists: Louisville plays Penn State at 6:30 p.m. ET and Pitt plays Wisconsin at 9 p.m. ET on Thursday, Dec. 17, and the final is Sunday, Dec. 20 at the Alamodome in San Antonio, according to NCAA.com and ESPN Press Room.** Below: the 12 regional matches with results with Eastern Time (ET) and Pacific Time (PT) times and channels, all 32 first-round matches, the round dates and a one-page printable.

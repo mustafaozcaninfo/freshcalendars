@@ -134,6 +134,7 @@ downloads:
     png: "/news/downloads/peloton-black-friday-2026/peloton-black-friday-2026-price-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Peloton's Black Friday sale takes up to $1,300 off its equipment, according to onepeloton.com on Nov. 25, 2026, with the Bike+ at $1,795 and new Treads from $1,995.** Peloton has not posted an end date; the pages say only "Limited time offer; subject to change." Financing at 0% annual percentage rate (APR) ends Jan. 12, 2027 for those who qualify. The table gives each machine's regular price, discount, sale price and 36-month payment, and a one-page [printable price list](#print-the-peloton-black-friday-2026-price-list) holds the same numbers.

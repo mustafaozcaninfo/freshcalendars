@@ -136,6 +136,7 @@ assets:
             - "Monday, December 7, 2026 First Half Payment Due for FY2027"
       unconfirmed:
         - { label: "Loudoun County weekend rule for Dec. 5", why: "The county's tax calendar page does not say whether a Saturday due date moves to Monday" }
+noindex: true
 ---
 
 **Fairfax County's second-installment real estate tax is due Monday, Dec. 7, 2026, because Dec. 5 falls on a Saturday, according to the county's Department of Tax Administration (DTA).** The DTA's "Tax Facts and Deadlines" page says: "Because December 5 falls on a Saturday in 2026, the due date is extended to Monday, December 7, 2026." Its general rule is that a date falling on a Saturday, Sunday or county holiday moves to the following business day. The county's real estate page still describes the installments as due July 28 and December 5, so the Saturday shift is easy to miss.

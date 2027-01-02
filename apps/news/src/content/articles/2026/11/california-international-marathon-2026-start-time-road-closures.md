@@ -123,6 +123,7 @@ downloads:
     png: "/news/downloads/california-international-marathon-2026/california-international-marathon-2026-race-weekend-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The California International Marathon (CIM) starts at 7:00 a.m. Pacific Time (PT) on Sunday, Dec. 6, 2026, near Folsom Dam in Folsom, and finishes at the State Capitol in Sacramento, according to the race's General Information page. Wheeled athletes and ambulatory athletes with disabilities go first, at 6:53 a.m. The finish line closes at 1:30 p.m. sharp.

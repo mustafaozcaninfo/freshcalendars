@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/burger-king-christmas-2026/burger-king-christmas-2026-hours-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Burger King hours on New Year's Day, Friday, Jan. 1, 2027, vary by location, Today.com reported on Dec. 31, 2026, so confirm your restaurant before you go.**

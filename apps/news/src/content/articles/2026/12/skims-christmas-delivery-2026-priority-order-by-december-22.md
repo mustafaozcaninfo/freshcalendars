@@ -100,6 +100,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/skims-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/skims-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Skims Priority Shipping, ordered by 12 p.m. PT (3 p.m. ET) on Tue., Dec. 22, 2026, is the last U.S. option on the company's [holiday shipping page](https://skims.com/pages/holiday-shipping) for delivery by Thu., Dec. 24. The page, read Dec. 21, gives Priority a transit time of 2 business days.

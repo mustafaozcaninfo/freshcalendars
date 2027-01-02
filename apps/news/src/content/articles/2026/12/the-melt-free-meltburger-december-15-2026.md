@@ -102,6 +102,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
 related: [dunkin-free-donut-friday-december-11-2026, dennys-12-days-of-dennys-2026, krispy-kreme-day-of-the-dozens-2026-december-12]
 draft: false
+noindex: true
 ---
 
 **The Melt is giving the first 50 guests at every location a free MeltBurger when doors open at 10 a.m. on Tuesday, Dec. 15, 2026, according to its Dec. 7 release on PR Newswire.** The offer is dine-in only, one per customer, while supplies last, and no purchase is necessary. The table lists every location on The Melt's website with its address and a link to its page.

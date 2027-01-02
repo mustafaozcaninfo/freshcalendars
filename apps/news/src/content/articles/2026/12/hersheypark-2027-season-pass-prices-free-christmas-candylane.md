@@ -83,7 +83,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable calendar on one page"
-related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, six-flags-black-friday-2026-season-pass-sale-ends-november-30, holiday-world-season-pass-2027-save-40-through-january-1]
+related: [seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, six-flags-black-friday-2026-season-pass-sale-ends-november-30, holiday-world-season-pass-2027-save-40-through-january-1]
 downloads:
   - group: "Hersheypark 2027 Season Pass Price Sheet printables"
     title: "Hersheypark 2027 Season Pass Price Sheet"
@@ -146,7 +146,7 @@ The park's [add-ons and offers page](https://www.hersheypark.com/tickets-and-pas
 
 The season pass page now says "Savings end January 3," which is Sunday, Jan. 3, 2027. The pages read on Dec. 28, 2026 do not list the prices that follow, a 2027 opening day or a start date for the current offers. If you want to plan summer visits around the pass, mark them on the [2027 one-page calendar](/printable-yearly-calendar.html) once the park publishes its schedule.
 
-Other parks' pass prices from their November sales are in our stories on [SeaWorld and Busch Gardens](/news/seaworld-black-friday-2026-annual-pass-prices-busch-gardens/), [Six Flags](/news/six-flags-black-friday-2026-season-pass-sale-ends-november-30/) and [Legoland](/news/legoland-black-friday-2026-annual-pass-sale-ends-november-29/).
+Other parks' pass prices from their November sales are in our stories on [SeaWorld and Busch Gardens](/news/seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices/), [Six Flags](/news/six-flags-black-friday-2026-season-pass-sale-ends-november-30/) and [Legoland](/news/legoland-annual-pass-holiday-sale-ends-january-3-2027/).
 
 ## Print the Hersheypark 2027 pass price sheet
 

@@ -107,6 +107,7 @@ hero:
     author: "Chris Olszewski"
     authorUrl: "https://commons.wikimedia.org/wiki/User:Kgbo"
 draft: false
+noindex: true
 ---
 
 **There are 7 full weekends before Christmas Day, which falls on Friday, Dec. 25, 2026: Saturday, Nov. 7 and Sunday, Nov. 8 through Saturday, Dec. 19 and Sunday, Dec. 20.** The weekend of Oct. 31 to Nov. 1 is not counted, and neither is Thursday, Dec. 24 to Sunday, Dec. 27, which is a partial weekend. The table below lists what falls on each weekend, using the U.S. Postal Service (USPS) send-by dates and the dates in our other 2026 stories. For the day count instead, see our [Christmas 2026 countdown](/news/christmas-2026-calendar-printable-countdown/).

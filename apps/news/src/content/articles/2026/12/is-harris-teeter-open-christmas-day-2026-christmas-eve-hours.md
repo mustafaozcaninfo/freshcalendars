@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/harris-teeter-hours-2026/harris-teeter-christmas-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Harris Teeter is open on New Year's Day, Friday, Jan. 1, 2027, with normal business hours, [Today.com reported](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) on Dec. 31, 2026.**

@@ -132,6 +132,7 @@ assets:
     note: "Source: Disney Parks Blog and Disneyland Resort, read Dec. 13, 2026; Universal Orlando, read Dec. 13, 2026."
     description: "A one-page list of the start and end dates for EPCOT, Disney World, Disneyland Resort and Universal Orlando holiday events in 2026, with ticket notes."
     alt: "Printable list of Disney and Universal holiday event dates for 2026, from Nov. 7 to Jan. 6, 2027"
+noindex: true
 ---
 
 **The EPCOT International Festival of the Holidays presented by AdventHealth runs Friday, Nov. 27 to Wednesday, Dec. 30, 2026, according to the Disney Parks Blog.** That is 34 days. Disneyland Resort's holiday season began Friday, Nov. 13, and Universal Orlando's holidays began Saturday, Nov. 14. The table below puts every park's dates side by side with how long each runs and which events need a separate ticket, and a printable list carries every start and end date.

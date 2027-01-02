@@ -112,6 +112,7 @@ internalLinks:
     label: "When is Christmas?"
 related: [advent-calendar-2026-dates-free-printable, lego-advent-calendars-2026-prices-whats-inside, when-does-advent-start-2026-november-29-advent-wreath-candles]
 draft: false
+noindex: true
 ---
 
 **Aldi's 2026 advent calendars arrived in its stores on Wednesday, Nov. 4, while supplies last, and prices start at $1.99**, according to the grocer's newsroom release from Batavia, Ill., dated Oct. 30, 2026. Aldi says the assortment has "over 25 calendars." The release names 10 of them, with prices from $1.99 to $59.99, and they are all in the table below.

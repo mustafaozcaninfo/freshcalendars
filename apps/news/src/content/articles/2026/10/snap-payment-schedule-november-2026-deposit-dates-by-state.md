@@ -54,7 +54,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/veterans-day/"
     label: "When is Veterans Day?"
-related: [social-security-payment-schedule-november-2026-veterans-day-shift, snap-payment-schedule-december-2026-deposit-dates-by-state, snap-payment-schedule-january-2027-deposit-dates-by-state]
+related: [social-security-payment-schedule-2027-every-date-pdf-chart, snap-payment-schedule-december-2026-deposit-dates-by-state, snap-payment-schedule-january-2027-deposit-dates-by-state]
 assets:
   overlay: true
   kicker: "SNAP · Sun., Nov. 1, 2026"
@@ -222,7 +222,7 @@ The FNS document gives no weekend or holiday shift rule for these states. The ex
 
 ## Does Veterans Day change SNAP deposits?
 
-Veterans Day was Wednesday, Nov. 11, 2026, a federal holiday (see [when is Veterans Day](/when-is/veterans-day/)). The FNS document names no Veterans Day shift for any state. It does say Pennsylvania's first 10 business days exclude weekends and holidays, and that New York City posts on days that are not Sundays or holidays. Cardholders in those two places should confirm with their state or city notice whether Nov. 11 counted. Our [Social Security payment schedule](/news/social-security-payment-schedule-november-2026-veterans-day-shift/) explains how another federal benefit handles that date.
+Veterans Day was Wednesday, Nov. 11, 2026, a federal holiday (see [when is Veterans Day](/when-is/veterans-day/)). The FNS document names no Veterans Day shift for any state. It does say Pennsylvania's first 10 business days exclude weekends and holidays, and that New York City posts on days that are not Sundays or holidays. Cardholders in those two places should confirm with their state or city notice whether Nov. 11 counted. Our [Social Security payment schedule](/news/social-security-payment-schedule-2027-every-date-pdf-chart/) explains how another federal benefit handles that date.
 
 ## How much SNAP can a household get in November 2026?
 
@@ -244,7 +244,7 @@ For a four-person household, FNS lists $1,306 in urban Alaska, $1,507 in Guam, $
 
 ## What comes after November?
 
-Mark your day on the [November 2026 printable calendar](/november-calendars.html) and look ahead on the [December 2026 printable calendar](/december-calendars.html). The next federal funding deadline is covered in [our story on the Dec. 11 funding deadline](/news/government-funding-deadline-december-11-2026-shutdown/). For Canadian readers, see [Canada benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb/).
+Mark your day on the [November 2026 printable calendar](/november-calendars.html) and look ahead on the [December 2026 printable calendar](/december-calendars.html). The next federal funding deadline is covered in [our story on the Dec. 11 funding deadline](/news/government-funding-deadline-december-11-2026-shutdown/). For Canadian readers, see [Canada benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-2027-cpp-oas-ccb/).
 
 ## Print the deposit dates by state
 

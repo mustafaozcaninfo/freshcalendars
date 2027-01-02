@@ -102,6 +102,7 @@ downloads:
     png: "/news/downloads/scottish-league-cup-final-2026/scottish-league-cup-final-2026-watch-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Hibernian will face Rangers in the 2026 Scottish League Cup final, branded the Premier Sports Cup, on Sunday, Dec. 13, 2026, with kick-off at 3 p.m. at Barclays Hampden in Glasgow, live on Premier Sports, according to the Scottish Professional Football League (SPFL).** That is 10 a.m. ET, 9 a.m. CT and 7 a.m. PT. The SPFL's draw page names the venue as Hampden Park; Barclays Hampden is the sponsor's name for it.

@@ -59,6 +59,7 @@ internalLinks:
     label: "When is Black Friday"
 related: [advent-calendar-2026-dates-free-printable, lego-advent-calendars-2026-prices-whats-inside, little-debbie-christmas-tree-cakes-2026]
 draft: false
+noindex: true
 ---
 
 **Disney's 2026 pin advent calendar is the Christmas Cookies 24-Day Advent Calendar Mystery Pin Set**, a $275 limited edition of 5,750 worldwide. Its oven-shaped box holds 24 cookie-themed cloisonné pins, one for each day from Dec. 1 to 24. The set went on sale in mid-October at the Disney parks and on DisneyStore.com, where it was still available when we checked on the morning of Monday, Oct. 19.

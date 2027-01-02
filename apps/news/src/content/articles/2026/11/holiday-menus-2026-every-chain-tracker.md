@@ -143,6 +143,7 @@ downloads:
     png: "/news/downloads/holiday-menus-2026/holiday-menus-2026-try-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Seven chains launched a 2026 holiday menu by Nov. 5, 2026, and Starbucks was the last of them, on Thursday, Nov. 5, according to the Starbucks newsroom.** Cracker Barrel began Oct. 20, Scooter's Coffee and Dutch Bros Nov. 1, Caribou Coffee Nov. 2, McDonald's Nov. 3 and Dunkin' Nov. 4. The table below gives each chain's launch date, signature items, end date and source, and a printable try list at the end covers the chains that are live.

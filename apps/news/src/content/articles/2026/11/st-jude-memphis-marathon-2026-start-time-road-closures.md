@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/st-jude-memphis-marathon-2026/st-jude-memphis-marathon-2026-race-day-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The St. Jude Memphis Marathon and half marathon start at 8 a.m. Central Time (CT), which is 9 a.m. ET, on Saturday, Dec. 5, 2026, according to St. Jude Children's Research Hospital's schedule of events. Race day is 14 days after Nov. 21, 2026. Both distances start at B.B. King Blvd. and Beale St. The 5K and 10K start an hour earlier, at 7 a.m. CT.

@@ -113,6 +113,7 @@ downloads:
     png: "/news/downloads/food-lion-hours-2026/food-lion-christmas-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Food Lion has not announced its Christmas 2026 hours: its website blocked automated checks on Dec. 1, 2026, and no 2026 report exists, so Dec. 24, 25 and 26 are not yet announced.** In 2025, ABC11 and Patch reported that Food Lion stores were closed on Christmas Day. Treat that as last year's schedule, not a 2026 promise.

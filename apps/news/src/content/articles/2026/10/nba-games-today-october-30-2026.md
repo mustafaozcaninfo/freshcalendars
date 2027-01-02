@@ -160,7 +160,7 @@ Oct. 30 was before the clock change on Sunday, Nov. 1, 2026, so these are daylig
 | Mountain (MT) | 5:00 p.m. | 5:30 p.m. | 6:00 p.m. | 8:00 p.m. |
 | Pacific Time (PT) | 4:00 p.m. | 4:30 p.m. | 5:00 p.m. | 7:00 p.m. |
 
-Our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) has the clock-change details.
+Our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the clock-change details.
 
 ## What is the NBA Cup?
 

@@ -89,6 +89,7 @@ assets:
       fill: ["Service or retreat I plan to attend", "Zoom link or application sent"]
       unconfirmed:
         - { label: "Other temples' 2026 Bodhi Day dates", why: "only the four pages above were checked" }
+noindex: true
 ---
 
 **Bodhi Day 2026 falls on Tuesday, Dec. 8, according to the Honpa Hongwanji Mission of Hawaii, which says Mahayana Buddhist tradition holds that Shakyamuni Buddha attained awakening at age 35 under a Bodhi tree "on December 8th."** The Mission calls Bodhi Day "the date of the attainment of perfect awakening by Shakyamuni Buddha." Dec. 8, 2026 is a Tuesday; we computed the weekday. Services and retreats cluster around it: Honolulu on Sunday, Dec. 6, San Francisco Zen Center retreats from Nov. 28, and a Toronto service on Dec. 20.

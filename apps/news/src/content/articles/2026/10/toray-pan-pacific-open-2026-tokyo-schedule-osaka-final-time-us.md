@@ -149,7 +149,7 @@ Osaka, seeded seventh, beat Jasmine Paolini 6-3, 7-6(4) in the first round. In t
 
 Diana Shnaider won the Tokyo title, beating Leylah Fernandez 6-4, 5-7, 6-2 in the final on Sunday, Nov. 1, according to the WTA. It was her sixth career title and her first of the 2026 season. Fernandez was the runner-up.
 
-The final was played after U.S. clocks fell back. JST is Coordinated Universal Time (UTC) plus 9 hours all year. Eastern Time changed from UTC minus 4 hours (Eastern Daylight Time, EDT) to UTC minus 5 hours (Eastern Standard Time, EST) at 2 a.m. on Sunday, Nov. 1, according to the National Institute of Standards and Technology (NIST), which says daylight saving time in 2026 ended Nov. 1 at 2 a.m. local time. That left Tokyo 14 hours ahead of Eastern Time. For the change itself, see our [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/) story.
+The final was played after U.S. clocks fell back. JST is Coordinated Universal Time (UTC) plus 9 hours all year. Eastern Time changed from UTC minus 4 hours (Eastern Daylight Time, EDT) to UTC minus 5 hours (Eastern Standard Time, EST) at 2 a.m. on Sunday, Nov. 1, according to the National Institute of Standards and Technology (NIST), which says daylight saving time in 2026 ended Nov. 1 at 2 a.m. local time. That left Tokyo 14 hours ahead of Eastern Time. For the change itself, see our [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) story.
 
 ## How much was the prize money, and where could you watch?
 

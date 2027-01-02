@@ -127,6 +127,7 @@ downloads:
     png: "/news/downloads/city-of-palms-classic-2026/city-of-palms-classic-2026-schedule.png"
     pages: 3
 draft: false
+noindex: true
 ---
 
 **The 53rd City of Palms Classic runs Dec. 18-23, 2026, at Suncoast Credit Union Arena in Fort Myers, Florida, and the City of Palms championship (Game 38) is Wednesday, Dec. 23, at 7:30 p.m. ET, according to the tournament's own schedule page.** All 38 games are in the table, with the round and the "Winner Gm" or "Loser Gm" slots that feed each game.

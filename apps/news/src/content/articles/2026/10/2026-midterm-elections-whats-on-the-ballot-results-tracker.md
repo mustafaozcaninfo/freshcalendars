@@ -63,7 +63,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [what-time-do-polls-close-election-day-2026, what-is-a-midterm-election-2026-what-the-nov-3-vote-decides, mail-ballot-deadlines-2026-by-state]
+related: [what-time-do-polls-close-election-day-2026, mail-ballot-deadlines-2026-by-state]
 downloads:
   - group: "Election 2026 printables"
     title: "Election Night Tracker 2026"
@@ -113,7 +113,7 @@ For what is on specific state ballots, see our guides to [California's 14 propos
 
 ## Election night and after
 
-Polls closed from 6 p.m. Eastern in parts of Indiana and Kentucky to 1 a.m. Eastern in Alaska's Aleutian Islands; see [poll closing times by state](/news/what-time-do-polls-close-election-day-2026/). Some states count faster than others. Pennsylvania could not begin processing mail ballots until 7 a.m. on Election Day, and California counties have up to 30 days to complete their count, with the state certifying results after that. For the two largest states, see our guides to [Texas election results](/news/texas-election-results-2026-polls-close-where-to-follow-canvass-dates/) and [California election results](/news/california-election-results-2026-polls-close-8-p-m-pt-when-the-count-ends/). New to this? Read [what a midterm election is and what it decides](/news/what-is-a-midterm-election-2026-what-the-nov-3-vote-decides/).
+Polls closed from 6 p.m. Eastern in parts of Indiana and Kentucky to 1 a.m. Eastern in Alaska's Aleutian Islands; see [poll closing times by state](/news/what-time-do-polls-close-election-day-2026/). Some states count faster than others. Pennsylvania could not begin processing mail ballots until 7 a.m. on Election Day, and California counties have up to 30 days to complete their count, with the state certifying results after that. For the two largest states, see our guides to [Texas election results](/news/texas-election-results-2026-polls-close-where-to-follow-canvass-dates/) and [California election results](/news/california-election-results-2026-polls-close-8-p-m-pt-when-the-count-ends/). New to this? Read what a midterm election is and what it decides.
 
 | Date | What happens |
 |---|---|

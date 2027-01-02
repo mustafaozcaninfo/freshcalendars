@@ -91,6 +91,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nba-games-january-1-and-2-2027-tip-times-tv, first-trading-day-2027-nyse-nasdaq-reopen-monday-january-4, mega-millions-drawing-tuesday-november-3-2026-time-jackpot-482-million]
 draft: false
+noindex: true
 ---
 
 **The Mega Millions drawing on Friday, Jan. 1, 2027, is at 11 p.m. Eastern Time (ET), according to the official Mega Millions website.** That is New Year's Day. In the Central zone the draw comes at 10 p.m. Mountain viewers get it at 9 p.m., and on the West Coast it is 8 p.m.

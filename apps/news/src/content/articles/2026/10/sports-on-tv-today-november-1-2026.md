@@ -131,7 +131,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/when-is/daylight-savings/"
     label: "When does daylight saving time end?"
-related: [sunday-night-football-tonight-eagles-commanders-snf-november-1-2026, nfl-week-8-schedule-2026-game-times-tv-clock-change, sports-on-tv-today-november-2-2026]
+related: [sunday-night-football-tonight-eagles-commanders-snf-november-1-2026, printable-nfl-schedule-2026-2027-pdf, sports-on-tv-today-november-2-2026]
 draft: false
 noindex: true
 ---
@@ -171,7 +171,7 @@ Central Time (CT) is one hour behind ET and Pacific Time (PT) three hours behind
 
 ## NFL on Sunday: which games are on TV where you live?
 
-NFL.com lists eight games at 1 p.m. ET, four on CBS and four on FOX, then Chargers at Rams at 4:05 p.m. ET on FOX and Chiefs at Broncos and Patriots at Dolphins at 4:25 p.m. ET on CBS. The afternoon games are regional, so your CBS and FOX stations show the ones picked for your market. The Texans, Saints, Giants and 49ers are on bye. Kickoffs in seven time zones are in our [NFL Week 8 schedule](/news/nfl-week-8-schedule-2026-game-times-tv-clock-change/).
+NFL.com lists eight games at 1 p.m. ET, four on CBS and four on FOX, then Chargers at Rams at 4:05 p.m. ET on FOX and Chiefs at Broncos and Patriots at Dolphins at 4:25 p.m. ET on CBS. The afternoon games are regional, so your CBS and FOX stations show the ones picked for your market. The Texans, Saints, Giants and 49ers are on bye. Kickoffs in seven time zones are in our [NFL Week 8 schedule](/news/printable-nfl-schedule-2026-2027-pdf/).
 
 The night game is the Eagles at the Commanders at 8:20 p.m. ET on NBC and Peacock. Time zones, streaming options and the November schedule are in [Sunday Night Football tonight](/news/sunday-night-football-tonight-eagles-commanders-snf-november-1-2026/). NFL+ streams local and primetime games on phones and tablets, per NFL.com.
 

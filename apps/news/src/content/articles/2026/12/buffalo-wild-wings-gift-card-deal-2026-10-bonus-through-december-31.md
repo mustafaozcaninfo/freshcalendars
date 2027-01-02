@@ -89,6 +89,7 @@ downloads:
     png: "/news/downloads/buffalo-wild-wings-holiday-2026/buffalo-wild-wings-holiday-2026-gift-card-dates-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Buffalo Wild Wings gives a $10 bonus coupon for every $50 in gift cards bought from Nov. 10 to Dec. 31, 2026, and the coupon can be used from Nov. 27, 2026 to Jan. 31, 2027, per the chain's gift cards page.** The dates below come from that page, read Dec. 16, 2026.

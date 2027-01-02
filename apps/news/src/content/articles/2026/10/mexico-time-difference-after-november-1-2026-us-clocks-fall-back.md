@@ -73,7 +73,7 @@ internalLinks:
     label: "When does daylight saving time end?"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, canada-clocks-fall-back-november-1-2026-which-provinces-no-time-change, arizona-time-after-november-1-2026-one-hour-ahead-of-california]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, canada-clocks-fall-back-november-1-2026-which-provinces-no-time-change, arizona-time-after-november-1-2026-one-hour-ahead-of-california]
 downloads:
   - group: "US-Mexico Time Difference printables"
     title: "US-Mexico Time Difference, Before and After Nov. 1, 2026"
@@ -133,7 +133,7 @@ NIST says that "during 2026, daylight saving time is in effect from March 8 at 2
 | Zona Pacífico | Denver | 1 hour behind | Same time |
 | Zona Pacífico | Los Angeles | Same time | 1 hour ahead |
 
-Most of Arizona also stays on standard time all year, as our [report on the US change](/news/daylight-saving-time-ends-november-1-2026/) explains.
+Most of Arizona also stays on standard time all year, as our [report on the US change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) explains.
 
 ## Which Mexican border towns change clocks on Nov. 1?
 

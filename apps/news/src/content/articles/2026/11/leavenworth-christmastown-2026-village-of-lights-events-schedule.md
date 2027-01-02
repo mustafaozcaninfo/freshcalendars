@@ -130,6 +130,7 @@ assets:
           airing: live
           src: 3
           quote: ["Santa will be at Christmastown through December 24th.", "the Festhalle will close at 3:00 PM"]
+noindex: true
 ---
 
 **The Leavenworth Chamber of Commerce says the Village of Lights is on from 6 a.m. to 11 p.m. daily, Nov. 26, 2026, through Feb. 28, 2027, and Christmastown festivities run Nov. 27 to Dec. 24.** Times are Pacific Time (PT), local to Leavenworth, Washington. Plan the dates against the [December 2026 printable calendar](/december-calendars.html).

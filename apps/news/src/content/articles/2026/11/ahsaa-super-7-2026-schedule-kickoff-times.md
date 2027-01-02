@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/ahsaa-super-7-2026/ahsaa-super-7-2026-game-schedule.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **The Alabama High School Athletic Association (AHSAA) state football championships run Tuesday through Saturday, Dec. 1-5, 2026, at Hancock Whitney Stadium in Mobile, with 12 title games on five days, according to the Mobile Sports Authority, the event's host organization.** AHSAA's web addresses for the event still use the name Super 7. The boys' finals for 1A to 6A are Dec. 3-5 at 11 a.m. and 7 p.m. CT, and the schedule table below adds Eastern Time for every game.

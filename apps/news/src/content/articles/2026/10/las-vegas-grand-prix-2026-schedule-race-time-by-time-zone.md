@@ -159,7 +159,7 @@ F1's 2026 calendar lists Las Vegas as Round 21 of 23, on Nov. 19 to 21. The driv
 | 22 | Qatar | Nov. 27 to 29 |
 | 23 | Abu Dhabi | Dec. 4 to 6 |
 
-Source: Formula 1 2026 race calendar. For the earlier rounds, see our [São Paulo Grand Prix 2026 race time](/news/sao-paulo-grand-prix-2026-schedule-race-time-by-time-zone/) and [Mexico City Grand Prix 2026 race time](/news/mexico-city-grand-prix-2026-schedule-race-time-by-time-zone/) stories. The clock change that put U.S. sessions on standard time is explained in [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/).
+Source: Formula 1 2026 race calendar. For the earlier rounds, see our [São Paulo Grand Prix 2026 race time](/news/sao-paulo-grand-prix-2026-schedule-race-time-by-time-zone/) and [Mexico City Grand Prix 2026 race time](/news/mexico-city-grand-prix-2026-schedule-race-time-by-time-zone/) stories. The clock change that put U.S. sessions on standard time is explained in [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/).
 
 ## Free Las Vegas Grand Prix 2026 weekend schedule
 

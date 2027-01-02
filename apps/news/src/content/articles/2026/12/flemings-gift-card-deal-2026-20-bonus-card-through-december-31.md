@@ -85,6 +85,7 @@ downloads:
     png: "/news/downloads/flemings-holiday-2026/flemings-holiday-2026-gift-card-dates-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Fleming's Prime Steakhouse & Wine Bar gives a $20 bonus card for $100 in gift cards bought Nov. 9 to Dec. 31, 2026, valid Jan. 1 to Feb. 7, 2027, per its gift cards page, read Dec. 16, 2026.** The dates, with weekdays and day counts, are in one table.

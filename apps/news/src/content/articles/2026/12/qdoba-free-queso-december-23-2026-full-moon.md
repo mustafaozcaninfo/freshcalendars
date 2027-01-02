@@ -71,7 +71,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [del-taco-holiday-menu-2026-gansito-shake-birria-through-december-28, taco-bell-december-2026-menu-horchata-flamin-hot, supermoon-2026-beaver-moon-cold-moon-geminids-solstice]
+related: [del-taco-holiday-menu-2026-gansito-shake-birria-through-december-28, taco-bell-december-2026-menu-horchata-flamin-hot, supermoons-2027-dates-times-january-february]
 downloads:
   - group: "Qdoba Free Full Moon Queso printables"
     title: "Qdoba Free Full Moon Queso, Dec. 23, 2026: How to Claim"
@@ -82,6 +82,7 @@ downloads:
     png: "/news/downloads/qdoba-full-moon-queso-2026/qdoba-free-full-moon-queso-dec-23-2026-how-to-claim.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Qdoba Mexican Eats gives Rewards members a free side of queso and chips with a full-size entrée on Wednesday, Dec. 23, 2026, the last of 12 full moon dates in its 2026 list, per a Qdoba release (Jan. 28, 2026).** The offer is available all day, in a restaurant, at Qdoba.com or in the Qdoba app.
@@ -136,7 +137,7 @@ The release gives dates only and says the queso is available "all day" on each. 
 
 Not announced. The release covers "every 2026 monthly full moon," and Dec. 23 is the last date on it. If you want the 2027 moon dates themselves, see the [2027 full moon calendar](/news/moon-phases-2027-full-moon-calendar/), but they are not Qdoba offer dates. The [January 2027 calendar](/january-calendars.html) has room to note any new offer.
 
-Qdoba's Christmas Eve and Christmas Day hours are also not in the sources. Check your restaurant or the app before you go. Other chains with December offers are in the [Del Taco holiday menu story](/news/del-taco-holiday-menu-2026-gansito-shake-birria-through-december-28/) and the [Taco Bell December 2026 menu story](/news/taco-bell-december-2026-menu-horchata-flamin-hot/). For the December sky, see the [cold moon, supermoon and Geminids story](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/). The [December 2026 calendar](/december-calendars.html) fits the date on one page.
+Qdoba's Christmas Eve and Christmas Day hours are also not in the sources. Check your restaurant or the app before you go. Other chains with December offers are in the [Del Taco holiday menu story](/news/del-taco-holiday-menu-2026-gansito-shake-birria-through-december-28/) and the [Taco Bell December 2026 menu story](/news/taco-bell-december-2026-menu-horchata-flamin-hot/). For the December sky, see the [cold moon, supermoon and Geminids story](/news/supermoons-2027-dates-times-january-february/). The [December 2026 calendar](/december-calendars.html) fits the date on one page.
 
 ## Print the Qdoba Dec. 23 queso sheet
 

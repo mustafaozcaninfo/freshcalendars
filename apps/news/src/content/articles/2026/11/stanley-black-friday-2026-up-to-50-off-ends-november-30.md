@@ -98,6 +98,7 @@ downloads:
     png: "/news/downloads/stanley-black-friday-2026/stanley-black-friday-2026-deadlines.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Stanley's Black Friday sale, advertised as "Up to 50% off," ends Nov. 30, 2026 at 11:59 p.m. Pacific Standard Time (PST), according to the homepage of stanley1913.com, which we read on Nov. 25.** That is 2:59 a.m. ET on Tuesday, Dec. 1. The homepage adds "Exclusions apply" and gives no start date. The table below converts the deadline for every US time zone and lists prices for 20 tumblers, bottles, mugs and jugs, with the percent off worked out from Stanley's own listed prices.

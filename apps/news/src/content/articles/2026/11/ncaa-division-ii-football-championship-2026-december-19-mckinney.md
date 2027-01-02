@@ -176,6 +176,7 @@ downloads:
     png: "/news/downloads/ncaa-division-ii-football-championship-2026/division-ii-football-championship-2026-watch-guide.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **Ferris State beat Harding 34-21 in the 2026 National Collegiate Athletic Association (NCAA) Division II football championship on Saturday, Dec. 19, 2026, at McKinney Independent School District (ISD) Stadium in McKinney, Texas, per NCAA.com.** It is Ferris State's third straight Division II title. It was a rematch of the 2025 final, after the Dec. 12 semifinals: Ferris St. beat University of North Carolina (UNC) Pembroke 42-10 and Harding beat Slippery Rock 42-35. The game aired on ESPNU, per NCAA.com's Dec. 17 TV schedule and Harding's schedule.

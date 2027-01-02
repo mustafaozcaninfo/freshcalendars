@@ -87,6 +87,7 @@ downloads:
     png: "/news/downloads/baskin-robbins-holiday-2026/baskin-robbins-turkey-cake-dessert-table-2026-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Baskin-Robbins Rewards members can save $5 on Turkey Cake orders placed Nov. 16 to 26, 2026, according to a Nov. 2 release from Baskin-Robbins' parent company, Inspire Brands.** Nov. 26 is Thanksgiving Day, so the member window closes on the holiday itself. The all-guest $5 offer ran for orders placed Nov. 1 to 15 and is over.

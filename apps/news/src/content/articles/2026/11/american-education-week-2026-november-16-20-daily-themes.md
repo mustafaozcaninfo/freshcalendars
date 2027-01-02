@@ -78,6 +78,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [thanksgiving-break-2026-school-districts-dates, international-education-week-2026-november-16-20-events, november-2026-important-dates-days-until]
 draft: false
+noindex: true
 ---
 
 American Education Week 2026 runs Nov. 16-20, Monday to Friday, according to the National Education Association (NEA), which lists a different theme for each day. The week opens with Kickoff Day on Nov. 16 and ends with Substitute Educators Day on Nov. 20. Below is the day-by-day list and a one-page printable of the five themes.

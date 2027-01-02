@@ -131,6 +131,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [is-walmart-open-christmas-day-2026-christmas-eve-hours, honeybaked-christmas-2026-gold-pickup-sale-through-december-22, wegmans-christmas-dinner-2026-ham-dinner-for-12-under-60]
 draft: false
+noindex: true
 ---
 
 **Walmart's corporate newsroom says its Holiday Ham Meal Basket "serves 10 people for $35 — $3.50 per person," available as a one-click shoppable basket from Dec. 1 through Dec. 24, 2026.** Walmart announced it on Nov. 30, 2026, a month after a turkey meal basket at the same $35. Both end on Dec. 24, ten days from Monday, Dec. 14.

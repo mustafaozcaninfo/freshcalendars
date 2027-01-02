@@ -118,10 +118,10 @@ Born on this day: Doris Lessing, the British novelist and 2007 Nobel Prize in Li
 | Fri., Oct. 23 | [Mole Day](/news/mole-day-2026-october-23-6-02/), 6:02 a.m. to 6:02 p.m.; [World Series Game 1](/news/world-series-2026-schedule-game-times-tv-channel/), 8 p.m. Eastern Time (ET) on FOX |
 | Sat., Oct. 24 | [Early voting opens in Michigan and New York](/news/early-voting-2026-which-states-are-voting-now/); [Drug Enforcement Administration (DEA) Take Back Day](/news/dea-drug-take-back-day-october-24-2026-locations/), 10 a.m. to 2 p.m. |
 | Mon., Oct. 26 | The Hunter's Moon is full at 12:12 a.m. EDT |
-| Wed., Oct. 28 | [Social Security payments](/news/social-security-payment-schedule-october-2026-who-gets-paid-today/) for birthdays on the 21st to the 31st |
+| Wed., Oct. 28 | [Social Security payments](/news/social-security-payment-schedule-2027-every-date-pdf-chart/) for birthdays on the 21st to the 31st |
 | Sat., Oct. 31 | [Halloween](/news/halloween-2026-saturday-sunset-trick-or-treat-times/), and clocks fall back the next morning |
 
-See how to watch the meteors in our [Orionid meteor shower guide](/news/orionid-meteor-shower-2026-peak-october-21-22/).
+See how to watch the meteors in our [Orionid meteor shower guide](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/).
 
 ## Print the timeline
 

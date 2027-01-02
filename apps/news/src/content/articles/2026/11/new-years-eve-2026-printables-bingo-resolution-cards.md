@@ -58,6 +58,7 @@ downloads:
     png: "/news/downloads/new-years-eve-2026-printables-bingo-resolution-cards/new-years-eve-2026-printables.png"
     pages: 4
 draft: false
+noindex: true
 ---
 
 **New Year's Eve 2026 is Thursday, Dec. 31, and a free four-page printable covers the night: a 25-square bingo card, resolution cards with a 2027 check-in grid, a 2026 look-back sheet and a midnight countdown card.** New Year's Day 2027 is Friday, Jan. 1, listed as a federal holiday in the 2027 table of the U.S. Office of Personnel Management (OPM). OPM's list does not include New Year's Eve.

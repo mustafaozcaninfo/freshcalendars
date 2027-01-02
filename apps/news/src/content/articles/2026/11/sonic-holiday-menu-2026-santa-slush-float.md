@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/sonic-holiday-2026/sonic-holiday-menu-2026-try-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Sonic's 2026 holiday menu reached the Sonic App on Monday, Oct. 26 and went nationwide on Monday, Nov. 2, with a new Santa Slush Float and a Smoked Gouda and Bacon Sonic Smasher, according to a release Sonic's parent company, Inspire Brands, posted on its newsroom on Oct. 26, 2026.** The release does not mention a holiday shake. Sonic has not announced an end date, and the only price in it is $7 for the refreshed Big Deal Meal.

@@ -115,6 +115,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [thanksgiving-2026-transit-schedules-subway-bus-by-city, national-parks-open-thanksgiving-2026-statue-of-liberty-alcatraz, aaa-tow-to-go-2026-thanksgiving-christmas-free-tow-ride-home]
 draft: false
+noindex: true
 ---
 
 **The American Automobile Association (AAA) projects 81.5 million Americans will travel at least 50 miles from home for Thanksgiving 2026, down 0.1 percent from last year, according to its Nov. 16, 2026 forecast.** Thanksgiving Day is Thursday, Nov. 26, a federal holiday listed by the U.S. Office of Personnel Management (OPM). AAA counts the holiday period as seven days, Tuesday, Nov. 24 to Monday, Nov. 30.

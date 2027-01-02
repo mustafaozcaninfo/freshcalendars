@@ -119,6 +119,7 @@ downloads:
     png: "/news/downloads/pf-changs-holiday-2026/pf-changs-12-days-of-good-fortune-2026-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **P.F. Chang's 12 Days of Good Fortune runs Dec. 14-25, 2026, and today, Tuesday, Dec. 15, the chain gives two $10 Bonus Rewards for every $50 spent on gift cards bought in restaurant, per its Dec. 14 release on PR Newswire.** Each offer is valid only on its own date.

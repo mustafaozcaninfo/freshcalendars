@@ -41,7 +41,7 @@ internalLinks:
     label: "October 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [hunters-moon-october-2026-full-moon-time]
+related: [moon-phases-2027-full-moon-calendar]
 draft: false
 ---
 

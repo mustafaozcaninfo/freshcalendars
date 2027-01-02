@@ -125,6 +125,7 @@ downloads:
     png: "/news/downloads/tgi-fridays-uk-christmas-menu-2026/tgi-fridays-uk-christmas-menu-2026-card-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **TGI Fridays UK's 2026 Christmas menu is two courses from £24.95 or three courses from £30.95, and it is available now, according to the chain's Christmas page.** Our research desk read the page, the festive menu PDF and the booking terms on 22 November. Below are every dish and supplement, the days that need a £5 deposit and the gift card window.

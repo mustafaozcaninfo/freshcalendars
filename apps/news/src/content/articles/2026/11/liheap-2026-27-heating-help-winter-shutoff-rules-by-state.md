@@ -91,7 +91,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [snap-payment-schedule-december-2026-deposit-dates-by-state, social-security-payment-schedule-december-2026-ssi-december-31, pennsylvania-property-tax-rent-rebate-deadline-december-31-2026]
+related: [snap-payment-schedule-december-2026-deposit-dates-by-state, social-security-payment-schedule-2027-every-date-pdf-chart, pennsylvania-property-tax-rent-rebate-deadline-december-31-2026]
 assets:
   overlay: true
   kicker: "Heating help · 2026-27"
@@ -179,4 +179,4 @@ Under 42 U.S.C. 8624(b)(2)(B), as published in the [U.S. Code text at Cornell La
 
 The printable puts both tables on one page in date order, with a Done box for each step and a count of days before June 30, 2027, when New Jersey's window closes. Ohio, Minnesota and Connecticut share May 31, 2027, and the sheet's note carries Connecticut's Nov. 1 to May 1 electric moratorium. New Jersey's Nov. 15 and March 15 shutoff dates are on the timeline. Rows for New York City's closing date and Wisconsin's closing date are listed as unconfirmed, because their sources do not give them.
 
-Other benefit dates for the season are in the [Supplemental Nutrition Assistance Program (SNAP) payment schedule for December 2026](/news/snap-payment-schedule-december-2026-deposit-dates-by-state/) and the [Social Security payment schedule for December 2026](/news/social-security-payment-schedule-december-2026-ssi-december-31/). To mark dates by hand, use the [November 2026](/november-calendars.html) and [December 2026](/december-calendars.html) printable calendars.
+Other benefit dates for the season are in the [Supplemental Nutrition Assistance Program (SNAP) payment schedule for December 2026](/news/snap-payment-schedule-december-2026-deposit-dates-by-state/) and the [Social Security payment schedule for December 2026](/news/social-security-payment-schedule-2027-every-date-pdf-chart/). To mark dates by hand, use the [November 2026](/november-calendars.html) and [December 2026](/december-calendars.html) printable calendars.

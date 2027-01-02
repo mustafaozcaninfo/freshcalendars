@@ -174,6 +174,7 @@ assets:
           src: 1
       unconfirmed:
         - { label: "Cheltenham late-night shopping closing time", why: "The council page gives the late-night dates but no closing time" }
+noindex: true
 ---
 
 **Rugby Borough Council lists 14 free parking days in its town-centre car parks, starting on Saturday 21 November 2026, and nine other councils have posted dates of their own.** North Hertfordshire District Council makes Royston's council car parks free from 8am on 23 November to 6pm on 24 December. Cheltenham, Lyme Regis and Folkestone & Hythe have shorter lists. Dudley, Fylde, Wyre, Westmorland and Furness and Mole Valley were added on 3 December 2026. A printable keeps every free date for the first five towns in one grid, and the table below gives the rules and exclusions from each council's own page, read on 14 November 2026 and, for the five added councils, on 3 December 2026.

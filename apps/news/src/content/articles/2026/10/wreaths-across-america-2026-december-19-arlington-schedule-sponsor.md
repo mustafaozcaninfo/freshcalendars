@@ -113,6 +113,7 @@ assets:
     note: "Source: Arlington National Cemetery (Nov. 25, 2026); Wreaths Across America location and sponsorship pages (Oct. 30, 2026)."
     description: "One-page Arlington schedule for Wreaths Across America 2026, with placement times on Dec. 19, Family Pass Holder Weekend and how to sponsor."
     alt: "Printable Arlington schedule for Wreaths Across America on Saturday, Dec. 19, 2026, with placement times and sponsorship note"
+noindex: true
 ---
 
 National Wreaths Across America Day 2026 is **Saturday, Dec. 19**, the nonprofit Wreaths Across America says on its home page, with wreaths placed at more than 5,500 participating locations in all 50 states, at sea and abroad. At Arlington National Cemetery, where the effort began, the location page says volunteers start placing wreaths at **8 a.m. Eastern Standard Time (EST)** and reach the Tomb of the Unknown Soldier at noon. The 2026 theme is "Remember Me."

@@ -139,6 +139,7 @@ downloads:
     png: "/news/downloads/nhl-global-series-2026/nhl-global-series-2026-game-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Carolina Hurricanes beat the Seattle Kraken 4-1 at Veikkaus Arena in Helsinki on Thursday, Nov. 12, 2026, in Game 1 of the NHL Global Series, according to NHL.com. Game 2 was Saturday, Nov. 14, at 8 p.m. Eastern European Time (EET), which is 1 p.m. Eastern Time (ET).** The Ottawa Senators and Chicago Blackhawks play in Düsseldorf on Friday, Dec. 18 (19:00 local time) and Sunday, Dec. 20 (14:00 local time). The puck-drop table below converts all four games to U.S. and U.K. time, and a free printable schedule follows it.

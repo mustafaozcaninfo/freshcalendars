@@ -103,6 +103,7 @@ downloads:
     png: "/news/downloads/bahai-holy-days-2027/bahai-holy-days-2027-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Day of the Covenant is Thursday, Nov. 26, 2026, and the Ascension of 'Abdu'l-Bahá is Saturday, Nov. 28, according to the Bahá'í calendar of the Bahá'í International Community at bahai.org.** Each Bahá'í day begins at sunset on the evening before, so the Covenant day starts at about 4:20 to 4:45 p.m. on Wednesday, Nov. 25 and the Ascension at the same hour on Friday, Nov. 27, in the six U.S. and Canadian cities in the table below. A free printable year card for 2027 lists the Fast and every Holy Day.

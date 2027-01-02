@@ -105,6 +105,7 @@ downloads:
     png: "/news/downloads/cheesecake-factory-gift-card-2026/cheesecake-factory-gift-card-bonus-dates-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Cheesecake Factory gives a $15 Bonus Card for every $50 in gift cards bought in one transaction through Dec. 31, 2026, and the bonus can be used from Jan. 1 to Feb. 28, 2027, per its Nov. 12, 2026 news release.** Online buyers qualify from Nov. 12 and restaurant buyers from Black Friday, Nov. 27.

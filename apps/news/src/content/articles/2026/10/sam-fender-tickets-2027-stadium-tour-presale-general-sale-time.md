@@ -94,6 +94,7 @@ assets:
     note: "Source: samfender.com/tour, read Nov. 14, 2026; Ticketmaster UK (Oct. 21, 2026). Weekdays are our calculation."
     description: "A one-page checklist of Sam Fender's 2027 UK, Ireland and Belgium show dates, with the 6-ticket limit and a reminder to buy from official sellers."
     alt: "Printable Sam Fender 2027 tour dates checklist with 13 UK, Ireland and Belgium show dates."
+noindex: true
 ---
 
 **Sam Fender's general sale for the Proper Massive Stadium Tour 2027 was set for Friday, Oct. 30, 2026 at 9:30 a.m. Greenwich Mean Time (GMT), 5:30 a.m. Eastern Time (ET)**, according to Ticketmaster UK and samfender.com. A day earlier, on Thursday, Oct. 29, the Newcastle United presale for the St. James' Park shows was set to start at 9:30 a.m. UK time, the club said. Both sale days have passed; this story keeps the sale times for the record.

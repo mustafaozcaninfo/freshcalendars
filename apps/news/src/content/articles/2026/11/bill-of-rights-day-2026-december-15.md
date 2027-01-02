@@ -122,6 +122,7 @@ downloads:
     png: "/news/downloads/bill-of-rights-day-2026/bill-of-rights-day-2026-amendments-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Bill of Rights Day is Tuesday, Dec. 15, 2026,** the anniversary of the day the National Archives says ten amendments to the U.S. Constitution were ratified by three-fourths of the state legislatures in 1791. The 2026 presidential proclamation has not been issued as of Nov. 4, 2026; past proclamations came on or near Dec. 15. Below are the ten amendments, the dates through 2031 and a free one-page sheet.

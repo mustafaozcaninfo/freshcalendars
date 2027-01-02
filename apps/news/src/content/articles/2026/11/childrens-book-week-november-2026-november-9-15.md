@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/childrens-book-week-2026/childrens-book-week-2026-reading-log.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Children's Book Week runs Monday, Nov. 9 through Sunday, Nov. 15, 2026, according to its organizer, Every Child a Reader, and the 2026 theme is "Books: Get Curious."** Video Librarian and a Delaware Division of Libraries guide give the same dates. The seven-day table and countdown below show where the week sits on the calendar, and a free reading log covers the days.

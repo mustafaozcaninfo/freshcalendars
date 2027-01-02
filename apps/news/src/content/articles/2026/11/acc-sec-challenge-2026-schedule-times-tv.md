@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/acc-sec-challenge-2026/acc-sec-challenge-2026-game-schedule.png"
     pages: 3
 draft: false
+noindex: true
 ---
 
 **The Atlantic Coast Conference (ACC) and the Southeastern Conference (SEC) play 32 basketball games from Tue., Dec. 1 to Thu., Dec. 3, 2026, with Duke at Florida at 9:30 p.m. ET on ESPN the first night, according to ESPN.** ESPN calls it the fourth annual SEC/ACC Men's and Women's Basketball Challenge. In its words: "The SEC/ACC Men's Challenge will be contested Tuesday, Dec. 1 and Wednesday, Dec. 2, while the Women's Challenge is slated for Wednesday, Dec. 2 and Thursday, Dec. 3. Games will air across ESPN, ESPN2, ESPNU, SEC Network and ACC Network and stream on the ESPN App."

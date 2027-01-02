@@ -89,6 +89,7 @@ downloads:
     png: "/news/downloads/once-upon-a-farm-recall-2026/tractor-wheels-recall-fridge-note-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **On Oct. 30, 2026, the Food and Drug Administration (FDA) advised consumers not to buy or serve any Once Upon a Farm Tractor Wheels Organic Toddler Soft-Baked Bars, in all flavors, quantities and varieties, including all lot codes and expiration dates, and to throw them away immediately.** Once Upon a Farm announced a voluntary recall the same day. On Nov. 3 the FDA updated its advisory: it now says the expiration dates run up to Aug. 26, 2027 and that consumers can return the product to the place of purchase for a refund or throw it away. Both notices are summarized below, with a [free fridge note](#print-the-tractor-wheels-fridge-note) and a side-by-side of where the two differ. Retailers, the FDA said, should not sell the product.

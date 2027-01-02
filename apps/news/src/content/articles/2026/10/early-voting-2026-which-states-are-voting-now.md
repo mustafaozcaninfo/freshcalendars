@@ -91,7 +91,7 @@ internalLinks:
     label: "October 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly planner"
-related: [michigan-ballot-2026-proposals-candidates, how-many-people-voted-early-2026-59-million-early-votes, mail-ballot-deadlines-2026-by-state]
+related: [michigan-ballot-2026-proposals-candidates, 2026-midterm-elections-whats-on-the-ballot-results-tracker, mail-ballot-deadlines-2026-by-state]
 assets:
   kicker: "Early voting · Nov. 3, 2026"
   title: "Early voting end dates"
@@ -133,7 +133,7 @@ draft: false
 noindex: true
 ---
 
-**Early in-person voting has ended in the states covered in this guide, ahead of Election Day on Tuesday, Nov. 3, 2026.** Connecticut, Texas, Georgia, North Carolina, Massachusetts, Tennessee, New Mexico, Maryland, Delaware, Michigan and New York all closed their early voting windows by Sunday, Nov. 1. This is a guide to selected states with confirmed dates, not a complete list. The Center for Election Innovation & Research (CEIR) says 47 states plus the District of Columbia offer early in-person voting in 2026, with end dates ranging from Oct. 27 in Louisiana and Pennsylvania to the day before Election Day in 14 states. The University of Florida Election Lab counted 59,014,258 early votes nationwide as of 8:21 a.m. Eastern Time on Election Day; the [state-by-state early vote totals](/news/how-many-people-voted-early-2026-59-million-early-votes/) are in our separate story.
+**Early in-person voting has ended in the states covered in this guide, ahead of Election Day on Tuesday, Nov. 3, 2026.** Connecticut, Texas, Georgia, North Carolina, Massachusetts, Tennessee, New Mexico, Maryland, Delaware, Michigan and New York all closed their early voting windows by Sunday, Nov. 1. This is a guide to selected states with confirmed dates, not a complete list. The Center for Election Innovation & Research (CEIR) says 47 states plus the District of Columbia offer early in-person voting in 2026, with end dates ranging from Oct. 27 in Louisiana and Pennsylvania to the day before Election Day in 14 states. The University of Florida Election Lab counted 59,014,258 early votes nationwide as of 8:21 a.m. Eastern Time on Election Day; the [state-by-state early vote totals](/news/2026-midterm-elections-whats-on-the-ballot-results-tracker/) are in our separate story.
 
 ## Early voting dates by state
 

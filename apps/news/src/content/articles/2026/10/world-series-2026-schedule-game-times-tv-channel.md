@@ -132,7 +132,7 @@ The team with the better regular-season record hosts Games 1, 2, 6 and 7. That w
 
 ## Halloween and the clock change, no Game 7
 
-A Game 7 had been set for 8 p.m. ET on Saturday, Oct. 31, Halloween night, and was not needed; for local sunset and trick-or-treat hours, see [Halloween 2026 sunset and trick-or-treat times](/news/halloween-2026-saturday-sunset-trick-or-treat-times/). That night, daylight saving time ended at 2 a.m. on Sunday, Nov. 1, so clocks fell back an hour. The details are in [daylight saving time ends Nov. 1](/news/daylight-saving-time-ends-november-1-2026/).
+A Game 7 had been set for 8 p.m. ET on Saturday, Oct. 31, Halloween night, and was not needed; for local sunset and trick-or-treat hours, see [Halloween 2026 sunset and trick-or-treat times](/news/halloween-2026-saturday-sunset-trick-or-treat-times/). That night, daylight saving time ended at 2 a.m. on Sunday, Nov. 1, so clocks fell back an hour. The details are in [daylight saving time ends Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/).
 
 ## Plan the week
 

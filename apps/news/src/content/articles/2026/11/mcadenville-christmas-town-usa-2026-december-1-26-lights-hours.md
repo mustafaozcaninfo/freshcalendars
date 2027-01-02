@@ -99,6 +99,7 @@ assets:
           airing: live
           src: 1
           quote: ["December 1 – 26, from 5:30 PM – 10:00 PM."]
+noindex: true
 ---
 
 **The Town of McAdenville says its Christmas Town U.S.A. lights run Dec. 1-26, 2026, from 5:30 p.m. to 10 p.m. ET each night**, with the tree lighting at Dynamo 31 on Tuesday, Dec. 1, at 5:30 p.m. The town's page says visitors can walk or drive through downtown. Pair the dates with the [December 2026 printable calendar](/december-calendars.html) and the [November 2026 printable calendar](/november-calendars.html).

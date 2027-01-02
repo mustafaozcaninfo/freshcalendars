@@ -111,6 +111,7 @@ downloads:
     png: "/news/downloads/thanksgiving-trivia-2026/thanksgiving-trivia-quiz-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Thanksgiving is Thursday, Nov. 26, 2026, and these 20 trivia questions use 2025 figures from the U.S. Department of Agriculture (USDA) and records of the National Archives.** The Census Bureau had not posted a Thanksgiving Facts for Features edition for 2026 as of Nov. 15, so the older Census numbers other quizzes repeat are left out. Every answer names its source and data year, and a free one-page quiz prints with the answers on a cut-off strip.

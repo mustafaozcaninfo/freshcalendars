@@ -131,7 +131,7 @@ downloads:
 draft: false
 ---
 
-**SeaWorld Orlando's Platinum Pass is $348, was $549, in the Holiday Sale shown on the park's annual pass page on Dec. 24, 2026.** Busch Gardens Tampa Bay lists its Platinum at the same $348. SeaWorld has not posted an end date for the sale. At Orlando, the Platinum price is $3 under the $351 in the [Black Friday 2026 sale](/news/seaworld-black-friday-2026-annual-pass-prices-busch-gardens/).
+**SeaWorld Orlando's Platinum Pass is $348, was $549, in the Holiday Sale shown on the park's annual pass page on Dec. 24, 2026.** Busch Gardens Tampa Bay lists its Platinum at the same $348. SeaWorld has not posted an end date for the sale. At Orlando, the Platinum price is $3 under the $351 in the Black Friday 2026 sale.
 
 ## SeaWorld and Busch Gardens Holiday Sale pass prices at 5 parks
 

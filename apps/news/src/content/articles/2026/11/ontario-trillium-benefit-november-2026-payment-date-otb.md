@@ -49,7 +49,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb, rrsp-deadline-2027-march-1-canada-tax-season-dates, minimum-wage-canada-2027-by-province-next-raise-dates]
+related: [canada-benefit-payment-dates-2027-cpp-oas-ccb, rrsp-deadline-2027-march-1-canada-tax-season-dates, minimum-wage-canada-2027-by-province-next-raise-dates]
 draft: false
 downloads:
   - group: "Ontario Trillium Benefit Payment Dates printables"
@@ -95,7 +95,7 @@ noindex: true
 
 The Canada Revenue Agency (CRA) listed **Tuesday, Nov. 10, 2026** as the Ontario Trillium Benefit (OTB) payment date, with the next one on **Thursday, Dec. 10**. Both dates come from the CRA's payment dates page, last updated Oct. 14, 2026. The benefit year runs from July 2026 to June 2027, and the CRA says payments "will be issued on the 10th of each month, starting in July 2026."
 
-For other federal payments in the same weeks, see our guide to [Canada Pension Plan (CPP), Old Age Security (OAS) and Canada Child Benefit (CCB) dates for November and December 2026](/news/canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb/).
+For other federal payments in the same weeks, see our guide to [Canada Pension Plan (CPP), Old Age Security (OAS) and Canada Child Benefit (CCB) dates for November and December 2026](/news/canada-benefit-payment-dates-2027-cpp-oas-ccb/).
 
 ## Ontario Trillium Benefit payment dates for the rest of 2026
 

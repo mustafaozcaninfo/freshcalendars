@@ -104,6 +104,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/zappos-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/zappos-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Zappos says to order by 5:00 PM ET on Tuesday, Dec. 22, 2026 for delivery by Thursday, Dec. 24, according to the banner on its shipping and returns page, read Dec. 20, 2026. The page prints no year beside the dates; the banner is live in December 2026, and Dec. 22 falls on a Tuesday this year.

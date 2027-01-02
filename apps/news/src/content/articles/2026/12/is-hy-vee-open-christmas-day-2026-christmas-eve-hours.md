@@ -122,6 +122,7 @@ downloads:
     png: "/news/downloads/hy-vee-hours-2026/hy-vee-christmas-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Hy-Vee is open on New Year's Day, Friday, Jan. 1, 2027, during normal business hours, [Today.com](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) reported; hours can vary by store.**

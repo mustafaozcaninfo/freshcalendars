@@ -109,6 +109,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [when-to-thaw-thanksgiving-turkey-2026, thanksgiving-leftovers-how-long-turkey-and-sides-last-2026, thanksgiving-2026-planner-countdown-checklist]
 draft: false
+noindex: true
 ---
 
 **Butterball's Turkey Talk-Line is open on Thanksgiving Day, Thursday, Nov. 26, 2026, from 6 a.m. to 6 p.m. Central Standard Time (CST), according to the hours table on Butterball's contact page, which we re-read on Nov. 25, 2026.** That is 7 a.m. to 7 p.m. Eastern Time (ET). Butterball lists only CST, so the table below converts every row to the four main U.S. time zones.

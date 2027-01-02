@@ -56,7 +56,7 @@ internalLinks:
     label: "When is daylight saving time?"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [cop31-2026-antalya-dates-schedule-how-to-follow, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, daylight-saving-time-ends-november-1-2026]
+related: [cop31-2026-antalya-dates-schedule-how-to-follow, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 downloads:
   - group: "US Time Zones Card printables"
     title: "US Time Zones Card, 2026"
@@ -157,7 +157,7 @@ Section 71.5(h) puts all municipalities on the eastern and central line in the c
 
 The law sets the default. During the period "commencing at 2 o'clock antemeridian on the second Sunday of March" and "ending at 2 o'clock antemeridian on the first Sunday of November," each zone's standard time is advanced one hour (15 U.S.C. 260a(a)). The law allows two exemptions: a state that lies entirely within one zone "may by law exempt itself," provided the whole state keeps standard time, and a state with parts in more than one zone may exempt either the entire state or "the entire area of the State lying within any time zone." This story does not list which states have exempted themselves, because no official list was confirmed.
 
-The National Institute of Standards and Technology (NIST) says at time.gov that "the change to Standard Time occurs at 2 a.m. (local time) on Sunday 11/01/2026." Under the rule in 260a, the next advance falls on Sunday, March 14, 2027, and the next return to standard time on Sunday, Nov. 7, 2027; those two dates are our computation from the statute, not a published DOT notice. Our [daylight saving time page](/when-is/daylight-savings/) tracks the date, and the [2027 clock changes story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers it in detail. The [November 1 change](/news/daylight-saving-time-ends-november-1-2026/) is already past.
+The National Institute of Standards and Technology (NIST) says at time.gov that "the change to Standard Time occurs at 2 a.m. (local time) on Sunday 11/01/2026." Under the rule in 260a, the next advance falls on Sunday, March 14, 2027, and the next return to standard time on Sunday, Nov. 7, 2027; those two dates are our computation from the statute, not a published DOT notice. Our [daylight saving time page](/when-is/daylight-savings/) tracks the date, and the [2027 clock changes story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers it in detail. The [November 1 change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) is already past.
 
 ## Print the nine-zone card
 

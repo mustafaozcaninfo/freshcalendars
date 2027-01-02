@@ -163,6 +163,7 @@ assets:
       unconfirmed:
         - { label: "Tie-break and closing ceremony time", why: "FIDE's regulations list the time as to be determined" }
 draft: false
+noindex: true
 ---
 
 **Javokhir Sindarov leads Gukesh Dommaraju 6–5 after 11 games of the 2026 World Chess Championship, according to the International Chess Federation (FIDE) report of Dec. 7, 2026; Games 13 and 14 are Thu., Dec. 10 and Fri., Dec. 11 at 3 p.m. in Geneva, which is 9 a.m. Eastern Time (ET).** Game 12, Gukesh with White, was scheduled for Tue., Dec. 8 at 3 p.m. Geneva time (9 a.m. ET); FIDE had not posted its result when this was checked. World Chess, the organizer, lists the start as "3pm CET," meaning Central European Time. The 14 classical games run through Fri., Dec. 11, with a tie-break, if needed, set for Sat., Dec. 12. The match is played at the Fondation Martin Bodmer in Cologny, Geneva, and FIDE streams the games on its YouTube channel.

@@ -94,7 +94,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, india-vs-new-zealand-2026-schedule-odi-test-start-times-et-gmt-ist, us-dubai-saudi-israel-time-difference-after-november-1-2026]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, india-vs-new-zealand-2026-schedule-odi-test-start-times-et-gmt-ist, us-dubai-saudi-israel-time-difference-after-november-1-2026]
 draft: false
 ---
 
@@ -120,7 +120,7 @@ The U.S. side does change. NIST says that "during 2026, daylight saving time is 
 | Arizona (Mountain Standard Time all year) | UTC-7 / UTC-7 | 12 h 30 min | 12 h 30 min |
 | Hawaii | UTC-10 / UTC-10 | 15 h 30 min | 15 h 30 min |
 
-NIST says that "DST is not observed in Hawaii, American Samoa, Guam, Puerto Rico, the Virgin Islands and the state of Arizona" with the exception of the Navajo Indian Reservation, which does observe it. So Arizona and Hawaii keep their gap with India, apart from the Navajo Nation in Arizona, which follows the Nov. 1 change. See our [report on the U.S. change](/news/daylight-saving-time-ends-november-1-2026/) for the full rule.
+NIST says that "DST is not observed in Hawaii, American Samoa, Guam, Puerto Rico, the Virgin Islands and the state of Arizona" with the exception of the Navajo Indian Reservation, which does observe it. So Arizona and Hawaii keep their gap with India, apart from the Navajo Nation in Arizona, which follows the Nov. 1 change. See our [report on the U.S. change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) for the full rule.
 
 ## What time is it in India when it is 9 a.m. in New York?
 

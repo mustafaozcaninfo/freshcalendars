@@ -139,6 +139,7 @@ downloads:
     png: "/news/downloads/operation-christmas-child-2026/operation-christmas-child-2026-packing-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Operation Christmas Child's National Collection Week runs Nov. 16-23, 2026, and is under way now,** according to Samaritan's Purse, the charity that runs the shoebox program. That is Monday, Nov. 16 to Monday, Nov. 23 by our calendar count, so two days remain after today, Saturday, Nov. 21. Below are a day-by-day planner, how to use the drop-off finder, the official pack and do-not-pack lists and the dates in the United Kingdom (UK) and Canada. We re-read the official pages on Nov. 14, 2026; they show no publication date.

@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/royal-farms-2026/royal-farms-12-days-of-rofo-2026-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Royal Farms 12 Days of ROFO runs from Sunday, Dec. 13 through Thursday, Dec. 24, 2026, with a new offer each day for ROFO Rewards members, according to the Royal Farms press release of Dec. 8.** Monday, Dec. 14 brings a $5 2-Piece Chicken Box with Western Fries, and Christmas Eve ends the run with 200 Bonus Points. Royal Farms says customers can "look forward to daily savings."

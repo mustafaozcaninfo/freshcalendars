@@ -110,6 +110,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
 related: [nations-league-november-2026-fixtures-kick-off-times-england-scotland-wales-ireland, champions-league-december-2026-matchday-6-kickoff-times, womens-world-cup-2027-schedule-brazil-us-uk-canada-times]
 draft: false
+noindex: true
 ---
 
 **The Union of European Football Associations (UEFA) says the Euro 2028 qualifying draw takes place on Sunday, Dec. 6, 2026, at the International Convention Centre (ICC) in Belfast, starting at 17:00 Greenwich Mean Time (GMT), which is noon Eastern Time (ET) and 9 a.m. Pacific Time (PT).** UEFA gives the time as 17:00 GMT (18:00 Central European Time, CET) and its 2026 European football calendar lists "6 December" for the qualifying group stage draw in Belfast. The table below converts the start to 11 time zones. UEFA published the pots, draw procedure and matchdays on Nov. 23, 2026; a broadcaster is not yet announced.

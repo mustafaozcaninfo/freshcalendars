@@ -100,6 +100,7 @@ downloads:
     png: "/news/downloads/applebees-christmas-2026/applebees-christmas-2026-hours-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Select Applebee's restaurants will be open on New Year's Day, Friday, Jan. 1, 2027, with hours potentially varying by location, Today.com reported on Dec. 31.**

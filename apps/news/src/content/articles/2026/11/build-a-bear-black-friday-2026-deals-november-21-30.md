@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/build-a-bear-black-friday-2026/build-a-bear-sale-end-dates-christmas-order-by-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Build-A-Bear's website lists 30% off select furry friends and free economy shipping on orders of $100 or more through 11:59 p.m. Central Standard Time (CST) on Wednesday, Nov. 25, 2026.** Other offers end Nov. 28, Nov. 30 and Dec. 8, and the last day to order economy shipping for Christmas Day is Dec. 14. Every end date and the order-by dates by shipping method follow, with a printable.

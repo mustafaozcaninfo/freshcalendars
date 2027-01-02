@@ -124,6 +124,7 @@ downloads:
     png: "/news/downloads/alcatraz-sunrise-ceremony-2026/alcatraz-sunrise-ceremony-2026-morning-timeline.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Indigenous Peoples Thanksgiving Sunrise Gathering on Alcatraz Island is Thursday, Nov. 26, 2026, with boats leaving Pier 33 in San Francisco every 15 minutes from 4:15 to 6:00 a.m. PT, according to the organizer, the International Indian Treaty Council (IITC).** Tickets are $15.50. Many attendees and news outlets also call the gathering Unthanksgiving Day. A free one-page morning timeline is further down this page.

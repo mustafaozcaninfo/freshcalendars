@@ -104,6 +104,7 @@ downloads:
     pdf: "/news/downloads/hall-of-fame-2026/hall-of-fame-contemporary-era-ballot-2026-class-of-2027.pdf"
     png: "/news/downloads/hall-of-fame-2026/hall-of-fame-contemporary-era-ballot-2026-class-of-2027.png"
     pages: 1
+noindex: true
 ---
 
 The Contemporary Baseball Era Committee votes on eight non-player candidates on Sunday, Dec. 6, 2026, in San Diego, and the National Baseball Hall of Fame and Museum says the results are announced live on MLB Network's "MLB Tonight" at 8 p.m. ET. A free printable ballot with each candidate's record and the Class of 2027 dates is below.

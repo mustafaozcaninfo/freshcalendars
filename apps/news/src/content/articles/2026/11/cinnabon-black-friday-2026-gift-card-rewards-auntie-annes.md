@@ -96,6 +96,7 @@ downloads:
     png: "/news/downloads/cinnabon-auntie-annes-2026/cinnabon-auntie-annes-black-friday-2026-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Cinnabon gives $10 in Rewards for every $25 in gift cards bought Nov. 22-30, 2026, and Auntie Anne's runs its own Black Friday and Cyber Monday gift card bonus for the same dates, according to each brand's offers page, read Nov. 25.** The buyer gets "two (2) $5 Reward Codes" from Cinnabon. Neither brand published a holiday press release that we could find, so the offers pages are the source. The tables compare the two brands and list the other dated offers.

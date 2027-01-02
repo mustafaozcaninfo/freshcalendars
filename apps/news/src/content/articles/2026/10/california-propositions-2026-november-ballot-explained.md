@@ -69,6 +69,7 @@ downloads:
     png: "/news/downloads/election-2026/california-ballot-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **California voters decided 14 statewide propositions on Tuesday, Nov. 3, 2026**, according to the Secretary of State's Official Voter Information Guide. Five were placed on the ballot by the Legislature and are numbered 1 through 5; the other nine, numbered 37 through 45, qualified mostly by petition. The same ballot carried an open race for governor, because Gavin Newsom is term-limited, and every other statewide executive office.

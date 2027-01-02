@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/del-friscos-holiday-2026/del-friscos-holiday-2026-reward-card-dates-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Del Frisco's Double Eagle Steakhouse gives two $50 reward cards for every $250 in gift cards bought from Nov. 27 to Dec. 25, 2026, and the reward cards are valid Jan. 1 through Mar. 31, 2027, per its Gift Card Flash Sale page, read Dec. 16.** The dates are in one table, and the amounts follow in a second.

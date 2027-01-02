@@ -97,6 +97,7 @@ internalLinks:
     label: "When is Christmas Day?"
 related: [when-to-thaw-thanksgiving-turkey-2026, whole-foods-christmas-dinner-2026-order-by-december-22, weekends-until-christmas-2026-saturday-planner-shipping-deadlines]
 draft: false
+noindex: true
 ---
 
 **Christmas Day 2026 is Friday, Dec. 25, according to the U.S. Office of Personnel Management (OPM), and a 20 lb frozen turkey needs to go into the refrigerator by Sunday, Dec. 20.** That date is computed from University of Wyoming Extension's rule of 24 hours of thawing per 4 pounds. The count-back below covers turkeys from 8 to 24 lb, the safe temperature for each Christmas main and a printable with a shopping list. For the date itself, see [when is Christmas Day](/when-is/christmas-day/).

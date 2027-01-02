@@ -93,6 +93,7 @@ downloads:
     png: "/news/downloads/dollar-general-black-friday-2026/dollar-general-black-friday-2026-deal-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dollar General's three-day sale runs Thursday to Saturday, Nov. 26-28, 2026, with a one-day flash sale on Black Friday, Nov. 27, according to the retailer's homepage and its announcement as reported by Mass Market Retailers on Nov. 23.** The Goodlettsville, Tenn., chain also posts a Wednesday-only coupon for Nov. 25 and delivery offers that run to Nov. 30. The calendar below sorts every dated offer by day, and a one-page printable follows.

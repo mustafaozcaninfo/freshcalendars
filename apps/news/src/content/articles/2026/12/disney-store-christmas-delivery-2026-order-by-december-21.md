@@ -91,6 +91,7 @@ downloads:
     pdf: "/news/downloads/disney-store-christmas-2026/disney-store-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/disney-store-christmas-2026/disney-store-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Disney Store's homepage, under "Get It By Christmas," says to "Order by 10AM PT on December 21 to receive gifts by December 24 with 2-Day Express Shipping." That is 10 a.m. PT on Monday, Dec. 21, 2026, for delivery by Thursday, Dec. 24. The page was read Dec. 20, 2026.

@@ -80,7 +80,7 @@ Sort the 16 entries into four groups of four. You can make four mistakes. Yellow
 
 Four entries mention animals and several sound like food, and neither link is a real group. The paintings group is the safest place to start, since every title names a specific famous work. Leave purple for last; it falls into place once the people-in-charge group is out.
 
-Today the Orionid meteor shower peaks overnight; see [Orionid viewing times by city](/news/orionid-meteor-shower-2026-peak-october-21-22/). Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html).
+Today the Orionid meteor shower peaks overnight; see [Orionid viewing times by city](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/). Keep a streak log on our [printable weekly calendar](/printable-weekly-calendar.html).
 
 More of today's puzzles: [Wordle hints](/news/wordle-hint-answer-today-october-21-2026-1950/), [Strands hints](/news/nyt-strands-hints-answers-october-21-2026-962/), [Mini Crossword answers](/news/nyt-mini-crossword-answers-october-21-2026/), [Quordle hints](/news/quordle-hints-answers-october-21-2026-1731/), [Contexto hints](/news/contexto-answer-hints-october-21-2026-1494/) and [Blossom answers](/news/blossom-word-game-answers-october-21-2026/).
 

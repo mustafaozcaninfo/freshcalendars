@@ -96,6 +96,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [chipotle-bogo-november-25-2026-back-home-thanksgiving-eve, cyber-monday-2026-food-deals-chipotle-red-robin-baskin-robbins, einstein-bros-12-days-of-everything-2026-december-9-half-dozen]
 draft: false
+noindex: true
 ---
 
 **Moe's Southwest Grill is selling a regular Burrito or Bowl for $6 to all guests on Wednesday, Dec. 9, 2026, at participating locations, according to its Dec. 3, 2026 release.** Guests mention the offer in store or apply it online or in the Moe's app. The release names no code. The table below lists what counts, what is excluded and the limits, and a printable checklist follows.

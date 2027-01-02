@@ -146,6 +146,7 @@ assets:
       unconfirmed:
         - { label: "Daily Christmas performances, Nov. 29 to Dec. 23", why: "Church News says times vary" }
         - { label: "Lighting ceremony", why: "None is listed" }
+noindex: true
 ---
 
 **The Temple Square Christmas lights run Nov. 27, 2026, through Jan. 1, 2027, from 6 a.m. to 8 a.m. and 4:30 p.m. to 10 p.m. Mountain Standard Time (MST)**, Church News reports. In Eastern Time (ET) that is 8 a.m. to 10 a.m. and 6:30 p.m. to midnight. The grounds are at 50 West North Temple in Salt Lake City, a Salt Lake City events listing says.

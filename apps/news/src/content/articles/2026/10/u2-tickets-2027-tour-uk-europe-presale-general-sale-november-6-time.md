@@ -97,6 +97,7 @@ assets:
     note: "Source: U2.com tour page, checked Nov. 14, 2026; U2.com, Oct. 29, 2026. Times are GMT unless marked local."
     description: "A one-page timeline of U2 2027 ticket sale steps and the 26 UK and Europe show dates, with times in GMT and ET."
     alt: "Printable U2 2027 tour ticket sale timeline with three sale steps and nine show cities."
+noindex: true
 ---
 
 **U2's general sale for the 2027 UK and Europe dates of The Greatest Show On Earth World Tour was Friday, Nov. 6, 2026 at 10 a.m. Greenwich Mean Time (GMT), 5 a.m. Eastern Time (ET)**, according to U2.com. The band announced the dates on Oct. 29, 2026 under the name "Carnaval De Luz presents: The Greatest Show On Earth World Tour." A subscriber presale began four days earlier, on Monday, Nov. 2. U2.com's tour page has since added nights and Spain, bringing the UK and Europe leg to 26 shows.

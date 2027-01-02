@@ -109,6 +109,7 @@ downloads:
     png: "/news/downloads/nysphsaa-football-championships-2026/nysphsaa-football-championships-2026-watch-guide.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **The New York State Public High School Athletic Association (NYSPHSAA) lists its football championships for Friday and Saturday, Dec. 4 and 5, 2026, at Syracuse University's domed stadium in Syracuse.** The 10 semifinals come first, on Nov. 27 and 28, at Middletown High School (East) and Vestal High School (West). NYSPHSAA's page gives dates and places but no times; the times below come from the Times Union of Albany, the National Federation of State High School Associations (NFHS) Network and the Utica Observer-Dispatch, and each is labeled by how many sources back it.

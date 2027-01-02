@@ -52,7 +52,7 @@ internalLinks:
     label: "Printable yearly calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [eclipses-2027-dates-times-total-solar-eclipse-august-2, moon-phases-2027-full-moon-calendar, supermoon-2026-beaver-moon-cold-moon-geminids-solstice]
+related: [eclipses-2027-dates-times-total-solar-eclipse-august-2, moon-phases-2027-full-moon-calendar, supermoons-2027-dates-times-january-february]
 assets:
   overlay: true
   kicker: "Next blood moon"
@@ -154,4 +154,4 @@ About six months later NASA lists another total eclipse, with an umbral magnitud
 
 None of them is total. The three 2027 eclipses (Feb. 20, July 18, Aug. 17) are penumbral, and the July 18 eclipse is out of the Americas' region. Our [2027 eclipse dates and times](/news/eclipses-2027-dates-times-total-solar-eclipse-august-2/) story has the penumbral phase times, and the [2027 full moon calendar](/news/moon-phases-2027-full-moon-calendar/) fits each date into the month. The Jan. 11, 2028 partial eclipse has an umbral magnitude of 0.066 in NASA's table, meaning 6.6 percent of the Moon's diameter enters the umbra, and NASA lists the Americas. The July 6, 2028 and June 15, 2030 partial eclipses are outside the Americas' region.
 
-For other sky dates before then, see the [supermoons and meteor showers that close 2026](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/).
+For other sky dates before then, see the [supermoons and meteor showers that close 2026](/news/supermoons-2027-dates-times-january-february/).

@@ -126,6 +126,7 @@ downloads:
     png: "/news/downloads/retail-dates/december-2026-shopping-calendar-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 Green Monday 2026 is Monday, Dec. 14, and Super Saturday 2026 is Saturday, Dec. 19, with Christmas on Friday, Dec. 25. eBay says it named Green Monday, and the National Retail Federation (NRF) tracks Super Saturday as the last Saturday before Christmas. The table below counts the days to Christmas, and a printable December 2026 shopping calendar sits at the end.

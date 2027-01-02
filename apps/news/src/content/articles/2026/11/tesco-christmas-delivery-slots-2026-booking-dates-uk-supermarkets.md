@@ -92,6 +92,7 @@ assets:
     note: "Source: Grocery Gazette (1 Nov and 14 Oct 2026), MoneySavingExpert (edited 23 Oct 2026), Sainsbury's Help."
     description: "One-page Christmas 2026 UK food shop booking planner with Tesco, Sainsbury's, Asda, Waitrose, Ocado and M&S dates."
     alt: "Printable Christmas food shop booking planner 2026 for UK supermarkets with booking and delivery dates"
+noindex: true
 ---
 
 **Tesco Christmas delivery runs Sunday 20 to Thursday 24 December 2026; Festive Food to Order can be edited until 11.45pm on Monday 14 December and everything else until 11.45pm the day before delivery, according to MoneySavingExpert (MSE).** A side-by-side table of every supermarket is below, with a free [booking planner](#downloads) to print for the dates still ahead.

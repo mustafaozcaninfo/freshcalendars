@@ -100,6 +100,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [dunkin-holiday-menu-2026-november-4-avengers-doomsday-menu, new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed, dune-part-three-release-date-december-18-2026-tickets]
 draft: false
+noindex: true
 ---
 
 **Marvel Studios' Avengers: Doomsday arrives in theaters Friday, Dec. 18, 2026, according to The Walt Disney Company's Sept. 3, 2026 release schedule.** The same post says the film "will close out Disney's 2026 films." Disney UK lists Wednesday, Dec. 16, 2026 for UK cinemas. Below are the release date, the runtime reported in July, what is known about tickets, a dated road to the film and a free countdown to print.

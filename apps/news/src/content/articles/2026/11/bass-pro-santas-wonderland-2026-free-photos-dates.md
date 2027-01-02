@@ -87,6 +87,7 @@ downloads:
     png: "/news/downloads/bass-pro-santas-wonderland-2026/bass-pro-santas-wonderland-2026-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Bass Pro Shops says free studio-quality Santa photos run from Sunday, Nov. 8, through Christmas Eve, Dec. 24, 2026, at Bass Pro Shops and Cabela's stores, according to its Oct. 26 release.** Each family gets a free 4x6 photo and a free shareable video. The dates for crafts, Tuesday story times and the Dec. 5 breakfast are in one table below, with a 2025 comparison and a printable.

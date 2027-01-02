@@ -117,6 +117,7 @@ internalLinks:
     label: "When is Cyber Monday?"
 related: [black-friday-2026-price-match-policy-stores, black-friday-2026-price-adjustment-policies, global-entrepreneurship-week-2026-november-16-22]
 draft: false
+noindex: true
 ---
 
 Small Business Saturday 2026 is Saturday, Nov. 28, according to the [U.S. Small Business Administration (SBA)](https://www.sba.gov/about-sba/organization/observances/small-business-saturday/), which asks shoppers to "#ShopSmall" that day. Local organizers post their own event pages, and we checked four of them on Oct. 30.

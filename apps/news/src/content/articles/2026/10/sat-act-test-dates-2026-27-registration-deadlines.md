@@ -57,7 +57,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [sat-december-5-2026-test-day-checklist-score-release-december-18, lsat-test-dates-2026-27-registration-deadlines, act-december-12-2026-test-day-checklist-score-release]
+related: [lsat-test-dates-2026-27-registration-deadlines]
 downloads:
   - group: "Test dates printable"
     title: "SAT and ACT Test Dates 2026-27"
@@ -118,6 +118,6 @@ ACT lists projected 2027-28 national test dates, which are subject to change: Se
 
 ## Picking a date
 
-Juniors often take a first test in the spring and keep a summer or fall date for a retake. Seniors applying early should check each college's score deadline before counting on the Dec. 5 SAT or [the Dec. 12 ACT](/news/act-december-12-2026-registration-deadline-november-6/), since scores arrive weeks after test day. Watch for school breaks too. The March 6 SAT comes two weeks before spring break in Miami-Dade, Broward and Palm Beach counties (March 22-26), and the May 1 SAT falls the day after [NYC public schools](/news/nyc-public-schools-calendar-2026-27-breaks-holidays/) end spring recess on April 30.
+Juniors often take a first test in the spring and keep a summer or fall date for a retake. Seniors applying early should check each college's score deadline before counting on the Dec. 5 SAT or the Dec. 12 ACT, since scores arrive weeks after test day. Watch for school breaks too. The March 6 SAT comes two weeks before spring break in Miami-Dade, Broward and Palm Beach counties (March 22-26), and the May 1 SAT falls the day after [NYC public schools](/news/nyc-public-schools-calendar-2026-27-breaks-holidays/) end spring recess on April 30.
 
 Further along? See the [Law School Admission Test (LSAT) dates for 2026-27](/news/lsat-test-dates-2026-27-registration-deadlines/) and the [Medical College Admission Test (MCAT) 2027 registration schedule](/news/mcat-2027-test-dates-registration-opens-october-20/). Map the dates on our [printable school-year calendar](/printable-school-calendar.html) or the [November](/november-calendars.html) and [December](/december-calendars.html) pages, and print the one-page list below.

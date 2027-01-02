@@ -89,6 +89,7 @@ downloads:
     png: "/news/downloads/burger-king-peanuts-2026/burger-king-peanuts-holiday-menu-2026-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Burger King's Peanuts holiday menu starts Tuesday, Dec. 1, 2026, at participating U.S. restaurants while supplies last, according to a Burger King release dated Thursday, Nov. 19.** Burger King lists an adult Peanuts Pack, a King Jr. meal for kids, two Snoopy beanies and eight collectible toys. Guests can order on BK.com, through the BK App or at select participating U.S. restaurants. Dexerto and The Takeout gave the same Dec. 1 start on Nov. 19.

@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/chuck-e-cheese-gift-card-deal-2026/chuck-e-cheese-gift-card-deal-2026-dates-hours-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Chuck E. Cheese gives 1,000 bonus E-Tickets for every $25 in gift cards bought through Dec. 31, 2026, according to its Nov. 9 newsroom release.** Guests can earn bonus codes for up to four purchases of $25. The Black Friday rate of 2,000 per $25 ended Nov. 30, so the lower rate is what remains. A separate online offer adds a bonus card to a $50 gift card.

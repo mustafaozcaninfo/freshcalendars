@@ -90,6 +90,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/lindt-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/lindt-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Lindt's last Expedited (FedEx Express 2-Day) order for delivery by Christmas, Friday, Dec. 25, 2026, is tonight, Sunday, Dec. 20, by 11:59 p.m. ET, according to Lindt & Sprüngli (USA) Inc.'s shipping policy page, read Dec. 20, 2026. The Standard cutoff has passed.

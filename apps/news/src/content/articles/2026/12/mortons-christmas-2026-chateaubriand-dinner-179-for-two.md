@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/mortons-christmas-2026/mortons-christmas-2026-holiday-dinner-dates-hours.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Morton's The Steakhouse serves its Chateaubriand Dinner for Two from Dec. 24 to Jan. 3, at $179 for two guests at participating U.S. locations, and says most locations are open on Christmas Day, Friday, Dec. 25.** The details come from Morton's Chateaubriand Holiday Dinner page, read Dec. 25, 2026. The page header says "Available December 24 - January 3", while its question-and-answer section says the dinner runs from Christmas Eve through New Year's Eve, so the end date differs by three days between the two. The page prints no year.

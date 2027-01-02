@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/amazon-super-saturday-2026/amazon-super-saturday-2026-deals-return-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 Amazon's Super Saturday and Super Sunday run Dec. 19 and 20, 2026, the last weekend before Christmas, with deals up to 50% off on select items, Amazon News said on Dec. 17. Deals are open to all customers, and Prime members get extra Prime-exclusive deals. Amazon has not announced start or end times. All deals and availability are subject to change.

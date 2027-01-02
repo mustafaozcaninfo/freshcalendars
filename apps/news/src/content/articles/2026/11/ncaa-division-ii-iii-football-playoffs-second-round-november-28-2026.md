@@ -117,6 +117,7 @@ downloads:
     png: "/news/downloads/ncaa-d2-d3-football-playoffs-2026/d2-d3-football-playoffs-second-round-2026-watch-sheet.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **The National Collegiate Athletic Association (NCAA) Division II and Division III football playoffs play 24 second-round games on Saturday, Nov. 28, 2026, with the first kickoffs at noon Eastern Time (ET), according to the NCAA's bracket pages.** Eight are in Division II and 16 in Division III; nine start at noon ET, 13 at 1 p.m., one at 2 p.m. and one at 3 p.m.

@@ -90,6 +90,7 @@ downloads:
     png: "/news/downloads/del-taco-holiday-menu-2026/del-taco-holiday-menu-2026-dates-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Del Taco's Marinela Gansito Shake and Shredded Beef Birria lineup are on the menu at participating restaurants through Monday, Dec. 28, 2026, while supplies last, according to Del Taco's own releases.** Both started Nov. 19. The table lists each limited item and the weekly deals that fall before it ends.

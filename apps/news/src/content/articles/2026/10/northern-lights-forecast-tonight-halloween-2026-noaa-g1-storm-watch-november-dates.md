@@ -70,7 +70,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/daylight-savings/"
     label: "When does daylight saving time end"
-related: [november-2026-meteor-showers-taurids-leonids, planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition, northern-lights-uk-tonight-november-1-2026-met-office-aurora-scotland]
+related: [meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition, northern-lights-uk-tonight-november-1-2026-met-office-aurora-scotland]
 assets:
   scene: night-sky
   overlay: true
@@ -144,4 +144,4 @@ The outlook also lists a Kp of 5 on Fri., Nov. 27 and Sat., Nov. 28, near the en
 
 ## What else is in the November sky?
 
-For meteors and planets this month, see our [November 2026 meteor shower guide](/news/november-2026-meteor-showers-taurids-leonids/) and the [night sky calendar for planets and the Moon](/news/planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition/). If you stay out past the clock change, see [when daylight saving time ends](/when-is/daylight-savings/).
+For meteors and planets this month, see our [November 2026 meteor shower guide](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/) and the [night sky calendar for planets and the Moon](/news/planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition/). If you stay out past the clock change, see [when daylight saving time ends](/when-is/daylight-savings/).

@@ -123,6 +123,7 @@ assets:
         - "Programme titles: not announced by the Royal Institution."
       unconfirmed:
         - { label: "Titles of the three programmes", why: "not announced by the Royal Institution" }
+noindex: true
 ---
 
 **The Royal Institution (Ri) says its 2026 Christmas Lectures® air on BBC Four and iPlayer on 27, 28 and 29 December at 7pm, with Professor Jim Al-Khalili tackling "the awe-inspiring science of time."** The programmes fall on Sunday, Monday and Tuesday, and 7pm in London is 2 p.m. Eastern Time (ET). A table converts each night for the U.S. and other zones, and a printable viewing card keeps them in one place.

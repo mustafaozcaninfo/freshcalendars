@@ -120,6 +120,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [beaver-creek-birds-of-prey-2026-world-cup-race-times, ski-resort-opening-dates-2026-27-vail-breckenridge-park-city-whistler-aspen, epic-ikon-pass-2026-27-deadline-prices]
 draft: false
+noindex: true
 ---
 
 **The Stifel Killington Cup 2026 puts the women's World Cup giant slalom on Saturday, Nov. 28 and the slalom on Sunday, Nov. 29 at Killington, Vermont, with TV coverage starting at 9:30 a.m. Eastern Time (ET) on Saturday, according to Killington Resort.** The resort's page lists the event as Thanksgiving weekend, Nov. 27-29, on its Superstar trail.

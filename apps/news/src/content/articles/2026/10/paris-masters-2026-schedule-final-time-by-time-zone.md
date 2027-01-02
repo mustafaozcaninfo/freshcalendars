@@ -152,7 +152,7 @@ The wheelchair event ran Friday, Nov. 6 to Sunday, Nov. 8 on courts 2 and 3, and
 
 ## Why is the gap to U.S. time different on Oct. 31 and Nov. 1?
 
-France changed its clocks on Oct. 25, so Paris was on CET all tournament. U.S. clocks fell back at 2 a.m. on Sunday, Nov. 1, the day after the tournament opened. On Saturday, Oct. 31 Paris was 5 hours ahead of Eastern Time (EDT). From Sunday, Nov. 1 it was 6 hours ahead (EST). That is why the same 10:30 a.m. Paris doors time was 5:30 a.m. Eastern on Saturday and 4:30 a.m. on Sunday. Every match session from Nov. 2 uses the 6-hour gap. See our [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/) story and the [daylight saving time page](/when-is/daylight-savings/) for the change itself.
+France changed its clocks on Oct. 25, so Paris was on CET all tournament. U.S. clocks fell back at 2 a.m. on Sunday, Nov. 1, the day after the tournament opened. On Saturday, Oct. 31 Paris was 5 hours ahead of Eastern Time (EDT). From Sunday, Nov. 1 it was 6 hours ahead (EST). That is why the same 10:30 a.m. Paris doors time was 5:30 a.m. Eastern on Saturday and 4:30 a.m. on Sunday. Every match session from Nov. 2 uses the 6-hour gap. See our [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) story and the [daylight saving time page](/when-is/daylight-savings/) for the change itself.
 
 ## Where is the Paris Masters played, and who is in the field?
 

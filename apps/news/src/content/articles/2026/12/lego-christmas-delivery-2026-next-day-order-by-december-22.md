@@ -104,6 +104,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/lego-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/lego-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 LEGO's Delivery & Shipping page says to order by 12 p.m. EST on 12/22 for Next Day Delivery in time for Christmas, which is noon ET on Tuesday, Dec. 22, 2026 (9 a.m. PT). The page prints no year; 12/22 falls on a Tuesday in 2026. The Standard Shipping line, order by 12 p.m. on 12/17, has passed. The page was read Dec. 20, 2026.

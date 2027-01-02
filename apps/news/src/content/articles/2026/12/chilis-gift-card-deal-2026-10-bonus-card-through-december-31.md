@@ -87,6 +87,7 @@ downloads:
     png: "/news/downloads/chilis-holiday-2026/chilis-holiday-2026-gift-card-dates-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Chili's gives a free $10 Bonus Card with the purchase of a $50 Chili's Gift Card "now until December 31," and the Bonus Card can be redeemed in-restaurant between Jan. 1 and Feb. 13, 2027, per the chain's gift cards page.** The dates below come from that page and the Chili's homepage, both read Dec. 15, 2026.

@@ -137,7 +137,7 @@ Two other observances are on the record. A White House proclamation of Apr. 30, 
 ## How can you mark the day?
 
 - Write a thank-you note to a local fire station, police department or EMS service.
-- Check smoke alarms. Clocks went back on Sunday, Nov. 1, 2026; our [daylight saving time story](/news/daylight-saving-time-ends-november-1-2026/) has the details.
+- Check smoke alarms. Clocks went back on Sunday, Nov. 1, 2026; our [daylight saving time story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the details.
 - Look at the [October 2026](/october-calendars.html) and [November 2026](/november-calendars.html) printable calendars to plan a visit.
 
 For a different October day of service, see [Make a Difference Day on Oct. 24](/news/make-a-difference-day-2026-october-24/). The free printable timeline on this page lists the history above and the two 2026 dates.

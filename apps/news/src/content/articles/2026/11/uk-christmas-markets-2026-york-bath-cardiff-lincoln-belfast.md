@@ -107,6 +107,7 @@ assets:
       unconfirmed:
         - { label: "Belfast Christmas market daily hours", why: "Not yet announced by Belfast City Council" }
         - { label: "Lincoln Cathedral market opening hours", why: "Not printed on the cathedral homepage" }
+noindex: true
 ---
 
 **York's Christmas market opened Thursday 12 November 2026 and runs to 21 December, and Cardiff's opened the same day and runs to Wednesday 23 December**, according to Visit York and the Cardiff Christmas Market's own site. Bath's opened on Thursday 26 November, Lincoln Cathedral holds a sold-out ticketed market on 3 to 5 December and Belfast's opened at noon on 14 November and closes on 22 December. Our comparison table, a week-by-week grid and a one-page printable are below.

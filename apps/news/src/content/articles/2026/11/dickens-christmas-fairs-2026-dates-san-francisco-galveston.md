@@ -124,6 +124,7 @@ downloads:
     pdf: "/news/downloads/dickens-fairs-2026/dickens-fairs-2026-planner.pdf"
     png: "/news/downloads/dickens-fairs-2026/dickens-fairs-2026-planner.png"
     pages: 1
+noindex: true
 ---
 
 **The Great Dickens Christmas Fair opens Saturday, Nov. 21, 2026 at the Cow Palace in Daly City, California, and runs five weekends through Dec. 20, plus the Friday after Thanksgiving, from 10 a.m. to 6 p.m., according to the fair's own site.** Three other Dickens festivals fall inside that window: Holly, Michigan (Nov. 27 to Dec. 13), Galveston, Texas (Dec. 4-6) and Franklin, Tennessee (Dec. 12-13). The day-by-day hours, prices and costume rules are below, with a one-page planner to print.

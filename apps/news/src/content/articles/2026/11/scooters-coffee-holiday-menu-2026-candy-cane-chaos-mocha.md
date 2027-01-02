@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/scooters-coffee-holiday-2026/scooters-coffee-holiday-menu-2026-try-list.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Scooter's Coffee's holiday menu has been in stores since Sunday, Nov. 1, 2026, at all 900+ locations in 32 states, while supplies last, the Omaha, Neb., chain said in an Oct. 29 release.** It has seven drinks and two bakery items. App users could order it early, from Thursday, Oct. 29, to Saturday, Oct. 31, through the Scooter's Coffee mobile app only.
