@@ -3,7 +3,7 @@ title: "Rangers Fixtures January 2027: 6 Games, Celtic at Ibrox Sun. Jan. 3"
 description: "Rangers play 6 games in January 2027, from Celtic on Jan. 3 to Aberdeen on Jan. 29. Kick-off times in UK, ET and PT, UK TV and a free printable PDF."
 type: news
 publishedAt: "2026-12-26T19:02:00-05:00"
-updatedAt: "2026-12-27T09:23:00-05:00"
+updatedAt: "2027-01-02T09:25:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["rangers fixtures january 2027", "rangers fixtures", "rangers kick off times january", "rangers scottish cup ross county kick off"]
@@ -41,7 +41,7 @@ hero:
   license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/", source: "https://commons.wikimedia.org/w/index.php?curid=139737758", author: "DaHuzyBru", authorUrl: "https://commons.wikimedia.org/wiki/User:DaHuzyBru" }
 summary:
   - "Rangers have six games in January 2027: five in the Scottish Premiership and one in the Scottish Cup."
-  - "Celtic visit Ibrox on Sunday, Jan. 3 at 12:00 UK time (7 a.m. ET), live on Sky Sports."
+  - "Celtic visit Ibrox on Sunday, Jan. 3 at 12:00 UK time (7 a.m. ET), live on Sky Sports from 11:00 UK."
   - "The Scottish Cup fourth round tie at Ross County is Sunday, Jan. 17 at 1pm UK (8 a.m. ET) on Premier Sports."
   - "Aberdeen v Rangers at Pittodrie is Friday, Jan. 29 at 20:00 UK time (3 p.m. ET), live on Sky Sports."
 faq:
@@ -85,6 +85,11 @@ sources:
   - title: "Men Fixtures"
     url: "https://www.rangers.co.uk/fixture/list/65"
     publisher: "Rangers FC"
+    date: "2027-01-02"
+  - title: "Rangers vs Celtic: Predict the score as Old Firm meet in Scottish Premiership for the first time in 2027"
+    url: "https://www.skysports.com/football/news/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027"
+    publisher: "Sky Sports"
+    date: "2026-12-31"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -120,7 +125,7 @@ UK times are Greenwich Mean Time (GMT); ET is five hours behind and PT eight. Al
 
 ## Which Rangers games in January are on TV?
 
-Four have a UK broadcaster. Sky Sports shows Celtic at Ibrox on Jan. 3, a pick in the SPFL's festive TV selections, and St Johnstone v Rangers on Jan. 13, set out in the SPFL's Nov. 3, 2026 fixture update. Premier Sports has the cup tie on Jan. 17, and Sky Sports has Aberdeen v Rangers on Jan. 29. No broadcaster has been announced for Jan. 9 or Jan. 23.
+Four have a UK broadcaster. Sky Sports shows Celtic at Ibrox on Jan. 3, a pick in the SPFL's festive TV selections, and says its coverage starts at 11:00 UK time (6 a.m. ET), an hour before kick-off. It also has St Johnstone v Rangers on Jan. 13, set out in the SPFL's Nov. 3, 2026 fixture update. Premier Sports has the cup tie on Jan. 17, and Sky Sports has Aberdeen v Rangers on Jan. 29. No broadcaster has been announced for Jan. 9 or Jan. 23.
 
 The [Old Firm derby guide](/news/old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky/) covers the Jan. 3 match, including its move from the Saturday.
 
