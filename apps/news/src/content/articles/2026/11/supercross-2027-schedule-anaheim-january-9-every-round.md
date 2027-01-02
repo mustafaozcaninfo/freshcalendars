@@ -109,7 +109,7 @@ internalLinks:
     label: "2027 printable yearly calendar"
   - href: "/may-calendars.html"
     label: "May printable calendar"
-related: [indycar-schedule-2027-17-races-indy-500-may-30, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, f1-calendar-2027-race-dates-sprint-weekends-printable]
+related: [indycar-schedule-2027-17-races-indy-500-may-30, nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, chili-bowl-nationals-2027-schedule-tulsa-january-11-16]
 draft: false
 downloads:
   - group: "Supercross 2027 Schedule printables"

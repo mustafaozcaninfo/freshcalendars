@@ -92,7 +92,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [fire-country-return-date-january-8-2027-cbs, midseason-tv-premiere-dates-2027-every-network-show, ncis-return-date-january-12-2027-cbs]
+related: [fire-country-return-date-january-8-2027-cbs, midseason-tv-premiere-dates-2027-every-network-show, boston-blue-return-date-january-15-2027-cbs]
 downloads:
   - group: "Sheriff Country Winter 2027 Watch Schedule printables"
     title: "Sheriff Country Winter 2027 Watch Schedule"
