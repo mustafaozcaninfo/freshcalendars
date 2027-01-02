@@ -94,7 +94,8 @@ export function storyRules(md, text) {
   if (/<p class="callout"><b>Last updated/i.test(md)) errors.push(`"Last updated" callout (updates are silent: change the facts and updatedAt, CLAUDE.md)`);
   if (meta.category === "puzzles") return { errors, warnings, gated: false };
   const gated = meta.publishedAt.slice(0, 10) >= RULES_SINCE;
-  const lower = text.toLowerCase();
+  // The surname Garner (a nominee or cast name after a first name) is not the verb "garner" (owner, 2027-01-02).
+  const lower = text.replace(/\b([A-Z][a-z]+ )Garner\b/g, "$1Garner_").toLowerCase();
   const out = (msg) => (gated ? errors : warnings).push(msg);
   const banned = BANNED_NEW.filter((w) => new RegExp(`\\b${w}\\b`).test(lower));
   if (banned.length) out(`AI tells or promotional words: ${banned.join(", ")}`);

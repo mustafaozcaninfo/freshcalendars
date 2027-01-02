@@ -42,7 +42,11 @@ sources:
     url: "https://www.downtownsac.org/wp-content/uploads/2026/12/La-Cosecha-Dine-Downtown-Pozole-Broth-Proof.pdf"
     publisher: "Downtown Sacramento Partnership"
     date: "2027-01-02"
-internalLinks: ["/january-calendars.html", "/printable-weekly-calendar.html"]
+internalLinks:
+  - href: "/january-calendars.html"
+    label: "January 2027 printable calendar"
+  - href: "/printable-weekly-calendar.html"
+    label: "Printable weekly calendar"
 related: [galveston-restaurant-week-2027-january-4-28, sacramento-kings-schedule-january-2027-game-times-tv-printable, dc-restaurant-week-winter-2027-january-18-24-prices]
 downloads:
   - group: "Dine Downtown Sacramento 2027 Restaurant List printables"
