@@ -82,7 +82,7 @@ downloads:
 draft: false
 ---
 
-The Rookie: North premieres on ABC on Wednesday, Jan. 6, 2027, at 10 p.m. ET. The date is on [ABC's show page](https://abc.com/shows/the-rookie-north); Laughing Place and CableTV.com report the hour. The spinoff of The Rookie follows that show's season 9 premiere and streams on Hulu the next day.
+The Rookie: North premieres on ABC on Wednesday, Jan. 6, 2027, at 10 p.m. ET. The date is on [ABC's show page](https://abc.com/shows/the-rookie-north); Laughing Place and CableTV.com report the hour. The spinoff of The Rookie follows that show's [season 9 premiere](/news/the-rookie-season-9-premiere-january-6-2027-abc/) and streams on Hulu the next day.
 
 | What | Day | Time (ET) | Where |
 |---|---|---|---|

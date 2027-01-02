@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:de0550b3-9009-4dfd-8fe9-a106cac21031",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Moon over Diamond Head crater from Waialae, Oahu, Hawaii - panoramio",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=59487280",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/9/97/Moon_over_Diamond_Head_crater_from_Waialae%2C_Oahu%2C_Hawaii_-_panoramio.jpg",
+  "width": 5184,
+  "height": 3456,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "thumb": "https://api.openverse.org/v1/images/de0550b3-9009-4dfd-8fe9-a106cac21031/thumb/",
+  "author": "Aaron Zhu",
+  "authorUrl": "https://web.archive.org/web/20161102131237/http://www.panoramio.com/user/76164?with_photo_id=122243274",
+  "ok": true,
+  "slug": "sony-championship-hawaii-2027-waialae-january-11-16",
+  "fetchedAt": "2027-01-02T03:54:00.504Z",
+  "original": "5184×3456",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Aaron Zhu / wikimedia, cropped, edited",
+  "overlay": true
+}
