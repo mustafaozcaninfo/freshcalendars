@@ -63,13 +63,14 @@ assets:
   card: { top: "Benefits load", big: "1st to 4th", bottom: "By first letter of last name" }
   art:
     kind: list
-    title: "Wyoming Letter Groups"
+    title: "Wyoming: Your Load Day"
     dek: "Benefit days run from the 1st to the 4th of each month."
     items:
       - ["Last name A-D", "1st"]
       - ["Last name E-K", "2nd"]
       - ["Last name L-R", "3rd"]
       - ["Last name S-Z", "4th"]
+      - ["Soda limit starts", "Feb. 2027"]
   printable:
     kit: fact-table
     slug: wyoming-snap-schedule-2027
