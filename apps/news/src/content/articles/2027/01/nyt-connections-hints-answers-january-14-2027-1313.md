@@ -37,7 +37,7 @@ draft: false
 
 ## A false theme to set aside
 
-Several words today can name something stitched onto a garment or shaped into one. There are more of them than a group can hold. Before selecting any of them, ask what else the same word can do far from a needle and thread.
+Several words today can name something stitched onto a garment or shaped into one. There are more of them than a group can hold. Six, in fact. Before selecting any of them, ask what else the same word can do far from a needle and thread.
 
 ## Hints for each group
 
@@ -63,7 +63,7 @@ Several words today can name something stitched onto a garment or shaped into on
 
 ## Solving tips
 
-Begin with whichever color gives you a fourth word without any stretching. Leave the fancier-looking words until late, since a shared feel is weaker evidence than a shared job. If you are one away, swap out the word that best suits the false theme.
+Begin with whichever color gives you a fourth word without any stretching. Leave the fancier-looking words until late, since a shared feel is weaker evidence than a shared job. Patience pays off. If you are one away, swap out the word that best suits the false theme.
 
 Log this Thursday's result on the [January 2027 calendar](/january-calendars.html), and keep the [February 2027 calendar](/february-calendars.html) ready for next month.
 
@@ -91,7 +91,7 @@ The dressmaking set is the sharpest trap, with six candidates in our reading. Th
 | Ring | Blue, by way of onion rings | Blue's four are better fits for single snack pieces | Green, as in ring toss |
 | Brioche | Blue, as something to eat | A sweet-leaning bread is no salty nibble | Purple, Brio |
 
-Vimeo completes the purple set with Vim. It is the one purple entry with no pull toward the wardrobe.
+Vimeo completes the purple set with Vim. Short and sly. It is the one purple entry with no pull toward the wardrobe.
 
 ## Where each group starts on the grid
 
