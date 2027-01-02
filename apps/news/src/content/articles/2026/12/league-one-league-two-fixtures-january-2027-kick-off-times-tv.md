@@ -1,9 +1,9 @@
 ---
 title: "League One and League Two Fixtures January 2027: 127 Games"
-description: "League One and League Two fixtures January 2027: five games at 3pm UK (10 a.m. ET) on Sat., Jan. 2, plus Jan. 1 results, new dates and a free PDF."
+description: "League One fixtures January 2027: eight League One and Two games Sat., Jan. 9 from 12:30 UK (7:30 a.m. ET), plus Jan. 1-2 results and a free PDF."
 type: news
 publishedAt: "2026-12-30T06:56:05-05:00"
-updatedAt: "2027-01-01T19:25:00-05:00"
+updatedAt: "2027-01-02T13:22:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["league one fixtures january 2027", "league two fixtures january 2027", "league one new year's day fixtures 2027", "league two fixtures pdf"]
@@ -19,7 +19,7 @@ assets:
     group: efl-league-one-two-2026-27
     title: "League One and League Two Fixtures, January 2027"
     subtitle: "127 dated games with UK (GMT) and U.S. kick-off times, up to two games a row, and a score box"
-    note: "Source: English Football League (EFL) match centre, read Jan. 1, 2027; TV picks from Sky Sports (Dec. 21, 2026)."
+    note: "Source: English Football League (EFL) match centre, read Jan. 2, 2027; TV picks from Sky Sports (Dec. 21, 2026)."
     description: "Printable League One and League Two fixtures for January 2027: 127 games with UK and U.S. kick-off times, Sky picks and a score box."
     alt: "Printable League One and League Two January 2027 fixtures sheet with UK and U.S. kick-off times, Sky picks and a score box"
     data:
@@ -110,8 +110,8 @@ hero:
     source: "https://commons.wikimedia.org/wiki/File:Prenton_Park_Panorama_1.jpg"
     author: "Samslipknot"
 summary:
-  - "Five League One and League Two games are on Sat., Jan. 2 at 15:00 UK time (10 a.m. ET), after 17 were played on Jan. 1."
-  - "The English Football League (EFL) match centre lists 137 games for January 2027: 127 with a date and time, 17 already played among them, and 10 postponed without a new date."
+  - "Next up are eight League One and League Two games on Sat., Jan. 9, four in each division, the first at 12:30 UK time (7:30 a.m. ET)."
+  - "The English Football League (EFL) match centre lists 137 games for January 2027: 127 with a date and time (22 played on Jan. 1 and 2, 105 to come) and 10 postponed without a new date."
   - "Four postponed Jan. 9 games moved to Feb. 2, Feb. 16 and March 2; eight games still go ahead on Jan. 9."
   - "Sky Sports names Oxford United v AFC Wimbledon and Stevenage v Cambridge United at 12:30 UK on Jan. 9."
 faq:
@@ -123,7 +123,7 @@ sources:
   - title: "EFL match centre, January 2027"
     url: "https://www.efl.com/match-centre"
     publisher: "English Football League (EFL)"
-    date: "2027-01-01"
+    date: "2027-01-02"
   - title: "Live EFL 2026/27 fixtures on Sky Sports"
     url: "https://www.skysports.com/football/news/13550693/live-efl-2026-27-fixtures-on-sky-sports-championship-league-one-league-two-games-dates-kick-off-times"
     publisher: "Sky Sports"
@@ -149,11 +149,11 @@ downloads:
 draft: false
 ---
 
-**League One and League Two have five games at 3pm UK time (10 a.m. ET) on Sat., Jan. 2, listed by the English Football League (EFL) with 127 dated games for January 2027.** That count includes 17 played on Jan. 1, and 10 more games are postponed without a new date. See also the [Championship fixtures for January 2027](/news/championship-fixtures-january-2027-kick-off-times-tv/). UK times are Greenwich Mean Time, five hours ahead of ET.
+**League One and League Two play eight games on Sat., Jan. 9, starting at 12:30 UK time (7:30 a.m. ET), according to the English Football League (EFL) match centre.** Oxford United v Association Football Club (AFC) Wimbledon and Stevenage v Cambridge United open the day on Sky Sports, and the other six games kick off at 15:00 UK (10 a.m. ET). Of the 127 dated games for January 2027, 22 are played (17 on Jan. 1 and five on Jan. 2) and 105 are still to come, while 10 more are postponed without a new date. See also the [Championship fixtures for January 2027](/news/championship-fixtures-january-2027-kick-off-times-tv/). UK times are Greenwich Mean Time, five hours ahead of ET.
 
 ## League One fixtures in January 2027, with UK and ET kick-off times
 
-The home club is named first, and Association Football Club (AFC) Wimbledon keeps the AFC in its name as the EFL lists it. "None named" covers games to Jan. 9 without a Sky Sports pick on its Dec. 21 list; "None listed" covers later games, past the end of that list.
+The home club is named first, and AFC Wimbledon keeps the AFC in its name as the EFL lists it. "None named" covers games to Jan. 9 without a Sky Sports pick on its Dec. 21 list; "None listed" covers later games, past the end of that list.
 
 | Match | Date | UK | ET | Sky Sports pick |
 |---|---|---|---|---|
@@ -304,33 +304,38 @@ The home club is named first, and Association Football Club (AFC) Wimbledon keep
 | Rochdale v Port Vale | Sat., Jan. 30 | 15:00 | 10 a.m. | None listed |
 | Walsall v Colchester United | Sat., Jan. 30 | 15:00 | 10 a.m. | None listed |
 
-Both tables follow the [EFL match centre](https://www.efl.com/match-centre) as read on Jan. 1, 2027.
+Both tables follow the [EFL match centre](https://www.efl.com/match-centre) as read on Jan. 2, 2027.
 
-## League One and League Two New Year's Day fixtures 2027 and results
+## League One and League Two results from New Year's Day and Jan. 2, 2027
 
-Nine League One and eight League Two games were played on Fri., Jan. 1. Two more in League Two were postponed: Swindon Town v Crawley Town, for which the EFL gives weather as the reason, and Colchester United v Rotherham United.
+Nine League One and eight League Two games were played on Fri., Jan. 1, followed by three in League One and two in League Two on Sat., Jan. 2. Two League Two games set for Jan. 1 were postponed: Swindon Town v Crawley Town, for which the EFL gives weather as the reason, and Colchester United v Rotherham United.
 
-| Division | Result on Jan. 1 |
-|---|---|
-| League One | AFC Wimbledon 0-3 Peterborough United |
-| League One | Barnsley 1-2 Notts County |
-| League One | Blackpool 2-2 Doncaster Rovers |
-| League One | Bromley 1-2 Stevenage |
-| League One | Leyton Orient 1-0 Oxford United |
-| League One | Reading 0-1 MK Dons |
-| League One | Sheffield Wednesday 1-1 Huddersfield Town |
-| League One | Wigan Athletic 1-1 Bradford City |
-| League One | Wycombe Wanderers 0-2 Leicester City |
-| League Two | Accrington Stanley 1-0 Shrewsbury Town |
-| League Two | Crewe Alexandra 1-2 Oldham Athletic |
-| League Two | Grimsby Town 3-2 Tranmere Rovers |
-| League Two | Newport County 2-0 Barnet |
-| League Two | Port Vale 0-1 Fleetwood Town |
-| League Two | Rochdale 0-2 Chesterfield |
-| League Two | Walsall 3-2 Cheltenham Town |
-| League Two | York City 1-2 Salford City |
+| Date | Division | Result |
+|---|---|---|
+| Fri., Jan. 1 | League One | AFC Wimbledon 0-3 Peterborough United |
+| Fri., Jan. 1 | League One | Barnsley 1-2 Notts County |
+| Fri., Jan. 1 | League One | Blackpool 2-2 Doncaster Rovers |
+| Fri., Jan. 1 | League One | Bromley 1-2 Stevenage |
+| Fri., Jan. 1 | League One | Leyton Orient 1-0 Oxford United |
+| Fri., Jan. 1 | League One | Reading 0-1 MK Dons |
+| Fri., Jan. 1 | League One | Sheffield Wednesday 1-1 Huddersfield Town |
+| Fri., Jan. 1 | League One | Wigan Athletic 1-1 Bradford City |
+| Fri., Jan. 1 | League One | Wycombe Wanderers 0-2 Leicester City |
+| Fri., Jan. 1 | League Two | Accrington Stanley 1-0 Shrewsbury Town |
+| Fri., Jan. 1 | League Two | Crewe Alexandra 1-2 Oldham Athletic |
+| Fri., Jan. 1 | League Two | Grimsby Town 3-2 Tranmere Rovers |
+| Fri., Jan. 1 | League Two | Newport County 2-0 Barnet |
+| Fri., Jan. 1 | League Two | Port Vale 0-1 Fleetwood Town |
+| Fri., Jan. 1 | League Two | Rochdale 0-2 Chesterfield |
+| Fri., Jan. 1 | League Two | Walsall 3-2 Cheltenham Town |
+| Fri., Jan. 1 | League Two | York City 1-2 Salford City |
+| Sat., Jan. 2 | League One | Cambridge United 1-0 Mansfield Town |
+| Sat., Jan. 2 | League One | Plymouth Argyle 3-1 Luton Town |
+| Sat., Jan. 2 | League One | Stockport County 1-0 Burton Albion |
+| Sat., Jan. 2 | League Two | Gillingham 0-1 Exeter City |
+| Sat., Jan. 2 | League Two | Northampton Town 0-0 Bristol Rovers |
 
-Three League One games and two in League Two are on Sat., Jan. 2 at 15:00 UK, making 22 games over the two days. One of them moved: Gillingham v Exeter City was switched from Jan. 1, and [Gillingham FC says](https://www.gillinghamfootballclub.com/news/exeter-fixture-change-confirmed) it will kick off at 3pm on Saturday, Jan. 2.
+Gillingham v Exeter City was switched from Jan. 1, and [Gillingham FC](https://www.gillinghamfootballclub.com/news/exeter-fixture-change-confirmed) set the new date of Saturday, Jan. 2, with a 3pm kick off.
 
 ## League One and League Two games picked by Sky Sports
 

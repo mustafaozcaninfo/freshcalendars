@@ -3,7 +3,7 @@ title: "Scottish Premiership January 2027 Fixtures: 8 Live TV Games, Times"
 description: "Scottish Premiership January 2027: Rangers v Celtic is noon UK on Jan. 3. All 27 games in UK and ET time, 8 live on TV, and a free printable PDF."
 type: news
 publishedAt: "2026-12-27T06:45:00-05:00"
-updatedAt: "2027-01-01T05:31:26-05:00"
+updatedAt: "2027-01-02T13:24:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["scottish premiership fixtures january 2027", "spfl fixtures january 2027", "scottish premiership on tv january 2027", "rangers celtic january 3 2027 kick off"]
@@ -86,11 +86,11 @@ sources:
   - title: "Premiership fixtures"
     url: "https://spfl.co.uk/league/premiership/fixtures"
     publisher: "Scottish Professional Football League (SPFL)"
-    date: "2027-01-01"
+    date: "2027-01-02"
   - title: "Matches Archive"
     url: "https://www.dundeefc.co.uk/matches/"
     publisher: "Dundee FC"
-    date: "2027-01-01"
+    date: "2027-01-02"
   - title: "Falkirk FC fixtures"
     url: "https://www.falkirkfc.co.uk/"
     publisher: "Falkirk FC"
@@ -102,7 +102,11 @@ sources:
   - title: "Scottish Premiership Scores & Fixtures - This Month's Schedule of Football Matches"
     url: "https://www.skysports.com/scottish-premiership-fixtures"
     publisher: "Sky Sports"
-    date: "2027-01-01"
+    date: "2027-01-02"
+  - title: "Pitch inspections"
+    url: "https://spfl.co.uk/news/pitch-inspections-51604"
+    publisher: "Scottish Professional Football League (SPFL)"
+    date: "2027-01-02"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -157,6 +161,17 @@ UK times are Greenwich Mean Time (GMT), and Eastern Time (ET) is five hours behi
 | [Heart of Midlothian v St Mirren](https://spfl.co.uk/news/latest-live-tv-selections-51541) | Sat., Jan. 30 | 17:45 | 12:45 p.m. | Premier Sports |
 | [Celtic v Falkirk](https://www.bbc.co.uk/sport/football/scottish-premiership/scores-fixtures/2027-01) | Sun., Jan. 31 | 15:00 | 10 a.m. | Not listed |
 
+## Scottish Premiership results on Saturday, Jan. 2, 2027
+
+| Match | Full-time score | Confirmed by |
+|---|---|---|
+| Dundee v Dundee United | 2-2 | [Dundee FC](https://www.dundeefc.co.uk/matches/), [Sky Sports](https://www.skysports.com/scottish-premiership-fixtures) |
+| Falkirk v Hibernian | 0-2 | [SPFL](https://spfl.co.uk/league/premiership/fixtures), Sky Sports |
+| Heart of Midlothian v Kilmarnock | 1-2 | SPFL, Sky Sports |
+| Motherwell v St Johnstone | 3-0 | SPFL, Sky Sports |
+
+Those four results leave 23 of the 27 January games to play. The [SPFL's Jan. 2 postponement notice](https://spfl.co.uk/news/pitch-inspections-51604) names only Championship and League Two games, and both Sunday fixtures are still on.
+
 ## Which Scottish Premiership games are live on TV in January 2027?
 
 | Date | Match | UK kick-off | ET | Channel |
@@ -170,7 +185,7 @@ UK times are Greenwich Mean Time (GMT), and Eastern Time (ET) is five hours behi
 | Fri., Jan. 29 | Aberdeen v Rangers | 8 p.m. | 3 p.m. | Sky Sports |
 | Sat., Jan. 30 | Heart of Midlothian v St Mirren | 5:45 p.m. | 12:45 p.m. | Premier Sports |
 
-The picks come from three SPFL announcements: [festive games](https://www.spfl.co.uk/news/festive-period-tv-selections) (Aug. 26, 2026), the [Jan. 13 update](https://www.spfl.co.uk/news/william-hill-premiership-fixture-update-51491) (Nov. 3) and the [late-January selections](https://spfl.co.uk/news/latest-live-tv-selections-51541) (Nov. 27). The last of these also puts Motherwell v Celtic on Sky Sports on Wednesday, Feb. 3 at 8 p.m. UK.
+Seven of the eight are still to come after the Dundee derby on Jan. 2. The picks come from three SPFL announcements: [festive games](https://www.spfl.co.uk/news/festive-period-tv-selections) (Aug. 26, 2026), the [Jan. 13 update](https://www.spfl.co.uk/news/william-hill-premiership-fixture-update-51491) (Nov. 3) and the [late-January selections](https://spfl.co.uk/news/latest-live-tv-selections-51541) (Nov. 27). The last of these also puts Motherwell v Celtic on Sky Sports on Wednesday, Feb. 3 at 8 p.m. UK.
 
 ## Rangers v Celtic kick-off time on Jan. 3
 
