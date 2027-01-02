@@ -106,7 +106,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [saint-pierre-season-3-cbc-january-4-2027, committed-cbc-premiere-january-5-2027, midseason-tv-premiere-dates-2027-every-network-show]
+related: [saint-pierre-season-3-cbc-january-4-2027, committed-cbc-premiere-january-5-2027, cbc-winter-2027-schedule-premiere-dates]
 downloads:
   - group: "Allegiance Season 4 Watch Guide 2027 printables"
     title: "Allegiance Season 4 Watch Guide 2027"
