@@ -103,13 +103,13 @@ draft: false
 
 ## Georgie & Mandy Season 3 winter return on CBS
 
-[TVLine's Nov. 16 midseason schedule](https://www.tvline.com/2316765/cbs-midseason-schedule-2027-premiere-dates/) listed the night as a winter premiere with two episodes.
+[TVLine's Nov. 16 midseason schedule](https://www.tvline.com/2316765/cbs-midseason-schedule-2027-premiere-dates/) listed the night as a winter premiere with two episodes. Two episodes, one hour.
 
 The Elsbeth return follows at 9 p.m., according to [CBS's Dec. 14 release](https://www.paramountpressexpress.com/cbs-entertainment/shows/elsbeth/releases?episode=27279). Viewers in the Central and Mountain zones can confirm the hour in local CBS station listings.
 
 ## Georgie & Mandy time slot from Jan. 21
 
-The show goes back to a single half hour a week after the double. Episode 12 airs on Thursday, Jan. 21, at 8 p.m. ET and PT, and TVLine's schedule keeps Georgie & Mandy at 8 p.m. in the Thursday lineup from that date.
+A week later it is back to one half hour. Episode 12 airs on Thursday, Jan. 21, at 8 p.m. ET and PT, and TVLine's schedule keeps Georgie & Mandy at 8 p.m. in the Thursday lineup from that date.
 
 | CBS, Thu., Jan. 21, 2027 (ET and PT) | Program |
 |---|---|
@@ -118,10 +118,10 @@ The show goes back to a single half hour a week after the double. Episode 12 air
 | 9 p.m. | Matlock, "It's Always Personal" |
 | 10 p.m. | Matlock, "Working Girls" |
 
-Elsbeth sits out that night: CBS's [Matlock episode list](https://www.paramountpressexpress.com/cbs-entertainment/shows/matlock/episodes/) puts two episodes at 9 and 10 p.m. Elsbeth returns on Jan. 28 at 9:01 p.m. with "You Bet Your Life," [CBS said on Dec. 21](https://www.paramountpressexpress.com/cbs-entertainment/shows/elsbeth/releases?episode=27315).
+Elsbeth sits out. CBS's [Matlock episode list](https://www.paramountpressexpress.com/cbs-entertainment/shows/matlock/episodes/) puts two episodes at 9 and 10 p.m. Elsbeth returns on Jan. 28 at 9:01 p.m. with "You Bet Your Life," [CBS said on Dec. 21](https://www.paramountpressexpress.com/cbs-entertainment/shows/elsbeth/releases?episode=27315).
 
 More January return dates are collected in the [2027 midseason TV premiere dates](/news/midseason-tv-premiere-dates-2027-every-network-show/).
 
 ## Printable Georgie & Mandy watch sheet
 
-The free one-page PDF covers the dated CBS airings on Jan. 14, Jan. 21 and Jan. 28, with a box to mark each one watched. The Jan. 28 row printed is Elsbeth; write the Georgie & Mandy listing for that night, and later ones, on the blank lines. Circle the three Thursdays on a [January 2027 printable calendar](/january-calendars.html), or block the 8 p.m. half hour on a [printable weekly calendar](/printable-weekly-calendar.html).
+The free PDF fits on one page. It covers the dated CBS airings on Jan. 14, Jan. 21 and Jan. 28, with a box to mark each one watched. The Jan. 28 row printed is Elsbeth; write the Georgie & Mandy listing for that night, and later ones, on the blank lines. Circle the three Thursdays on a [January 2027 printable calendar](/january-calendars.html), or block the 8 p.m. half hour on a [printable weekly calendar](/printable-weekly-calendar.html).
