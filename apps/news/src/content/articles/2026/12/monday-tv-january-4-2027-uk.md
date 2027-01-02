@@ -51,7 +51,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [taskmaster-new-years-treat-2027-channel-4, sunday-tv-january-3-2027-uk, tuesday-tv-january-5-2027-uk]
+related: [silent-witness-series-30-bbc-one-january-4-2027, sunday-tv-january-3-2027-uk, tuesday-tv-january-5-2027-uk]
 assets:
   overlay: true
   kicker: "TV guide, Mon., Jan. 4, 2027"

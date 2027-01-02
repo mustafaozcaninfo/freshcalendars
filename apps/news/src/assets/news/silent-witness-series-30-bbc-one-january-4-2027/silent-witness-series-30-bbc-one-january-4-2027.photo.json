@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:d53c9581-1507-4363-9933-7984438b6b64",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Consolidated Forensic Laboratory - Washington DC (53840040551)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=150237869",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/2/20/Consolidated_Forensic_Laboratory_-_Washington_DC_%2853840040551%29.jpg",
+  "width": 4512,
+  "height": 3384,
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/d53c9581-1507-4363-9933-7984438b6b64/thumb/",
+  "author": "ajay_suresh",
+  "authorUrl": "https://www.flickr.com/people/83136374@N05",
+  "ok": true,
+  "slug": "silent-witness-series-30-bbc-one-january-4-2027",
+  "fetchedAt": "2027-01-02T07:12:13.812Z",
+  "original": "4512×3384",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: ajay_suresh / wikimedia, cropped, edited",
+  "overlay": true
+}
