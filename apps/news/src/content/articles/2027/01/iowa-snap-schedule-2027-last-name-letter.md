@@ -46,7 +46,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [indiana-snap-schedule-2027-last-name-letter, foodshare-schedule-2027-wisconsin-ssn-eighth-digit, snap-payment-schedule-january-2027-deposit-dates-by-state]
+related: [indiana-snap-schedule-2027-last-name-letter, hawaii-snap-schedule-2027-last-name-letter, snap-payment-schedule-january-2027-deposit-dates-by-state]
 assets:
   overlay: false
   kicker: "Iowa SNAP 2027"

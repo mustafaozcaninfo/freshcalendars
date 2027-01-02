@@ -52,7 +52,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [tennessee-snap-schedule-2027-ssn-last-two-digits, minnesota-snap-schedule-2027-case-number-last-digit, snap-payment-schedule-january-2027-deposit-dates-by-state]
+related: [tennessee-snap-schedule-2027-ssn-last-two-digits, idaho-snap-schedule-2027-birth-year-digit, snap-payment-schedule-january-2027-deposit-dates-by-state]
 assets:
   overlay: false
   kicker: "Nevada SNAP 2027"
