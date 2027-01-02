@@ -180,7 +180,7 @@ draft: false
 | Wed., Jan. 6 | 10 p.m. | The Rookie: North | ABC | New |
 | Thu., Jan. 7 | 8 p.m. | [Extracted](/news/extracted-season-3-premiere-january-7-8pm-et-fox/) | Fox | Returning |
 | Thu., Jan. 7 | 8 p.m. | [9-1-1](/news/9-1-1-return-date-january-7-2027-abc/) | ABC | Returning |
-| Thu., Jan. 7 | 9 p.m. | 9-1-1: Nashville | ABC | Returning |
+| Thu., Jan. 7 | 9 p.m. | [9-1-1: Nashville](/news/9-1-1-nashville-return-date-january-7-2027-abc/) | ABC | Returning |
 | Thu., Jan. 7 | 9 p.m. | The Pitt | HBO Max | Returning |
 | Thu., Jan. 7 | 10 p.m. | [Grey's Anatomy](/news/greys-anatomy-return-date-january-7-2027-abc/) | ABC | Returning |
 | Fri., Jan. 8 | 8 p.m. | [Sheriff Country](/news/sheriff-country-return-date-january-8-2027-cbs/) | CBS | Returning |
@@ -189,7 +189,7 @@ draft: false
 | Tue., Jan. 12 | 9 p.m. | NCIS: New York | CBS | Returning |
 | Tue., Jan. 12 | 10 p.m. | NCIS: Origins | CBS | Returning |
 | Wed., Jan. 13 | 8:31 p.m. | [Abbott Elementary](/news/abbott-elementary-return-date-january-13-2027-abc/) | ABC | Returning |
-| Thu., Jan. 14 | 8 p.m. | Georgie & Mandy's First Marriage | CBS | Returning |
+| Thu., Jan. 14 | 8 p.m. | [Georgie & Mandy's First Marriage](/news/georgie-mandys-first-marriage-return-date-january-14-2027-cbs/) | CBS | Returning |
 | Fri., Jan. 15 | 10 p.m. | Boston Blue | CBS | Returning |
 | Thu., Jan. 21 | 10 p.m. | Matlock | CBS | Returning |
 | Fri., Jan. 22 | Time not posted | Penn & Teller: Fool Us | The CW | Returning |
