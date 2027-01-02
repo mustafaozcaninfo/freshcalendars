@@ -62,7 +62,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [when-do-2026-election-winners-take-office-congress-governors, governor-inaugurations-january-2027-connecticut-georgia-texas-dates, connecticut-governor-inauguration-january-6-2027-time]
+related: [south-carolina-governor-inauguration-january-13-2027, governor-inaugurations-january-2027-connecticut-georgia-texas-dates, connecticut-governor-inauguration-january-6-2027-time]
 assets:
   overlay: true
   kicker: "Vermont inauguration, Jan. 7, 2027"

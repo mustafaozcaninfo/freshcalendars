@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:e771c569-d4d5-497f-aa07-49d62f8642be",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "State Farm (Phillips) Arena, Atlanta, GA (47421278112)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=77956899",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/b/bb/State_Farm_%28Phillips%29_Arena%2C_Atlanta%2C_GA_%2847421278112%29.jpg",
+  "width": 3674,
+  "height": 2754,
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "thumb": "https://api.openverse.org/v1/images/e771c569-d4d5-497f-aa07-49d62f8642be/thumb/",
+  "author": "Warren LeMay from Cincinnati, OH, United States",
+  "authorUrl": "https://www.flickr.com/people/59081381@N03",
+  "ok": true,
+  "slug": "georgia-governor-inauguration-january-12-2027-time",
+  "fetchedAt": "2027-01-02T18:01:45.020Z",
+  "original": "3674×2754",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Warren LeMay from Cincinnati, OH, United States / wikimedia, cropped, edited",
+  "overlay": true
+}
