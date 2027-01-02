@@ -3361,8 +3361,8 @@
   "published_at": "2026-11-23T12:45:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-24",
-  "refresh_by": "2027-01-21",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "201": 29.95,
    "205": 9.99,
@@ -5218,8 +5218,8 @@
   "image": "https://images.pexels.com/photos/5706225/pexels-photo-5706225.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-11-30T17:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "135": 24.95,
    "432": 14.95,
@@ -5952,8 +5952,11 @@
   "image": "https://images.pexels.com/photos/5124879/pexels-photo-5124879.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "published_at": "2026-12-03T12:00:00.000000Z",
   "enabled": true,
-  "price_checked": "2026-11-11",
-  "refresh_by": null
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
+  "prices": {
+   "470": 7.99
+  }
  },
  {
   "slug": "small-business-budget-planners",
@@ -8778,8 +8781,8 @@
   "published_at": "2026-11-21T10:53:55.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "5319": 9.99,
    "5323": 14.99,
@@ -8815,7 +8818,7 @@
   ],
   "h2": [
    "How we chose these USB alarm clocks",
-   "Every USB alarm clock we compared, cheapest first",
+   "Every USB alarm clock we compared, one by one",
    "Which of these alarm clocks include a wall power adapter?",
    "Can the USB port on these clocks fast-charge a phone?",
    "Do any of these alarm clocks offer USB-C or wireless charging?",
@@ -8830,11 +8833,11 @@
   "published_at": "2026-11-21T10:54:28.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "5234": 20.99,
-   "5258": 28.99,
+   "5234": 19.94,
+   "5258": 23.99,
    "5273": 19.99,
    "5489": 25.99,
    "5491": 24.99,
@@ -9397,8 +9400,8 @@
   "published_at": "2026-11-21T21:06:41.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "5272": 24.99,
    "5289": 29.99,
@@ -9469,23 +9472,28 @@
   "cluster": "time-timer-alternatives",
   "products": [
    5156,
-   5160,
    5162,
-   5197,
-   5213,
    5470,
+   5471,
    5516,
-   5533
+   5545,
+   9683,
+   9693,
+   9716,
+   9717
   ],
   "h2": [
-   "How we picked these Time Timer alternatives",
-   "What the Time Timer MOD lists, and what buyers replace",
-   "A mechanical Time Timer alternative with no batteries",
-   "Light-cue Time Timer alternatives",
-   "Digital and rechargeable Time Timer alternatives",
-   "Which Time Timer alternative is silent?",
-   "Do these Time Timer alternatives need batteries?",
-   "What countdown range do Time Timer alternatives cover?"
+   "How these visual timers were chosen and read",
+   "Disk, dots and lights: the side-by-side specs",
+   "What each timer costs next to the Home MOD",
+   "The two Time Timer references",
+   "Six dial timers to use in place of it",
+   "One screen and one set of lights",
+   "When is the original Time Timer still the better buy?",
+   "Which of these timers can end without a loud sound?",
+   "Do Time Timer alternatives need batteries?",
+   "Which one sticks to a fridge or whiteboard?",
+   "Can any of them count longer than an hour?"
   ],
   "related": [
    "visual-timers-for-kids",
@@ -9495,17 +9503,19 @@
   "published_at": "2026-11-21T21:07:40.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-26",
-  "refresh_by": "2027-01-22",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "5156": 15.99,
-   "5160": 29.99,
+   "5156": 22.99,
    "5162": 19.99,
-   "5197": 30.99,
-   "5213": 24.95,
    "5470": 27.99,
+   "5471": 14.99,
    "5516": 41.95,
-   "5533": 29.3
+   "5545": 15.99,
+   "9683": 19.95,
+   "9693": 19.99,
+   "9716": 15.19,
+   "9717": 19.99
   }
  },
  {
@@ -12746,9 +12756,9 @@
    9679,
    9979,
    9981,
-   10346,
    10351,
    10352,
+   10363,
    11372,
    15293
   ],
@@ -12764,7 +12774,7 @@
    "Westsee 15.6 inch with a stand and a wall-mount kit",
    "Bulldex 21.5 inch with 1080P anti-glare and 32GB",
    "MJLQN 15.6 inch with voice input and a wood-grain finish",
-   "Ankra 21.5 inch in walnut, for up to 20 family members",
+   "YosaToo 21.5 inch with a 1920 x 1080 screen and six sync services",
    "The 21.5 inch model with 32GB and AI import",
    "The 21.5 inch smart calendar with weather and a meal plan",
    "Winnovo 15.6 inch with a light wood frame and 32GB",
@@ -12779,17 +12789,17 @@
   "published_at": "2026-12-09T09:29:38.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-31",
+  "price_checked": "2027-01-02",
   "refresh_by": "2027-01-30",
   "prices": {
    "5101": 149.99,
    "5103": 159.99,
-   "9679": 179.0,
+   "9679": 189.0,
    "9979": 189.69,
    "9981": 169.0,
-   "10346": 179.99,
    "10351": 199.99,
    "10352": 188.0,
+   "10363": 161.99,
    "11372": 159.99,
    "15293": 199.99
   }
@@ -13133,9 +13143,9 @@
    6070,
    9977,
    9979,
-   10346,
    10351,
    10352,
+   10363,
    11384,
    11390,
    15293
@@ -13143,7 +13153,7 @@
   "h2": [
    "Which 21 inch digital calendar should you pick?",
    "How did we find the screens in this band?",
-   "What does each of the nine cost on Dec. 31, 2026?",
+   "What does each of the nine cost on Jan. 2, 2027?",
    "Which listings state a subscription and which stay silent?",
    "Which calendars will these screens sync with?",
    "Do 21.5 inch digital calendars have the same screen quality?",
@@ -13160,15 +13170,15 @@
   "published_at": "2026-12-10T09:33:45.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-31",
+  "price_checked": "2027-01-02",
   "refresh_by": "2027-01-30",
   "prices": {
    "6070": 199.99,
    "9977": 199.99,
    "9979": 189.69,
-   "10346": 179.99,
    "10351": 199.99,
    "10352": 188.0,
+   "10363": 161.99,
    "11384": 199.99,
    "11390": 199.95,
    "15293": 199.99
@@ -14184,21 +14194,21 @@
  {
   "slug": "15-inch-digital-calendars-under-100",
   "id": 295,
-  "title": "15 Inch Digital Calendars Under $100: Five at 5.32 to 6.41 per Inch",
+  "title": "15 Inch Digital Calendars Under $100: Five at 6.09 to 6.41 per Inch",
   "type": "price",
   "primary_query": "15 inch digital calendar under 100",
   "cluster": "digital-calendar-15-inch-under-100",
   "products": [
    5095,
-   5111,
+   9990,
    10075,
    10350,
-   15291
+   15224
   ],
   "h2": [
    "How we chose calendars under the cap",
    "Is there a 15 inch digital calendar under $100 in the shop?",
-   "Why do four of these calendars cost the same?",
+   "Why do three of these calendars cost the same?",
    "What does a list price say about a calendar under $100?",
    "Is 15.6 inches big enough next to a 10 inch calendar?",
    "Which of these calendars sync with Google, iCloud and Outlook?",
@@ -14214,14 +14224,14 @@
   "published_at": "2026-12-13T16:07:43.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-28",
-  "refresh_by": "2027-01-24",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "5095": 99.99,
-   "5111": 99.99,
+   "9990": 94.99,
    "10075": 99.99,
    "10350": 99.99,
-   "15291": 82.99
+   "15224": 99.0
   }
  },
  {
@@ -17118,6 +17128,122 @@
    "14891": 14.7,
    "15113": 17.99,
    "15265": 22.99
+  }
+ },
+ {
+  "slug": "smythson-diary-alternatives",
+  "id": 350,
+  "title": "Smythson Diary Alternatives: 9 Gilt-Edged 2027 Planners by Size",
+  "type": "alternatives",
+  "primary_query": "smythson diary alternatives",
+  "cluster": "smythson-diary",
+  "products": [
+   281,
+   3202,
+   14064,
+   14077,
+   14768,
+   14784,
+   15052,
+   15244,
+   15254,
+   15297
+  ],
+  "h2": [
+   "What Smythson lists, and how we matched it",
+   "Leather, edges and size, trait by trait",
+   "Prices for the ten picks and Smythson's own books",
+   "Picks for the Wafer and Memoranda sizes",
+   "Closest to the Panama pocket journal",
+   "Stand-ins for the Soho weekly journal",
+   "Daily pages and desk sizes",
+   "Is there a Smythson diary dupe with the pale blue paper?",
+   "Which of these diaries are real leather?",
+   "When is Smythson still the better buy?",
+   "Which Smythson alternative fits a pocket?",
+   "Can you get week dates or a spare calendar free?"
+  ],
+  "related": [
+   "moleskine-pocket-planner-alternatives",
+   "papier-planner-alternatives"
+  ],
+  "image": "https://images.pexels.com/photos/8251058/pexels-photo-8251058.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2027-01-02T09:24:14.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
+  "prices": {
+   "281": 40.99,
+   "3202": 40.21,
+   "14064": 30.0,
+   "14077": 42.0,
+   "14768": 49.98,
+   "14784": 17.99,
+   "15052": 14.99,
+   "15244": 18.96,
+   "15254": 19.48,
+   "15297": 44.0
+  }
+ },
+ {
+  "slug": "best-gardening-calendars-2027",
+  "id": 351,
+  "title": "Gardening Calendar 2027: 12 Compared by What Each Prints",
+  "type": "best",
+  "primary_query": "gardening calendar 2027",
+  "cluster": "gardening-calendars-2027",
+  "products": [
+   11687,
+   11691,
+   11694,
+   11697,
+   11698,
+   11699,
+   11701,
+   11703,
+   11705,
+   11706,
+   11707,
+   15272
+  ],
+  "h2": [
+   "What we read, and how we sorted these 12",
+   "What each calendar prints for a gardener",
+   "Prices and cost per month",
+   "Calendars that print gardening information",
+   "Wall calendars where the garden is the picture",
+   "Seed paper calendars you can plant",
+   "Which 2027 gardening calendar lists planting dates?",
+   "Which of these show moon phases?",
+   "What is a plantable seed paper calendar?",
+   "Is a garden photo calendar useful for planning a garden?",
+   "What size should a garden wall calendar be?"
+  ],
+  "related": [
+   "best-wall-calendars",
+   "tear-off-desk-calendars",
+   "family-wall-calendars"
+  ],
+  "image": "https://images.pexels.com/photos/7728371/pexels-photo-7728371.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "published_at": "2027-01-02T09:24:36.000000Z",
+  "enabled": true,
+  "pillar": false,
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
+  "prices": {
+   "11687": 18.99,
+   "11691": 16.99,
+   "11694": 14.4,
+   "11697": 8.99,
+   "11698": 8.99,
+   "11699": 12.99,
+   "11701": 16.99,
+   "11703": 17.99,
+   "11705": 6.49,
+   "11706": 13.99,
+   "11707": 11.99,
+   "15272": 17.99
   }
  }
 ]
