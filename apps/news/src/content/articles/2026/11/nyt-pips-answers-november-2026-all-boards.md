@@ -37,7 +37,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [nyt-strands-answers-november-2026-all-spangrams, wordle-answers-november-2026-all-words]
+related: [nyt-pips-answers-december-2026-all-boards, nyt-strands-answers-november-2026-all-spangrams, wordle-answers-november-2026-all-words]
 draft: false
 downloads:
   - group: "NYT Pips Answers printables"
