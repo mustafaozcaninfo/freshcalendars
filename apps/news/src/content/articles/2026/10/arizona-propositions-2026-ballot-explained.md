@@ -73,7 +73,6 @@ downloads:
     png: "/news/downloads/election-2026/arizona-ballot-checklist-2026.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **Arizona voters decided eight statewide propositions on Tuesday, Nov. 3, 2026, all sent to the ballot by the Legislature. In unofficial results, five passed and three failed.** Three were constitutional amendments and five were statutes. No citizen initiative qualified this year, and courts struck two other legislative referrals over the summer, according to the Secretary of State's final ballot language and reporting by Axios Phoenix.

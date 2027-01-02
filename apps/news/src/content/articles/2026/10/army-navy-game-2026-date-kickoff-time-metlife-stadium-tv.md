@@ -116,7 +116,6 @@ downloads:
     png: "/news/downloads/army-navy-2026/army-navy-2026-countdown.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **The 127th Army-Navy Game is set for this Saturday, Dec. 12, 2026, at 3 p.m. Eastern Time (ET) on CBS at MetLife Stadium in East Rutherford, New Jersey, according to Army West Point Athletics.** The department lists the game, presented by United Services Automobile Association (USAA), in its May 27, 2026 kickoff and television announcement. Below: the time in each zone, including overseas bases, and what the sources leave open.

@@ -137,7 +137,6 @@ downloads:
     png: "/news/downloads/hollywood-christmas-parade-2026/hollywood-christmas-parade-2026-plan.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **The CW airs the 94th Hollywood Christmas Parade on Friday, Dec. 18, 2026, from 8:00 to 10:00 p.m. ET/PT, with an encore on Thursday, Dec. 24, from 8:00 to 10:00 p.m. ET/PT, according to The CW's Oct. 27 release.** The organizer's "TV and Air Dates" page lists the same two airings (read Dec. 13). The parade itself was held on Sunday, Nov. 29, in Hollywood, Xinhua reported. The organizer's pages showed no 2026 start time; MyNewsLA and the Beverly Press both reported a 6 p.m. start, with pre-parade entertainment at 5:30 p.m. Below: the TV dates, the route, the Nov. 27-30 closure table as a record, the order of events, the guest list and the 2025 comparison. A one-page plan is at the end.

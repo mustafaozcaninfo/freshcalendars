@@ -137,7 +137,6 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [fcs-playoffs-2026-bracket-schedule-dates-championship-nashville, college-football-bowl-schedule-2026-27-dates-times-tv-cfp, celebration-bowl-2026-december-12-time-tv-meac-swac]
 draft: false
-noindex: true
 ---
 
 **No. 4 Montana Tech and No. 7 Indiana Wesleyan meet in the 71st NAIA Football National Championship Game on Saturday, Dec. 19, 2026, at Crowley Independent School District (ISD) Multipurpose Stadium in Fort Worth, Texas, according to the National Association of Intercollegiate Athletics (NAIA); kickoff is slated for noon Central Time (CT).** That is 1 p.m. Eastern Time (ET), 11 a.m. Mountain Time and 10 a.m. Pacific Time. Pregame starts at 10 a.m. CT.

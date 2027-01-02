@@ -68,7 +68,6 @@ internalLinks:
     label: "When does daylight saving time end"
 related: [halloween-2026-saturday-sunset-trick-or-treat-times, day-of-the-dead-2026-dia-de-los-muertos-dates]
 draft: false
-noindex: true
 ---
 
 **Halloween 2026 was Saturday, Oct. 31, and the four published schedules we checked started trick-or-treating between 5 p.m. and 6 p.m.** There is no single nationwide start time. Each city or town sets its own hours, and the schedules we checked on Oct. 22, 2026, ran from about 5 p.m. to 8 p.m. Halloween 2027 falls on Sunday, Oct. 31, according to The Old Farmer's Almanac; confirm hours with your local government.

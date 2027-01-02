@@ -112,7 +112,6 @@ assets:
     note: "Source: The Royal Agricultural Winter Fair (royalfair.org) and its 2026 fair program; Exhibition Place. Butter sculpting shows are at 11 a.m., 1 p.m. and 3 p.m. daily unless noted."
     description: "A one-page daily schedule of Royal Agricultural Winter Fair 2026 hours, Royal Horse Show times and butter sculpting shows, Nov. 6 to 15."
     alt: "Printable daily schedule for the Royal Agricultural Winter Fair 2026 with fair hours and Royal Horse Show times."
-noindex: true
 ---
 
 **The Royal Agricultural Winter Fair runs from Friday, Nov. 6, to Sunday, Nov. 15, 2026, at Toronto's Exhibition Place**, according to the fair's website, royalfair.org, and Exhibition Place. The fair says it is in its 104th year. A day-by-day table and a one-page printable are below.

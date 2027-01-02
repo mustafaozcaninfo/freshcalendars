@@ -93,7 +93,6 @@ downloads:
     png: "/news/downloads/christmas-card-list-2026/christmas-card-list-address-tracker-2026.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **The United States Postal Service (USPS) recommends mailing Christmas cards by Thursday, Dec. 17, 2026 with First-Class Mail in the lower 48 states, and by Wednesday, Dec. 9 for international and military mail, for delivery before Dec. 25.** Our free printable Christmas card list puts a name and address tracker with sent and received boxes under a mail-by strip of those dates, plus the Canada Post and Royal Mail dates. The dates come from the USPS 2026 Holiday Shipping Deadlines page, read Nov. 4, 2026.

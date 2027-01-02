@@ -157,7 +157,6 @@ downloads:
     png: "/news/downloads/high-school-football-state-championships-2026/high-school-football-state-finals-2026-by-state.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **The University Interscholastic League (UIL) plays the Texas high school football state championships Wednesday to Saturday, Dec. 16-19, 2026, at AT&T Stadium in Arlington, and the Georgia High School Association (GHSA) plays Tuesday and Wednesday, Dec. 15-16, at Mercedes-Benz Stadium.** Michigan's 8-player final on Saturday, Nov. 21 opened the title weekends among the states below, each read on its own association's page on Nov. 6 and rechecked Nov. 14, Nov. 30 and Dec. 15. Below: a state-by-state table, the weekends in order and the states that had not posted a date.

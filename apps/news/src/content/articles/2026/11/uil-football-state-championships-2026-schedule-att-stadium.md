@@ -103,7 +103,6 @@ downloads:
     png: "/news/downloads/uil-football-state-championships-2026/uil-football-state-championships-2026-game-schedule.png"
     pages: 2
 draft: false
-noindex: true
 ---
 
 **The University Interscholastic League (UIL) schedules its 12 Texas high school football state championship games for Wednesday to Saturday, Dec. 16-19, 2026, at AT&T Stadium in Arlington, three games a day, according to its state championships page.** Classes 1A to 6A are covered, and all 12 matchups are now listed. Strawn, Gordon and Windthorst won Wednesday's three finals. The table gives each game with its time in Central Time (CT) and Eastern Time (ET), the teams with their records, scores for played games and last season's champion in each division.

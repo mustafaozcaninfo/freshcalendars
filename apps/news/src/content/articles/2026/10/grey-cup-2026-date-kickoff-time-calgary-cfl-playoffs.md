@@ -119,7 +119,6 @@ downloads:
     png: "/news/downloads/grey-cup-2026/cfl-playoffs-grey-cup-2026-timeline-a4.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 <p class="callout">Montreal and Edmonton meet in the 113th Grey Cup on Sunday, Nov. 15, at 6 p.m. ET, the CFL said on Nov. 7. Riley Green performs at halftime and Sarah McLachlan sings the national anthem.</p>

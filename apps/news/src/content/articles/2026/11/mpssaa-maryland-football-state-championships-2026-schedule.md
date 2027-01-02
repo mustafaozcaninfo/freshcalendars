@@ -101,7 +101,6 @@ downloads:
     png: "/news/downloads/mpssaa-football-finals-2026/mpssaa-football-state-finals-2026-watch-guide.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **The Maryland Public Secondary Schools Athletic Association (MPSSAA) plays six football state finals from Thursday, Dec. 3, to Saturday, Dec. 5, 2026, at Navy-Marine Corps Memorial Stadium in Annapolis, starting with Class 4A/3A Old Mill vs. Mergenthaler Vo-Tech on Thursday at 7 p.m. ET.** MPSSAA's finals page lists every game. Twelve teams across six classifications play their last game of the season, MPSSAA said on Nov. 27, 2026. Saturday's Class 1A final pairs Fort Hill with The Seed School of Maryland. The table adds the 2025 champion of each class.

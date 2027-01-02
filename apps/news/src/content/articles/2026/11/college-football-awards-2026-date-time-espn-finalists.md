@@ -90,7 +90,6 @@ downloads:
     pdf: "/news/downloads/college-football-awards-2026/college-football-awards-2026-week-watch-guide.pdf"
     png: "/news/downloads/college-football-awards-2026/college-football-awards-2026-week-watch-guide.png"
     pages: 1
-noindex: true
 ---
 
 The 36th College Football Awards show airs Friday, Dec. 11, 2026, from 7 to 9 p.m. ET on ESPN, the network said in its Nov. 24 press release. The National College Football Awards Association (NCFAA) named three finalists for each of nine awards, and the full list is in the table below with a free watch-week printable.
