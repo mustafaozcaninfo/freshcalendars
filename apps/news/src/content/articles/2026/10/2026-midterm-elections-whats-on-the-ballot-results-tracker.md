@@ -63,7 +63,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [what-time-do-polls-close-election-day-2026, mail-ballot-deadlines-2026-by-state]
+related: [what-time-do-polls-close-election-day-2026, mail-ballot-deadlines-2026-by-state, what-is-a-midterm-election-2026-what-the-nov-3-vote-decides]
 downloads:
   - group: "Election 2026 printables"
     title: "Election Night Tracker 2026"
