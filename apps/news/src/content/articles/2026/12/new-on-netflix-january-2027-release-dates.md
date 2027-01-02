@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [3-body-problem-season-2-netflix-january-14-2027, grown-ups-netflix-release-date-january-14-2027, poser-netflix-release-date-january-7-2027]
+related: [3-body-problem-season-2-netflix-january-14-2027, grown-ups-netflix-release-date-january-14-2027, gypsy-rose-life-after-lock-up-netflix-january-15-2027]
 draft: false
 ---
 
@@ -99,13 +99,13 @@ Two other series arrive with two seasons at once: Gypsy Rose: Life After Lock Up
 | Tue., Jan. 5 | The Proof Is Out There S2 | None |
 | Wed., Jan. 6 | The Body at the Mansion; Look Who's Talking | Bride of the Barrier Master; Faceless; Just the Two of Us; Tainted |
 | Thu., Jan. 7 | Poser | Pan's Labyrinth |
-| Fri., Jan. 8 | Dad's House; Ink | None |
+| Fri., Jan. 8 | [Dad's House](/news/dads-house-netflix-january-8-2027/); Ink | None |
 | Sat., Jan. 9 | None | NFL Week 18 game (live) |
 | Sun., Jan. 10 | Just My Luck | None |
 | Tue., Jan. 12 | Jon Rudnitsky: Special Boy | None |
 | Wed., Jan. 13 | Mat Franco: Magic Reinvented | None |
 | Thu., Jan. 14 | 3 Body Problem S2; Cold Case Files S4; Grown Ups | Strings That Bind |
-| Fri., Jan. 15 | Gypsy Rose: Life After Lock Up S1-2; The Take | None |
+| Fri., Jan. 15 | [Gypsy Rose: Life After Lock Up](/news/gypsy-rose-life-after-lock-up-netflix-january-15-2027/) S1-2; The Take | None |
 | Mon., Jan. 18 | Elsbeth S1-2 | Sakamoto Days S2 |
 | Tue., Jan. 19 | Blue Eye Samurai S2 | None |
 | Wed., Jan. 20 | Arctic | The Stranger in My Bed |

@@ -1,6 +1,6 @@
 # Microsoft Clarity (generated, do not edit)
 
-Read 2027-01-01T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC). Sessions are Clarity's; bot sessions are counted apart. Heatmaps and recordings are in the Clarity dashboard. Source: `scripts/news-clarity.mjs`, daily.
+Read 2027-01-02T09:16 UTC from the Clarity Data Export API, last 24 hours (UTC). Sessions are Clarity's; bot sessions are counted apart. Heatmaps and recordings are in the Clarity dashboard. Source: `scripts/news-clarity.mjs`, daily.
 
 ## By page
 
@@ -8,271 +8,271 @@ Read 2027-01-01T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/new-years-eve-tv-2026-specials-schedule/ | 343 | 6.12 | 93.88 | 21 | 27 |
-| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 120 | 15.83 | 84.17 | 19 | 29 |
-| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 95 | 10.53 | 89.47 | 10 | 12 |
-| /news/is-post-office-open-new-years-eve-2026-new-years-day-2027-mail/ | 85 | 2.35 | 97.65 | 2 | 2 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 68 | 4.41 | 95.59 | 3 | 3 |
-| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 63 | 6.35 | 93.65 | 4 | 5 |
-| / | 56 | 1.79 | 98.21 | 1 | 2 |
-| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 55 | 0 | 100 | 0 | 0 |
-| /news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/ | 54 | 11.11 | 88.89 | 6 | 8 |
-| /news/walmart-canada-new-years-day-2027-hours/ | 54 | 1.85 | 98.15 | 1 | 1 |
-| /january-calendars.html | 50 | 8 | 92 | 4 | 4 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/?utm_source=chatgpt.com | 39 | 5.13 | 94.87 | 2 | 2 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 34 | 8.82 | 91.18 | 3 | 5 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/ | 33 | 12.12 | 87.88 | 4 | 6 |
-| /news/new-years-eve-trivia-questions-answers-printable-2026/ | 32 | 9.38 | 90.62 | 3 | 4 |
-| /news/sports-on-tv-today-january-1-2027/ | 28 | 7.14 | 92.86 | 2 | 2 |
-| /news/2026-year-in-review-worksheet-printable/ | 27 | 3.70 | 96.30 | 1 | 1 |
-| /news/first-day-hikes-2027-state-parks/ | 27 | 7.41 | 92.59 | 2 | 2 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 25 | 4 | 96 | 1 | 1 |
-| /news/new-year-honours-list-2027-published-30-december/ | 25 | 4 | 96 | 1 | 1 |
-| /news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/ | 24 | 4.17 | 95.83 | 1 | 1 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 24 | 4.17 | 95.83 | 1 | 1 |
-| /news/whats-open-new-years-eve-new-years-day-2027/ | 22 | 9.09 | 90.91 | 2 | 2 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 21 | 4.76 | 95.24 | 1 | 1 |
-| /news/nyt-pips-hints-answers-january-1-2027/ | 21 | 0 | 100 | 0 | 0 |
+| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 84 | 1.19 | 98.81 | 1 | 1 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 67 | 14.93 | 85.07 | 12 | 17 |
+| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 66 | 4.55 | 95.45 | 3 | 3 |
+| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 60 | 1.67 | 98.33 | 1 | 1 |
+| /january-calendars.html | 51 | 3.92 | 96.08 | 2 | 3 |
+| / | 48 | 2.08 | 97.92 | 1 | 1 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 43 | 9.30 | 90.70 | 4 | 6 |
+| /news/nyt-connections-hints-answers-january-2-2027-1301/ | 43 | 4.65 | 95.35 | 2 | 2 |
+| /news/nfl-saturday-games-january-2-2027-times-tv/ | 38 | 2.63 | 97.37 | 1 | 1 |
+| /news/is-sams-club-open-new-years-day-2027-new-years-eve-hours/ | 33 | 0 | 100 | 0 | 0 |
+| /news/when-to-take-down-christmas-decorations-2027-twelfth-night/ | 32 | 6.25 | 93.75 | 2 | 2 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#google_vignette | 29 | 20.69 | 79.31 | 6 | 6 |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 27 | 0 | 100 | 0 | 0 |
+| /news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/ | 27 | 11.11 | 88.89 | 3 | 3 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 25 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-january-1-2027/ | 22 | 0 | 100 | 0 | 0 |
+| /news/vienna-new-years-concert-2027-pbs-time-how-to-watch/ | 21 | 4.76 | 95.24 | 1 | 1 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 18 | 5.56 | 94.44 | 1 | 1 |
+| /news/nyt-midi-crossword-answers-january-1-2027/ | 17 | 5.88 | 94.12 | 1 | 1 |
+| /news/ | 15 | 0 | 100 | 0 | 0 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 15 | 6.67 | 93.33 | 1 | 2 |
+| /news/new-mexico-haaland-swearing-in-january-1-2027-santa-fe-time/ | 14 | 21.43 | 78.57 | 3 | 5 |
+| /news/halfords-new-year-opening-hours-2027/ | 14 | 7.14 | 92.86 | 1 | 2 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 14 | 14.29 | 85.71 | 2 | 2 |
+| /january-calendars.html?year=2027&style=scenic&paper=letter&start=sunday | 12 | 8.33 | 91.67 | 1 | 1 |
 
 #### ExcessiveScroll
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/new-years-eve-tv-2026-specials-schedule/ | 343 | 0 | 100 | 0 | 0 |
-| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 120 | 0 | 100 | 0 | 0 |
-| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 95 | 0 | 100 | 0 | 0 |
-| /news/is-post-office-open-new-years-eve-2026-new-years-day-2027-mail/ | 85 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 68 | 0 | 100 | 0 | 0 |
-| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 63 | 0 | 100 | 0 | 0 |
-| / | 56 | 0 | 100 | 0 | 0 |
-| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 55 | 0 | 100 | 0 | 0 |
-| /news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/ | 54 | 0 | 100 | 0 | 0 |
-| /news/walmart-canada-new-years-day-2027-hours/ | 54 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 50 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/?utm_source=chatgpt.com | 39 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 34 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/ | 33 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-trivia-questions-answers-printable-2026/ | 32 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-january-1-2027/ | 28 | 0 | 100 | 0 | 0 |
-| /news/2026-year-in-review-worksheet-printable/ | 27 | 0 | 100 | 0 | 0 |
-| /news/first-day-hikes-2027-state-parks/ | 27 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 25 | 0 | 100 | 0 | 0 |
-| /news/new-year-honours-list-2027-published-30-december/ | 25 | 0 | 100 | 0 | 0 |
-| /news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/ | 24 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 24 | 0 | 100 | 0 | 0 |
-| /news/whats-open-new-years-eve-new-years-day-2027/ | 22 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 21 | 0 | 100 | 0 | 0 |
-| /news/nyt-pips-hints-answers-january-1-2027/ | 21 | 0 | 100 | 0 | 0 |
+| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 84 | 0 | 100 | 0 | 0 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 67 | 0 | 100 | 0 | 0 |
+| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 66 | 0 | 100 | 0 | 0 |
+| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 60 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 51 | 0 | 100 | 0 | 0 |
+| / | 48 | 0 | 100 | 0 | 0 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 43 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-january-2-2027-1301/ | 43 | 0 | 100 | 0 | 0 |
+| /news/nfl-saturday-games-january-2-2027-times-tv/ | 38 | 0 | 100 | 0 | 0 |
+| /news/is-sams-club-open-new-years-day-2027-new-years-eve-hours/ | 33 | 0 | 100 | 0 | 0 |
+| /news/when-to-take-down-christmas-decorations-2027-twelfth-night/ | 32 | 0 | 100 | 0 | 0 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#google_vignette | 29 | 0 | 100 | 0 | 0 |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 27 | 0 | 100 | 0 | 0 |
+| /news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/ | 27 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 25 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-january-1-2027/ | 22 | 0 | 100 | 0 | 0 |
+| /news/vienna-new-years-concert-2027-pbs-time-how-to-watch/ | 21 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 18 | 0 | 100 | 0 | 0 |
+| /news/nyt-midi-crossword-answers-january-1-2027/ | 17 | 0 | 100 | 0 | 0 |
+| /news/ | 15 | 0 | 100 | 0 | 0 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 15 | 0 | 100 | 0 | 0 |
+| /news/new-mexico-haaland-swearing-in-january-1-2027-santa-fe-time/ | 14 | 0 | 100 | 0 | 0 |
+| /news/halfords-new-year-opening-hours-2027/ | 14 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 14 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=scenic&paper=letter&start=sunday | 12 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/new-years-eve-tv-2026-specials-schedule/ | 343 | 0 | 100 | 0 | 0 |
-| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 120 | 0 | 100 | 0 | 0 |
-| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 95 | 0 | 100 | 0 | 0 |
-| /news/is-post-office-open-new-years-eve-2026-new-years-day-2027-mail/ | 85 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 68 | 0 | 100 | 0 | 0 |
-| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 63 | 0 | 100 | 0 | 0 |
-| / | 56 | 0 | 100 | 0 | 0 |
-| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 55 | 0 | 100 | 0 | 0 |
-| /news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/ | 54 | 0 | 100 | 0 | 0 |
-| /news/walmart-canada-new-years-day-2027-hours/ | 54 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 50 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/?utm_source=chatgpt.com | 39 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 34 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/ | 33 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-trivia-questions-answers-printable-2026/ | 32 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-january-1-2027/ | 28 | 0 | 100 | 0 | 0 |
-| /news/2026-year-in-review-worksheet-printable/ | 27 | 0 | 100 | 0 | 0 |
-| /news/first-day-hikes-2027-state-parks/ | 27 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 25 | 0 | 100 | 0 | 0 |
-| /news/new-year-honours-list-2027-published-30-december/ | 25 | 0 | 100 | 0 | 0 |
-| /news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/ | 24 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 24 | 0 | 100 | 0 | 0 |
-| /news/whats-open-new-years-eve-new-years-day-2027/ | 22 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 21 | 0 | 100 | 0 | 0 |
-| /news/nyt-pips-hints-answers-january-1-2027/ | 21 | 0 | 100 | 0 | 0 |
+| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 84 | 0 | 100 | 0 | 0 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 67 | 0 | 100 | 0 | 0 |
+| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 66 | 0 | 100 | 0 | 0 |
+| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 60 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 51 | 0 | 100 | 0 | 0 |
+| / | 48 | 0 | 100 | 0 | 0 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 43 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-january-2-2027-1301/ | 43 | 0 | 100 | 0 | 0 |
+| /news/nfl-saturday-games-january-2-2027-times-tv/ | 38 | 0 | 100 | 0 | 0 |
+| /news/is-sams-club-open-new-years-day-2027-new-years-eve-hours/ | 33 | 0 | 100 | 0 | 0 |
+| /news/when-to-take-down-christmas-decorations-2027-twelfth-night/ | 32 | 0 | 100 | 0 | 0 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#google_vignette | 29 | 0 | 100 | 0 | 0 |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 27 | 0 | 100 | 0 | 0 |
+| /news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/ | 27 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 25 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-january-1-2027/ | 22 | 0 | 100 | 0 | 0 |
+| /news/vienna-new-years-concert-2027-pbs-time-how-to-watch/ | 21 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 18 | 0 | 100 | 0 | 0 |
+| /news/nyt-midi-crossword-answers-january-1-2027/ | 17 | 0 | 100 | 0 | 0 |
+| /news/ | 15 | 0 | 100 | 0 | 0 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 15 | 0 | 100 | 0 | 0 |
+| /news/new-mexico-haaland-swearing-in-january-1-2027-santa-fe-time/ | 14 | 0 | 100 | 0 | 0 |
+| /news/halfords-new-year-opening-hours-2027/ | 14 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 14 | 7.14 | 92.86 | 1 | 1 |
+| /january-calendars.html?year=2027&style=scenic&paper=letter&start=sunday | 12 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/new-years-eve-tv-2026-specials-schedule/ | 343 | 0.87 | 99.13 | 3 | 3 |
-| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 120 | 1.67 | 98.33 | 2 | 2 |
-| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 95 | 1.05 | 98.95 | 1 | 1 |
-| /news/is-post-office-open-new-years-eve-2026-new-years-day-2027-mail/ | 85 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 68 | 0 | 100 | 0 | 0 |
-| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 63 | 0 | 100 | 0 | 0 |
-| / | 56 | 7.14 | 92.86 | 4 | 4 |
-| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 55 | 0 | 100 | 0 | 0 |
-| /news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/ | 54 | 1.85 | 98.15 | 1 | 1 |
-| /news/walmart-canada-new-years-day-2027-hours/ | 54 | 1.85 | 98.15 | 1 | 1 |
-| /january-calendars.html | 50 | 2 | 98 | 1 | 1 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/?utm_source=chatgpt.com | 39 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 34 | 2.94 | 97.06 | 1 | 1 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/ | 33 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-trivia-questions-answers-printable-2026/ | 32 | 6.25 | 93.75 | 2 | 2 |
-| /news/sports-on-tv-today-january-1-2027/ | 28 | 0 | 100 | 0 | 0 |
-| /news/2026-year-in-review-worksheet-printable/ | 27 | 22.22 | 77.78 | 7 | 7 |
-| /news/first-day-hikes-2027-state-parks/ | 27 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 25 | 0 | 100 | 0 | 0 |
-| /news/new-year-honours-list-2027-published-30-december/ | 25 | 0 | 100 | 0 | 0 |
-| /news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/ | 24 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 24 | 0 | 100 | 0 | 0 |
-| /news/whats-open-new-years-eve-new-years-day-2027/ | 22 | 13.64 | 86.36 | 3 | 3 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 21 | 0 | 100 | 0 | 0 |
-| /news/nyt-pips-hints-answers-january-1-2027/ | 21 | 0 | 100 | 0 | 0 |
+| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 84 | 0 | 100 | 0 | 0 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 67 | 2.99 | 97.01 | 2 | 2 |
+| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 66 | 0 | 100 | 0 | 0 |
+| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 60 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 51 | 7.84 | 92.16 | 4 | 4 |
+| / | 48 | 16.67 | 83.33 | 10 | 10 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 43 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-january-2-2027-1301/ | 43 | 6.98 | 93.02 | 3 | 3 |
+| /news/nfl-saturday-games-january-2-2027-times-tv/ | 38 | 0 | 100 | 0 | 0 |
+| /news/is-sams-club-open-new-years-day-2027-new-years-eve-hours/ | 33 | 0 | 100 | 0 | 0 |
+| /news/when-to-take-down-christmas-decorations-2027-twelfth-night/ | 32 | 0 | 100 | 0 | 0 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#google_vignette | 29 | 0 | 100 | 0 | 0 |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 27 | 0 | 100 | 0 | 0 |
+| /news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/ | 27 | 7.41 | 92.59 | 2 | 2 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 25 | 12 | 88 | 3 | 3 |
+| /news/sports-on-tv-today-january-1-2027/ | 22 | 0 | 100 | 0 | 0 |
+| /news/vienna-new-years-concert-2027-pbs-time-how-to-watch/ | 21 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 18 | 0 | 100 | 0 | 0 |
+| /news/nyt-midi-crossword-answers-january-1-2027/ | 17 | 0 | 100 | 0 | 0 |
+| /news/ | 15 | 53.33 | 46.67 | 9 | 9 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 15 | 0 | 100 | 0 | 0 |
+| /news/new-mexico-haaland-swearing-in-january-1-2027-santa-fe-time/ | 14 | 0 | 100 | 0 | 0 |
+| /news/halfords-new-year-opening-hours-2027/ | 14 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 14 | 14.29 | 85.71 | 3 | 3 |
+| /january-calendars.html?year=2027&style=scenic&paper=letter&start=sunday | 12 | 16.67 | 83.33 | 3 | 3 |
 
 #### ScriptErrorCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/new-years-eve-tv-2026-specials-schedule/ | 343 | 1.17 | 98.83 | 4 | 6 |
-| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 120 | 2.50 | 97.50 | 3 | 5 |
-| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 95 | 2.11 | 97.89 | 2 | 4 |
-| /news/is-post-office-open-new-years-eve-2026-new-years-day-2027-mail/ | 85 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 68 | 1.47 | 98.53 | 1 | 2 |
-| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 63 | 0 | 100 | 0 | 0 |
-| / | 56 | 0 | 100 | 0 | 0 |
-| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 55 | 0 | 100 | 0 | 0 |
-| /news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/ | 54 | 0 | 100 | 0 | 0 |
-| /news/walmart-canada-new-years-day-2027-hours/ | 54 | 7.41 | 92.59 | 4 | 8 |
-| /january-calendars.html | 50 | 2 | 98 | 1 | 2 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/?utm_source=chatgpt.com | 39 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 34 | 2.94 | 97.06 | 1 | 2 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/ | 33 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-trivia-questions-answers-printable-2026/ | 32 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-january-1-2027/ | 28 | 0 | 100 | 0 | 0 |
-| /news/2026-year-in-review-worksheet-printable/ | 27 | 0 | 100 | 0 | 0 |
-| /news/first-day-hikes-2027-state-parks/ | 27 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 25 | 0 | 100 | 0 | 0 |
-| /news/new-year-honours-list-2027-published-30-december/ | 25 | 0 | 100 | 0 | 0 |
-| /news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/ | 24 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 24 | 0 | 100 | 0 | 0 |
-| /news/whats-open-new-years-eve-new-years-day-2027/ | 22 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 21 | 0 | 100 | 0 | 0 |
-| /news/nyt-pips-hints-answers-january-1-2027/ | 21 | 0 | 100 | 0 | 0 |
+| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 84 | 5.95 | 94.05 | 5 | 6 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 67 | 2.99 | 97.01 | 2 | 3 |
+| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 66 | 4.55 | 95.45 | 3 | 3 |
+| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 60 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 51 | 0 | 100 | 0 | 0 |
+| / | 48 | 0 | 100 | 0 | 0 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 43 | 2.33 | 97.67 | 1 | 2 |
+| /news/nyt-connections-hints-answers-january-2-2027-1301/ | 43 | 2.33 | 97.67 | 1 | 2 |
+| /news/nfl-saturday-games-january-2-2027-times-tv/ | 38 | 0 | 100 | 0 | 0 |
+| /news/is-sams-club-open-new-years-day-2027-new-years-eve-hours/ | 33 | 6.06 | 93.94 | 2 | 6 |
+| /news/when-to-take-down-christmas-decorations-2027-twelfth-night/ | 32 | 3.12 | 96.88 | 1 | 1 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#google_vignette | 29 | 0 | 100 | 0 | 0 |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 27 | 0 | 100 | 0 | 0 |
+| /news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/ | 27 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 25 | 8 | 92 | 2 | 4 |
+| /news/sports-on-tv-today-january-1-2027/ | 22 | 4.55 | 95.45 | 1 | 1 |
+| /news/vienna-new-years-concert-2027-pbs-time-how-to-watch/ | 21 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 18 | 5.56 | 94.44 | 1 | 1 |
+| /news/nyt-midi-crossword-answers-january-1-2027/ | 17 | 0 | 100 | 0 | 0 |
+| /news/ | 15 | 0 | 100 | 0 | 0 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 15 | 40 | 60 | 7 | 7 |
+| /news/new-mexico-haaland-swearing-in-january-1-2027-santa-fe-time/ | 14 | 0 | 100 | 0 | 0 |
+| /news/halfords-new-year-opening-hours-2027/ | 14 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 14 | 7.14 | 92.86 | 1 | 2 |
+| /january-calendars.html?year=2027&style=scenic&paper=letter&start=sunday | 12 | 0 | 100 | 0 | 0 |
 
 #### ErrorClickCount
 
 | Url | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| /news/new-years-eve-tv-2026-specials-schedule/ | 343 | 0 | 100 | 0 | 0 |
-| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 120 | 0 | 100 | 0 | 0 |
-| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 95 | 0 | 100 | 0 | 0 |
-| /news/is-post-office-open-new-years-eve-2026-new-years-day-2027-mail/ | 85 | 0 | 100 | 0 | 0 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 68 | 0 | 100 | 0 | 0 |
-| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 63 | 0 | 100 | 0 | 0 |
-| / | 56 | 0 | 100 | 0 | 0 |
-| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 55 | 0 | 100 | 0 | 0 |
-| /news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/ | 54 | 0 | 100 | 0 | 0 |
-| /news/walmart-canada-new-years-day-2027-hours/ | 54 | 0 | 100 | 0 | 0 |
-| /january-calendars.html | 50 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/?utm_source=chatgpt.com | 39 | 0 | 100 | 0 | 0 |
-| /news/hobby-lobby-christmas-clearance-2026/ | 34 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-tv-2026-canada-cbc-countdown-bye-bye-times/ | 33 | 0 | 100 | 0 | 0 |
-| /news/new-years-eve-trivia-questions-answers-printable-2026/ | 32 | 0 | 100 | 0 | 0 |
-| /news/sports-on-tv-today-january-1-2027/ | 28 | 0 | 100 | 0 | 0 |
-| /news/2026-year-in-review-worksheet-printable/ | 27 | 0 | 100 | 0 | 0 |
-| /news/first-day-hikes-2027-state-parks/ | 27 | 0 | 100 | 0 | 0 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 25 | 0 | 100 | 0 | 0 |
-| /news/new-year-honours-list-2027-published-30-december/ | 25 | 0 | 100 | 0 | 0 |
-| /news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/ | 24 | 0 | 100 | 0 | 0 |
-| /news/mands-christmas-opening-hours-2026-boxing-day/ | 24 | 0 | 100 | 0 | 0 |
-| /news/whats-open-new-years-eve-new-years-day-2027/ | 22 | 0 | 100 | 0 | 0 |
-| /news/spengler-cup-2026-schedule-game-times-davos/ | 21 | 0 | 100 | 0 | 0 |
-| /news/nyt-pips-hints-answers-january-1-2027/ | 21 | 0 | 100 | 0 | 0 |
+| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 84 | 0 | 100 | 0 | 0 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/ | 67 | 0 | 100 | 0 | 0 |
+| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 66 | 0 | 100 | 0 | 0 |
+| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 60 | 0 | 100 | 0 | 0 |
+| /january-calendars.html | 51 | 0 | 100 | 0 | 0 |
+| / | 48 | 0 | 100 | 0 | 0 |
+| /news/boots-christmas-opening-hours-2026-boxing-day/ | 43 | 0 | 100 | 0 | 0 |
+| /news/nyt-connections-hints-answers-january-2-2027-1301/ | 43 | 0 | 100 | 0 | 0 |
+| /news/nfl-saturday-games-january-2-2027-times-tv/ | 38 | 0 | 100 | 0 | 0 |
+| /news/is-sams-club-open-new-years-day-2027-new-years-eve-hours/ | 33 | 0 | 100 | 0 | 0 |
+| /news/when-to-take-down-christmas-decorations-2027-twelfth-night/ | 32 | 0 | 100 | 0 | 0 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#google_vignette | 29 | 0 | 100 | 0 | 0 |
+| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 27 | 0 | 100 | 0 | 0 |
+| /news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/ | 27 | 0 | 100 | 0 | 0 |
+| /news/hobby-lobby-christmas-clearance-2026/ | 25 | 0 | 100 | 0 | 0 |
+| /news/sports-on-tv-today-january-1-2027/ | 22 | 0 | 100 | 0 | 0 |
+| /news/vienna-new-years-concert-2027-pbs-time-how-to-watch/ | 21 | 0 | 100 | 0 | 0 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 18 | 0 | 100 | 0 | 0 |
+| /news/nyt-midi-crossword-answers-january-1-2027/ | 17 | 0 | 100 | 0 | 0 |
+| /news/ | 15 | 0 | 100 | 0 | 0 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 15 | 0 | 100 | 0 | 0 |
+| /news/new-mexico-haaland-swearing-in-january-1-2027-santa-fe-time/ | 14 | 0 | 100 | 0 | 0 |
+| /news/halfords-new-year-opening-hours-2027/ | 14 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=color-modern&paper=letter&start=sunday | 14 | 0 | 100 | 0 | 0 |
+| /january-calendars.html?year=2027&style=scenic&paper=letter&start=sunday | 12 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Url | averageScrollDepth |
 |---|---:|
-| https://shop.freshcalendars.com/articles/digital-wall-calendars-for-office | 100 |
-| /news/immaculate-conception-2026-holy-day-of-obligation-december-8/ | 100 |
-| /printable-calendars.html?year=2027&style=ink-compact&paper=letter&start=sunday | 100 |
-| https://shop.freshcalendars.com/products/jiugedpf-10-1-inch-wi-fi-digital-photo-frame-1280 | 89 |
-| /search?q=Kesote+2027+daily+planner+8.5+x+11 | 86 |
-| /news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/#google_vignette | 83 |
-| /news/chilis-gift-card-deal-2026-10-bonus-card-through-december-31/#do-regular-chilis-gift | 79 |
-| https://shop.freshcalendars.com/2027-hardcover-planners | 77 |
-| https://shop.freshcalendars.com/brands/cagie | 76 |
-| /news/wordle-answers-october-2026-all-words/ | 76 |
-| /news/liverpool-fixtures-february-2027-kick-off-times-tv/ | 74 |
-| https://shop.freshcalendars.com/products/guasslee-2027-2028-desk-pad-calendar-18-months-22 | 72 |
-| /calendar-tools/day-of-year/ | 71 |
-| https://shop.freshcalendars.com/categories/page-a-day-calendars | 70 |
-| /news/cobb-county-school-calendar-2027-28-first-day-august-2/ | 69 |
-| /news/holiday-tipping-guide-2026-how-much-to-tip/ | 68 |
-| https://shop.freshcalendars.com/articles/laurel-denise-planner-alternatives | 65 |
-| /news/nyc-restaurant-week-winter-2027-january-19-february-11-prices/ | 64 |
-| /news/boxing-schedule-december-2026-fight-dates-times/ | 63.67 |
-| https://shop.freshcalendars.com/products/undated-weekly-planner-weekly-to-do-list-notebook | 63.33 |
-| https://shop.freshcalendars.com/search?q=koala | 61 |
-| /news/ramadan-2027-calendar-dates-timetable/ | 61 |
-| /news/nyt-pips-hints-answers-january-1-2027/#pz-answer | 60 |
-| /news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/#google_vignette | 60 |
-| https://shop.freshcalendars.com/categories/one-page-per-day-planners | 59.50 |
+| /news/arizona-governor-inauguration-january-4-2027-time/#google_vignette | 100 |
+| /news/new-laws-january-1-2027-by-state/ | 100 |
+| /news/2027-in-roman-numerals-mmxxvii-year-chart/ | 100 |
+| /news/california-notary-fee-increase-2027-ab-1597/ | 99 |
+| /news/nyt-crossword-answers-december-30-2026/ | 99 |
+| https://shop.freshcalendars.com/articles/ramadan-countdown-calendars?utm_source=chatgpt.co | 95 |
+| /news/chicago-public-schools-calendar-2026-27-breaks/ | 90 |
+| https://shop.freshcalendars.com/articles/laurel-denise-planner-alternatives | 88 |
+| /blank-calendars.html#template-kids | 87.50 |
+| /news/b-and-m-new-year-opening-hours-2027/#bm-stores-in-northern-ireland | 87 |
+| https://shop.freshcalendars.com/products/davidstea-tea-advent-calendar-2026-with-24-loose- | 85 |
+| https://shop.freshcalendars.com/categories/cat-calendars | 84 |
+| https://shop.freshcalendars.com/products/juegoal-wooden-nativity-advent-calendar-24-drawer | 83 |
+| /news/mega-millions-drawing-january-1-2027-time-jackpot-how-to-watch/#downloads | 82.50 |
+| /news/round-fruits-new-year-2027-filipino-media-noche/ | 80 |
+| /news/powerball-drawing-january-2-2027-time-jackpot/#google_vignette | 78 |
+| /news/fa-cup-third-round-2027-date-draw-fixtures/ | 76 |
+| /news/wetherspoon-menu-prices-2027/ | 74 |
+| /news/nfl-2027-schedule-opponents-formula-what-is-set/ | 73.50 |
+| https://shop.freshcalendars.com/products/fringe-studio-2027-weekly-planner-17-months-aug-2 | 73 |
+| https://shop.freshcalendars.com/products/colarr-travel-2027-wall-calendar-10-x-13-in-12-ar | 73 |
+| https://shop.freshcalendars.com/categories/art-calendars | 72 |
+| /news/mark-rober-schooled-netflix-release-date-january-1-2027/ | 72 |
+| /news/imsa-schedule-2027-11-races-rolex-24-petit-le-mans/ | 71 |
+| https://shop.freshcalendars.com/products/2027-hardcover-weekly-and-monthly-planner-8-5x11- | 71 |
 
 #### Traffic
 
 | Url | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| /news/new-years-eve-tv-2026-specials-schedule/ | 343 | 31 | 316 | 1.18 |
-| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 95 | 7 | 93 | 1.17 |
-| /news/b-and-m-new-year-opening-hours-2027/ | 93 | 9 | 93 | 1 |
-| /news/boots-christmas-opening-hours-2026-boxing-day/ | 68 | 5 | 68 | 1 |
-| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 63 | 1 | 59 | 1.08 |
-| /news/asda-christmas-opening-hours-2026-boxing-day/ | 58 | 16 | 58 | 1 |
-| /news/is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours/ | 55 | 0 | 51 | 1.09 |
-| /news/first-night-boston-2026-new-years-eve-fireworks-times-schedule/ | 54 | 2 | 51 | 1.13 |
-| /news/walmart-canada-new-years-day-2027-hours/ | 54 | 3 | 54 | 1.06 |
-| /news/mands-new-year-opening-hours-2027/ | 41 | 5 | 41 | 1 |
-| /news/department-stores-open-new-years-eve-day-2027-kohls-macys-hours/ | 39 | 1 | 38 | 1.05 |
-| /news/mall-hours-new-years-eve-day-2027-largest-malls/ | 36 | 0 | 36 | 1.17 |
-| /news/new-years-eve-trivia-questions-answers-printable-2026/ | 32 | 5 | 31 | 1.19 |
-| /news/sports-on-tv-today-january-1-2027/ | 28 | 2 | 25 | 1.14 |
-| /news/first-day-hikes-2027-state-parks/ | 27 | 3 | 26 | 1.11 |
-| /news/2026-year-in-review-worksheet-printable/ | 27 | 4 | 27 | 1.48 |
-| /news/sports-on-tv-today-december-31-2026/ | 25 | 1 | 20 | 1.04 |
-| /news/iceland-christmas-opening-hours-2026-boxing-day/ | 25 | 2 | 25 | 1 |
-| /news/los-angeles-new-years-eve-2026-fireworks-canceled-storm/ | 24 | 0 | 22 | 1.25 |
-| /news/times-square-ball-drop-2026-time-how-to-watch-time-zones/ | 23 | 4 | 21 | 1.13 |
-| /news/how-often-does-the-calendar-repeat/ | 23 | 0 | 20 | 1 |
-| /news/whats-open-new-years-eve-new-years-day-2027/ | 22 | 5 | 22 | 1.73 |
-| /news/orlando-new-years-eve-2026-lake-eola-thornton-park-times/ | 20 | 1 | 18 | 1.05 |
-| /news/seattle-space-needle-new-years-eve-2026-time-tv-channel-stream/ | 20 | 0 | 20 | 1.05 |
-| /news/b-and-q-new-year-opening-hours-2027/ | 20 | 0 | 20 | 1 |
+| /news/walmart-canada-new-years-day-2027-hours/ | 76 | 5 | 73 | 1.07 |
+| /news/is-target-open-new-years-day-2027-new-years-eve-hours/ | 66 | 5 | 63 | 1.39 |
+| /news/asda-christmas-opening-hours-2026-boxing-day/ | 63 | 17 | 63 | 1 |
+| /news/grocery-stores-open-new-years-day-2027-by-chain/ | 60 | 10 | 57 | 1.07 |
+| /news/mall-hours-new-years-eve-day-2027-largest-malls/ | 48 | 2 | 48 | 1.06 |
+| / | 48 | 24 | 48 | 2.15 |
+| /news/b-and-m-new-year-opening-hours-2027/ | 39 | 1 | 39 | 1 |
+| /news/nfl-saturday-games-january-2-2027-times-tv/ | 38 | 2 | 35 | 1.11 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#google_vignette | 29 | 0 | 7 | 1.59 |
+| /news/new-years-day-2027-tv-schedule-rose-parade-bowls-by-hour/ | 27 | 6 | 26 | 1.67 |
+| /news/department-stores-open-new-years-eve-day-2027-kohls-macys-hours/ | 24 | 1 | 20 | 1.04 |
+| /news/first-day-hikes-2027-state-parks/ | 22 | 0 | 22 | 1.23 |
+| /news/nyt-pips-hints-answers-january-2-2027/ | 20 | 0 | 20 | 1.05 |
+| /news/rose-parade-2027-date-start-time-by-time-zone-route-floatfest/ | 19 | 6 | 16 | 1.05 |
+| /news/how-often-does-the-calendar-repeat/ | 18 | 1 | 16 | 1.17 |
+| /news/new-years-eve-tv-2026-specials-schedule/ | 18 | 17 | 17 | 1.11 |
+| /news/powerball-drawing-january-2-2027-time-jackpot/ | 17 | 0 | 17 | 1.18 |
+| /news/nyt-midi-crossword-answers-january-1-2027/ | 17 | 0 | 16 | 1.12 |
+| /news/mands-new-year-opening-hours-2027/ | 16 | 0 | 16 | 1 |
+| /news/printable-nfl-schedule-2026-2027-pdf/ | 15 | 1 | 15 | 1.07 |
+| /news/week-numbers-2027-calendar-printable/ | 12 | 0 | 12 | 1.25 |
+| /news/staples-canada-new-years-day-2027-hours/ | 12 | 2 | 11 | 1.08 |
+| /news/what-calendar-year-is-the-same-as-2027/ | 12 | 2 | 12 | 1.08 |
+| /january-calendars.html?year=2027&style=classic-bw&paper=letter&start=sunday | 12 | 0 | 12 | 12.75 |
+| /news/is-publix-open-new-years-day-2027-new-years-eve-hours/ | 11 | 2 | 9 | 1.36 |
 
 #### EngagementTime
 
 | Url | totalTime | activeTime |
 |---|---:|---:|
-| /news/times-square-ball-drop-2026-time-how-to-watch-time-zones/#google_vignette | 2,093 | 1 |
-| /january-calendars.html?year=2027&style=large-print&paper=letter&start=monday | 1,086 | 45 |
-| /news/college-spring-break-2027-dates-universities/ | 1,063 | 18 |
-| https://shop.freshcalendars.com/products/2027-daily-planner-refills-weekday-pages-7-hole-5 | 1,060 | 124 |
-| /news/dunkin-new-menu-december-30-2026-banana-milk/#google_vignette | 985 | 963 |
-| /news/ramadan-2027-calendar-dates-timetable/ | 961 | 60 |
-| /holidays/#google_vignette | 912 | 2 |
-| https://shop.freshcalendars.com/products/joycat-2027-planner-6-3-x-8-5-in-hardcover-5-stic | 855 | 249 |
-| /news/f1-calendar-2027-race-dates-sprint-weekends-printable/ | 768 | 90 |
-| /news/yorkdale-holiday-hours-2026/ | 768 | 21 |
-| /news/is-taco-bell-open-new-years-day-2027-new-years-eve-hours/?utm_source=chatgpt.com | 764 | 40 |
-| /news/minnesota-legislature-2027-session-january-12-adjournment-may-17/ | 689 | 6 |
-| /news/england-cricket-fixtures-2027-ashes-dates/?googsrc=ai-uk | 660 | 77 |
-| https://shop.freshcalendars.com/categories/12-day-advent-calendars | 608 | 0 |
-| /news/tour-de-ski-2027-schedule-stage-times-et/ | 597 | 287 |
-| /news/best-buy-holiday-return-policy-2026-january-15/ | 541 | 40 |
-| /news/how-many-days-in-2027-hours-minutes-seconds-midpoint/ | 529 | 55 |
-| https://shop.freshcalendars.com/products/chalkboard-calendar-36-x-24-in-magnetic-undated-m | 522 | 23 |
-| /news/fomc-meeting-dates-2027-fed-schedule-december-2026/ | 510 | 168 |
-| /news/pope-leo-new-years-mass-2027-time-vespers-te-deum-us-times/#google_vignette | 504 | 173 |
-| https://shop.freshcalendars.com/products/2027-2029-monthly-planner-8-5-x-11-in-spiral-meta | 452 | 0 |
-| /news/is-dollar-general-open-new-years-day-2027-new-years-eve-hours/?utm_source=chatgpt.co | 414 | 7 |
-| /news/hobby-lobby-christmas-clearance-2026/?utm_source=chatgpt.com | 411 | 45 |
-| /news/pga-tour-schedule-2027-every-event-majors-signature-events/ | 410 | 410 |
-| https://shop.freshcalendars.com/articles/leuchtturm1917-alternatives | 388 | 32 |
+| /news/bjs-restaurant-holiday-menu-2026-biscoff-pizookie-gift-card-bonus/ | 1,520 | 310 |
+| /news/virginia-beach-city-public-schools-calendar-2026-27-breaks/ | 1,168 | 46 |
+| https://shop.freshcalendars.com/products/benkaim-2027-daily-planner-5-8-x-8-5-in-hourly-7- | 1,099 | 9 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#twilight-zone-marathon-schedule-f | 1,022 | 111 |
+| /news/minimum-wage-increases-january-1-2027-by-state/ | 1,000 | 257 |
+| https://shop.freshcalendars.com/products/linaye-flower-advent-calendar-2026-24-builds-618- | 994 | 10 |
+| /news/twilight-zone-marathon-2026-2027-h-and-i-schedule/#google_vignette | 938 | 159 |
+| /news/fulham-fixtures-february-2027-kick-off-times-tv/ | 929 | 69 |
+| /news/ikea-uk-christmas-opening-hours-2026-boxing-day/?utm_source=chatgpt.com | 813 | 15 |
+| /news/olive-garden-christmas-day-2026-open-hours/ | 809 | 14 |
+| /news/orchard-park-holiday-hours-2026/?utm_source=openai | 668 | 18 |
+| https://shop.freshcalendars.com/products/2027-2028-planner-7-6-x-9-4-in-18-months-hardcove | 640 | 24 |
+| https://shop.freshcalendars.com/products/bead-painting-craft-advent-calendar-2026-24-days | 593 | 593 |
+| /news/nyt-crossword-answers-december-31-2026/ | 548 | 57 |
+| /news/rockland-centre-holiday-hours-2026/ | 481 | 191 |
+| https://shop.freshcalendars.com/products/new-york-mets-2027-wall-calendar-12-x-12-in-12-mo | 476 | 0 |
+| /news/saturday-night-hockey-schedule-january-2027-sportsnet/ | 465 | 24 |
+| /news/new-years-eve-trivia-questions-answers-printable-2026/ | 447 | 442 |
+| /news/hobby-lobby-christmas-clearance-2026/?utm_source=chatgpt.com | 435 | 435 |
+| /news/76ers-schedule-january-2027-game-times-tv-printable/ | 434 | 91 |
+| /news/nyt-spelling-bee-hints-answers-january-2-2027/ | 427 | 131 |
+| /news/wetherspoon-menu-prices-2027/ | 401 | 193 |
+| /news/tarpon-springs-epiphany-2027-january-6-cross-dive-schedule/ | 389 | 265 |
+| /news/national-bird-day-2027-january-5/ | 387 | 387 |
+| https://shop.freshcalendars.com/products/2027-2029-monthly-planner-8-5-x-11-in-spiral-meta | 383 | 0 |
 
 ## By channel
 
@@ -280,100 +280,91 @@ Read 2027-01-01T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,972 | 5.93 | 94.07 | 121 | 164 |
-| Other | 1,165 | 2.66 | 97.34 | 31 | 38 |
-| Referral | 590 | 4.41 | 95.59 | 26 | 36 |
-| AiPlatform | 195 | 6.67 | 93.33 | 13 | 20 |
-| Direct | 137 | 8.76 | 91.24 | 17 | 18 |
-| Social | 1 | 100 | 0 | 1 | 1 |
+| OrganicSearch | 1,342 | 5.89 | 94.11 | 81 | 108 |
+| Other | 1,240 | 1.85 | 98.15 | 25 | 30 |
+| Referral | 433 | 2.54 | 97.46 | 11 | 16 |
+| AiPlatform | 191 | 0 | 100 | 0 | 0 |
+| Direct | 178 | 5.62 | 94.38 | 10 | 12 |
 
 #### ExcessiveScroll
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,972 | 0 | 100 | 0 | 0 |
-| Other | 1,165 | 0 | 100 | 0 | 0 |
-| Referral | 590 | 0 | 100 | 0 | 0 |
-| AiPlatform | 195 | 0 | 100 | 0 | 0 |
-| Direct | 137 | 0 | 100 | 0 | 0 |
-| Social | 1 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 1,342 | 0 | 100 | 0 | 0 |
+| Other | 1,240 | 0 | 100 | 0 | 0 |
+| Referral | 433 | 0 | 100 | 0 | 0 |
+| AiPlatform | 191 | 0 | 100 | 0 | 0 |
+| Direct | 178 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,972 | 0.05 | 99.95 | 1 | 1 |
-| Other | 1,165 | 0 | 100 | 0 | 0 |
-| Referral | 590 | 0 | 100 | 0 | 0 |
-| AiPlatform | 195 | 0.51 | 99.49 | 1 | 1 |
-| Direct | 137 | 0 | 100 | 0 | 0 |
-| Social | 1 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 1,342 | 0 | 100 | 0 | 0 |
+| Other | 1,240 | 0.08 | 99.92 | 1 | 1 |
+| Referral | 433 | 0 | 100 | 0 | 0 |
+| AiPlatform | 191 | 0 | 100 | 0 | 0 |
+| Direct | 178 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,972 | 2.18 | 97.82 | 50 | 50 |
-| Other | 1,165 | 1.29 | 98.71 | 18 | 18 |
-| Referral | 590 | 1.36 | 98.64 | 11 | 11 |
-| AiPlatform | 195 | 2.05 | 97.95 | 5 | 5 |
-| Direct | 137 | 12.41 | 87.59 | 34 | 34 |
-| Social | 1 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 1,342 | 2.98 | 97.02 | 50 | 50 |
+| Other | 1,240 | 2.02 | 97.98 | 31 | 31 |
+| Referral | 433 | 1.39 | 98.61 | 8 | 8 |
+| AiPlatform | 191 | 3.66 | 96.34 | 8 | 8 |
+| Direct | 178 | 15.73 | 84.27 | 56 | 56 |
 
 #### ScriptErrorCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,972 | 1.17 | 98.83 | 23 | 49 |
-| Other | 1,165 | 0.09 | 99.91 | 1 | 1 |
-| Referral | 590 | 1.02 | 98.98 | 6 | 8 |
-| AiPlatform | 195 | 0.51 | 99.49 | 1 | 2 |
-| Direct | 137 | 1.46 | 98.54 | 2 | 4 |
-| Social | 1 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 1,342 | 3.80 | 96.20 | 52 | 76 |
+| Other | 1,240 | 0.32 | 99.68 | 4 | 4 |
+| Referral | 433 | 3.93 | 96.07 | 17 | 21 |
+| AiPlatform | 191 | 0 | 100 | 0 | 0 |
+| Direct | 178 | 2.81 | 97.19 | 5 | 8 |
 
 #### ErrorClickCount
 
 | Channel | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| OrganicSearch | 1,972 | 0 | 100 | 0 | 0 |
-| Other | 1,165 | 0 | 100 | 0 | 0 |
-| Referral | 590 | 0.17 | 99.83 | 1 | 1 |
-| AiPlatform | 195 | 0 | 100 | 0 | 0 |
-| Direct | 137 | 0 | 100 | 0 | 0 |
-| Social | 1 | 0 | 100 | 0 | 0 |
+| OrganicSearch | 1,342 | 0 | 100 | 0 | 0 |
+| Other | 1,240 | 0 | 100 | 0 | 0 |
+| Referral | 433 | 0 | 100 | 0 | 0 |
+| AiPlatform | 191 | 0 | 100 | 0 | 0 |
+| Direct | 178 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Channel | averageScrollDepth |
 |---|---:|
-| OrganicSearch | 24.35 |
-| Referral | 21.25 |
-| Direct | 18.01 |
-| Other | 14.75 |
-| AiPlatform | 14.75 |
-| Social | 11 |
+| OrganicSearch | 25.20 |
+| Direct | 20.62 |
+| Referral | 19.04 |
+| Other | 14.26 |
+| AiPlatform | 13.26 |
 
 #### Traffic
 
 | Channel | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| OrganicSearch | 1,972 | 91 | 1,874 | 1.23 |
-| Other | 1,165 | 1,019 | 1,119 | 1.12 |
-| Referral | 590 | 7 | 541 | 1.27 |
-| AiPlatform | 195 | 0 | 186 | 1.22 |
-| Direct | 137 | 5 | 130 | 3.69 |
-| Social | 1 | 0 | 1 | 1 |
+| OrganicSearch | 1,342 | 62 | 1,281 | 1.30 |
+| Other | 1,240 | 634 | 1,169 | 1.21 |
+| Referral | 433 | 5 | 399 | 1.28 |
+| AiPlatform | 191 | 0 | 188 | 1.25 |
+| Direct | 178 | 4 | 157 | 3.54 |
 
 #### EngagementTime
 
 | Channel | totalTime | activeTime |
 |---|---:|---:|
-| Social | 247 | 69 |
-| Referral | 130 | 82 |
-| OrganicSearch | 114 | 56 |
-| Direct | 110 | 36 |
-| AiPlatform | 69 | 26 |
-| Other | 54 | 24 |
+| OrganicSearch | 118 | 55 |
+| Direct | 88 | 33 |
+| Referral | 87 | 39 |
+| AiPlatform | 64 | 21 |
+| Other | 55 | 22 |
 
 ## By device
 
@@ -381,80 +372,72 @@ Read 2027-01-01T09:15 UTC from the Clarity Data Export API, last 24 hours (UTC).
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 2,106 | 4.61 | 95.39 | 97 | 120 |
-| PC | 1,580 | 5.25 | 94.75 | 95 | 132 |
-| Tablet | 268 | 6.34 | 93.66 | 17 | 25 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| Mobile | 1,748 | 3.43 | 96.57 | 63 | 78 |
+| PC | 1,305 | 4.06 | 95.94 | 54 | 73 |
+| Tablet | 211 | 4.27 | 95.73 | 10 | 15 |
 
 #### ExcessiveScroll
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 2,106 | 0 | 100 | 0 | 0 |
-| PC | 1,580 | 0 | 100 | 0 | 0 |
-| Tablet | 268 | 0 | 100 | 0 | 0 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| Mobile | 1,748 | 0 | 100 | 0 | 0 |
+| PC | 1,305 | 0 | 100 | 0 | 0 |
+| Tablet | 211 | 0 | 100 | 0 | 0 |
 
 #### RageClickCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 2,106 | 0.05 | 99.95 | 1 | 1 |
-| PC | 1,580 | 0.06 | 99.94 | 1 | 1 |
-| Tablet | 268 | 0 | 100 | 0 | 0 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| Mobile | 1,748 | 0.06 | 99.94 | 1 | 1 |
+| PC | 1,305 | 0 | 100 | 0 | 0 |
+| Tablet | 211 | 0 | 100 | 0 | 0 |
 
 #### QuickbackClick
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 2,106 | 1.71 | 98.29 | 43 | 43 |
-| PC | 1,580 | 2.22 | 97.78 | 72 | 72 |
-| Tablet | 268 | 1.12 | 98.88 | 3 | 3 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| Mobile | 1,748 | 2.69 | 97.31 | 69 | 69 |
+| PC | 1,305 | 2.53 | 97.47 | 74 | 74 |
+| Tablet | 211 | 2.37 | 97.63 | 10 | 10 |
 
 #### ScriptErrorCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 2,106 | 0.57 | 99.43 | 12 | 21 |
-| PC | 1,580 | 1.14 | 98.86 | 18 | 36 |
-| Tablet | 268 | 1.12 | 98.88 | 3 | 7 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| Mobile | 1,748 | 0.97 | 99.03 | 17 | 30 |
+| PC | 1,305 | 4.06 | 95.94 | 54 | 72 |
+| Tablet | 211 | 3.32 | 96.68 | 7 | 7 |
 
 #### ErrorClickCount
 
 | Device | sessionsCount | sessionsWithMetricPercentage | sessionsWithoutMetricPercentage | pagesViews | subTotal |
 |---|---:|---:|---:|---:|---:|
-| Mobile | 2,106 | 0 | 100 | 0 | 0 |
-| PC | 1,580 | 0 | 100 | 0 | 0 |
-| Tablet | 268 | 0.37 | 99.63 | 1 | 1 |
-| Other | 1 | 0 | 100 | 0 | 0 |
+| Mobile | 1,748 | 0 | 100 | 0 | 0 |
+| PC | 1,305 | 0 | 100 | 0 | 0 |
+| Tablet | 211 | 0 | 100 | 0 | 0 |
 
 #### ScrollDepth
 
 | Device | averageScrollDepth |
 |---|---:|
-| Tablet | 25.19 |
-| PC | 21.86 |
-| Mobile | 18.76 |
-| Other | 6 |
+| Tablet | 21.77 |
+| PC | 19.59 |
+| Mobile | 19.39 |
 
 #### Traffic
 
 | Device | totalSessionCount | totalBotSessionCount | distinctUserCount | pagesPerSessionPercentage |
 |---|---:|---:|---:|---:|
-| Mobile | 2,106 | 99 | 1,944 | 1.16 |
-| PC | 1,580 | 605 | 1,547 | 1.26 |
-| Tablet | 268 | 75 | 251 | 1.12 |
-| Other | 1 | 344 | 1 | 1 |
+| Mobile | 1,748 | 126 | 1,603 | 1.23 |
+| PC | 1,305 | 173 | 1,271 | 1.25 |
+| Tablet | 211 | 47 | 197 | 1.32 |
+| Other | 0 | 358 | 0 |  |
 
 #### EngagementTime
 
 | Device | totalTime | activeTime |
 |---|---:|---:|
-| PC | 101 | 52 |
-| Mobile | 99 | 47 |
-| Tablet | 94 | 65 |
-| Other | 7 | 7 |
+| Mobile | 96 | 40 |
+| Tablet | 90 | 57 |
+| PC | 81 | 35 |
 

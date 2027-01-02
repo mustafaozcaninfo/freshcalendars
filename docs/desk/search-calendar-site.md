@@ -2,6 +2,12 @@
 
 Written by the search desk (`s`) for pages outside `/news/` (printable calendars, `/when-is/`, holiday pages). They come from the generator (shared code), so the desk files no update item: each entry names the page, the query, the position and click rate, and the title, description or H1 template change it suggests. Newest first. The manager makes the change in `packages/generator` and strikes the entry.
 
+## 2027-01-02 (search desk, morning)
+
+- **Gate PASS; /news/ web 2,446 clicks and 534,340 impressions (Dec. 24-30) against 2,264 and 384,290 the week before (+8% clicks, +39% impressions).** Image 194 clicks on 75,881 impressions (clicks +5% on 185, impressions -3%); Discover still 0. Index sample 59 of 63 (94%); all 4 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,587 URLs, news sitemap 231). Manual actions and security issues need the owner's check.
+- Calendar site web 581 clicks and 78,398 impressions (Dec. 24-30) against 474 and 92,147 (+23% clicks, -15% impressions), still mixed with shop.freshcalendars.com pages. "what day is it" → /calendar-tools/day-of-year/ 30,161 at 6.4, 18 clicks, and "bank holiday dates" → /uk-holidays/ 2,375 at 7.1, 0 clicks, both answered by Google itself; no new template change. /january-calendars.html keeps the most image impressions of any page (19,646 at 66.5, 61 clicks, up from 15,165); its window still ends Dec. 30, so no change proposed until January demand shows.
+- **Experiment file at 9**: college spring break closed a loss (3 → 0 clicks, position 19.9 → 22.3); 0 started. No brief filed; nothing for the manager to decide.
+
 ## 2027-01-01 (search desk, morning)
 
 - **Gate PASS; /news/ web 2,479 clicks and 553,597 impressions (Dec. 23-29) against 2,164 and 346,904 the week before (+15% clicks, +60% impressions).** Image 185 clicks on 74,673 impressions (clicks -4% on 192, impressions -4%); Discover still 0. Index sample 62 of 65 (95%); all 3 misses are noindex puzzle pages. Sitemaps 0 errors (/news/ sitemap 2,427 URLs). Manual actions and security issues need the owner's check.

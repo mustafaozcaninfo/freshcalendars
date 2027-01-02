@@ -3,6 +3,7 @@ title: "Canadiens Schedule January 2027: 14 Games, French and English TV"
 description: "The Canadiens play 14 games in January 2027, seven at Centre Bell. Times in ET with French and English TV side by side, plus a free printable PDF."
 type: news
 publishedAt: "2026-12-16T16:48:00-05:00"
+updatedAt: "2027-01-01T13:23:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["canadiens schedule january 2027", "montreal canadiens january 2027 games", "horaire canadiens janvier 2027"]
@@ -18,8 +19,8 @@ assets:
     group: nhl-2026-27
     title: "Canadiens Schedule, January 2027"
     subtitle: "All 14 January games in Eastern Time, with French and English TV"
-    note: "Source: National Hockey League club schedule for Montreal, January 2027, fetched Dec. 16, 2026. Times are Eastern Time (ET), converted from the feed's UTC start times. TV listings can change."
-    description: "All 14 Canadiens games in January 2027 with Eastern Time start times, home or away and French and English TV, from the NHL schedule fetched Dec. 16, 2026."
+    note: "Source: National Hockey League club schedule for Montreal, January 2027, fetched Jan. 1, 2027. Times are Eastern Time (ET), converted from the feed's UTC start times. TV listings can change."
+    description: "All 14 Canadiens games in January 2027 with Eastern Time start times, home or away and French and English TV, from the NHL schedule fetched Jan. 1, 2027."
     alt: "Printable Canadiens schedule for January 2027 listing 14 games with Eastern Time start times and French and English TV"
     data:
       pick: "Result"
@@ -55,14 +56,14 @@ hero:
 downloads:
   - group: "Canadiens Schedule printables"
     title: "Canadiens Schedule, January 2027"
-    description: "All 14 Canadiens games in January 2027 with Eastern Time start times, home or away and French and English TV, from the NHL schedule fetched Dec. 16, 2026."
+    description: "All 14 Canadiens games in January 2027 with Eastern Time start times, home or away and French and English TV, from the NHL schedule fetched Jan. 1, 2027."
     preview: ../../../../assets/news/nhl-2026-27/montreal-canadiens-schedule-january-2027.png
     alt: "Printable Canadiens schedule for January 2027 listing 14 games with Eastern Time start times and French and English TV"
     pdf: "/news/downloads/nhl-2026-27/montreal-canadiens-schedule-january-2027.pdf"
     png: "/news/downloads/nhl-2026-27/montreal-canadiens-schedule-january-2027.png"
     pages: 1
 summary:
-  - "The Montreal Canadiens play 14 games in January 2027, seven at Centre Bell and seven on the road, per the NHL club schedule fetched Dec. 16, 2026."
+  - "The Montreal Canadiens play 14 games in January 2027, seven at Centre Bell and seven on the road, per the NHL club schedule fetched Jan. 1, 2027."
   - "The month opens Sat., Jan. 2, at Florida at 1 p.m. ET on TVA Sports and TSN2, and closes Sat., Jan. 30, at Edmonton at 7 p.m. ET on TVA Sports and Sportsnet."
   - "Two home games, Wed., Jan. 6, against Boston and Wed., Jan. 13, against New Jersey, are on Prime Video in Canada with no French listing in the feed."
   - "Montreal hosts Calgary on Sat., Jan. 23, and plays at Calgary on Thu., Jan. 28, five days later."
@@ -76,12 +77,12 @@ faq:
   - q: "Which French-language channel shows each Canadiens game in January 2027?"
     a: "TVA Sports has six games (Jan. 2, 4, 9, 16, 23 and 30) and Réseau des sports (RDS) has six (Jan. 14, 18, 19, 21, 26 and 28). The Jan. 6 and Jan. 13 games list no French broadcaster."
   - q: "Can the Canadiens broadcast listings change?"
-    a: "Yes. The feed lists broadcasters as of Dec. 16, 2026, and they can change, so check NHL.com on game day."
+    a: "Yes. The feed lists broadcasters as of Jan. 1, 2027, and they can change, so check NHL.com on game day."
 sources:
   - title: "Montreal Canadiens club schedule, January 2027 (NHL web API)"
     url: "https://api-web.nhle.com/v1/club-schedule/MTL/month/2027-01"
     publisher: "National Hockey League"
-    date: "2026-12-16"
+    date: "2027-01-01"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -93,17 +94,17 @@ draft: false
 
 **The Montreal Canadiens play 14 games in January 2027, seven at Centre Bell, starting Sat., Jan. 2, at Florida at 1 p.m. Eastern Time (ET) on Télé-Diffuseurs Associés (TVA) Sports and The Sports Network (TSN) 2, per the National Hockey League (NHL) club schedule.** The month ends Sat., Jan. 30, at the Edmonton Oilers.
 
-French-language games are on TVA Sports and Réseau des sports (RDS). The Jan. 6 game is also a national U.S. broadcast on Turner Network Television (TNT), truTV and HBO Max.
+French-language games are on TVA Sports and Réseau des sports (RDS). Three games also have a national U.S. broadcast: Jan. 6 on Turner Network Television (TNT), truTV and HBO Max, and Jan. 9 and Jan. 16 on NHL Network.
 
 | Date | Game | Home or away | Time (ET) | French TV | English TV | TV in the U.S. |
 |---|---|---|---|---|---|---|
 | Sat., Jan. 2 | at Panthers | Away | 1 p.m. | TVA Sports | TSN2 | Regional channel |
 | Mon., Jan. 4 | Blackhawks | Home | 7:30 p.m. | TVA Sports | Sportsnet+ | Regional channel |
 | Wed., Jan. 6 | Bruins | Home | 7:30 p.m. | None listed | Prime Video | TNT, truTV, HBO Max |
-| Sat., Jan. 9 | Penguins | Home | 7 p.m. | TVA Sports | Sportsnet East | Regional channel |
+| Sat., Jan. 9 | Penguins | Home | 7 p.m. | TVA Sports | Sportsnet East | NHL Network, regional channel |
 | Wed., Jan. 13 | Devils | Home | 7 p.m. | None listed | Prime Video | Regional channel |
 | Thu., Jan. 14 | at Predators | Away | 8 p.m. | RDS | TSN2 | Regional channel |
-| Sat., Jan. 16 | at Flyers | Away | 7 p.m. | TVA Sports | Sportsnet East | Regional channel |
+| Sat., Jan. 16 | at Flyers | Away | 7 p.m. | TVA Sports | Sportsnet East | NHL Network, regional channel |
 | Mon., Jan. 18 | at Sabres | Away | 2 p.m. | RDS | TSN2 | Regional channel |
 | Tue., Jan. 19 | at Capitals | Away | 7 p.m. | RDS | TSN2 | Regional channel |
 | Thu., Jan. 21 | Blues | Home | 7 p.m. | RDS | TSN2 | Regional channels |
@@ -114,13 +115,13 @@ French-language games are on TVA Sports and Réseau des sports (RDS). The Jan. 6
 
 ## Canadiens January 2027 game times with French and English TV
 
-The source is the NHL's club schedule feed for Montreal, read Dec. 16, 2026. It gives each start in UTC, so we converted the times to ET, which is Montreal time, and worked out the weekdays. Listings can change, so check NHL.com on game day. The Canadiens' [December games](/news/montreal-canadiens-schedule-december-2026-game-times-tv-printable/) are on their own page.
+The source is the NHL's club schedule feed for Montreal, read Jan. 1, 2027. It gives each start in UTC, so we converted the times to ET, which is Montreal time, and worked out the weekdays. Listings can change, so check NHL.com on game day. The Canadiens' [December games](/news/montreal-canadiens-schedule-december-2026-game-times-tv-printable/) are on their own page.
 
 RDS and TVA Sports are the French-language networks the feed lists. TSN2, Sportsnet, Sportsnet+, Sportsnet East and Sportsnet West are English-language Canadian channels, and Prime Video carries two games in Canada. In the U.S. column, "Regional channel" is a local or team outlet the feed lists under a short code, and "None listed" means the feed shows no U.S. broadcaster. That includes the Jan. 28 game at Calgary, which the feed lists only in Canada.
 
 ## Which Canadiens games have no French broadcaster listed?
 
-Two, both at Centre Bell and both on Prime Video in Canada. Montreal hosts Boston on Wed., Jan. 6, at 7:30 p.m. ET and New Jersey on Wed., Jan. 13, at 7 p.m. ET. The feed lists no TVA Sports or RDS for either game. The Jan. 6 game is the one with a national U.S. broadcast in the feed. Toronto's side of the Prime schedule is in our [Maple Leafs January schedule](/news/toronto-maple-leafs-schedule-january-2027-game-times-tv-printable/).
+Two, both at Centre Bell and both on Prime Video in Canada. Montreal hosts Boston on Wed., Jan. 6, at 7:30 p.m. ET and New Jersey on Wed., Jan. 13, at 7 p.m. ET. The feed lists no TVA Sports or RDS for either game. The feed also lists a national U.S. broadcast for the Jan. 6 game. Toronto's side of the Prime schedule is in our [Maple Leafs January schedule](/news/toronto-maple-leafs-schedule-january-2027-game-times-tv-printable/).
 
 The other 12 games each have a French listing. TVA Sports has six (Jan. 2, 4, 9, 16, 23 and 30) and RDS has six (Jan. 14, 18, 19, 21, 26 and 28). On the English side, TSN2 has seven games, Sportsnet East two, Sportsnet two, Sportsnet+ one and Prime Video two.
 

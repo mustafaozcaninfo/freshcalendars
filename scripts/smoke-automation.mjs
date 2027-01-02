@@ -10,6 +10,7 @@ import {
   resolvePlanningYear,
   resolveAllMonthYears,
   schoolYearStartYear,
+  schoolYearsShown,
   schoolYearSpanLabel,
   holidaysForYear,
   resolveBakeToday,
@@ -141,7 +142,11 @@ async function verifyLiveYears() {
     else ok(`CDN ${year} yearly classic PDF`);
   }
 
-  const span = schoolYearSpanLabel(schoolYearStartYear(now));
+  const spans = schoolYearsShown(now).map(schoolYearSpanLabel);
+  const schoolPage = await (await fetch(`${BASE}/printable-school-calendar.html`)).text();
+  if (!spans.every((s) => leads(schoolPage, s))) fail(`school page does not lead with ${spans.join(" and ")}`);
+  else ok(`school page shows ${spans.join(" and ")}`);
+  const span = spans[0];
   const school = `${CDN}/assets/school/${span}/overview/calendar.pdf`;
   const sres = await fetch(school, { method: "HEAD" });
   if (!sres.ok) fail(`CDN missing school overview ${school}`);

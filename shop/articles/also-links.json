@@ -154,5 +154,7 @@
  "skylight-calendar-alternatives-no-subscription": {"say": "If the yearly plan is the sticking point, see [Skylight alternatives whose listings say no subscription, 10 to 32 inches].", "from": ["skylight-calendar-alternatives", "skylight-calendar-max-alternatives"]},
  "echo-show-15-alternatives": {"say": "For the 15 inch size, see [Echo Show 15 alternatives by assistant, apps and sync].", "from": ["echo-show-21-alternatives-for-a-family-calendar", "digital-calendars-with-alexa-or-voice-control"]},
  "digital-wall-calendars-for-office": {"say": "For a shared screen at work, see [digital wall calendars for the office by work service and sync direction].", "from": ["digital-calendars-with-outlook-sync", "dakboard-alternatives"]},
- "magnetic-dry-erase-fridge-calendars": {"say": "For boards you wipe and rewrite each month, see [magnetic dry erase fridge calendars by board size].", "from": ["magnetic-fridge-calendars-2027", "best-dry-erase-calendars"]}
+ "magnetic-dry-erase-fridge-calendars": {"say": "For boards you wipe and rewrite each month, see [magnetic dry erase fridge calendars by board size].", "from": ["magnetic-fridge-calendars-2027", "best-dry-erase-calendars"]},
+ "smythson-diary-alternatives": {"say": "If gilt edges and a leather cover are what you are after, see [Smythson diary alternatives with gilt edges and leather covers].", "from": ["moleskine-pocket-planner-alternatives", "leuchtturm1917-daily-planner-alternatives"]},
+ "best-gardening-calendars-2027": {"say": "For planting dates, tips or moon phases printed on the page, see [2027 gardening calendars compared by what they print].", "from": ["family-wall-calendars", "best-wall-calendars"]}
 }

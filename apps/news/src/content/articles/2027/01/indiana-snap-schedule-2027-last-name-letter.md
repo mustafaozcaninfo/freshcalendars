@@ -49,7 +49,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [maryland-snap-schedule-2027-last-name-letters, snap-payment-schedule-january-2027-deposit-dates-by-state, south-carolina-snap-schedule-2027-case-number-last-digit]
+related: [wyoming-snap-schedule-2027-last-name-letter, snap-payment-schedule-january-2027-deposit-dates-by-state, iowa-snap-schedule-2027-last-name-letter]
 assets:
   overlay: false
   kicker: "Indiana SNAP 2027"

@@ -131,7 +131,7 @@ The Jan. 1 movie list runs to about 129 titles. Most are older catalog films. Ex
 | Tuesday, Jan. 26 | Tyler Perry's Ruthless Season 6, Part 2 | Season finale |
 | Friday, Jan. 29 | Frisco King | Season finale |
 
-Two series are ending. Yellowjackets, a Showtime series, closes for good, and Mayor of Kingstown begins its last run a week before that. For background, see our earlier look at [the Yellowjackets final season](/news/new-on-paramount-plus-november-2026-yellowjackets-final-season/).
+Two series are ending. Yellowjackets, a Showtime series, closes for good, and Mayor of Kingstown begins its last run a week before that. The [Mayor of Kingstown Season 5 release date](/news/mayor-of-kingstown-season-5-paramount-plus-january-15-2027/) page has the episode count and a watch sheet. For background, see our earlier look at [the Yellowjackets final season](/news/new-on-paramount-plus-november-2026-yellowjackets-final-season/).
 
 ## CBS midseason return dates on Paramount+
 

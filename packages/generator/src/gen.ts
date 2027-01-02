@@ -10,7 +10,8 @@ import {
   resolveAllMonthYears,
   resolveBakeToday,
   resolvePlanningYear,
-  schoolYearStartYear,
+  schoolYearsShown,
+  schoolYearMonthSpecs,
   validateSeoMeta,
   type SeoMeta,
   type UrlEntry,
@@ -187,6 +188,16 @@ async function ensureAsset(
   throw new Error(`Invalid asset request ${family} ${year} ${month}`);
 }
 
+async function ensureSchoolSheets(today: Date): Promise<void> {
+  const missing = (file: string) => fs.access(path.join(DIST_ASSETS, file)).then(() => false, () => true);
+  for (const start of schoolYearsShown(today)) {
+    if (await missing(schoolOverviewAssetPaths(start).pdf.replace(/^\/assets\//, ""))) await ensureAsset("school", start, null);
+    for (const { month, year } of schoolYearMonthSpecs(start)) {
+      if (await missing(`${year}/monthly/${monthNumberToSlug(month)}/monday-start/calendar.pdf`)) await ensureAsset("monthly", year, month);
+    }
+  }
+}
+
 const OG_STATE = path.join(DIST_OG, "og-state.json");
 let ogState: Record<string, string> | null = null;
 
@@ -230,11 +241,14 @@ export async function generateAll(opts: GenOptions): Promise<{ metas: SeoMeta[] 
   await fs.mkdir(DIST_META, { recursive: true });
   await fs.mkdir(DIST_OG, { recursive: true });
 
+  // The daily job draws no month or year sheets, but the site turns to the next school year on Dec 25,
+  // so what the school page offers is filled in here when it is missing.
+  if (opts.skipAssets && !opts.htmlOnly) await ensureSchoolSheets(today);
   if (!opts.skipAssets) {
     if (families.includes("blank")) await ensureAsset("blank", null, null);
     if (families.includes("weekly")) await ensureAsset("weekly", null, null);
     if (families.includes("school")) {
-      await ensureAsset("school", schoolYearStartYear(today), null);
+      for (const start of schoolYearsShown(today)) await ensureAsset("school", start, null);
     }
     for (const year of years) {
       if (families.includes("yearly")) await ensureAsset("yearly", year, null);
@@ -582,13 +596,14 @@ export async function verifyDist(): Promise<void> {
         }
       }
       if (p.pageId === "guide-school") {
-        const start = schoolYearStartYear(new Date(manifest.today));
-        const paths = schoolOverviewAssetPaths(start);
-        try {
-          await fs.access(path.join(DIST_ASSETS, paths.png.replace(/^\/assets\//, "")));
-          await fs.access(path.join(DIST_ASSETS, paths.pdf.replace(/^\/assets\//, "")));
-        } catch {
-          errors.push(`${p.pageId}: missing school overview asset ${paths.span}`);
+        for (const start of schoolYearsShown(new Date(manifest.today))) {
+          const paths = schoolOverviewAssetPaths(start);
+          try {
+            await fs.access(path.join(DIST_ASSETS, paths.png.replace(/^\/assets\//, "")));
+            await fs.access(path.join(DIST_ASSETS, paths.pdf.replace(/^\/assets\//, "")));
+          } catch {
+            errors.push(`${p.pageId}: missing school overview asset ${paths.span}`);
+          }
         }
       }
     } catch (e) {

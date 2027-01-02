@@ -96,7 +96,7 @@ internalLinks:
     label: "February 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [fire-country-return-date-january-8-2027-cbs, midseason-tv-premiere-dates-2027-every-network-show, one-chicago-winter-premiere-january-6-2027-nbc]
+related: [fire-country-return-date-january-8-2027-cbs, midseason-tv-premiere-dates-2027-every-network-show, elsbeth-season-4-return-date-january-14-2027-cbs]
 downloads:
   - group: "NCIS Tuesday Winter 2027 Watch Schedule printables"
     title: "NCIS Tuesday Winter 2027 Watch Schedule"

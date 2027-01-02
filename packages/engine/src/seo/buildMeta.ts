@@ -30,7 +30,7 @@ import {
 } from "../monthlyVariants.js";
 import {
   schoolYearOverviewAssetPaths,
-  schoolYearStartYear,
+  schoolYearsShown,
 } from "../schoolYear.js";
 import {
   DEFAULT_WEEKLY_VARIANT,
@@ -638,8 +638,9 @@ export function buildMetaForEntry(
 
   if (entry.kind === "guide") {
     const g = entry.guide ?? "print";
-    const schoolStart = schoolYearStartYear(today);
-    const schoolOverview = schoolYearOverviewAssetPaths(schoolStart);
+    const schoolYears = schoolYearsShown(today).map(schoolYearOverviewAssetPaths);
+    const schoolOverview = schoolYears[0]!;
+    const schoolSpans = schoolYears.map((s) => s.span).join(" and ");
     const guideMeta: Record<
       string,
       { title: string; crumb: string; description: string; faq: SeoMeta["faq"]; keywords: string[] }
@@ -697,9 +698,9 @@ export function buildMetaForEntry(
         ],
       },
       school: {
-        title: `Free Printable ${schoolOverview.span} School Year Calendar PDF`,
-        crumb: `School Year Calendar ${schoolOverview.span}`,
-        description: `Free ${schoolOverview.span} school year calendar with August to July on one page, plus every month of the school year as a PDF in black and white or Monday start.`,
+        title: schoolYears[1] ? `Free Printable School Year Calendar ${schoolSpans}` : `Free Printable ${schoolSpans} School Year Calendar PDF`,
+        crumb: `School Year Calendar ${schoolSpans}`,
+        description: `Free ${schoolSpans} school year calendar${schoolYears[1] ? "s" : ""} with August to July on one page, plus every month as a PDF in black and white or Monday start.`,
         keywords: [
           "school year calendar printable",
           "academic calendar printable",
@@ -827,7 +828,16 @@ export function buildMetaForEntry(
               pdf: paths.pdf,
             };
           })
-        : undefined;
+        : g === "school" && schoolYears[1]
+          ? schoolYears.map((s) => ({
+              id: s.span,
+              label: `${s.span} school year calendar`,
+              shortLabel: s.span,
+              description: `August to July of ${s.span} on one page`,
+              png: s.png,
+              pdf: s.pdf,
+            }))
+          : undefined;
     const mondayMonth = today.getMonth() + 1;
     const mondaySlug = monthNumberToName(mondayMonth).toLowerCase();
     const mondayDownload = monthlyVariantAssetPaths(

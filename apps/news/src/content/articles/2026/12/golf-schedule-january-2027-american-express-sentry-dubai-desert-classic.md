@@ -135,7 +135,7 @@ NBC Sports wrote that The American Express is "followed by The Sentry, which mov
 
 ## What happened to the Sony Open in Hawaii?
 
-It is not a PGA Tour event in the 2027 list. The Sony Championship Hawai'i is on PGA Tour Champions, at Wai'alae Country Club in Honolulu. Its site reads "11-16 January 2027," says it is "kicking off the PGA Tour Champions season as part of a new Hawaiian Swing," and does not yet give round days. Hawaii News Now reported on July 1, 2026 that the event "features a $3 million purse" and that "all three rounds will be televised on the Golf Channel." The hero photo, from the 2018 Sony Open, shows the same course.
+It is not a PGA Tour event in the 2027 list. The [Sony Championship Hawai'i](/news/sony-championship-hawaii-2027-waialae-january-11-16/) is on PGA Tour Champions, at Wai'alae Country Club in Honolulu. Its site reads "11-16 January 2027," says it is "kicking off the PGA Tour Champions season as part of a new Hawaiian Swing," and does not yet give round days. Hawaii News Now reported on July 1, 2026 that the event "features a $3 million purse" and that "all three rounds will be televised on the Golf Channel." The hero photo, from the 2018 Sony Open, shows the same course.
 
 ## Which DP World Tour events are in January 2027?
 

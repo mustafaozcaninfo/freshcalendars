@@ -425,8 +425,8 @@
    "type": "best",
    "query": "gardening calendar 2027",
    "lane": "selling",
-   "done": false,
-   "note": "test cell passed at the review of Dec. 21 (Tests: a pass gets its guide); six or more in stock, else thin Review of Dec. 28: first in the queue, one a day; Chinese first (34 clicks per 100 in Dec. 21 to 27, up from 21; Lunar New Year is Feb. 6, 2027)."
+   "done": "2027-01-02",
+   "note": "test cell passed at the review of Dec. 21 (Tests: a pass gets its guide); six or more in stock, else thin Review of Dec. 28: first in the queue, one a day; Chinese first (34 clicks per 100 in Dec. 21 to 27, up from 21; Lunar New Year is Feb. 6, 2027). Live as guide 351, 12 picks."
   },
   {
    "slug": "best-chinese-calendars-2027",
@@ -521,8 +521,8 @@
    "type": "alternatives",
    "query": "smythson diary dupe",
    "lane": "selling",
-   "done": false,
-   "note": "Dec. 29: released by the owner's order (alternatives guides). Slim dated leather pocket books are in stock (Letts 15244 and 15254, 15259, 10504). Brand facts from Smythson's own page."
+   "done": "2027-01-02",
+   "note": "Dec. 29: released by the owner's order (alternatives guides). Slim dated leather pocket books are in stock (Letts 15244 and 15254, 15259, 10504). Brand facts from Smythson's own page. Live as guide 350, 10 picks."
   },
   {
    "slug": "take-a-note-planner-alternatives",

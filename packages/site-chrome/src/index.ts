@@ -56,7 +56,7 @@ export const ADS = {
   headerUnit: "7115858299",
 } as const;
 
-export type AdVariant = "auto" | "banner" | "sidebar" | "header";
+export type AdVariant = "auto" | "banner" | "sidebar" | "header" | "square" | "lead";
 
 export function adUnit(slot: string, label: string, variant: AdVariant = "auto"): string {
   const cls =
@@ -66,9 +66,13 @@ export function adUnit(slot: string, label: string, variant: AdVariant = "auto")
         ? "ads ad-unit ad-unit--sidebar"
         : variant === "header"
           ? "ads ad-unit ad-unit--header"
-          : "ads ad-unit";
+          : variant === "square"
+            ? "ads ad-unit ad-unit--square"
+            : variant === "lead"
+              ? "ads ad-unit ad-unit--lead"
+              : "ads ad-unit";
   const formatAttrs =
-    variant === "header"
+    variant === "header" || variant === "square" || variant === "lead"
       ? ""
       : variant === "sidebar"
         ? `data-ad-format="auto"\n       data-full-width-responsive="true"`
@@ -91,7 +95,7 @@ export function adUnit(slot: string, label: string, variant: AdVariant = "auto")
 }
 
 /** Full-width band under hero / above footer — legacy `.ads` centered band. */
-export function adBand(slot: string, label: string, variant: AdVariant = "banner"): string {
+export function adBand(slot: string, label: string, variant: AdVariant = "lead"): string {
   return `<div class="wrap ad-band">${adUnit(slot, label, variant)}</div>`;
 }
 
@@ -129,9 +133,11 @@ export const ADSENSE_JS = `
   /* The ad code waits for the reader's first scroll, tap or key (or 8 s after load for one who reads
      without touching the page). On a slow phone it cost 400-900 ms of blocked main thread at load and,
      arriving late, became the page's largest paint (LCP 5-9 s instead of 1-2 s); LCP stops being
-     measured at the first interaction, so the ads now load after it. */
+     measured at the first interaction, so the ads now load after it. Download pages show an ad on the
+     first screen, so on wide screens they wait 1.5 s: their preview image is painted by then and larger
+     than the ad. On a phone the preview is smaller than the ad, so the wait stays. */
   function arm(){
-    var evs=['scroll','pointerdown','keydown','touchstart'],t=setTimeout(go,8000);
+    var evs=['scroll','pointerdown','keydown','touchstart'],t=setTimeout(go,innerWidth>640&&document.querySelector('.ad-unit--square')?1500:8000);
     function go(){
       clearTimeout(t);
       evs.forEach(function(e){ window.removeEventListener(e,go,true); });
@@ -669,6 +675,14 @@ a.zoomable,img.zoomable{cursor:zoom-in}
 .sidebar .ad-unit,.ad-unit--sidebar{margin:.25rem 0 0; min-height:250px; background:#fff}
 .ad-unit--banner{min-height:90px; max-width:min(728px,100%); margin-left:auto; margin-right:auto}
 .ad-unit--header{min-height:250px; max-width:min(728px,100%)}
+/* Fixed 300x250 in the download panel: the box never changes height, so nothing below it moves */
+.ad-unit--square{box-sizing:border-box; height:282px; min-height:0; margin:0 0 16px; padding:0 0 8px; align-content:start; border-radius:var(--r-lg)}
+.ad-unit--square::before{content:"Advertisement"; font-size:11px; line-height:24px; color:var(--muted)}
+.ad-unit--square ins{width:300px!important; height:250px!important}
+/* First ad of the other pages, near the top: 300x250, or 728x90 where the column has room */
+.ad-unit--lead{min-height:250px; max-width:300px; margin:0 auto}
+.ad-unit--lead ins{width:300px!important; height:250px!important}
+@media(min-width:1100px){.ad-unit--lead{min-height:90px; max-width:728px} .ad-unit--lead ins{width:728px!important; height:90px!important}}
 .FreshCalendars_Header_New_Unit{width:300px; height:250px; max-width:100%}
 @media(min-width:500px){.FreshCalendars_Header_New_Unit{width:336px; height:280px}}
 @media(min-width:600px){.FreshCalendars_Header_New_Unit{width:580px; height:400px}}

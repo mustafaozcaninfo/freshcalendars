@@ -7,7 +7,7 @@
  * question before it offers a file. Dates come from the engine; rules that are not arithmetic
  * are linked to the agency that sets them.
  */
-import { buildMonthGrid, holidaysForYear, monthNumberToName, resolvePlanningYear, schoolYearStartYear } from "@freshcalendars/engine";
+import { buildMonthGrid, holidaysForYear, monthNumberToName, resolvePlanningYear, schoolYearMonthSpecs, schoolYearsShown, schoolYearStartYear } from "@freshcalendars/engine";
 import { esc } from "@freshcalendars/site-chrome";
 import { monthHref } from "./datedPages.js";
 import { weekdaysBetween } from "./toolPages.js";
@@ -97,28 +97,34 @@ export function fiscalGuideBody(today: Date): string {
 }
 
 export function classroomGuideBody(today: Date): string {
-  const start = schoolYearStartYear(today);
-  const months: [number, number][] = Array.from({ length: 12 }, (_, i) => (i < 5 ? [start, 8 + i] : [start + 1, i - 4]));
-  const federal = [...holidaysForYear(start, { federalOnly: true }), ...holidaysForYear(start + 1, { federalOnly: true })];
-  let total = 0;
-  const rows = months.map(([y, m]) => {
-    const days = new Date(y, m, 0).getDate(), wd = weekdaysBetween(utc(y, m, 1) - DAY, utc(y, m, days));
-    total += wd;
-    const hol = federal.filter((h) => h.year === y && h.month === m).map((h) => `${esc(h.name)} (${WEEKDAYS[h.date.getDay()]!.slice(0, 3)} ${h.day})`).join(", ");
-    return [monthLink(y, m, today), `${days}`, `${wd}`, hol || "None"];
-  });
+  const thisMonth = today.getFullYear() * 12 + today.getMonth() + 1;
+  // The next school year in full and, until July, what is left of the current one.
+  const tables = schoolYearsShown(today).map((start, i) => {
+    const federal = [...holidaysForYear(start, { federalOnly: true }), ...holidaysForYear(start + 1, { federalOnly: true })];
+    let total = 0;
+    const rows = schoolYearMonthSpecs(start).filter(({ year: y, month: m }) => y * 12 + m >= thisMonth).map(({ year: y, month: m }) => {
+      const days = new Date(y, m, 0).getDate(), wd = weekdaysBetween(utc(y, m, 1) - DAY, utc(y, m, days));
+      total += wd;
+      const hol = federal.filter((h) => h.year === y && h.month === m).map((h) => `${esc(h.name)} (${WEEKDAYS[h.date.getDay()]!.slice(0, 3)} ${h.day})`).join(", ");
+      return [monthLink(y, m, today), `${days}`, `${wd}`, hol || "None"];
+    });
+    const name = `${i || rows.length < 12 ? "the rest of " : ""}${start}-${start + 1}`;
+    return `<h3>Weekdays in ${name}</h3>
+  ${table(`Weekdays and federal holidays in each month of ${name}`, ["Month", "Days", "Weekdays", "Federal holidays"], rows)}
+  <p>These months have ${total} weekdays in all.</p>`;
+  }).join("\n  ");
   return `
   <h2>What to print for a classroom</h2>
   <p>Three sheets cover most rooms: one year overview for the wall, one month sheet that changes each month, and a weekly sheet for routines. All of them are free to print and photocopy for your class.</p>
   <ul>
-    <li><strong>The year on one page:</strong> the <a href="/printable-school-calendar.html">${start}-${start + 1} school year calendar</a> runs August to July. Highlight breaks, report-card dates and testing windows from your district's calendar.</li>
+    <li><strong>The year on one page:</strong> the <a href="/printable-school-calendar.html">school year calendar</a> runs August to July. Highlight breaks, report-card dates and testing windows from your district's calendar.</li>
     <li><strong>The current month, large:</strong> a monthly sheet in the Minimal design prints clean on a copier and leaves the boxes free for writing. Use the Planner design if you want a notes column for the week's objectives.</li>
     <li><strong>The week:</strong> the <a href="/printable-weekly-calendar.html">weekly planner</a> has a habit tracker layout that works as a class jobs or reading log.</li>
   </ul>
-  <h2>Weekdays in each month of ${start}-${start + 1}</h2>
-  <p>Use this table to pace a unit or split a reading list. It counts Monday to Friday in each month and lists the US federal holidays that fall in it. It does not know your district's breaks, teacher work days or weather days, so subtract those to get instructional days.</p>
-  ${table(`Weekdays and federal holidays in each month of the ${start}-${start + 1} school year`, ["Month", "Days", "Weekdays", "Federal holidays"], rows)}
-  <p>August to July has ${total} weekdays in all. A holiday that falls on a Saturday or Sunday is usually observed on the nearest weekday; your district's calendar has the day schools close.</p>
+  <h2>Weekdays in each month of the school year</h2>
+  <p>Use these counts to pace a unit or split a reading list. They cover Monday to Friday in each month and list the US federal holidays that fall in it. They do not know your district's breaks, teacher work days or weather days, so subtract those to get instructional days.</p>
+  ${tables}
+  <p>A holiday that falls on a Saturday or Sunday is usually observed on the nearest weekday; your district's calendar has the day schools close.</p>
   <h2>Calendar time with younger students</h2>
   <ul>
     <li>Print the <a href="/blank-calendars.html#template-kids">kids blank calendar</a> and let students write the month name, the weekday letters and the numbers themselves. Writing the grid teaches the pattern better than reading a finished one.</li>

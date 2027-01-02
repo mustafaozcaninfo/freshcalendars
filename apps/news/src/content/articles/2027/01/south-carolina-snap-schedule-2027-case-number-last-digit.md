@@ -52,7 +52,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [north-carolina-food-stamps-schedule-2027-ssn-last-digit, snap-payment-schedule-january-2027-deposit-dates-by-state, kentucky-snap-schedule-2027-ssn-last-digit]
+related: [north-carolina-food-stamps-schedule-2027-ssn-last-digit, snap-payment-schedule-january-2027-deposit-dates-by-state, montana-snap-schedule-2027-case-number-last-digit]
 assets:
   overlay: false
   kicker: "South Carolina SNAP 2027"

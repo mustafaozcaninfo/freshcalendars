@@ -8,6 +8,7 @@ import {
   resolveBakeToday,
   sundayWeekRangeLabel,
 } from "./resolve.js";
+import { schoolYearsShown } from "./schoolYear.js";
 import { easterSunday } from "./holidays/easter.js";
 import { holidaysForYear } from "./holidays/engine.js";
 
@@ -53,6 +54,15 @@ describe("resolveFeaturedMonth", () => {
     assert.deepEqual(resolveFeaturedMonth(new Date(2028, 0, 1)), { year: 2028, month: 1 });
     // The December page itself keeps this year's December until it ends.
     assert.equal(resolveMonthYear(12, new Date(2027, 11, 31)), 2027);
+  });
+});
+
+describe("schoolYearsShown", () => {
+  it("leads with the next school year from Dec 25 and keeps the current one until August", () => {
+    assert.deepEqual(schoolYearsShown(new Date(2026, 11, 24)), [2026]);
+    assert.deepEqual(schoolYearsShown(new Date(2026, 11, 25)), [2027, 2026]);
+    assert.deepEqual(schoolYearsShown(new Date(2027, 6, 31)), [2027, 2026]);
+    assert.deepEqual(schoolYearsShown(new Date(2027, 7, 1)), [2027]);
   });
 });
 

@@ -112,7 +112,7 @@ All times are Eastern Standard Time, which applies all of January. Print the Qua
 | Sun., Jan. 3 | [Venus at greatest western elongation](/news/venus-greatest-elongation-january-3-2027-morning-sky/), 46° 57' | About 1 p.m. | NAOJ |
 | Sun., Jan. 3 | Quadrantid meteor shower peak (3:30 UT on Jan. 4) | About 10:30 p.m. | AMS |
 | Thu., Jan. 7 | New Moon | 3:24 p.m. | USNO |
-| Mon., Jan. 11 | Mars stationary | 11:10 a.m. | NAOJ |
+| Mon., Jan. 11 | [Mars stationary, retrograde begins](/news/mars-retrograde-2027-dates-times/) | 11:10 a.m. | NAOJ |
 | Tue., Jan. 12 | Last day of the Quadrantid activity window | All day | AMS |
 | Fri., Jan. 15 | First quarter Moon | 3:34 p.m. | USNO |
 | Fri., Jan. 22 | Full Moon | 7:17 a.m. | USNO |

@@ -118,7 +118,7 @@ A title on one list only is not confirmed by a second source.
 
 The Palladino Files with Ronan Farrow is an HBO original series. Two episodes arrive on Thursday, Jan. 14. Vital Thrills puts the total at six.
 
-Real Time with Bill Maher starts its 25th season the next night. The Lion Queen, an HBO original documentary, debuts on Tuesday, Jan. 19.
+[Real Time with Bill Maher starts its 25th season](/news/real-time-bill-maher-season-25-premiere-january-15-2027-hbo/) the next night. The Lion Queen, an HBO original documentary, debuts on Tuesday, Jan. 19.
 
 Harry Potter is already running. Episode 3 on Sunday, Jan. 3, is the first in the Sunday slot, and the [Harry Potter episode schedule](/news/harry-potter-hbo-series-episode-schedule-sundays-8pm-et/) has the rest of the dates.
 

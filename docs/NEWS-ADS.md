@@ -32,6 +32,11 @@ is rendered and every check still passes.
 
 ## Story page (`/news/<slug>/`)
 
+Tried and undone on Jan. 1, 2027: a layout with fewer units (no banner, no Fresh_News_2, 4 and 5,
+Fresh_News_3 at the top of the sidebar) was live for part of the day. The owner went back to this one
+because AdSense earned more with it; do not cut units again without the owner's word. Auto ads are on
+in the account in spite of the missing `?client=`: leave them on.
+
 | # | Where | Unit | Why it earns clicks |
 |---|---|---|---|
 | 0 | Under the menu bar, above the breadcrumb and headline: 320×100 on phones, 728×90 from 768 px, in a box of fixed height that never collapses | Fresh_News_Banner (7) | Seen on the first screen of every story, as on news sites. Owner's decision (2026-10-28) for revenue, against the earlier "nothing above the H1" rule: it pushes the headline and hero down by about 130 px, so watch Discover traffic and LCP in Search Console. |

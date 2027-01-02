@@ -27,7 +27,9 @@ import {
   resolveFeaturedMonth,
   sundayWeekRangeLabel,
   sundayWeekStart,
-  schoolYearStartYear,
+  schoolYearsShown,
+  schoolYearMonthSpecs,
+  monthHref,
   schoolYearOverviewAssetPaths,
   blankYearlyAssetPaths,
   schoolYearSpanLabel,
@@ -726,6 +728,19 @@ function withSidebar(mainHtml: string, sideHtml: string): string {
 </div>`;
 }
 
+/**
+ * The page's top ad, as a labeled 300x250 inside the download panel: under the title, above the
+ * options and Download (owner's decision, Jan. 1, 2027). The old band under the panel sat 14-30% down
+ * the page, where 78% of January readers never scrolled (Clarity, December 2026). The option rows stay
+ * between the ad and the Download button, so a tap meant for one never lands on the other (AdSense
+ * placement policy: ads away from download links).
+ */
+function studioWithAd(studio: string, slot: string, label: string): string {
+  const at = studio.indexOf('<div class="studio-field"');
+  if (at < 0) throw new Error("studioWithAd: the download panel has no options");
+  return studio.slice(0, at) + adUnit(slot, label, "square") + studio.slice(at);
+}
+
 function downloadHero(meta: SeoMeta, _visualSrc: string, _eyebrow: string, lead: string): string {
   return calendarStudio(meta, lead);
 }
@@ -842,7 +857,7 @@ function blankYearCard(): PrintCard {
   return { title: "Blank yearly calendar", href: "/printable-blank-yearly-calendar.html", img: pv(o.png), pdf: o.pdf, alt: "Blank printable yearly calendar, twelve empty months on one page" };
 }
 function schoolCard(today: Date): PrintCard {
-  const o = schoolYearOverviewAssetPaths(schoolYearStartYear(today));
+  const o = schoolYearOverviewAssetPaths(schoolYearsShown(today)[0]!);
   return { title: `${o.span} school year calendar`, href: "/printable-school-calendar.html", img: pv(o.png), pdf: o.pdf, alt: `${o.span} school year calendar, August to July on one page` };
 }
 
@@ -955,7 +970,7 @@ function renderHome(meta: SeoMeta, today: Date): string {
   const nextYearlyPng = cdnUrl(nextYearlyPaths.png);
   const nextYearlyPdf = cdnUrl(nextYearlyPaths.pdf);
 
-  const hero = homeConceptHero(today) + homeCalendarShelf(today) + volatile(homeNewsHtml(today));
+  const hero = homeConceptHero(today) + adBand(ADS.homeTop, "FreshCalendars_New_Index") + homeCalendarShelf(today) + volatile(homeNewsHtml(today));
 
   // Legacy index.php included rightmenu.php (sidebar slot 6770670949) alongside home units.
   const main = `
@@ -1006,8 +1021,6 @@ function renderHome(meta: SeoMeta, today: Date): string {
     </article>
   </div>
 </section>
-
-${adUnit(ADS.homeTop, "FreshCalendars_New_Index", "header")}
 
 <section class="section">
   <h2>${planningYear} &amp; ${nextPlanning} yearly calendars</h2>
@@ -1100,25 +1113,18 @@ function weekGridHtml(today: Date): string {
 <div class="week-print" role="table" aria-label="Weekly planner ${esc(range)}">${days}</div>`;
 }
 
-function schoolYearMonths(today: Date): { label: string; href: string; year: number }[] {
-  const m = today.getMonth() + 1;
-  const startYear = m >= 8 ? today.getFullYear() : today.getFullYear() - 1;
-  const order = [8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6, 7];
-  return order.map((month) => {
-    const year = month >= 8 ? startYear : startYear + 1;
-    const slug = monthNumberToSlug(month);
-    return {
-      label: `${monthNumberToName(month)} ${year}`,
-      href: `/${slug}-calendars.html`,
-      year,
-    };
-  });
+/** Months of a school year that are not over yet, each with the page that shows it. */
+function schoolYearMonthsLeft(startYear: number, today: Date): { label: string; slug: string; href: string | null; year: number }[] {
+  const thisMonth = today.getFullYear() * 12 + today.getMonth() + 1;
+  return schoolYearMonthSpecs(startYear)
+    .filter(({ month, year }) => year * 12 + month >= thisMonth)
+    .map(({ month, year }) => ({ label: `${monthNumberToName(month)} ${year}`, slug: monthNumberToSlug(month), href: monthHref(year, month, today), year }));
 }
 
 function renderGuidePage(entry: UrlEntry, meta: SeoMeta, today: Date): string {
   const g = entry.guide ?? "print";
   if (g === "weekly") {
-    const hero = calendarStudio(meta, "Free weekly planners for your schedule, priorities and habits. The sheets have no dates, so one print works for any week. Pick a design and a paper size.");
+    const hero = studioWithAd(calendarStudio(meta, "Free weekly planners for your schedule, priorities and habits. The sheets have no dates, so one print works for any week. Pick a design and a paper size."), ADS.blankTop, "FreshCalendars_Weekly_Top");
     const main = `
 ${variantGallery(meta, {
   heading: "Five weekly layouts",
@@ -1153,39 +1159,34 @@ ${faqSection(meta)}${shopBoxHtml("weekly")}`;
   }
 
   if (g === "school") {
-    const months = schoolYearMonths(today);
-    const startYear = schoolYearStartYear(today);
-    const span = schoolYearSpanLabel(startYear);
-    const label = `${months[0]!.label.split(" ")[1]}–${months[11]!.label.split(" ")[1]}`;
-    const packRows = months
+    const spans = schoolYearsShown(today).map(schoolYearSpanLabel);
+    const packRows = (startYear: number) => schoolYearMonthsLeft(startYear, today)
       .map((x) => {
-        const mSlug = x.href.replace(/^\//, "").replace("-calendars.html", "");
-        const classic = monthlyVariantAssetPaths(x.year, mSlug, "classic-bw");
-        const monday = monthlyVariantAssetPaths(x.year, mSlug, "monday-start");
+        const classic = monthlyVariantAssetPaths(x.year, x.slug, "classic-bw");
+        const monday = monthlyVariantAssetPaths(x.year, x.slug, "monday-start");
         return `<tr>
-  <td><a href="${x.href}" title="Printable ${esc(x.label)}">${esc(x.label)}</a></td>
+  <td>${x.href ? `<a href="${x.href}" title="Printable ${esc(x.label)}">${esc(x.label)}</a>` : esc(x.label)}</td>
   <td>${downloadBtn(cdnUrl(classic.pdf), "Classic PDF", `Download ${x.label} Classic B&W PDF`, "ghost", "sm")} ${downloadBtn(cdnUrl(classic.png), "PNG", `Download ${x.label} Classic B&W PNG`, "ghost", "sm")}</td>
   <td>${downloadBtn(cdnUrl(monday.pdf), "Mon PDF", `Download ${x.label} Monday-start PDF`, "ghost", "sm")} ${downloadBtn(cdnUrl(monday.png), "PNG", `Download ${x.label} Monday-start PNG`, "ghost", "sm")}</td>
 </tr>`;
       })
       .join("");
-    const hero = `${downloadHero(
+    const hero = studioWithAd(downloadHero(
       meta,
       meta.download.png,
       "School year",
-      `The ${esc(span)} school year on one page, August to July. Mark your district’s breaks by hand, then print each month below.`,
-    )}
-${adBand(ADS.inArticle, "FreshCalendars_School_Top")}`;
+      `${spans[1] ? `The next school year, ${spans[0]}, and the current one, ${spans[1]}, each` : `The ${spans[0]} school year`} on one page, August to July. Mark your district’s breaks by hand, then print each month below.`,
+    ), ADS.inArticle, "FreshCalendars_School_Top");
     const main = `
 <section class="section prose">
-  <h2>${esc(label)} month pack</h2>
-  <p>Each month of the school year as a black-and-white PDF and a Monday-start PDF. The month name opens all eight designs.</p>
-  <div class="table-scroll" role="region" aria-label="School year month pack" tabindex="0">
+${schoolYearsShown(today).map((start, i) => `  <h2>${schoolYearSpanLabel(start).replace("-", "–")} month pack</h2>
+  <p>${i ? "The months left of the current school year, in the same two layouts." : "Each month of the school year as a black-and-white PDF and a Monday-start PDF. The month name opens all eight designs."}</p>
+  <div class="table-scroll" role="region" aria-label="${schoolYearSpanLabel(start)} month pack" tabindex="0">
   <table class="hol-table">
     <thead><tr><th>Month</th><th>Classic B&amp;W</th><th>Monday start</th></tr></thead>
-    <tbody>${packRows}</tbody>
+    <tbody>${packRows(start)}</tbody>
   </table>
-  </div>
+  </div>`).join("\n")}
   ${adUnit(ADS.homeMid, "FreshCalendars_School_Mid", "banner")}
   <h2>More for the classroom</h2>
   <p>Weekly sheets for routines and blank months for students to fill in.</p>
@@ -1236,11 +1237,10 @@ ${faqSection(meta)}${shopBoxHtml("school")}`;
     const nextAssets = monthlyVariantAssetPaths(nextY, nextSlug, "monday-start");
     const curPng = cdnUrl(curAssets.png);
     const nextPng = cdnUrl(nextAssets.png);
-    const hero = `${calendarStudio(meta,
+    const hero = studioWithAd(calendarStudio(meta,
       "Monthly calendars with weeks that run Monday to Sunday: this month and next month first, then every other month.",
       {year: curY, month: curM, start: "monday"},
-    )}
-${adBand(ADS.inArticle, "FreshCalendars_Monday_Top")}`;
+    ), ADS.inArticle, "FreshCalendars_Monday_Top");
     const main = `
 <section class="section">
   <h2>This month &amp; next</h2>
@@ -1421,15 +1421,14 @@ export function renderPageHtml(
     const isNext = entry.pageId === "yearly-next";
     const otherY = isNext ? y - 1 : y + 1;
     const otherHref = isNext ? "/printable-calendars.html" : "/printable-yearly-calendar.html";
-    const hero = `${downloadHero(
+    const hero = studioWithAd(downloadHero(
       meta,
       meta.download.png,
       isNext ? "Next year" : "Yearly calendar",
       isNext
         ? `Plan ahead with ${y} on one page: twelve small months in seven layouts.`
         : `All of ${y} on one page: twelve small months in seven layouts.`,
-    )}
-${adBand(ADS.yearTop, "Freshcalendars_New_Year", "header")}`;
+    ), ADS.yearTop, "Freshcalendars_New_Year");
     const main = `
 ${variantGallery(meta, {
   yearPosters: y,
@@ -1491,8 +1490,7 @@ ${faqSection(meta)}${shopBoxHtml("yearly")}`;
     const startDay = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][
       new Date(y, m - 1, 1).getDay()
     ]!;
-    const hero = `${downloadHero(meta, meta.download.png, "Monthly calendar", ed.lead(y))}
-${adBand(ADS.monthTop, "FreshCalendars_Month_New_Header", "header")}`;
+    const hero = studioWithAd(downloadHero(meta, meta.download.png, "Monthly calendar", ed.lead(y)), ADS.monthTop, "FreshCalendars_Month_New_Header");
     const main = `
 ${monthPager(m)}
 <section class="section"><h2>${name} ${y} calendar in eight designs</h2>${designCards(y, m)}</section>
@@ -1560,13 +1558,12 @@ ${faqSection(meta)}${shopBoxHtml(`monthly:${y}-${m}`)}`;
   }
 
   if (entry.kind === "blank") {
-    const hero = `${downloadHero(
+    const hero = studioWithAd(downloadHero(
       meta,
       meta.download.png,
       "Blank calendar",
       "Five blank month templates with empty date boxes: classic, Monday start, notes, landscape and kids. One print works for any month of any year.",
-    )}
-${adBand(ADS.blankTop, "FreshCalendars_Blank", "header")}`;
+    ), ADS.blankTop, "FreshCalendars_Blank");
     const main = `
 ${variantGallery(meta, {
   heading: "Five blank templates",
@@ -1607,13 +1604,12 @@ ${faqSection(meta)}`;
   }
 
   if (entry.kind === "blank-yearly") {
-    const hero = `${downloadHero(
+    const hero = studioWithAd(downloadHero(
       meta,
       meta.download.png,
       "Blank yearly calendar",
       "Twelve small months on one page with the month names printed and the date boxes empty, for any year you write in.",
-    )}
-${adBand(ADS.blankTop, "FreshCalendars_BlankYearly_Header")}`;
+    ), ADS.blankTop, "FreshCalendars_BlankYearly_Header");
     const main = `
 <section class="section prose">
   <h2>A year you fill in yourself</h2>
@@ -2021,22 +2017,22 @@ ${faqSection(meta)}`;
   }
 
   if (key === "school-holidays") {
-    const sy = schoolYearStartYear(today);
+    const shown = schoolYearsShown(today), iso = (d: Date) => d.getFullYear() * 400 + d.getMonth() * 31 + d.getDate();
     const hero = `
 <section class="hero"><div class="hero-inner">
   <div class="eyebrow">School year</div>
-  <h1>School holidays calendar ${sy}-${sy + 1}</h1>
+  <h1>School holidays calendar ${shown.map(schoolYearSpanLabel).join(" and ")}</h1>
   <p class="lead">Plan the August to July school year: the holidays that fall in term time and every month to print. Your district sets the breaks.</p>
 </div></section>
 ${adBand(ADS.inArticle, "FreshCalendars_SchoolHolidays_Top")}`;
     const main = `
 <section class="section prose">
-  <h2>Federal holidays in the ${sy}-${sy + 1} school year</h2>
   <p>Schools usually close on these days. When one falls on a Saturday or Sunday, the day off is normally the nearest weekday.</p>
+${shown.map((sy, i) => `  <h2>Federal holidays ${i ? "left " : ""}in the ${sy}-${sy + 1} school year</h2>
   <table class="dates-table">
     <thead><tr><th scope="col">Holiday</th><th scope="col">Date</th><th scope="col">Day</th></tr></thead>
-    <tbody>${[...holidaysForYear(sy, { federalOnly: true }).filter((h) => h.month >= 8), ...holidaysForYear(sy + 1, { federalOnly: true }).filter((h) => h.month <= 7)].map((h) => `<tr><td><a href="${holidayWhenIsPath(h.slug)}">${esc(h.name)}</a></td><td>${esc(h.date.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }))}</td><td>${esc(h.weekdayName)}</td></tr>`).join("")}</tbody>
-  </table>
+    <tbody>${[...holidaysForYear(sy, { federalOnly: true }).filter((h) => h.month >= 8), ...holidaysForYear(sy + 1, { federalOnly: true }).filter((h) => h.month <= 7)].filter((h) => iso(h.date) >= iso(today)).map((h) => `<tr><td><a href="${holidayWhenIsPath(h.slug)}">${esc(h.name)}</a></td><td>${esc(h.date.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }))}</td><td>${esc(h.weekdayName)}</td></tr>`).join("")}</tbody>
+  </table>`).join("\n")}
   <h2>What your district decides</h2>
   <p>The first and last day of school, fall and spring break, winter break and teacher work days are set by each district, and they differ between states and counties. Copy them from your district's own calendar onto the <a href="/printable-school-calendar.html">school year calendar</a>, which shows August to July on one page.</p>
   <p>Clocks change twice during the school year: see <a href="/page/daylight-savings/">daylight saving time</a>. The <a href="/guides/classroom-printable-calendars.html">classroom guide</a> counts the weekdays in each month.</p>

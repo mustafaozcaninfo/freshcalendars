@@ -1,8 +1,9 @@
 ---
 title: "Chick-fil-A Peppermint Milkshake 2026: Back Nov. 16 to Jan. 2"
-description: "Chick-fil-A's Peppermint Chip Milkshake runs Nov. 16, 2026 to Jan. 2, 2027. We count the 40 days you can buy it, plus past return dates and a printable."
+description: "Chick-fil-A's Peppermint Chip Milkshake dates: Nov. 16, 2026 to Jan. 2, 2027, with a count of the 40 open days, past return dates and a printable."
 type: news
 publishedAt: "2026-11-13T11:16:00-05:00"
+updatedAt: "2027-01-02T09:38:00-05:00"
 authors: [jessica-hartwell]
 category: retail-dates
 keywords: ["chick fil a peppermint milkshake 2026", "when does chick fil a peppermint milkshake come out 2026", "chick fil a peppermint shake end date", "chick-fil-a holiday menu 2026"]
@@ -10,7 +11,7 @@ dateline: "Atlanta"
 hero:
   src: ../../../../assets/news/chick-fil-a-peppermint-milkshake-2026/chick-fil-a-peppermint-milkshake-2026.webp
   alt: "A milkshake topped with whipped cream and a cherry, for the Chick-fil-A Peppermint Chip Milkshake 2026 return"
-  caption: "A milkshake topped with whipped cream and a cherry, shown for illustration; Chick-fil-A's Peppermint Chip Milkshake returns Nov. 16, 2026."
+  caption: "A milkshake topped with whipped cream and a cherry, shown for illustration; Chick-fil-A's Peppermint Chip Milkshake returned Nov. 16, 2026."
   credit: "Photo: nayrb7 from san francisco, usa / Wikimedia Commons, cropped, edited"
   license:
     name: "CC BY 2.0"
@@ -29,7 +30,7 @@ assets:
     group: chick-fil-a-peppermint-2026
     title: "Chick-fil-A Peppermint Milkshake 2026 Countdown"
     subtitle: "First day and last day for peppermint treats, Nov. 16, 2026 to Jan. 2, 2027"
-    note: "Source: Chick-fil-A, Peppermint Chip Seasonal Beverages and Treats FAQs and restaurant hours pages, checked Nov. 13, 2026. Restaurants are closed every Sunday, on Thanksgiving Day (Nov. 26) and on Christmas Day (Dec. 25). Availability is while supplies last."
+    note: "Source: Chick-fil-A, Peppermint Chip Seasonal Beverages and Treats FAQs and restaurant hours and New Year's Day pages, checked Jan. 2, 2027. Restaurants are closed every Sunday, on Thanksgiving Day (Nov. 26) and on Christmas Day (Dec. 25). Availability is while supplies last."
     description: "One-page countdown from the first day, Nov. 16, 2026, to the last day of Chick-fil-A peppermint treats on Jan. 2, 2027, with the closed days noted."
     alt: "Printable Chick-fil-A peppermint milkshake 2026 countdown with the first day, the last day and the closed days"
     data:
@@ -45,12 +46,12 @@ assets:
           src: 1
           quote: "from November 16, 2026, through January 2, 2027, while supplies last"
       unconfirmed:
-        - { label: "New Year's Day hours", why: "Chick-fil-A says only that hours may differ on holidays" }
-        - { label: "Prices", why: "Chick-fil-A had not published them as of Nov. 13, 2026" }
+        - { label: "New Year's Day hours", why: "Restaurants are open, but hours may be limited, as checked Jan. 2, 2027" }
+        - { label: "Prices", why: "Chick-fil-A had not published them as of Jan. 2, 2027" }
 summary:
   - "Chick-fil-A says its peppermint seasonal beverages and treats, including the Peppermint Chip Milkshake, are available at participating U.S. restaurants from Nov. 16, 2026, through Jan. 2, 2027, while supplies last."
   - "Counting calendar days, that is 48 days, but restaurants are closed on Sundays, Thanksgiving and Christmas, which leaves 40 days when they are scheduled to open."
-  - "The new Peppermint Cream Cold Brew joins the returning milkshake, the Peppermint Chip Frosted Coffee, Peppermint Iced Coffee and Peppermint Hot Coffee."
+  - "The new Peppermint Cream Cold Brew joined the returning milkshake, the Peppermint Chip Frosted Coffee, Peppermint Iced Coffee and Peppermint Hot Coffee."
   - "The milkshake came back on a Monday in each of the last four years: Nov. 13, 2023, Nov. 18, 2024, Nov. 10, 2025 and Nov. 16, 2026."
 faq:
   - q: "Can you order the Chick-fil-A peppermint milkshake for delivery?"
@@ -60,9 +61,9 @@ faq:
   - q: "Is the Chick-fil-A peppermint milkshake at every restaurant?"
     a: "Chick-fil-A says it is at participating U.S. restaurants while supplies last, so a restaurant can run out before Jan. 2. The company's pages do not mention Hawaii, Puerto Rico or Canada."
   - q: "Is there a new Chick-fil-A peppermint item in 2026?"
-    a: "Yes, the Peppermint Cream Cold Brew, made with cold-brewed coffee, a sweet cream blend and peppermint syrup and served over ice. Chick-fil-A's Nov. 12 release says it joins the returning milkshake."
+    a: "Yes, the Peppermint Cream Cold Brew, made with cold-brewed coffee, a sweet cream blend and peppermint syrup and served over ice. Chick-fil-A's Nov. 12 release said it joins the returning milkshake."
   - q: "Is Chick-fil-A open on New Year's Day 2027?"
-    a: "Chick-fil-A has not said. Its hours page says hours may differ on holidays and names only Thanksgiving Day and Christmas Day as closed, so check the restaurant you plan to visit on Friday, Jan. 1."
+    a: "Chick-fil-A says its U.S. restaurants are open on New Year's Day and New Year's Eve, unless the holiday falls on a Sunday, although they may have limited operating hours. Jan. 1, 2027 was a Friday, so the Sunday exception does not apply."
 sources:
   - title: "Peppermint Chip Seasonal Beverages and Treats FAQs"
     url: "https://www.chick-fil-a.com/customer-support/our-food/our-menu/when-and-where-will-the-peppermint-chip-milkshake-be-available"
@@ -96,6 +97,9 @@ sources:
     url: "https://www.chick-fil-a.com/press-room/celebrate-the-holidays-with-chick-fil-a"
     publisher: "Chick-fil-A"
     date: "2023-11-08"
+  - title: "Are Chick-fil-A restaurants open on New Year's Day?"
+    url: "https://www.chick-fil-a.com/customer-support/who-we-are/our-restaurants/are-chick-fil-a-restaurants-open-on-new-years-day"
+    publisher: "Chick-fil-A"
 internalLinks:
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
@@ -116,11 +120,11 @@ downloads:
 draft: false
 ---
 
-**Chick-fil-A's Peppermint Chip Milkshake returns Monday, Nov. 16, 2026, and the company's help page says the peppermint beverages and treats are available at participating U.S. restaurants through Jan. 2, 2027, while supplies last.** Restaurants are closed on Sundays, Thanksgiving and Christmas, so the 48-day run holds 40 days when you can buy one. The table and printable countdown below show which.
+**The last day for Chick-fil-A's Peppermint Chip Milkshake is Saturday, Jan. 2, 2027, while supplies last, and the company's help page dates the peppermint beverages and treats at participating U.S. restaurants from Nov. 16, 2026.** Restaurants are closed on Sundays, Thanksgiving and Christmas, so the 48-day run holds 40 days when they are scheduled to open. The table below shows the count, and the printable countdown marks the end date.
 
 ## Chick-fil-A peppermint dates for 2026
 
-Chick-fil-A's Nov. 12, 2026 release, datelined Atlanta, says the chain is "kicking off the holidays" starting Nov. 16, and calls the milkshake a returning favorite. As of Nov. 13 the shake is not on sale yet. The company gives no end date earlier than Jan. 2, 2027, and "while supplies last" means a restaurant can sell out sooner. Chick-fil-A has not published prices, and we do not list any.
+Chick-fil-A's Nov. 12, 2026 release, datelined Atlanta, said the chain was "kicking off the holidays" starting Nov. 16, and called the milkshake a returning favorite. The company's help and menu pages give Jan. 2, 2027 as the end date, with no extension posted, and "while supplies last" means a restaurant can sell out sooner. Jan. 2 is a Saturday, a normal opening day. Chick-fil-A has not yet announced what follows the peppermint items. Chick-fil-A has not published prices, and we do not list any.
 
 ## How many days can you buy the peppermint shake?
 
@@ -137,11 +141,11 @@ Chick-fil-A restaurants are closed on Sundays "to give Team Members a day of res
 | Dec. 28-Jan. 2 | Monday to Saturday | 6 |
 | Total | | 40 |
 
-The hours page lists typical hours of 6:30 a.m. to 9 p.m., Monday through Saturday, and adds that hours may differ on holidays. It does not say whether restaurants close on New Year's Day (Friday, Jan. 1, 2027), so the table counts it as open. Check your restaurant before you go. For the dates around the holiday weeks, see the [November 2026 calendar](/november-calendars.html), the [December 2026 calendar](/december-calendars.html) and [when Thanksgiving falls](/when-is/thanksgiving/).
+The hours page lists typical hours of 6:30 a.m. to 9 p.m., Monday through Saturday, and adds that hours may differ on holidays. A separate Chick-fil-A help page says U.S. restaurants "are open on New Year's Day and New Year's Eve" unless the holiday falls on a Sunday, "although they may have limited operating hours." Jan. 1, 2027 was a Friday, so it counts as an open day. For the dates around the holiday weeks, see the [November 2026 calendar](/november-calendars.html), the [December 2026 calendar](/december-calendars.html) and [when Thanksgiving falls](/when-is/thanksgiving/).
 
 ## What is on the 2026 peppermint menu at Chick-fil-A?
 
-The Peppermint Cream Cold Brew is the new item, and the release says it "joins the returning fan-favorite Peppermint Chip Milkshake." The caffeine figures come from the chain's menu page.
+The Peppermint Cream Cold Brew is the new item, and the release said it "joins the returning fan-favorite Peppermint Chip Milkshake." The caffeine figures come from the general coffee table on the chain's menu page, which does not say they are for the peppermint versions.
 
 | Item | What Chick-fil-A says it is | 2026 status | Caffeine |
 |---|---|---|---|
@@ -151,7 +155,7 @@ The Peppermint Cream Cold Brew is the new item, and the release says it "joins t
 | Peppermint Iced Coffee | Named on the menu page and in the release | Not said | 168 mg (24 oz) |
 | Peppermint Hot Coffee | Named in the release | Not said | Menu page lists hot coffee at 142 mg (12 oz) |
 
-The same release launches the permanent Spicy Chick-fil-A Sauce and a holiday merchandise collection on Nov. 16.
+The same release set Nov. 16 for the launch of the permanent Spicy Chick-fil-A Sauce and a holiday merchandise collection.
 
 ## When did the Chick-fil-A peppermint milkshake return in past years?
 

@@ -38,7 +38,13 @@ export function pageWorkspaceHtml(body: string, crumbs: { name: string; url: str
   if (!hero) return body;
   let remaining = body.slice(hero[0].length);
   const topAd = /^\s*(<div class="wrap ad-band">[\s\S]*?<\/aside>\s*<\/div>)/.exec(remaining);
-  if (topAd) remaining = remaining.slice(topAd[0].length) + topAd[1];
+  // Under the page heading, where it is seen; at the foot of company and policy pages.
+  const company = family === "policy" || family === "contact";
+  let leadAd = "";
+  if (topAd) {
+    remaining = remaining.slice(topAd[0].length) + (company ? topAd[1] : "");
+    if (!company) leadAd = topAd[1]!;
+  }
   const items: { id: string; label: string }[] = [];
   let headingIndex = 0;
   const asideAt = remaining.indexOf('<aside class="sidebar"');
@@ -50,8 +56,8 @@ export function pageWorkspaceHtml(body: string, crumbs: { name: string; url: str
     if (items.length < 8) items.push({ id, label: text });
     return existing ? match : `<h2${attrs} id="${id}">${label}</h2>`;
   });
-  const section = family === "policy" || family === "contact" ? "company" : "planning";
+  const section = company ? "company" : "planning";
   const crumb = breadcrumbNavHtml(crumbs);
   const heading = hero[1]!.replace('<div class="hero-inner">', `<div class="workspace-heading-inner">${crumb}`);
-  return `<div class="concept-wrap page-workspace" data-workspace="${family}">${sectionRailHtml(path, today, section)}<div class="workspace-main"><header class="workspace-heading">${heading}</header>${items.length > 1 ? `<nav class="section-jumps" aria-label="On this page">${items.map(x => `<a href="#${x.id}">${x.label}</a>`).join("")}</nav>` : ""}${remaining}</div></div>`;
+  return `<div class="concept-wrap page-workspace" data-workspace="${family}">${sectionRailHtml(path, today, section)}<div class="workspace-main"><header class="workspace-heading">${heading}</header>${leadAd}${items.length > 1 ? `<nav class="section-jumps" aria-label="On this page">${items.map(x => `<a href="#${x.id}">${x.label}</a>`).join("")}</nav>` : ""}${remaining}</div></div>`;
 }

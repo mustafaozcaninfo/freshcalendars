@@ -1,5 +1,5 @@
 /** Page structures from the supplied concept; all cards link to real generated files. */
-import { MONTH_SLUGS, monthNumberToName, resolveFeaturedMonth, resolvePlanningYear, buildMonthGrid, schoolYearOverviewAssetPaths, schoolYearStartYear, type SeoMeta } from "@freshcalendars/engine";
+import { MONTH_SLUGS, monthNumberToName, resolveFeaturedMonth, resolvePlanningYear, buildMonthGrid, schoolYearOverviewAssetPaths, schoolYearsShown, type SeoMeta } from "@freshcalendars/engine";
 import { breadcrumbNavHtml, esc, iconHtml, siteSearchHtml } from "@freshcalendars/site-chrome";
 import { STUDIO_STYLES, studioAssets } from "./studio.js";
 import { studioDisplaySrcset } from "./previews.js";
@@ -49,7 +49,7 @@ export function homeConceptHero(today: Date): string {
 export function homeCalendarShelf(today: Date): string {
   const { year: y, month: m } = resolveFeaturedMonth(today);
   const month = studioAssets(y, m), floral = studioAssets(y, m, "floral"), planner = studioAssets(y, m, "notes-planner");
-  const schoolStart = schoolYearStartYear(today), school = schoolYearOverviewAssetPaths(schoolStart);
+  const schoolStart = schoolYearsShown(today)[0]!, school = schoolYearOverviewAssetPaths(schoolStart);
   const cards = [
     { title: `${y} Calendar (Yearly)`, href: "/printable-calendars.html", png: `/assets/studio/yearly/${y}/minimal/calendar.png`, pdf: `/assets/studio/yearly/${y}/minimal/calendar.pdf`, tags: `yearly ${y}` },
     { title: `${monthNumberToName(m)} ${y} Calendar`, href: `/${MONTH_SLUGS[m - 1]}-calendars.html`, ...month, tags: `monthly ${y}` },

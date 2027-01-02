@@ -1,9 +1,9 @@
 ---
 title: "Texas Legislative Session 2027: Jan. 12 to May 31 and Key Deadlines"
-description: "The 90th Texas Legislature meets Jan. 12 to May 31, 2027, per the Legislative Reference Library. Day-by-day deadlines from 2025 and a printable tracker."
+description: "The 90th Texas Legislature convenes at noon Tuesday, Jan. 12, 2027, and ends May 31. Bill filing deadline, day-by-day dates and a printable tracker."
 type: explainer
 publishedAt: "2026-11-10T06:00:00-05:00"
-updatedAt: "2026-11-14T16:59:00-05:00"
+updatedAt: "2027-01-01T11:28:00-05:00"
 authors: [christina-gerland]
 category: elections
 keywords: ["texas legislative session 2027", "when does the texas legislature meet 2027", "texas legislature 2027 bill filing deadline", "90th texas legislature dates"]
@@ -15,13 +15,15 @@ hero:
   credit: "Photo: Farragutful / Wikimedia Commons, cropped, edited"
   license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:2025_Texas_State_Capitol_03.jpg", author: "Farragutful", authorUrl: "https://commons.wikimedia.org/wiki/User:Farragutful" }
 summary:
-  - "The 90th Regular Legislative Session begins Tuesday, Jan. 12, 2027, and its last day is Monday, May 31, 2027, according to the Texas Legislative Reference Library."
+  - "The 90th Regular Legislative Session begins at noon on Tuesday, Jan. 12, 2027, and its last day is Monday, May 31, 2027, according to the Texas Legislative Council and the Legislative Reference Library."
   - "The constitution caps a regular session at 140 days. Counting Jan. 12 as day 1, May 31 is day 140."
   - "Counted the way the library counted 2025, the 60-day bill filing deadline falls on Friday, March 12, 2027."
   - "The governor's deadline to sign or veto after adjournment works out to Sunday, June 20, 2027, and a bill without immediate effect takes effect on the 91st day after adjournment, Aug. 30, 2027, unless it names a later date such as Sept. 1."
 faq:
+  - q: "What time does the Texas Legislature convene on Jan. 12, 2027?"
+    a: "At noon, according to the Texas Legislative Council's Dates of Interest list, which cites Section 301.001 of the Government Code."
   - q: "When did prefiling start for the 90th Legislature?"
-    a: "Prefiling opened Monday, Nov. 9, 2026, six days after the Nov. 3 election, according to the Texas Tribune and Houston Public Media. For the last session, prefiling began Tuesday, Nov. 12, 2024, per the library."
+    a: "Prefiling opened Monday, Nov. 9, 2026, six days after the Nov. 3 election, the first filing day on the Texas Legislative Council's list. For the last session, prefiling began Tuesday, Nov. 12, 2024, per the library."
   - q: "Who presides over the House on opening day?"
     a: "The House elects its Speaker on the first day, under Article III, Section 9 of the Texas Constitution. The Senate and House each adopt their own rules after they convene."
   - q: "Does the session always run the full 140 days?"
@@ -70,14 +72,18 @@ sources:
     url: "https://www.texastribune.org/2026/11/09/texas-legislature-90th-session-bill-filing-begins/"
     publisher: "The Texas Tribune"
     date: "2026-11-09"
-  - title: "Texas Democrats set sights on 2027 legislative session as bill filing begins"
-    url: "https://www.houstonpublicmedia.org/articles/news/politics/2026/11/09/566649/texas-democrats-set-sights-on-2027-legislative-session-as-bill-filing-begins/"
-    publisher: "Houston Public Media"
-    date: "2026-11-09"
   - title: "Sessions and years"
     url: "https://lrl.texas.gov/sessions/sessionyears.cfm"
     publisher: "Texas Legislative Reference Library"
     date: "2026-11-14"
+  - title: "Dates of Interest"
+    url: "https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf"
+    publisher: "Texas Legislative Council"
+    date: "2027-01-01"
+  - title: "Thousands of bills pre-filed ahead of legislative session: what we're watching"
+    url: "https://www.nbcdfw.com/news/local/thousands-of-bills-filed-ahead-of-texas-legislative-session-five-issues-were-watching/4121419/"
+    publisher: "NBC 5 Dallas-Fort Worth"
+    date: "2026-12-27"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -121,19 +127,19 @@ downloads:
 draft: false
 ---
 
-**The 90th Texas Legislature meets Tuesday, Jan. 12, 2027, and its last day is Monday, May 31, 2027, according to the Texas Legislative Reference Library (LRL).** The Texas Constitution caps a regular session at 140 days, and those two dates are day 1 and day 140. The sections below count the rest of the calendar the way the library did in 2025, including the 60-day bill filing deadline, and line up last session's deadlines against the same day numbers in 2027.
+**The 90th Texas Legislature convenes at noon on Tuesday, Jan. 12, 2027, according to the Texas Legislative Council, and its last day is Monday, May 31, 2027, according to the Texas Legislative Reference Library (LRL).** The Texas Constitution caps a regular session at 140 days, and those two dates are day 1 and day 140. The sections below count the rest of the calendar the way the library did in 2025, including the 60-day bill filing deadline, and line up last session's deadlines against the same day numbers in 2027.
 
 ## Texas legislative session 2027 dates
 
 | Milestone | 2027 date | Source |
 |---|---|---|
-| Session begins (day 1) | Tue., Jan. 12 | LRL: "The 90th Regular Legislative Session begins on January 12, 2027." |
-| Day 60, bill filing deadline | Fri., March 12 | Our count matches the LRL's 2025 method; the Texas Tribune and Houston Public Media report the same date |
+| Session begins (day 1) | Tue., Jan. 12, noon | Texas Legislative Council: "Legislature convenes at noon" |
+| Day 60, bill filing deadline | Fri., March 12 | Our count matches the LRL's 2025 method; the Texas Tribune and NBC 5 Dallas-Fort Worth report the same date |
 | Last day (day 140) | Mon., May 31 | LRL: "The last day of the 90th Regular Legislative Session is May 31, 2027." |
 | Governor's deadline after adjournment | Sun., June 20 (computed) | Texas Constitution, Art. IV, Sec. 14 |
 | Default effective date | Mon., Aug. 30 (computed) | 91 days after adjournment, unless a bill names a later date |
 
-May 31, 2027 is also Memorial Day, so the session's final day falls on the federal holiday. On opening day, Jan. 12, the House elects its Speaker under Article III, Section 9 of the [Texas Constitution](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.3.htm).
+May 31, 2027 is also Memorial Day, so the session's final day falls on the federal holiday. For the new governor's swearing-in, see the [January 2027 governor inaugurations](/news/governor-inaugurations-january-2027-connecticut-georgia-texas-dates/). On opening day, Jan. 12, the House elects its Speaker under Article III, Section 9 of the [Texas Constitution](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.3.htm).
 
 ## How long can the Texas Legislature stay in session?
 
@@ -141,9 +147,9 @@ Article III, Section 24 says: "No regular session shall be of longer duration th
 
 ## When is the Texas bill filing deadline in 2027?
 
-The library called Friday, March 14, 2025 "the 60-day bill filing deadline for the 89th Regular Session" and reported that "a total of 8,898 bills and joint resolutions had been filed" by then. Jan. 14, 2025 was day 1, so March 14 was day 60. Starting from Jan. 12, 2027, day 60 is Friday, March 12, 2027. That date is our count with the library's method. The Texas Tribune and Houston Public Media both reported on Nov. 9, 2026 that bill filing ends March 12; the library has not published a 2027 notice yet. Article III, Section 5(b) of the constitution devotes the first 30 days to introducing bills.
+The library called Friday, March 14, 2025 "the 60-day bill filing deadline for the 89th Regular Session" and reported that "a total of 8,898 bills and joint resolutions had been filed" by then. Jan. 14, 2025 was day 1, so March 14 was day 60. Starting from Jan. 12, 2027, day 60 is Friday, March 12, 2027. That date is our count with the library's method. The Texas Tribune reported on Nov. 9, 2026 that bill filing ends March 12, and NBC 5 Dallas-Fort Worth gave March 12 on Dec. 27 as the deadline "for most bills"; the library has not published a 2027 notice yet. Article III, Section 5(b) of the constitution devotes the first 30 days to introducing bills.
 
-Prefiling comes first. For the 89th Legislature it began Tuesday, Nov. 12, 2024, per the library. Prefiling for the 90th opened Monday, Nov. 9, 2026, six days after the Nov. 3 election, according to the Texas Tribune and Houston Public Media. The Tribune counted more than 1,260 bills filed by 5 p.m. that day. For the vote itself, see the [Texas election calendar for 2026](/news/texas-election-calendar-2026-early-voting-dates-deadlines/).
+Prefiling comes first. For the 89th Legislature it began Tuesday, Nov. 12, 2024, per the library. Prefiling for the 90th opened Monday, Nov. 9, 2026, six days after the Nov. 3 election, the first filing day on the Texas Legislative Council's list. The Texas Tribune counted more than 1,260 bills filed by 5 p.m. that day, and NBC 5 Dallas-Fort Worth put the total at more than 2,000 bills and resolutions in its Dec. 27 report. For the vote itself, see the [Texas election calendar for 2026](/news/texas-election-calendar-2026-early-voting-dates-deadlines/).
 
 ## What were the 2025 session deadlines, day by day?
 
