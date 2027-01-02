@@ -54,7 +54,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [maryland-snap-schedule-2027-last-name-letters, north-carolina-food-stamps-schedule-2027-ssn-last-digit, snap-payment-schedule-january-2027-deposit-dates-by-state]
+related: [maryland-snap-schedule-2027-last-name-letters, hawaii-snap-schedule-2027-last-name-letter, snap-payment-schedule-january-2027-deposit-dates-by-state]
 assets:
   overlay: false
   kicker: "Utah SNAP 2027"
