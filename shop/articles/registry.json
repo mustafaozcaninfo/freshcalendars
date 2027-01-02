@@ -1237,14 +1237,14 @@
    282,
    431,
    433,
-   893,
-   1371
+   1371,
+   14112
   ],
   "h2": [
    "How the nine planners were picked and priced per month",
    "Which 2027 planners cover January to December?",
-   "Is a two-year monthly planner cheaper per month?",
-   "Is an academic planner worth buying in December for 2027?",
+   "Is a planner that runs past 2027 cheaper per month?",
+   "Is an academic planner worth buying in January for 2027?",
    "Should you pick a dated or an undated planner?",
    "What do you give up when a planner costs under $15?"
   ],
@@ -1253,18 +1253,18 @@
   "published_at": "2026-11-15T17:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "196": 12.99,
-   "282": 6.79,
-   "249": 13.99,
-   "234": 9.99,
    "212": 6.99,
-   "893": 10.99,
+   "234": 9.99,
+   "249": 13.99,
+   "282": 7.49,
+   "431": 5.99,
+   "433": 11.99,
    "1371": 8.99,
-   "433": 9.99,
-   "431": 5.99
+   "14112": 12.99
   }
  },
  {
@@ -1584,21 +1584,21 @@
   "published_at": "2026-11-17T07:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "1600": 12.99,
-   "211": 8.98,
-   "1640": 19.99,
-   "710": 12.59,
-   "1641": 35.99,
    "207": 7.48,
-   "2018": 18.95,
+   "211": 8.98,
+   "710": 12.59,
    "711": 5.99,
-   "1991": 23.99,
+   "712": 11.99,
+   "1600": 12.99,
+   "1640": 19.99,
+   "1641": 35.99,
    "1987": 13.99,
-   "3173": 39.99,
-   "712": 9.99
+   "1991": 23.99,
+   "2018": 22.95,
+   "3173": 44.99
   }
  },
  {
@@ -2271,11 +2271,11 @@
    196,
    9916,
    10125,
-   10268,
    10271,
    14071,
    14079,
-   14084
+   14084,
+   14742
   ],
   "h2": [
    "How were these Passion Planner alternatives picked?",
@@ -2295,17 +2295,17 @@
   "published_at": "2026-11-20T07:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "14084": 24.99,
+   "196": 12.99,
+   "9916": 16.99,
+   "10125": 16.59,
+   "10271": 29.99,
    "14071": 21.99,
    "14079": 24.99,
-   "196": 12.99,
-   "10268": 29.99,
-   "10125": 16.59,
-   "10271": 28.99,
-   "9916": 16.99
+   "14084": 24.99,
+   "14742": 29.99
   }
  },
  {
@@ -3278,11 +3278,11 @@
    126,
    706,
    743,
-   893,
    1371,
    1507,
    2284,
-   2285
+   2285,
+   12434
   ],
   "h2": [
    "How these eight planners were picked",
@@ -3294,7 +3294,7 @@
    "5 x 8 and wirebound: Blue Sky Enterprise",
    "A page per day with timed slots: the POPRUN daily planner",
    "August start with science, English and math pages: the blue 9 x 11",
-   "Waterproof PVC cover, A5 spiral: the 6.4 x 8.3 planner",
+   "Course schedule and goal pages in A5: the feela 6.2 x 8.3 planner",
    "For classroom planning: black teacher planner with nine class periods",
    "How big a planner can a backpack carry?",
    "Which academic planners start in July 2026?",
@@ -3307,17 +3307,17 @@
   "published_at": "2026-11-23T11:30:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-31",
+  "price_checked": "2027-01-02",
   "refresh_by": "2027-01-30",
   "prices": {
    "126": 9.99,
    "706": 21.99,
    "743": 5.99,
-   "893": 10.99,
    "1371": 8.99,
    "1507": 17.99,
-   "2284": 18.99,
-   "2285": 13.99
+   "2284": 25.23,
+   "2285": 13.99,
+   "12434": 15.99
   }
  },
  {
@@ -5643,15 +5643,15 @@
    200,
    706,
    743,
-   893,
    1869,
    2676,
    3071,
-   3101
+   3101,
+   12434
   ],
   "h2": [
    "How we picked these academic planners",
-   "Compact A5 with monthly tabs: the waterproof-cover planner",
+   "Compact A5 with course and goal pages: the feela planner",
    "Full-page spreads for assignments: the Blue Sky 8.5 by 11 planner",
    "Weekly subject rows: the Five Star 8.5 by 11 planner",
    "Start any time of year: the undated Smart Academic planner",
@@ -5674,18 +5674,18 @@
   "published_at": "2026-11-29T07:00:00.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-27",
-  "refresh_by": "2027-01-23",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "129": 9.99,
    "200": 9.99,
    "706": 21.99,
    "743": 5.99,
-   "893": 10.99,
    "1869": 7.99,
    "2676": 14.0,
    "3071": 20.49,
-   "3101": 14.99
+   "3101": 14.99,
+   "12434": 15.99
   }
  },
  {
@@ -10636,19 +10636,19 @@
   "published_at": "2026-11-28T19:12:09.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "9669": 219.99,
-   "9965": 299.98,
    "5098": 249.99,
-   "9976": 249.99,
    "5426": 249.99,
-   "9977": 199.99,
    "6070": 199.99,
-   "9974": 239.99,
+   "9669": 249.99,
    "9685": 219.99,
-   "9951": 329.99
+   "9951": 329.99,
+   "9965": 199.99,
+   "9974": 219.99,
+   "9976": 249.99,
+   "9977": 199.99
   }
  },
  {
@@ -10683,17 +10683,17 @@
   "published_at": "2026-11-28T19:12:40.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "11363": 284.99,
-   "9686": 329.99,
-   "9675": 368.98,
-   "9952": 319.99,
-   "9984": 399.99,
+   "5418": 699.99,
    "6076": 499.99,
+   "9675": 368.98,
+   "9686": 329.99,
    "9938": 569.99,
-   "5418": 699.99
+   "9952": 459.99,
+   "9984": 399.99,
+   "11363": 369.99
   }
  },
  {
@@ -11595,13 +11595,13 @@
   "published_at": "2026-12-05T10:32:09.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-25",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "5076": 69.99,
-   "5077": 55.68,
+   "5077": 49.98,
    "5090": 67.99,
-   "5099": 49.99,
+   "5099": 69.99,
    "5109": 79.99,
    "5116": 79.99,
    "6078": 45.99
@@ -12133,19 +12133,19 @@
   "published_at": "2026-12-08T09:34:29.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "10075": 99.99,
    "5073": 119.96,
-   "5421": 229.99,
-   "11360": 178.99,
    "5083": 169.99,
+   "5421": 229.99,
    "5428": 169.99,
-   "11359": 139.99,
+   "10075": 99.99,
+   "10079": 199.97,
+   "10353": 149.99,
    "10834": 169.99,
-   "10079": 149.99,
-   "10353": 149.99
+   "11359": 135.99,
+   "11360": 178.99
   }
  },
  {
@@ -12334,8 +12334,8 @@
    9929,
    10131,
    10188,
-   10268,
-   10481
+   10481,
+   14742
   ],
   "h2": [
    "What do we compare in a 30 minute hourly planner?",
@@ -12355,20 +12355,20 @@
   "published_at": "2026-12-08T21:16:38.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
    "518": 8.99,
    "1063": 9.99,
+   "1659": 8.29,
    "2116": 11.99,
-   "1659": 7.79,
-   "9929": 8.85,
-   "10481": 12.99,
-   "10131": 9.99,
    "9889": 13.99,
-   "10188": 13.99,
    "9913": 16.99,
-   "10268": 29.99
+   "9929": 8.85,
+   "10131": 9.99,
+   "10188": 13.99,
+   "10481": 12.99,
+   "14742": 29.99
   }
  },
  {
@@ -13635,16 +13635,16 @@
    11357,
    13437,
    13443,
-   15289,
-   15291
+   15286,
+   15289
   ],
   "h2": [
    "Which chore chart calendar under $150 fits which need?",
    "How we picked these chore chart calendars",
    "Ten chore chart calendars under $150, sorted by price",
    "What the higher prices in this band add, listing by listing",
-   "kelankeke 15.6 in: the lowest price here, with a camera",
-   "The OcePor 15.6 in 350-nit IPS screen: a stated brightness and 20 members",
+   "MQQC 15.6 in: five calendar services named",
+   "The OcePor 15.6 in 350-nit IPS screen: the lowest price here, with room for 20 members",
    "YPI 15.6 in, white: a no-subscription line and 32GB",
    "MCQATB 15.6 in: Full HD with chore rewards, for wall or desk",
    "Omiodo 15.6 in: 64GB and no monthly fees",
@@ -13668,19 +13668,19 @@
   "published_at": "2026-12-12T09:23:45.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "15291": 82.99,
-   "9990": 99.99,
    "5104": 119.99,
+   "6083": 128.0,
+   "9990": 94.99,
    "10076": 129.99,
-   "15289": 109.99,
-   "13443": 149.99,
    "10366": 139.95,
    "11357": 139.99,
-   "6083": 134.99,
-   "13437": 139.99
+   "13437": 139.99,
+   "13443": 149.99,
+   "15286": 109.99,
+   "15289": 109.99
   }
  },
  {
@@ -13968,17 +13968,17 @@
   "published_at": "2026-12-13T16:05:39.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "11383": 215.99,
+   "6075": 188.0,
+   "9939": 269.99,
+   "10055": 329.99,
    "10070": 239.99,
-   "11388": 229.49,
-   "9939": 224.99,
-   "6075": 199.0,
+   "10355": 254.99,
    "10356": 259.99,
-   "10355": 259.99,
-   "10055": 329.99
+   "11383": 215.99,
+   "11388": 229.49
   }
  },
  {
@@ -14844,21 +14844,21 @@
   "published_at": "2026-12-16T09:31:02.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "5468": 349.99,
-   "14915": 229.99,
    "5417": 229.99,
-   "10078": 169.0,
-   "11370": 579.0,
-   "9671": 299.99,
-   "13438": 179.99,
-   "13439": 199.99,
    "5427": 899.99,
+   "5468": 499.99,
+   "9671": 299.99,
+   "9980": 149.99,
+   "10078": 169.0,
    "10081": 89.99,
-   "9980": 199.99,
-   "11359": 139.99
+   "11359": 135.99,
+   "11370": 579.0,
+   "13438": 199.99,
+   "13439": 199.99,
+   "14915": 349.99
   }
  },
  {
@@ -15839,18 +15839,18 @@
   "published_at": "2026-12-22T09:38:49.000000Z",
   "enabled": true,
   "pillar": false,
-  "price_checked": "2026-12-29",
-  "refresh_by": "2027-01-26",
+  "price_checked": "2027-01-02",
+  "refresh_by": "2027-01-30",
   "prices": {
-   "11383": 215.99,
-   "9952": 319.99,
    "6079": 329.99,
    "9656": 199.98,
    "9684": 229.99,
-   "9974": 239.99,
-   "10365": 309.99,
-   "10358": 229.73,
+   "9952": 459.99,
+   "9974": 219.99,
    "10356": 259.99,
+   "10358": 243.76,
+   "10365": 309.99,
+   "11383": 215.99,
    "11384": 199.99
   }
  },
