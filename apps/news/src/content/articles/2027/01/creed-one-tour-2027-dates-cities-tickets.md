@@ -48,7 +48,7 @@ internalLinks:
     label: "July 2027 printable calendar"
   - href: "/august-calendars.html"
     label: "August 2027 printable calendar"
-related: [star-wars-starfighter-release-date-may-28-2027-imax-70mm, sam-fender-tickets-2027-stadium-tour-presale-general-sale-time, u2-tickets-2027-tour-uk-europe-presale-general-sale-november-6-time]
+related: [winter-jam-2027-tour-dates-cities, sam-fender-tickets-2027-stadium-tour-presale-general-sale-time, u2-tickets-2027-tour-uk-europe-presale-general-sale-november-6-time]
 draft: false
 assets:
   overlay: false

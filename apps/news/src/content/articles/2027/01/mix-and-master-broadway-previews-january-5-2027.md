@@ -89,7 +89,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/february-calendars.html"
     label: "February 2027 printable calendar"
-related: [the-view-return-date-january-4-2027-abc, broadway-shows-closing-january-2027-final-performance-dates]
+related: [the-view-return-date-january-4-2027-abc, broadway-shows-closing-january-2027-final-performance-dates, nyc-broadway-week-2027-dates-tickets]
 draft: false
 ---
 
