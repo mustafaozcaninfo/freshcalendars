@@ -106,7 +106,6 @@ assets:
           quote: "12:00 PM · Grand Rapids Public Museum"
       note:
         - "A Nov. 12 committee release mentions noon for the formal swearing-in ceremony."
-noindex: true
 ---
 
 **The Michigan governor inauguration 2027 ceremony is listed for 10 a.m. ET on Friday, Jan. 1, at the State Capitol in Lansing.** The [transition site for Gov.-elect Jocelyn Benson and Lt. Gov.-elect Winnie Brinks](https://mi2027transition.com/) gives that time. Its inaugural committee, though, mentioned noon in November. It is New Year's Day.

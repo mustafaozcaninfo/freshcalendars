@@ -77,7 +77,6 @@ assets:
       marks:
         - { date: "2027-01-01", label: "Solemnity of Mary, World Day of Peace", src: 2, quote: "Message of the Holy Father Leo XIV for the 60th World Day of Peace, to be held on 1 January 2027" }
         - { date: "2027-01-02", label: "Cuba: declared holiday", src: 4, quote: "January 2nd, July 25th and 26th have been declared holidays" }
-noindex: true
 ---
 
 **Friday, January 1, 2027 is the Solemnity of Mary in the Catholic calendar and the 60th World Day of Peace, and Cuba Travel lists it as a revolution anniversary.** It is also 164 years since the Emancipation Proclamation, by our count from 1863. A religious day, a day with a papal message and a historical anniversary are different things.

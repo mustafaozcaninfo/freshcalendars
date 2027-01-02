@@ -102,7 +102,6 @@ internalLinks:
     label: "When is New Year's Eve?"
 related: [department-stores-open-new-years-eve-day-2027-kohls-macys-hours, new-years-eve-fireworks-2026-times-by-city, disney-universal-christmas-2026-dates-epcot-disneyland-universal-holidays]
 draft: false
-noindex: true
 ---
 
 **Disney World's New Year's Eve 2026 fireworks begin at 6:30 p.m. ET on Thursday, Dec. 31, and the latest countdown show starts at 11:57 p.m. at Hollywood Studios, according to Inside the Magic.** Magic Kingdom and Epcot have their own late shows. Magic Kingdom also runs its fireworks on Wednesday, Dec. 30.
