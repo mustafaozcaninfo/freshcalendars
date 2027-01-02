@@ -108,7 +108,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/when-is/christmas/"
     label: "When is Christmas?"
-related: [is-harbor-freight-open-christmas-day-2026-christmas-eve-hours, harbor-freight-black-friday-2026-member-early-access-november-23, fedex-ups-holiday-shipping-deadlines-2026-christmas]
+related: [is-harbor-freight-open-christmas-day-2026-christmas-eve-hours, harbor-freight-black-friday-2026-member-early-access-november-23, harbor-freight-january-2027-member-deals-through-january-28]
 draft: false
 ---
 
