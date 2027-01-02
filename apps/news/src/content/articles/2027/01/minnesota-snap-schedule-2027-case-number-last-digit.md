@@ -47,7 +47,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [foodshare-schedule-2027-wisconsin-ssn-eighth-digit, snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size]
+related: [foodshare-schedule-2027-wisconsin-ssn-eighth-digit, snap-payment-schedule-january-2027-deposit-dates-by-state, nevada-snap-schedule-2027-birth-year-digit]
 assets:
   overlay: false
   kicker: "Minnesota SNAP 2027"

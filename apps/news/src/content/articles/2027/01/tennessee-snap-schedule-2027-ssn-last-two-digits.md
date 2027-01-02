@@ -49,7 +49,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [indiana-snap-schedule-2027-last-name-letter, snap-payment-schedule-january-2027-deposit-dates-by-state, alabama-snap-schedule-2027-case-number-last-two-digits]
+related: [indiana-snap-schedule-2027-last-name-letter, snap-payment-schedule-january-2027-deposit-dates-by-state, nevada-snap-schedule-2027-birth-year-digit]
 assets:
   overlay: false
   kicker: "Tennessee SNAP 2027"

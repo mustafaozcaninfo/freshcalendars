@@ -46,7 +46,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, ebt-snap-discounts-2026-amazon-prime-access-walmart-plus-assist-museums]
+related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, oregon-snap-schedule-2027-ssn-last-digit]
 assets:
   overlay: false
   kicker: "CalFresh 2027"
