@@ -100,7 +100,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [committed-cbc-premiere-january-5-2027, allegiance-season-4-cbc-january-6-2027, midseason-tv-premiere-dates-2027-every-network-show]
+related: [committed-cbc-premiere-january-5-2027, allegiance-season-4-cbc-january-6-2027, cbc-winter-2027-schedule-premiere-dates]
 downloads:
   - group: "Saint-Pierre Season 3 Premiere Times printables"
     title: "Saint-Pierre Season 3 Premiere Times, Mon., Jan. 4, 2027"
