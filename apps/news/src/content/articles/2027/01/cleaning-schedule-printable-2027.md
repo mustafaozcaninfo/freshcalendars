@@ -15,7 +15,10 @@ summary:
   - "The free chart has a seven-day grid with five suggested daily tasks and one line for your own."
   - "Weekly cleaning is split into 17 suggested tasks across the kitchen, bathroom, bedrooms, living areas, and entry and laundry."
   - "The first Saturdays of 2027 run from Jan. 2 to Dec. 4; after January, the next one is Feb. 6."
-sources: []
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 faq:
   - q: "Can I move the deep clean to a Sunday?"
     a: "Yes. The dates are only a suggestion. The Sunday after each first Saturday works the same way, so write your chosen day next to the task."

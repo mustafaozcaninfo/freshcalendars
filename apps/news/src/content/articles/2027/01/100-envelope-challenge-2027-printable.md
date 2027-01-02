@@ -65,7 +65,10 @@ faq:
     a: "Fill the missed envelopes later. Two missed envelopes added to a later week keep the end date, and skipping them moves the finish back one week."
   - q: "Can you do it without paper envelopes?"
     a: "Yes. Tick the number on the chart and move the same amount into a separate savings account."
-sources: []
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"

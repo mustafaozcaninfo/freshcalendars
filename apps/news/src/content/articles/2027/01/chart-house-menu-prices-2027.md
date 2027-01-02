@@ -222,6 +222,8 @@ A few labels differ between pages. Las Vegas names its prime rib cuts without we
 
 The New York Strip, 14 oz., is another split: $51 in Boston and $67 in Las Vegas.
 
+The printable sheet labels each dish by course: Appetizer, Catch, Dessert, Entrée, Prime rib, Set meal and Soup.
+
 ## Chart House dinner entrées and prime rib
 
 Prices in this section and the next two come from the [menu page](https://www.chart-house.com/menu/). The prime rib is listed with Yukon Gold mash, creamy horseradish and au jus.

@@ -130,6 +130,8 @@ Expect riding clubs, queens and the Texas Christian University (TCU) Band. Entri
 
 The parade pages give the location as downtown. Route streets are not yet announced there.
 
+For viewers outside Texas, the printable adds ET beside Fort Worth time: 11 a.m. is 12:00 ET, 1 p.m. is 14:00 ET, 2 p.m. is 15:00 ET, 6 p.m. is 19:00 ET, 6:30 p.m. is 19:30 ET and 7:30 p.m. is 20:30 ET.
+
 ## Fort Worth rodeo 2027 schedule, date by date
 
 The ticket page lists 29 performances, 25 in Ariat Arena and 4 in Will Rogers Coliseum, by our count. Times are Fort Worth local time. Prices are the single figure printed for each show as of Jan. 2, 2027. Fees and other seat levels are not stated beside them.

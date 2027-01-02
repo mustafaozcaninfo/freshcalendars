@@ -129,6 +129,8 @@ The 5K is the long morning. Its groups spread across 3 hours and 38 minutes, by 
 
 Two challenges stack these races. Dopey means all four, and Goofy means Saturday plus Sunday.
 
+Parking for all four races is in the Epcot lots. Arrive 1 hour before your start for the 5K, by 4:00 a.m. ET for the 10K and the half marathon, and by 3:30 a.m. ET for the marathon, the event guide says.
+
 ## All 28 start groups and when they close
 
 Each cell shows the projected start window, then the time the group closes. Every time is a.m. Eastern. Group G stays open until the start line is clear.

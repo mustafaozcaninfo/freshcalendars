@@ -286,6 +286,8 @@ Restaurants with identical prices on all eight dishes share a column. The groups
 
 "Not listed" means we found no price for that dish on the restaurant's page. The eight Mall of America group restaurants matched the online menu on these eight dishes, although their pages differ from it on one to three other shared items. Daytona Beach and Myrtle Beach are left out, since no comparable food prices could be read from their pages.
 
+The printable sheet keeps the menu's own group names: Appetizer, Soup, From the Sea, From the Farm, Combo, Handheld and Dessert.
+
 ## Price gaps between Bubba Gump restaurants
 
 We subtracted the lowest location price from the highest for each dish.

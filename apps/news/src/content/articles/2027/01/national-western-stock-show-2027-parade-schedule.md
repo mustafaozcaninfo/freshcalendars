@@ -110,6 +110,8 @@ Watching from farther away? These conversions are ours. The show's pages we read
 
 Counting from Jan. 3, the parade is 4 days off and opening day is 6 days off.
 
+The printable adds ET beside Denver time, two hours later: 11 a.m. is 13:00 ET, noon is 14:00 ET, 3 p.m. is 17:00 ET, 6:30 p.m. is 20:30 ET, 7 p.m. is 21:00 ET and 8 p.m. is 22:00 ET.
+
 ## National Western Stock Show 2027 schedule by date
 
 The list holds the calendar's ticketed entries only, with start times and arenas. Free livestock shows and activities are left out. "Rodeo" marks the 29 rodeo performances. The Professional Bull Riders (PBR) events count among them.

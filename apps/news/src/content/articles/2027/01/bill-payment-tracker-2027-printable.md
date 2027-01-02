@@ -49,7 +49,10 @@ faq:
     a: "Print a second copy and keep the two together. One copy could hold household bills and the other cards and subscriptions."
   - q: "What about a bill due on the 31st?"
     a: "Five months in 2027 have fewer than 31 days: February, April, June, September and November. Ask the company which date it uses in those months."
-sources: []
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"

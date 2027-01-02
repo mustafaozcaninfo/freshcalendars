@@ -8,7 +8,7 @@ category: food-menus
 keywords: ["dine downtown sacramento 2027", "dine downtown sacramento menus", "sacramento restaurant week 2027"]
 hero:
   src: ../../../../assets/news/dine-downtown-sacramento-2027/dine-downtown-sacramento-2027.jpg
-  alt: "Tiles reading Menu price $45, Restaurants 36, Dates Jan. 8-17, Per meal donated $1"
+  alt: "A list card with Menu price $45, Restaurants 36, Dates Jan. 8-17, Per meal donated $1"
   title: "Dine Downtown 2027"
   caption: "Three-course menus in downtown Sacramento from Jan. 8 to Jan. 17."
 summary:
@@ -61,7 +61,7 @@ draft: false
 assets:
   kicker: "Sacramento dining, 2027"
   art:
-    kind: tiles
+    kind: list
     title: "Dine Downtown 2027"
     dek: "Three-course menus in downtown Sacramento from Jan. 8 to Jan. 17."
     items: [["Menu price", "$45"], ["Restaurants", "36"], ["Dates", "Jan. 8-17"], ["Per meal donated", "$1"]]
@@ -208,6 +208,8 @@ The run covers 10 days and two weekends. Prices here are as listed on the [Partn
 | Booking | With each restaurant directly |
 
 There is no single booking desk. Menus are posted online, and you reserve with the restaurant you pick. A [printable weekly calendar](/printable-weekly-calendar.html) helps if a group is trying for more than one dinner, and the [January calendars](/january-calendars.html) show both weekends at a glance.
+
+Aïoli Bodega Española is printed as Aioli Bodega Espanola on the sheet, which uses plain letters.
 
 ## All 36 Dine Downtown restaurants and their main courses
 

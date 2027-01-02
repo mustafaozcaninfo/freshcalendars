@@ -51,7 +51,10 @@ faq:
     a: "No. Tick or color the day boxes and leave the points list and total rows empty."
   - q: "Which date should go on the week line?"
     a: "Write the Monday. The first Monday of 2027 is Jan. 4, and Jan. 1 to 3 belong to the week that began Dec. 28, 2026."
-sources: []
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"

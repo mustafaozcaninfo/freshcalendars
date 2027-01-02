@@ -165,6 +165,8 @@ Route A is the default. A parade uses it unless the city marks another letter.
 | Sun., Jan. 31 | 6:30 p.m. | Neptune’s Daughters | A |
 | Sun., Jan. 31 | 7 p.m. | Order of Isis | A |
 
+The printable puts each day on one row, with its parades in start-time order under three headings: Parades, Then and Later. "Org." on the Feb. 8 row is the city's own short form in "MLK Business & Civic Org." The sheet follows the city's list as read on Jan. 2, 2027.
+
 ## Feb. 1 to Feb. 5 parades
 
 | Date | Time | Parade | Route |

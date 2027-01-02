@@ -25,7 +25,10 @@ faq:
     a: "Leave the Finished box empty, or write the page where you stopped. Decide before you begin whether a dropped book counts toward your total."
   - q: "How can one sheet work for a child?"
     a: "A grown-up can write the title and author while the child fills in the rating, for example one to five stars."
-sources: []
+sources:
+  - title: "Leap Years"
+    url: "https://aa.usno.navy.mil/faq/leap_years"
+    publisher: "U.S. Naval Observatory"
 internalLinks:
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
