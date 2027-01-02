@@ -111,7 +111,7 @@ draft: false
 | Fri., Jan. 15 | Marketplace, Season 54 | Continues | 16 | 8 p.m. | 8:30 p.m. | Not listed |
 | Fri., Jan. 15 | About That with Andrew Chang | Continues | Not listed | 8:30 p.m. | 9 p.m. | Not listed |
 | Fri., Jan. 22 | The Fifth Estate, Season 52 | Continues | 17 | 9 p.m. | 9:30 p.m. | Not listed |
-| Fri., Feb. 5 | Little Margo Stories | Premiere | 50 | No time listed | No time listed | 9 a.m. ET |
+| Fri., Feb. 5 | Little Margo Stories (CBC Kids) | Premiere | 50 | No time listed | No time listed | 9 a.m. ET |
 | Thu., Feb. 25 | Cold Country | Premiere | 5 | 9 p.m. | 9:30 p.m. | 9 a.m. ET |
 | Tue., March 16 | Still Standing, Season 12 | Premiere | 4 | 8:30 p.m. | 9 p.m. | 9 a.m. ET |
 | Tue., March 16 | Birdwatchers | Premiere | 8 | 9 p.m. | 9:30 p.m. | 9 a.m. ET |
