@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:6a040161-eac2-48e4-a1cb-60a3723e5e4a",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "2018 South Carolina State House (cropped)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=93232768",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/9/92/2018_South_Carolina_State_House_%28cropped%29.jpg",
+  "width": 4319,
+  "height": 2432,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/6a040161-eac2-48e4-a1cb-60a3723e5e4a/thumb/",
+  "author": "Farragutful",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Farragutful",
+  "ok": true,
+  "slug": "south-carolina-governor-inauguration-january-13-2027",
+  "fetchedAt": "2027-01-02T17:44:05.342Z",
+  "original": "4319×2432",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Farragutful / wikimedia, cropped, edited",
+  "overlay": true
+}

@@ -60,7 +60,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [when-do-2026-election-winners-take-office-congress-governors, illinois-governor-inauguration-january-11-2027-time, rhode-island-governor-inauguration-january-5-2027-time]
+related: [when-do-2026-election-winners-take-office-congress-governors, illinois-governor-inauguration-january-11-2027-time, georgia-governor-inauguration-january-12-2027-time]
 assets:
   overlay: true
   kicker: "Governor inaugurations, January 2027"
@@ -93,7 +93,7 @@ draft: false
 
 **The governor inauguration dates for January 2027 in Connecticut and Georgia are Wednesday, Jan. 6, and Tuesday, Jan. 12, according to each state's website.** In Texas, FOX 4 News and Community Impact report a swearing-in on Tuesday, Jan. 19, citing the inaugural committee's Dec. 14 announcement. The date has not been checked against a committee or state page, and FOX 4 said on Dec. 21 that event times had not been announced.
 
-Ceremonies in other states have their own pages: [California on Jan. 4](/news/california-governor-inauguration-january-4-2027-time/), [Arizona on Jan. 4](/news/arizona-governor-inauguration-january-4-2027-time/), [Nevada on Jan. 4](/news/nevada-governor-inauguration-january-4-2027-time/), [Wyoming on Jan. 4](/news/wyoming-governor-inauguration-january-4-2027-time/), [Rhode Island on Jan. 5](/news/rhode-island-governor-inauguration-january-5-2027-time/), [Florida on Jan. 5](/news/florida-governor-inauguration-january-5-2027-time/), [Maine on Jan. 6](/news/maine-governor-inauguration-january-6-2027-time/) and [Vermont on Jan. 7](/news/vermont-governor-inauguration-january-7-2027-time/).
+Ceremonies in other states have their own pages: [California on Jan. 4](/news/california-governor-inauguration-january-4-2027-time/), [Arizona on Jan. 4](/news/arizona-governor-inauguration-january-4-2027-time/), [Nevada on Jan. 4](/news/nevada-governor-inauguration-january-4-2027-time/), [Wyoming on Jan. 4](/news/wyoming-governor-inauguration-january-4-2027-time/), [Rhode Island on Jan. 5](/news/rhode-island-governor-inauguration-january-5-2027-time/), [Florida on Jan. 5](/news/florida-governor-inauguration-january-5-2027-time/), [Maine on Jan. 6](/news/maine-governor-inauguration-january-6-2027-time/) and [Vermont on Jan. 7](/news/vermont-governor-inauguration-january-7-2027-time/). Tickets and the watch party for Jan. 12 are in the [Georgia governor inauguration 2027 guide](/news/georgia-governor-inauguration-january-12-2027-time/).
 
 ## Connecticut, Georgia and Texas inauguration dates and places
 
