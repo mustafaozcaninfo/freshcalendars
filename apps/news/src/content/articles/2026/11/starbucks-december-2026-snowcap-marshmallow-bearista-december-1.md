@@ -95,6 +95,7 @@ downloads:
     png: "/news/downloads/starbucks-december-2026/starbucks-december-2026-drinks-bearista-cup-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Starbucks' Snowcap Marshmallow drinks and the original Bearista Glass Cold Cup are reported to arrive Tuesday, Dec. 1, 2026, with the Merry Berry Frappuccino following Thursday, Dec. 17, according to FOX 2 Bay Area, Merca2.0, NewsNation and Sporked.** Starbucks' own announcement pages on about.starbucks.com could not be checked directly, because they refused automated access, so every fact here is as those newsrooms reported it.

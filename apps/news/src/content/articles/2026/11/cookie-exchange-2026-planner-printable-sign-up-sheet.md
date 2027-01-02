@@ -99,6 +99,7 @@ downloads:
     png: "/news/downloads/cookie-exchange-2026/cookie-exchange-recipe-cards-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **For a cookie exchange in 2026, the Food and Drug Administration (FDA) lists nine major food allergens and says baking is what makes flour and raw eggs safe, so we built three free printables around both: a host planner, a guest sign-up sheet and recipe cards.** Christmas Day is Friday, Dec. 25, 2026, according to the Office of Personnel Management (OPM) federal holiday list. The chart below also works out how many dozen each guest bakes, from 6 to 20 guests.

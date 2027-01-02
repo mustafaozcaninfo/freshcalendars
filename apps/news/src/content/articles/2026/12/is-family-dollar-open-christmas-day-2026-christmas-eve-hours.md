@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/family-dollar-christmas-2026/family-dollar-christmas-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Family Dollar had not posted its 2026 Christmas hours as of Dec. 3, 2026; last year, stores were closed on Christmas Day and open on Christmas Eve with shortened hours, according to three 2025 reports.** Those are 2025 reports, not a 2026 schedule.

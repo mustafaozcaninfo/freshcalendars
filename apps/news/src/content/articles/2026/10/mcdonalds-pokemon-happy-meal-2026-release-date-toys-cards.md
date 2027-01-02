@@ -137,6 +137,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [pokemon-go-november-2026-events-calendar-community-day-pawniard]
 draft: false
+noindex: true
 ---
 
 Pokémon Happy Meals arrived at participating McDonald's in the U.S. on Tuesday, Nov. 10, 2026, according to ABC News and Attractions Magazine, with 15 toys, 15 cards (seven foil) and two Pokémon Trading Card Game (TCG) cards in each meal. They are sold for a limited time while supplies last. McDonald's and The Pokémon Company pages blocked automated access for us, so the start day rests on those two newsrooms, not on an official page we could open.

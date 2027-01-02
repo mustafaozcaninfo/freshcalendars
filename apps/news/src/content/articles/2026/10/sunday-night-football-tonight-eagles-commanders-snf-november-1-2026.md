@@ -102,7 +102,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/when-is/daylight-savings/"
     label: "When does daylight saving time end?"
-related: [nfl-week-8-schedule-2026-game-times-tv-clock-change, monday-night-football-tonight-cowboys-eagles-mnf-schedule-2026, sunday-night-football-tonight-buccaneers-bears-snf-november-8-2026]
+related: [printable-nfl-schedule-2026-2027-pdf, monday-night-football-tonight-cowboys-eagles-mnf-schedule-2026, sunday-night-football-tonight-buccaneers-bears-snf-november-8-2026]
 draft: false
 noindex: true
 ---
@@ -142,7 +142,7 @@ Peacock says that "if you don't have access to NBC via your TV provider, you can
 
 ## What else is on NFL Sunday, Nov. 1?
 
-Thirteen games were on Sunday. NFL.com listed eight at 1 p.m. ET on CBS and FOX, Chargers at Rams at 4:05 p.m. ET on FOX, and Chiefs at Broncos and Patriots at Dolphins at 4:25 p.m. ET on CBS. The Patriots beat the Dolphins 24-19, per NFL.com. The afternoon games were regional, so your market decided which ones you saw. Every game in seven time zones is in our [NFL Week 8 schedule](/news/nfl-week-8-schedule-2026-game-times-tv-clock-change/).
+Thirteen games were on Sunday. NFL.com listed eight at 1 p.m. ET on CBS and FOX, Chargers at Rams at 4:05 p.m. ET on FOX, and Chiefs at Broncos and Patriots at Dolphins at 4:25 p.m. ET on CBS. The Patriots beat the Dolphins 24-19, per NFL.com. The afternoon games were regional, so your market decided which ones you saw. Every game in seven time zones is in our [NFL Week 8 schedule](/news/printable-nfl-schedule-2026-2027-pdf/).
 
 Week 8 ends on Monday, Nov. 2, with the Chicago Bears at the Seattle Seahawks at 8:15 p.m. ET on ESPN; see our [Monday Night Football](/news/monday-night-football-tonight-cowboys-eagles-mnf-schedule-2026/) page. The Thursday game was [Panthers at Packers](/news/thursday-night-football-tonight-panthers-packers-tnf-schedule-2026/).
 

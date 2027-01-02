@@ -90,6 +90,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/urban-outfitters-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/urban-outfitters-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Urban Outfitters' last Christmas shipping cutoff is 8:59 a.m. ET on Wednesday, Dec. 23, 2026, for Express orders, according to the company's [holiday shipping and returns page](https://www.urbanoutfitters.com/help/holiday-shipping-returns), read Dec. 21. Store pickup stays open later, through 1 p.m. ET the same day.

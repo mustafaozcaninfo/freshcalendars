@@ -93,7 +93,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [pac-12-championship-game-2026-boise-state-hosts-december-4-cbs, big-12-championship-game-2026-friday-december-4-kickoff-time-abc, mac-championship-game-2026-date-kickoff-time-ford-field]
+related: [pac-12-championship-game-2026-boise-state-hosts-december-4-cbs, big-12-championship-game-2026-friday-december-4-kickoff-time-abc, college-football-conference-championship-games-2026-schedule-times-tv]
 draft: false
 noindex: true
 ---
@@ -138,7 +138,7 @@ In the 2025 title game, Boise State beat University of Nevada, Las Vegas (UNLV) 
 
 ## What else is on title-game weekend, Dec. 4-5?
 
-The MW game shares Friday with the [Pac-12 game at Boise State](/news/pac-12-championship-game-2026-boise-state-hosts-december-4-cbs/) and the [Big 12 title game](/news/big-12-championship-game-2026-friday-december-4-kickoff-time-abc/). On Saturday, the [Mid-American Conference title game](/news/mac-championship-game-2026-date-kickoff-time-ford-field/) is at Ford Field. Mark Dec. 4 on the [December 2026](/december-calendars.html) and [November 2026](/november-calendars.html) printable calendars.
+The MW game shares Friday with the [Pac-12 game at Boise State](/news/pac-12-championship-game-2026-boise-state-hosts-december-4-cbs/) and the [Big 12 title game](/news/big-12-championship-game-2026-friday-december-4-kickoff-time-abc/). On Saturday, the [Mid-American Conference title game](/news/college-football-conference-championship-games-2026-schedule-times-tv/) is at Ford Field. Mark Dec. 4 on the [December 2026](/december-calendars.html) and [November 2026](/november-calendars.html) printable calendars.
 
 ## What is on the Mountain West game-day card?
 

@@ -97,6 +97,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/vistaprint-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/vistaprint-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Vistaprint's Express shipping needs an order by Monday, Dec. 21, 2026 at 11:59 p.m. ET. The company's Shipping & delivery information page, which asks "Need your custom gifts by December 24?", also lists Rush shipping for eligible products and destinations until Tuesday, Dec. 22 at 6 p.m. ET.

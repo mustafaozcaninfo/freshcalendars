@@ -122,7 +122,7 @@ Oct. 29 was before the U.S. clock change on Sunday, Nov. 1, 2026, so daylight ti
 | 8:00 p.m. | 7:00 p.m. | 6:00 p.m. | 5:00 p.m. | Bruins at Blues, Capitals at Predators, Canadiens at Stars, Islanders at Wild |
 | 10:00 p.m. | 9:00 p.m. | 8:00 p.m. | 7:00 p.m. | Sabres at Ducks, Senators at Kings, Canucks at Sharks |
 
-Arizona matched Pacific Time until Nov. 1 and Hawaii was three hours behind Pacific. The 8:00 p.m. ET games were all in Central Time arenas, so they started at 7:00 p.m. local time. Our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) explains the Nov. 1 change.
+Arizona matched Pacific Time until Nov. 1 and Hawaii was three hours behind Pacific. The 8:00 p.m. ET games were all in Central Time arenas, so they started at 7:00 p.m. local time. Our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) explains the Nov. 1 change.
 
 ## Where the NHL games were shown
 

@@ -91,6 +91,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/ghirardelli-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/ghirardelli-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Ghirardelli's last FedEx Overnight order for delivery by Christmas, Friday, Dec. 25, is Tuesday, Dec. 22, 2026, by 10:00 a.m. PT (1 p.m. ET), according to the Christmas Shipping & Delivery Dates table in the Ghirardelli Chocolate Company's Shipping and Returns Policy, read Dec. 20, 2026. The FedEx Standard and Expedited cutoffs have passed.

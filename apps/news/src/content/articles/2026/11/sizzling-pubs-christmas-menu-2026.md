@@ -139,6 +139,7 @@ downloads:
     png: "/news/downloads/sizzling-pubs-christmas-menu-2026/sizzling-pubs-christmas-menu-2026-card-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Sizzling Pubs lists its Festive Set Menu 2026 at "3 courses from £18.99 per person" and a Christmas Day menu from £60.99 per adult, according to the chain's own pages read on 23 November 2026.** Christmas Day is Friday 25 December, and full payment with pre-order is due by 1 December. Both menus must be pre-booked, and selected sites are excluded.

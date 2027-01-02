@@ -105,6 +105,7 @@ downloads:
     pdf: "/news/downloads/sports-tv-2026/sports-on-tv-monday-december-21-2026.pdf"
     png: "/news/downloads/sports-tv-2026/sports-on-tv-monday-december-21-2026.png"
     pages: 1
+noindex: true
 ---
 
 **Monday, Dec. 21, 2026 has 5 events on national U.S. channels: two college football bowl games, an NHL game, an NBA game and Monday Night Football, per each bowl's site, NFL.com, NBC Sports and the NHL's schedule feed.** The Myrtle Beach Bowl kicks off at 11 a.m. ET and Patriots at Chiefs closes the day at 8:15 p.m. ET on ESPN.

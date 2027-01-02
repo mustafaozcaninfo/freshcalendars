@@ -214,7 +214,7 @@ Short answers for Wednesday, Nov. 11, 2026, each with its source:
 
 Federal courts generally close on federal holidays. The U.S. Bankruptcy Court for the Eastern District of Washington, for example, listed Wednesday, Nov. 11, 2026 among its closed days. State courts follow state calendars; Nevada Revised Statutes 236.015 closes that state's courts on legal holidays.
 
-Payment dates around the holiday were in our [November Social Security schedule story](/news/social-security-payment-schedule-november-2026-veterans-day-shift/).
+Payment dates around the holiday were in our [November Social Security schedule story](/news/social-security-payment-schedule-2027-every-date-pdf-chart/).
 
 ### Veterans Day 2026 DMV closures by state
 

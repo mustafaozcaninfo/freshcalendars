@@ -97,6 +97,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/sees-candies-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/sees-candies-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 See's Candies' shipping page listed Tuesday, Dec. 22 as the date to order with Overnight Shipping for Christmas, the last of three Christmas dates the company showed. The other two were Tuesday, Dec. 15 for Standard and Friday, Dec. 18 for Expedited. The page, read Dec. 20, 2026, carried no year on these lines.

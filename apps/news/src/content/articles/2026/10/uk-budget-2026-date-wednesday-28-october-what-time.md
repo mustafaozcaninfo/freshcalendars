@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/uk-budget-2026/uk-budget-2026-key-dates-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The UK Budget 2026 was delivered on Wednesday, Oct. 28, 2026**, when the Chancellor of the Exchequer presented it to Parliament, according to HM Treasury's "Budget 2026" page on GOV.UK. The House of Commons Order Paper listed the Budget Statement after Prime Minister's Questions, which began at 12 noon GMT; no exact clock time for the statement itself was published. This story lists the Budget's dated changes in one table, with a time-zone table for US readers and a one-page printable of the key dates.

@@ -131,6 +131,7 @@ assets:
       unconfirmed:
         - { label: "Live coverage start time", why: "Sails Magazine reported coverage from 12:30 p.m. AEDT; the race site does not state it" }
 draft: false
+noindex: true
 ---
 
 **The 2026 Rolex Sydney Hobart yacht race starts at 1 p.m. Australian Eastern Daylight Time (AEDT) on Boxing Day, Saturday, Dec. 26, 2026, according to the Rolex Sydney Hobart race site and the New South Wales (NSW) Government, which is 9 p.m. Eastern Time (ET) on Friday, Dec. 25 in the United States.** For readers in the U.K., Greenwich Mean Time (GMT), it is 2 a.m. on Dec. 26. The table below converts the start into every U.S. zone, the harbour rules after it, and the viewing spots on the water. A start-day planner printable at the end puts the times on one sheet.

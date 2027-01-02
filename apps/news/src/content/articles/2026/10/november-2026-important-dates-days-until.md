@@ -183,7 +183,7 @@ To count from a different day, take the days left in the current month and add t
 
 ## The first week: clocks, ballots and Diwali
 
-**Nov. 1, clocks fall back.** At 2 a.m. on Sunday, Nov. 1, most of the U.S. returned to standard time. Sunsets jump about an hour earlier, to 4:44 p.m. in New York by Nov. 8. Our [daylight saving time report](/news/daylight-saving-time-ends-november-1-2026/) covers the change and the stalled bill to make daylight time permanent.
+**Nov. 1, clocks fall back.** At 2 a.m. on Sunday, Nov. 1, most of the U.S. returned to standard time. Sunsets jump about an hour earlier, to 4:44 p.m. in New York by Nov. 8. Our [daylight saving time report](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers the change and the stalled bill to make daylight time permanent.
 
 **Nov. 3, Election Day.** Polls opened across the country for federal, state and local races. Texas early voting ran through Friday, Oct. 30. Our guide to finding your [sample ballot by address](/news/sample-ballot-by-zip-code-2026-texas-ballot/) explains why a ZIP code alone can show the wrong races.
 

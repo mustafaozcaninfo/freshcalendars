@@ -51,7 +51,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb, ontario-trillium-benefit-november-2026-payment-date-otb]
+related: [canada-benefit-payment-dates-2027-cpp-oas-ccb, ontario-trillium-benefit-november-2026-payment-date-otb]
 draft: false
 downloads:
   - group: "Alberta Child and Family Benefit Maximums 2026-27 printables"
@@ -120,7 +120,7 @@ The CRA's page shows four ACFB dates for 2026. We computed the weekdays.
 | August | Aug. 27, 2026 | Thursday |
 | November | Nov. 27, 2026 | Friday |
 
-The CRA says ACFB payments are made separately from Canada Child Benefit (CCB) payments and issued in August, November, February and May. For the dates of CCB, Canada Pension Plan (CPP) and Old Age Security (OAS) payments in the same months, see our [Canada benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb/). Ontario's separate credit is covered in the [Ontario Trillium Benefit November 2026 story](/news/ontario-trillium-benefit-november-2026-payment-date-otb/).
+The CRA says ACFB payments are made separately from Canada Child Benefit (CCB) payments and issued in August, November, February and May. For the dates of CCB, Canada Pension Plan (CPP) and Old Age Security (OAS) payments in the same months, see our [Canada benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-2027-cpp-oas-ccb/). Ontario's separate credit is covered in the [Ontario Trillium Benefit November 2026 story](/news/ontario-trillium-benefit-november-2026-payment-date-otb/).
 
 ## What are the 2026-27 Alberta Child and Family Benefit maximums?
 

@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/el-pollo-loco-2026/el-pollo-loco-twelve-days-of-pollo-2026-dec-10-13-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **El Pollo Loco's Twelve Days of Pollo page lists a $10 Double Chicken Tostada on Thursday, Dec. 10, a $9 Double Chicken Bowl on Friday, Dec. 11 and 25% off an online order on Saturday, Dec. 12, all for Loco Rewards members.** The page, read Dec. 9, 2026, prints "December 1 - 12" without a year and adds an extra day on Dec. 13, a Buy One, Get One (BOGO) Tostada or a $30 family meal.

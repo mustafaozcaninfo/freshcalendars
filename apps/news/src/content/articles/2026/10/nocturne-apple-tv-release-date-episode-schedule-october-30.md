@@ -80,6 +80,7 @@ downloads:
     png: "/news/downloads/tv-2026/nocturne-episode-schedule-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The next Nocturne episode, episode 6, arrives Friday, Nov. 27, 2026 on Apple TV, by Apple's weekly schedule. Five episodes are out: two on the Oct. 30 premiere, then episodes 3, 4 and 5 on Nov. 6, 13 and 20.

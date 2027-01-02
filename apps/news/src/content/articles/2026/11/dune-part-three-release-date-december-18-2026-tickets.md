@@ -104,6 +104,7 @@ internalLinks:
     label: "When is Christmas Day?"
 related: [new-movies-in-theaters-december-2026-release-dates-avengers-doomsday-dune, avengers-doomsday-release-date-december-18-countdown-tickets-runtime, new-movies-in-theaters-november-2026-release-dates-hunger-games-hexed]
 draft: false
+noindex: true
 ---
 
 **Dune: Part Three opens only in cinemas and IMAX on Friday, Dec. 18, 2026, according to Warner Bros. Discovery's (WBD) title page for the film.** The page lists the release date as "December 18, 2026," credits Denis Villeneuve as director, and sets the third film on the same Friday that Disney lists for Marvel Studios' Avengers: Doomsday. Below are the release date, how it fits the earlier Dune films, what the Dec. 18 weekend holds, a countdown and a tracker to print.

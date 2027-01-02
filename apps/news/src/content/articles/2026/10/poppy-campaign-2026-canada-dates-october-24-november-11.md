@@ -74,7 +74,7 @@ internalLinks:
     label: "October 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [remembrance-day-2026-canada-statutory-holiday-remembrance-sunday-uk, canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb]
+related: [remembrance-day-2026-canada-statutory-holiday-remembrance-sunday-uk, canada-benefit-payment-dates-2027-cpp-oas-ccb]
 draft: false
 assets:
   overlay: true
@@ -145,4 +145,4 @@ The Legion's public poppy guidance page was unavailable when we checked on Oct. 
 
 ## Where does this fit in November?
 
-Remembrance Day fell on the same date as [Veterans Day in the United States](/news/veterans-day-2026-wednesday-november-11/). If you are planning around payments this month, see our [Canada benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb/). Mark the dates on the [October 2026 printable calendar](/october-calendars.html) and the [November 2026 printable calendar](/november-calendars.html).
+Remembrance Day fell on the same date as [Veterans Day in the United States](/news/veterans-day-2026-wednesday-november-11/). If you are planning around payments this month, see our [Canada benefit payment dates for November and December 2026](/news/canada-benefit-payment-dates-2027-cpp-oas-ccb/). Mark the dates on the [October 2026 printable calendar](/october-calendars.html) and the [November 2026 printable calendar](/november-calendars.html).

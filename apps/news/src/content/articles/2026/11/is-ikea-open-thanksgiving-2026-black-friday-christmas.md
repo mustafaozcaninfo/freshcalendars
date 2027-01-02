@@ -123,6 +123,7 @@ downloads:
     png: "/news/downloads/ikea-2026/ikea-holiday-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **IKEA stores in the United States are closed on Thanksgiving Day, Thursday, Nov. 26, 2026, according to IKEA US's help page and all six store pages.** IKEA's help page also lists Christmas Day, Friday, Dec. 25, as closed for all stores, warehouses, deliveries and customer services.

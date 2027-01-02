@@ -125,6 +125,7 @@ downloads:
     pdf: "/news/downloads/pennsylvania-ptrr-2026/pennsylvania-rent-rebate-document-checklist-2026.pdf"
     png: "/news/downloads/pennsylvania-ptrr-2026/pennsylvania-rent-rebate-document-checklist-2026.png"
     pages: 1
+noindex: true
 ---
 
 **The Pennsylvania Department of Revenue says the deadline to apply for a 2025 Property Tax/Rent Rebate (PTRR) is Dec. 31, 2026, a Thursday, and household income must be $48,110 or less.** The standard rebate is $380 to $1,000, depending on income. The booklet and many other sites still print June 30, 2026; the department extended it in a May 15, 2026 release, and its program page and a June 30, 2026 release both give Dec. 31, 2026. The rebate covers property taxes or rent paid in 2025.

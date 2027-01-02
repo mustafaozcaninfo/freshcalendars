@@ -112,6 +112,7 @@ assets:
         - { cells: { month: "April 1, 2027 or later", disc: "3% minimum charge", last: "Delinquent", a3: "$3,090", a6: "$6,180" }, src: 3 }
       unconfirmed:
         - { label: "County mailing dates and online cutoff times", why: "Not given on the sources read; check your county tax collector" }
+noindex: true
 ---
 
 **Florida property tax paid in November 2026 gets a 4% discount under Fla. Stat. 197.162, so Monday, Nov. 30, 2026 is the last day to claim it.** The statute says "in the month of November" and Nov. 30 is the last day of that month, so the date is computed from the statute, not printed by a county. On a $3,000 bill the discount is $120.

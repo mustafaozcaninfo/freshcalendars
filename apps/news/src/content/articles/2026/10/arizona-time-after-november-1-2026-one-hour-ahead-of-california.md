@@ -83,7 +83,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, us-time-zones-winter-2026-27-hawaii-alaska-puerto-rico-guam-time-difference]
 downloads:
   - group: "Phoenix vs U.S. Time Zones from Nov. 1 printables"
     title: "Phoenix vs U.S. Time Zones from Nov. 1, 2026"
@@ -155,7 +155,7 @@ The table lists generic times, not a network schedule; check the broadcaster for
 
 The next change is Sunday, March 14, 2027, the second Sunday of March under 15 U.S.C. §260a. At 2 a.m. that day U.S. clocks move forward 1 hour and Phoenix again matches Los Angeles, as it did before Nov. 1. Phoenix is then 1 hour behind Denver. From Nov. 1, 2026 to Mar. 14, 2027, the table above applies. Mark both dates on the [November 2026 printable calendar](/november-calendars.html) and the [March 2027 printable calendar](/march-calendars.html).
 
-For the wider picture of the fall change itself, see [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/), and for next spring, [clock changes in 2027](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/). Mexico has its own mix of zones; [the Mexico time difference after Nov. 1](/news/mexico-time-difference-after-november-1-2026-us-clocks-fall-back/) is in a separate table.
+For the wider picture of the fall change itself, see [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/), and for next spring, [clock changes in 2027](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/). Mexico has its own mix of zones; [the Mexico time difference after Nov. 1](/news/mexico-time-difference-after-november-1-2026-us-clocks-fall-back/) is in a separate table.
 
 ## Do all parts of Arizona use the same clock?
 

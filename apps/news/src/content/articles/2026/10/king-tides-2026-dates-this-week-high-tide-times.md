@@ -78,7 +78,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [supermoon-2026-beaver-moon-cold-moon-geminids-solstice, november-2026-meteor-showers-taurids-leonids, el-nino-update-november-12-noaa-winter-outlook-november-19-2026]
+related: [supermoons-2027-dates-times-january-february, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, el-nino-update-november-12-noaa-winter-outlook-november-19-2026]
 assets:
   overlay: true
   kicker: "King Tides 2026 · Dec. 23-25"
@@ -212,4 +212,4 @@ Mark the days on our [December 2026 printable calendar](/december-calendars.html
 
 ## Which full moons line up with the king tides?
 
-The Oct. 26 full moon is covered in our [Hunter's Moon guide](/news/hunters-moon-october-2026-full-moon-time/). The November and December full moons are in our [supermoon and Cold Moon story](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/), and the [November meteor shower guide](/news/november-2026-meteor-showers-taurids-leonids/) covers the sky that month.
+The Oct. 26 full moon is covered in our [Hunter's Moon guide](/news/moon-phases-2027-full-moon-calendar/). The November and December full moons are in our [supermoon and Cold Moon story](/news/supermoons-2027-dates-times-january-february/), and the [November meteor shower guide](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/) covers the sky that month.

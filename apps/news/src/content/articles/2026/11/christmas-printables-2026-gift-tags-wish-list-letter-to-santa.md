@@ -84,6 +84,7 @@ downloads:
     png: "/news/downloads/christmas-printables-2026/letter-to-santa-template-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Three free Christmas printables are ready for Christmas Day, Friday, Dec. 25, 2026: gift tags at 12 to a page, a wish list with ten ranked lines and a letter to Santa template.** The letter template prints the Santa addresses from the U.S. Postal Service (USPS) and Canada Post, and the USPS Operation Santa questions page says letters must be postmarked by Saturday, Dec. 5. Canada Post asks for letters no later than Dec. 9, 2026.

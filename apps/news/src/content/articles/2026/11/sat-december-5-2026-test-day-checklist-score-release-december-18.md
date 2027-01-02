@@ -123,7 +123,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [sat-act-test-dates-2026-27-registration-deadlines, act-december-12-2026-registration-deadline-november-6, sat-november-7-2026-test-day-checklist-what-to-bring-score-release-date]
+related: [sat-act-test-dates-2026-27-registration-deadlines, sat-november-7-2026-test-day-checklist-what-to-bring-score-release-date]
 downloads:
   - group: "SAT December 5 printables"
     title: "SAT December 5, 2026 Deadlines and Test Day Checklist"
@@ -198,7 +198,7 @@ College Board offers Sunday testing on Dec. 6, 2026 for students whose religion 
 
 ## What if you miss the Dec. 5 SAT?
 
-The next SAT is Saturday, March 6, 2027, with a Sunday option on March 7. College Board lists Friday, Feb. 19, 2027 as the registration deadline and Tuesday, Feb. 23 for late registration, changes and cancellation. That is 91 days after Dec. 5 (our math). The [ACT on Dec. 12](/news/act-december-12-2026-registration-deadline-november-6/) is another December option, and the [SAT and ACT dates for 2026-27](/news/sat-act-test-dates-2026-27-registration-deadlines/) list every remaining test.
+The next SAT is Saturday, March 6, 2027, with a Sunday option on March 7. College Board lists Friday, Feb. 19, 2027 as the registration deadline and Tuesday, Feb. 23 for late registration, changes and cancellation. That is 91 days after Dec. 5 (our math). The [ACT on Dec. 12](/news/sat-act-test-dates-2026-27-registration-deadlines/) is another December option, and the [SAT and ACT dates for 2026-27](/news/sat-act-test-dates-2026-27-registration-deadlines/) list every remaining test.
 
 ## One-page SAT sheet to print and keep
 

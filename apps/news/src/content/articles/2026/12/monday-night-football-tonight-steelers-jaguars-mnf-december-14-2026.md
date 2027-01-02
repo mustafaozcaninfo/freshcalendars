@@ -100,6 +100,7 @@ internalLinks:
     label: "January 2027 printable calendar"
 related: [nfl-week-14-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026, pittsburgh-steelers-schedule-2026-printable-remaining-games]
 draft: false
+noindex: true
 ---
 
 **The Pittsburgh Steelers play the Jacksonville Jaguars on Monday Night Football (MNF), Monday, Dec. 14, 2026, at 8:15 p.m. Eastern Time (ET) on ESPN, according to the National Football League (NFL) Week 14 schedule on NFL.com.** The game is at EverBank Stadium in Jacksonville, Florida, and the Jaguars' own page also lists 8:15 p.m. EST.

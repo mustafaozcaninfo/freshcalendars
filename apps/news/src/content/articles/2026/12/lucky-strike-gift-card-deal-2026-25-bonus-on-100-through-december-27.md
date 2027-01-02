@@ -100,6 +100,7 @@ downloads:
     png: "/news/downloads/lucky-strike-gift-card-deal-2026/lucky-strike-gift-card-deal-2026-bonus-and-new-years-eve-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Lucky Strike gives a $25 bonus when you buy a $100 gift card, or $15 on a $75 card, through Sunday, Dec. 27, 2026, per its gift cards page, read Dec. 16, 2026.** Lucky Strike Entertainment is the company formerly known as Bowlero, and bowlero.com shows the same offer. The deal ends 11 days after Dec. 16.

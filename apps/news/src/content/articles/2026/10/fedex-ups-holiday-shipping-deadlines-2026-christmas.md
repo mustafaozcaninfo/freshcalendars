@@ -111,6 +111,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/fedex-ups-usps-christmas-ship-dates-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/fedex-ups-usps-christmas-ship-dates-2026.png"
     pages: 1
+noindex: true
 ---
 
 **FedEx's 2026 last recommended ship dates for delivery by Thursday, Dec. 24 run from Tuesday, Dec. 15 for FedEx Ground Economy to Wednesday, Dec. 23 for its overnight services**, according to the FedEx 2026 Peak Last Day to Ship table as reported by Value Added Resource (Sept. 24, 2026) and Fox 4 in Dallas (Sept. 23, 2026). United Parcel Service (UPS) last-ship dates are Dec. 21 for 3 Day Select, Dec. 22 for 2nd Day Air and Dec. 23 for Next Day Air, as reported by four newsrooms.

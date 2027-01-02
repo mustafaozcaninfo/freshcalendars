@@ -104,6 +104,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times, sports-on-tv-today-december-20-2026, sunday-night-football-tonight-jaguars-cowboys-snf-december-27-2026]
 draft: false
+noindex: true
 ---
 
 **The Detroit Lions play the Minnesota Vikings on Sunday Night Football (SNF), Sunday, Dec. 20, 2026, at 8:20 p.m. Eastern Time (ET) on NBC, according to the National Football League (NFL).** The game is at U.S. Bank Stadium in Minneapolis, per NFL.com's game page.

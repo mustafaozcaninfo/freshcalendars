@@ -132,6 +132,7 @@ assets:
         - { date: "2026-12-18", cells: { Where: "Southeastern, Lewisham to Gravesend via Sidcup", What: "Buses from 00:15 on the nights of Tue. 15 to Fri. 18; last night" }, src: 1, quote: ["Southeastern Monday 14 to Friday 18 December", "From 00:15 until the end of service, accessible buses replace trains between Lewisham and Gravesend via Sidcup."] }
       unconfirmed:
         - { label: "TfL Underground and operators not checked", why: "GWR other works, SWR, LNER, c2c, Greater Anglia, TfW, ScotRail, TPE, Chiltern and the Elizabeth line pages were not checked" }
+noindex: true
 ---
 
 **Accessible buses replace Southeastern trains between Lewisham and Gravesend via Sidcup from 00:15 on the nights of Tuesday, Dec. 15 to Friday, Dec. 18, 2026**, according to National Rail's engineering works pages read on Dec. 13. Times are UK time (GMT), five hours ahead of ET, so 00:15 is 7:15 p.m. ET the evening before. Eleven works are in the table, and a one-page printable is attached.

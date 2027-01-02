@@ -92,6 +92,7 @@ downloads:
     png: "/news/downloads/international-day-for-tolerance-2026/international-day-for-tolerance-2026-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **International Day for Tolerance is Monday, Nov. 16, 2026,** according to the United Nations Educational, Scientific and Cultural Organization (UNESCO), and it falls on Nov. 16 every year. UNESCO's page ties the day to a 1996 UN General Assembly resolution and a 1995 declaration. Below are the countdown, the two origin dates, the weekday through 2031 and a free one-page activity sheet.

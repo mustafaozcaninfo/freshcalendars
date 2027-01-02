@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/nhl-winter-classic-2027/nhl-special-events-2026-27-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 2027 Discover NHL Winter Classic is Thursday, Dec. 31, 2026, at 4:00 p.m. Mountain Time (MT), when the Colorado Avalanche visit the Utah Mammoth at Rice-Eccles Stadium in Salt Lake City, according to the National Hockey League (NHL).** That is 6 p.m. Eastern Time (ET) by our conversion. The NHL's Aug. 26, 2026 national television release names Utah as the home team.

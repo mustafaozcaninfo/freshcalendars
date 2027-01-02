@@ -112,6 +112,7 @@ internalLinks:
     label: "January 2027 printable calendar"
 related: [nfl-week-14-schedule-2026-printable-pick-em-sheet-game-times, sunday-night-football-tonight-texans-steelers-snf-december-6-2026, sunday-night-football-tonight-lions-vikings-snf-december-20-2026]
 draft: false
+noindex: true
 ---
 
 **The Buffalo Bills play the Green Bay Packers on Sunday Night Football (SNF), Sunday, Dec. 13, 2026, at 8:20 p.m. Eastern Time (ET) on NBC, according to the National Football League (NFL).** The game is at Lambeau Field in Green Bay, Wisconsin, per the Bills.

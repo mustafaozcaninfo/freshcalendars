@@ -128,7 +128,7 @@ Oct. 29 was before the clock change on Sunday, Nov. 1, 2026, so these are daylig
 | Alaska | 4:00 p.m. | 4:00 p.m. | 6:00 p.m. |
 | Hawaii | 2:00 p.m. | 2:00 p.m. | 4:00 p.m. |
 
-Since Nov. 1, Arizona and Hawaii are an hour closer to Eastern Time, because they do not change their clocks. Our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) has the full list.
+Since Nov. 1, Arizona and Hawaii are an hour closer to Eastern Time, because they do not change their clocks. Our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the full list.
 
 ## Three teams are on the second night of a back-to-back
 

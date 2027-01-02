@@ -107,6 +107,7 @@ downloads:
     png: "/news/downloads/meta-quest-black-friday-2026/meta-quest-black-friday-2026-prices.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Meta is selling the Meta Quest 3S at 15% off through 11:59 p.m. Pacific Time (PT) on Nov. 30, 2026, according to Meta's Nov. 20 blog post: $296.99 for the 128GB model and $381.99 for 256GB.** The sale ends at 2:59 a.m. Eastern Time (ET) on Tuesday, Dec. 1. The older Quest 3 (512GB) is not discounted, and two game bundles run to Jan. 4, 2027.

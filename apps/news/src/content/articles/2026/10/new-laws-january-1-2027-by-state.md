@@ -157,7 +157,7 @@ assets:
     alt: "Printable list of new state laws taking effect January 1, 2027"
 ---
 
-**Laws in six states are set to take effect on Friday, Jan. 1, 2027, according to the official pages of each state's legislature and, for Illinois, the governor's July 10, 2026 announcement.** This story lists 21 of them by state, plus seven state minimum wage rates and the federal Social Security cost-of-living adjustment. It covers only laws confirmed on official pages, so it is not a full count of every law with that date. Print the list from [New Laws January 1, 2027 by State](/news/new-laws-january-1-2027-by-state/) below, and mark the date on a [January printable calendar](/january-calendars.html).
+**Laws in six states are set to take effect on Friday, Jan. 1, 2027, according to the official pages of each state's legislature and, for Illinois, the governor's July 10, 2026 announcement.** This story lists 21 of them by state, plus seven state minimum wage rates and the federal Social Security cost-of-living adjustment. It covers only laws confirmed on official pages, so it is not a full count of every law with that date. Print the list from New Laws January 1, 2027 by State below, and mark the date on a [January printable calendar](/january-calendars.html).
 
 ## Which state laws take effect January 1, 2027?
 

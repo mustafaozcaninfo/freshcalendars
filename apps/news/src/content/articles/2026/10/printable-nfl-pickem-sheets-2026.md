@@ -372,7 +372,7 @@ Each week links to its schedule story where we have one; those stories give kick
 | Week 5 | Thu., Oct. 8 to Mon., Oct. 12, 2026 | 15 | Panthers, Chiefs | Final |
 | Week 6 | Thu., Oct. 15 to Mon., Oct. 19, 2026 | 14 | Bengals, Lions, Dolphins, Vikings | Final |
 | Week 7 | Thu., Oct. 22 to Mon., Oct. 26, 2026 | 14 | Bills, Jaguars, Chargers, Commanders | Final |
-| [Week 8](/news/nfl-week-8-schedule-2026-game-times-tv-clock-change/) | Thu., Oct. 29 to Mon., Nov. 2, 2026 | 14 | Texans, Saints, Giants, 49ers | Final |
+| [Week 8](/news/printable-nfl-schedule-2026-2027-pdf/) | Thu., Oct. 29 to Mon., Nov. 2, 2026 | 14 | Texans, Saints, Giants, 49ers | Final |
 | [Week 9](/news/nfl-week-9-schedule-2026-printable-pick-em-sheet-game-times/) | Thu., Nov. 5 to Mon., Nov. 9, 2026 | 15 | Steelers, Titans | Final |
 | [Week 10](/news/nfl-week-10-schedule-2026-printable-pick-em-sheet-game-times/) | Thu., Nov. 12 to Mon., Nov. 16, 2026 | 14 | Bears, Broncos, Eagles, Buccaneers | Sheets on this page |
 | [Week 11](/news/nfl-week-11-schedule-2026-printable-pick-em-sheet-game-times/) | Thu., Nov. 19 to Mon., Nov. 23, 2026 | 13 | Falcons, Browns, Packers, Rams, Patriots, Seahawks | Sheets on this page |

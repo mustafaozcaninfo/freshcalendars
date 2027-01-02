@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/boston-tea-party-2026/boston-tea-party-reenactment-2026-event-night-plan.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Boston Tea Party 253rd anniversary reenactment is Wednesday, Dec. 16, 2026, at Old South Meeting House in Boston: doors open at 5:00 p.m. and the reenactment begins at 6:15 p.m., according to Revolutionary Spaces, the nonprofit that runs the venue.** Tickets are on sale now. Below are the 2026 prices next to 2025's, a short table of the 1773 facts and a free one-page event-night plan.

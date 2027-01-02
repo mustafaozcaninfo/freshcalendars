@@ -94,6 +94,7 @@ downloads:
     png: "/news/downloads/five-below-black-friday-2026/five-below-black-friday-2026-doorbuster-days.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Five Below says it will hold one-day, in-store doorbuster deals on Nov. 14, Nov. 27, Dec. 5 and Dec. 12, 2026, with a new mystery dumpling free with any $30 purchase on Black Friday, Nov. 27, while supplies last, according to its Oct. 27 release.** Nov. 14 has already passed. The company has not announced Black Friday store hours or what goes on sale each day. The dated table, a 2025 comparison and a one-page printable follow.

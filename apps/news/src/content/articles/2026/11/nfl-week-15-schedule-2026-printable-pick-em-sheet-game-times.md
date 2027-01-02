@@ -103,6 +103,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [monday-night-football-tonight-patriots-chiefs-mnf-december-21-2026, sunday-night-football-tonight-lions-vikings-snf-december-20-2026, nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times]
 draft: false
+noindex: true
 ---
 
 **NFL.com lists 16 Week 15 games from Thursday, Dec. 17 to Monday, Dec. 21, 2026, with no teams on bye and two games on Saturday, Dec. 19.** The National Football League (NFL) schedule on NFL.com supplies all 16 games. The page also converts kickoffs to Central Time (CT), Mountain Time (MT) and Pacific Time (PT), compares rest days around the Saturday games and offers a one-page pick'em sheet with a Monday tiebreaker.

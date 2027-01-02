@@ -147,6 +147,7 @@ assets:
             - "Stay 75 feet from any road or trail (Arapaho)"
             - "Keep the tree under your forest's height limit"
             - "Show the permit on the tree or your dash"
+noindex: true
 ---
 
 **White River National Forest in Colorado sells Christmas tree permits for $10 each, and cutting runs from Nov. 16 to Dec. 31, 2026**, according to its Recreation.gov listing, read Dec. 14. The table below sets nine national forests side by side: price where one is posted, online sale date, cutting window, height limit and the fourth-grade rule. A one-page printable keeps the tree-trip checklist, and each forest name links to its own listing.

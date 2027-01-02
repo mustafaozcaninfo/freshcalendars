@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/jingle-ball-2026/jingle-ball-2026-tour-dates-december-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The 2026 iHeartRadio Jingle Ball Tour Presented by Capital One plays nine cities from Tuesday, Dec. 1, to Thursday, Dec. 17, according to [iHeartRadio](https://www.iheart.com/content/how-to-get-2026-iheartradio-jingle-ball-tickets/). Each city has its own lineup, so the table below gives the date, arena and artists for every stop. A printable December sheet with all nine dates is at the end.

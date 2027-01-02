@@ -73,6 +73,7 @@ downloads:
     png: "/news/downloads/election-2026/michigan-ballot-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Election Day 2026 in Michigan was Tuesday, Nov. 3, with polls open from 7 a.m. to 8 p.m.** The ballot had two statewide proposals and an unusually open top of the ticket. Gov. Gretchen Whitmer, Secretary of State Jocelyn Benson and Attorney General Dana Nessel are term-limited, and U.S. Sen. Gary Peters did not seek reelection, so all four offices had new nominees. Results are unofficial until the state canvass ends: county canvassers must certify by Tuesday, Nov. 17, and the Board of State Canvassers must vote to certify by Monday, Nov. 23, according to the Michigan Secretary of State. The candidates below come from the Michigan Bureau of Elections' certified general election listing, in the order the parties appear.

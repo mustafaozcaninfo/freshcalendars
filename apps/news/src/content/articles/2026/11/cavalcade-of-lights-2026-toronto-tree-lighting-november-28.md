@@ -93,6 +93,7 @@ assets:
         - { start: "2026-11-28T21:15-05:00", title: "Fire in Motion", detail: "Main stage", airing: live, src: 1, quote: ["Opening Night Schedule: November 28", "9:15 p.m. Fire in Motion on the main stage"] }
         - { start: "2026-11-28T21:30-05:00", title: "Holiday classics", detail: "Sole Power Productions Choir, main stage", airing: live, src: 1, quote: ["Opening Night Schedule: November 28", "9:30 p.m. Holiday classics with Sole Power Productions Choir on the main stage"] }
         - { start: "2026-11-28T22:00-05:00", title: "Closing remarks", detail: "Event runs to 11 p.m.", airing: live, src: 1, quote: ["Opening Night Schedule: November 28", "10 p.m. Closing remarks"] }
+noindex: true
 ---
 
 **Toronto's Cavalcade of Lights opening night is Saturday, Nov. 28, 2026, from 6 to 11 p.m. at Nathan Phillips Square, and the Christmas tree is lit at 6:30 p.m.**, according to the City of Toronto's [Cavalcade of Lights page](https://www.toronto.ca/cavalcade), dated Nov. 13, 2026. The city lists the event as running from Nov. 28 to Jan. 8, presented by Desjardins Financial Group, and calls it a free event that "welcomes winter with a celebration of light and local artists." Below is the city's full timed schedule for opening night and a printable version.

@@ -112,6 +112,7 @@ downloads:
     png: "/news/downloads/tuesday-tv-december-29-2026/tuesday-tv-december-29-2026-uk-viewing-planner-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **BBC Two's schedule for Tuesday, Dec. 29, 2026 lists The Double Life of Charles Dickens, Episode 1, at 9pm UK time.** It goes up against the drama Onwards and Sideways on BBC One and the film A Man Called Otto on Channel 4. UK time is Greenwich Mean Time (GMT), five hours ahead of Eastern Time, so 9pm is 4 p.m. ET. The British Broadcasting Corporation (BBC) schedules and the Channel 4 guide were read on Dec. 22, 2026, and channels can change them. BBC One times are for London, and regional news slots differ by region.

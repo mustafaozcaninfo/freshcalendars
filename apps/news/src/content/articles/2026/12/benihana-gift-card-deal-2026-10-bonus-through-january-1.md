@@ -83,6 +83,7 @@ downloads:
     png: "/news/downloads/benihana-holiday-2026/benihana-holiday-2026-gift-card-dates-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Benihana gives $10 in promotional cards with $50 in gift cards, and $60 with $200, for purchases from Monday, Nov. 2, 2026 through Friday, Jan. 1, 2027, per the chain's gift cards page.** The promotional cards are valid Saturday, Jan. 2 to Wednesday, March 31, 2027. The page was read Dec. 15.

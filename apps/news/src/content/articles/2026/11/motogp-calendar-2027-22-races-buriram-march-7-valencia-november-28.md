@@ -188,7 +188,7 @@ The longest break is 28 days, from Czechia on July 18 to Great Britain on Aug. 1
 
 ## When is MotoGP testing before the 2027 season?
 
-motogp.com's pre-season story of Sept. 2, 2026 lists the dates below. The Valencia Test comes the week after the last race of the 2026 season, whose final weekend is covered in [MotoGP 2026: final races in Qatar, Portugal and Valencia](/news/motogp-2026-final-races-qatar-portugal-valencia-race-times-us-uk/).
+motogp.com's pre-season story of Sept. 2, 2026 lists the dates below. The Valencia Test comes the week after the last race of the 2026 season, whose final weekend is covered in MotoGP 2026: final races in Qatar, Portugal and Valencia.
 
 | Date | Event |
 |---|---|

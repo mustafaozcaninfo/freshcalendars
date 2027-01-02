@@ -91,6 +91,7 @@ assets:
     note: "Source: Federal Register (Oct. 31, 2025); U.S. Department of Education, FSA Partner Connect notice (July 13, 2026); Office of the Maryland Attorney General (Oct. 23, 2026); Government Executive (Oct. 23, 2026)."
     description: "A one-page timeline of the Public Service Loan Forgiveness employer rule, from the Oct. 31, 2025 final rule to the appeal dismissed in October 2026."
     alt: "Printable timeline of the PSLF employer rule from October 2025 to October 2026"
+noindex: true
 ---
 
 **The Office of the Maryland Attorney General (AG) said on Oct. 23, 2026 that the federal government dismissed its appeal of the ruling that vacated the Public Service Loan Forgiveness (PSLF) employer rule.** Maryland's release says the administration "concedes the case, leaving the district court's ruling in place and resolving the matter in favor of Maryland and the other plaintiff states." The rule was due to take effect on July 1, 2026. The dated timeline below runs from the final rule to the dismissal, and a free printable version follows it.

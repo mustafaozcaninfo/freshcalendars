@@ -138,6 +138,7 @@ downloads:
     png: "/news/downloads/target-cyber-monday-2026/target-holiday-dates-2026-cyber-monday-return-deadlines.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Target's Cyber Monday 2026 deals go live Monday, Nov. 30 at 2 a.m. CT, according to Target's Nov. 27 fact sheet.** That is 3 a.m. ET. Target's release calls the event an online-only sale, "exclusively on Target.com and the Target app," so stores do not carry the Cyber Monday deals. Target has not said when the sale ends. Below: the start time in every U.S. zone, the deals by category, and the return deadlines that follow.

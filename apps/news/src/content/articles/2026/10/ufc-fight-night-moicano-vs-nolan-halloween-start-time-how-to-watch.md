@@ -162,7 +162,7 @@ This story gives no odds or predictions.
 
 ## UFC on Halloween night
 
-Oct. 31 was Halloween, so the prelims and the main card fell on trick-or-treat night. See our story on [Halloween 2026 sunset and trick-or-treat times](/news/halloween-2026-saturday-sunset-trick-or-treat-times/) for local hours. U.S. clocks fell back at 2 a.m. on Sunday, Nov. 1, after the event; our [daylight saving time story](/news/daylight-saving-time-ends-november-1-2026/) has the details.
+Oct. 31 was Halloween, so the prelims and the main card fell on trick-or-treat night. See our story on [Halloween 2026 sunset and trick-or-treat times](/news/halloween-2026-saturday-sunset-trick-or-treat-times/) for local hours. U.S. clocks fell back at 2 a.m. on Sunday, Nov. 1, after the event; our [daylight saving time story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the details.
 
 ## Free UFC Halloween 2026 start-time sheet
 

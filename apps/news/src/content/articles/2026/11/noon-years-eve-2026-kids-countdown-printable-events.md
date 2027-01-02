@@ -138,6 +138,7 @@ downloads:
     png: "/news/downloads/noon-years-eve-2026/noon-years-eve-2026-countdown-resolution-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Nine venues list a Noon Year's Eve countdown for Thursday, Dec. 31, 2026, according to their own event pages read Nov. 15, with balloon, confetti or ball drops between 11:45 a.m. and 4 p.m. local time.** Tickets run from $15 per child in Erie, Pennsylvania, to $35 in Sausalito, California. A free one-page printable with a countdown checklist and 2027 resolution lines is below the table.

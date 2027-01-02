@@ -101,6 +101,7 @@ internalLinks:
     label: "January 2027 printable calendar"
 related: [holiday-return-policies-2026-return-deadlines-by-store, amazon-holiday-return-policy-2026-january-31, costco-return-policy-christmas-2026-90-day-electronics]
 draft: false
+noindex: true
 ---
 
 **Children's Place and Gymboree gift cards can be used through Saturday, Dec. 12, 2026, and My Place Rewards members have the same day to earn and redeem points, according to Fox Business, the Charlotte, North Carolina, television station (WBTV) and the Fort Myers, Florida, public broadcaster (WGCU), which cite the company.** The company filed for chapter 11 on Nov. 8, and its Securities and Exchange Commission (SEC) filings set a court calendar that runs to Dec. 31. No time of day for the cutoff has been published.

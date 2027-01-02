@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/burlington-christmas-2026/burlington-christmas-hours-returns-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Burlington stores are open on New Year's Day, Friday, Jan. 1, 2027, and hours vary by location, Today.com reported on Dec. 31, 2026.**

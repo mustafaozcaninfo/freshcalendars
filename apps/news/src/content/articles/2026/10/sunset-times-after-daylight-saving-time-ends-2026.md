@@ -43,7 +43,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter, arizona-time-after-november-1-2026-one-hour-ahead-of-california]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, latest-sunrise-2027-dates-by-city-when-mornings-get-lighter, arizona-time-after-november-1-2026-one-hour-ahead-of-california]
 downloads:
   - group: "Sunset times printable"
     title: "Sunset Times After the Clock Change, 2026"
@@ -115,6 +115,6 @@ The free printable below has all 20 cities.
 
 The first week of November brings the sharpest change in daily routines: school pickup, a dog walk or an evening run that happened in daylight on Saturday can be in twilight by Monday, Nov. 2. Civil twilight, when there is still enough light for most outdoor activity, lasts about 25 to 30 minutes after sunset in most of the continental U.S. in November.
 
-Halloween night, Saturday, Oct. 31, was the last evening on daylight time; see our [Halloween sunset and trick-or-treat times](/news/halloween-2026-saturday-sunset-trick-or-treat-times/). For the clock change itself, including the Senate bill that would make daylight time permanent, read our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) and the guide to [when daylight saving time ends](/when-is/daylight-savings/). The full moon of Oct. 26 rose right around sunset; see the [Hunter's Moon times](/news/hunters-moon-october-2026-full-moon-time/).
+Halloween night, Saturday, Oct. 31, was the last evening on daylight time; see our [Halloween sunset and trick-or-treat times](/news/halloween-2026-saturday-sunset-trick-or-treat-times/). For the clock change itself, including the Senate bill that would make daylight time permanent, read our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) and the guide to [when daylight saving time ends](/when-is/daylight-savings/). The full moon of Oct. 26 rose right around sunset; see the [Hunter's Moon times](/news/moon-phases-2027-full-moon-calendar/).
 
 Plan the shorter days on our [November](/november-calendars.html) and [December](/december-calendars.html) printable calendars, and print the sunset chart below for the fridge.

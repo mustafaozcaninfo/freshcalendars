@@ -94,6 +94,7 @@ assets:
         - { start: "2026-12-28T17:00+00:00", title: "Harlequins v Northampton Saints (Big Game 18)", detail: "Allianz Stadium, Twickenham", channel: "TNT Sports (UK)", stream: "FloRugby (US)", airing: live, src: 1, quote: "December 28 | Harlequins v Northampton Saints | Allianz Stadium | KO: 17:00 | TNT Sports" }
       unconfirmed:
         - { label: "Big Game 18 tickets", why: "Prices and on-sale status are not in the sources we found; check Harlequins" }
+noindex: true
 ---
 **Premiership Rugby's Big Game 18 is Harlequins v Northampton Saints on Mon., Dec. 28, 2026 at Allianz Stadium in Twickenham, with a 5 p.m. GMT kick-off (noon ET, 9 a.m. PT) listed by Turner Network Television (TNT) Sports.** The league, Premiership Rugby (PREM), plays as Gallagher PREM after its title sponsor, and its Christmas round has five games from Sat., Dec. 26 to Mon., Dec. 28. Below: all 15 December games in GMT, Eastern and Pacific time, where to watch in the UK and U.S., and a printable fixture sheet.
 

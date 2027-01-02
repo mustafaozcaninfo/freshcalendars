@@ -129,6 +129,7 @@ assets:
         - { date: "2027-01-06", cells: { "What happens": "Spring term starts", "Council": "Edinburgh" }, src: 1, quote: "Spring Term starts Wednesday 6 January 2027" }
       unconfirmed:
         - { label: "Other councils and academies", why: "Not covered; check your council or school" }
+noindex: true
 ---
 
 **The City of Edinburgh Council ends term on Friday 18 December 2026 and starts the spring term on Wednesday 6 January 2027, while the Welsh Government lists 21 of 22 local authorities ending on 18 December and returning on Monday 4 January 2027.** Eight English councils (Essex, Bristol, Surrey, Devon, Lancashire, Leeds, Hertfordshire and Bournemouth, Christchurch and Poole (BCP) Council) also end term on 18 December. The table below gives each council's dates, a computed count of weekdays off and the source wording, and a printable at the end lists the dates to mark.

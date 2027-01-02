@@ -67,6 +67,7 @@ internalLinks:
     label: "When is Black Friday?"
 related: [gta-6-countdown-release-time-by-time-zone, gta-6-pc-release-date-rockstar-console-first, gta-6-download-size-212-gb-ps5-pre-load-install-fix]
 draft: false
+noindex: true
 ---
 
 **An Xbox One can stream Grand Theft Auto (GTA) VI starting at 1 a.m. ET on Thursday, Nov. 19, 2026, according to Microsoft's Xbox Wire post of Nov. 10.** The game is not listed as a native release for Xbox One or PS4. Take-Two Interactive's announcement names PlayStation 5 and Xbox Series X|S.

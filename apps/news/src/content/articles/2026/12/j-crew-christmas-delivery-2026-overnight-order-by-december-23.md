@@ -114,6 +114,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/j-crew-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/j-crew-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 J.Crew's last holiday cutoff for the continental U.S. is 12 p.m. ET on Wed., Dec. 23, 2026, for $25 overnight shipping, according to the company's [shipping policy page](https://www.jcrew.com/help/shipping-handling), read Dec. 21. That is 11 a.m. CT, 10 a.m. MT and 9 a.m. PT.

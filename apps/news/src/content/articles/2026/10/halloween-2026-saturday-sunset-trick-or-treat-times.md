@@ -54,7 +54,7 @@ internalLinks:
     label: "When does daylight saving time end"
   - href: "/october-calendars.html"
     label: "October 2026 printable calendar"
-related: [halloween-2026-what-day-trick-or-treating-start, next-saturday-halloween-2037-halloween-day-of-week-every-year, daylight-saving-time-ends-november-1-2026]
+related: [halloween-2026-what-day-trick-or-treating-start, next-saturday-halloween-2037-halloween-day-of-week-every-year, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 downloads:
   - group: "Halloween 2026 printable"
     title: "Halloween 2026 Sunset and Dark by City"
@@ -105,7 +105,7 @@ Trick-or-treat hours are set locally, by each city or town.
 
 Nothing changed on the clock during trick-or-treating. The switch happened at 2 a.m. on Sunday, Nov. 1, when clocks went back to 1 a.m. and standard time returned, according to the National Institute of Standards and Technology. For anyone still up, the 1 a.m. hour happened twice, and Sunday was 25 hours long.
 
-Most phones change on their own; oven and car clocks may not. Hawaii and most of Arizona do not observe daylight saving time. Our [daylight saving time report](/news/daylight-saving-time-ends-november-1-2026/) covers the switch, and the [when does daylight saving time end](/when-is/daylight-savings/) page lists future dates.
+Most phones change on their own; oven and car clocks may not. Hawaii and most of Arizona do not observe daylight saving time. Our [daylight saving time report](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers the switch, and the [when does daylight saving time end](/when-is/daylight-savings/) page lists future dates.
 
 ## The Moon on Halloween
 

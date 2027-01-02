@@ -95,6 +95,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/free-people-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/free-people-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Free People's last Christmas shipping cutoff is 9 a.m. ET on Wednesday, Dec. 23, 2026, for Overnight orders, according to the retailer's [shipping and delivery page](https://www.freepeople.com/help/shipping-information/). Overnight costs $20. The other cutoffs on the page, read Dec. 21, have passed.

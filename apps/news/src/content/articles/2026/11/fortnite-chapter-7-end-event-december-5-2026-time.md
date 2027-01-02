@@ -109,6 +109,7 @@ downloads:
     pages: 1
 updatedAt: "2026-11-25T15:19:00-05:00"
 draft: false
+noindex: true
 ---
 
 **The Fortnite Chapter 7 end event, "Out of Time," starts Saturday, Dec. 5, 2026 at 2 p.m. ET (11 a.m. PT, 7 p.m. UTC), per Epic Games' Nov. 24 post on X as reported by Beebom, GamingBible and Streams Charts.** The three outlets give the same time; we could not read Epic's own site to confirm it. In its Oct. 30, 2026 Treasure Hunters post, Epic had written: "keep Saturday, December 5, open. Time is on your side… for now. Don't miss an unforgettable Chapter 7 end event." Below are the time in each zone, the Treasure Hunters dates, the Dec. 5 changes Epic confirmed in a separate Nov. 4 post, and what Epic has and has not said about Chapter 8.

@@ -103,7 +103,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable 2027 yearly calendar"
-related: [legoland-black-friday-2026-annual-pass-sale-ends-november-29, disneyland-socal-resident-ticket-2027-249-three-day-park-hopper, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices]
+related: [disneyland-socal-resident-ticket-2027-249-three-day-park-hopper, seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, elitch-gardens-season-pass-2027-holiday-sale-ends-december-25]
 downloads:
   - group: "Legoland Annual Pass Holiday Sale Prices 2027 printables"
     title: "Legoland Annual Pass Holiday Sale Prices 2027"
@@ -185,4 +185,4 @@ Florida's Christmas Bricktacular runs on select dates through Jan. 3, and the re
 - Count parking and the Water Park. At Florida and California, moving from Standard to Preferred adds both for $50 and $90 more.
 - Put the bonus window, April 5 to May 23, 2027, on a calendar if your pass includes the ticket.
 
-The [December 2026 calendar](/december-calendars.html), the [January 2027 calendar](/january-calendars.html) and the [2027 yearly calendar](/printable-yearly-calendar.html) have space for the sale deadlines and the spring visit window. For the November offers, see the [Legoland Black Friday 2026 sale prices](/news/legoland-black-friday-2026-annual-pass-sale-ends-november-29/). Families weighing another park chain can compare [SeaWorld and Busch Gardens Black Friday pass prices](/news/seaworld-black-friday-2026-annual-pass-prices-busch-gardens/), a November sale.
+The [December 2026 calendar](/december-calendars.html), the [January 2027 calendar](/january-calendars.html) and the [2027 yearly calendar](/printable-yearly-calendar.html) have space for the sale deadlines and the spring visit window. For the November offers, see the Legoland Black Friday 2026 sale prices. Families weighing another park chain can compare [SeaWorld and Busch Gardens Black Friday pass prices](/news/seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices/), a November sale.

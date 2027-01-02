@@ -165,6 +165,7 @@ downloads:
     png: "/news/downloads/uk-christmas-menus-2026/uk-christmas-menus-2026-start-dates-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Greggs says its festive range was in shop from 22nd October 2026, and Costa Coffee's Christmas menu launched across the UK and Ireland the same day, while stocks last, Retail Times reported on 20 October.** Burger King UK followed on 3 November, Kentucky Fried Chicken (KFC) began its Gravymas range on Monday 9 November, and Wetherspoon's Christmas menu began on Thursday 12 November, according to the Wetherspoon website. The table counts the days each menu has before Christmas Day.

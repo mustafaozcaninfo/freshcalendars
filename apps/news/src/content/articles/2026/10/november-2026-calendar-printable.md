@@ -373,7 +373,7 @@ Thanksgiving is the fourth Thursday of November, which in 2026 is Nov. 26. The l
 
 ## The clock change on Nov. 1
 
-The first day of the month is also 25 hours long in most of the United States. At 2 a.m. local time on Sunday, Nov. 1, clocks go back to 1 a.m., so evenings get dark about an hour earlier from that day on. Arizona (outside the Navajo Nation) and Hawaii do not change. Details by state are in [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/).
+The first day of the month is also 25 hours long in most of the United States. At 2 a.m. local time on Sunday, Nov. 1, clocks go back to 1 a.m., so evenings get dark about an hour earlier from that day on. Arizona (outside the Navajo Nation) and Hawaii do not change. Details by state are in [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/).
 
 ## More calendars around November
 

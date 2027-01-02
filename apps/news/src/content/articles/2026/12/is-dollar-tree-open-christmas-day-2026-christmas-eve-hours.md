@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/dollar-tree-christmas-2026/dollar-tree-christmas-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dollar Tree stores are open on New Year's Day, Friday, Jan. 1, 2027, and hours may vary by store, [Today.com](https://www.today.com/life/holidays/stores-open-new-years-day-2027-holiday-hours-new-years-eve-rcna615319) reported on Dec. 31, 2026.**

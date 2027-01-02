@@ -137,7 +137,7 @@ The Buffalo Bills beat the Minnesota Vikings 23-6 on Mon., Nov. 9, at U.S. Bank 
 
 ## What time was Bears at Seahawks in my time zone?
 
-Bears at Seahawks on Mon., Nov. 2, kicked off at 8:15 p.m. ET. Clocks fell back on Sunday, Nov. 1, so Nov. 2 was on standard time: that is 8:15 p.m. Eastern Standard Time (EST). The NFL keeps Monday games at 8:15 p.m. ET on NFL.com. Our [guide to when daylight saving time ends](/news/daylight-saving-time-ends-november-1-2026/) covers the change itself.
+Bears at Seahawks on Mon., Nov. 2, kicked off at 8:15 p.m. ET. Clocks fell back on Sunday, Nov. 1, so Nov. 2 was on standard time: that is 8:15 p.m. Eastern Standard Time (EST). The NFL keeps Monday games at 8:15 p.m. ET on NFL.com. Our [guide to when daylight saving time ends](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers the change itself.
 
 | Time zone | Mon., Nov. 2 (Bears at Seahawks) |
 |---|---|

@@ -92,7 +92,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, nascar-championship-2026-homestead-start-time-tv-schedule, imsa-schedule-2027-11-races-rolex-24-petit-le-mans]
+related: [nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, imsa-schedule-2027-11-races-rolex-24-petit-le-mans]
 draft: false
 ---
 

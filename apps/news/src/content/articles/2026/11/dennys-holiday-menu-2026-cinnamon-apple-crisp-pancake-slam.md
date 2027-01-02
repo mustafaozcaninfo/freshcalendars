@@ -93,6 +93,7 @@ downloads:
     png: "/news/downloads/dennys-holiday-2026/dennys-holiday-menu-2026-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Denny's Family Turkey Bundle can be ordered on Dennys.com through Wednesday, Nov. 25, 2026, for Thanksgiving pickup, and again Dec. 14-22 for Christmas pickup, Denny's said in a Nov. 3 release distributed by GlobeNewswire.** Orders need 24 hours' advance notice. The same release, datelined Spartanburg, S.C., announced the holiday menu, a new $6.99 Triple Play menu and catering. The tables below sort the menu, the dates and what Denny's has not said.

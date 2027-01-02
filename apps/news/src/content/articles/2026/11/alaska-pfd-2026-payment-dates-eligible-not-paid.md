@@ -81,7 +81,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
-related: [social-security-payment-schedule-december-2026-ssi-december-31, snap-payment-schedule-december-2026-deposit-dates-by-state, anchorage-school-district-calendar-2026-27]
+related: [social-security-payment-schedule-2027-every-date-pdf-chart, snap-payment-schedule-december-2026-deposit-dates-by-state, anchorage-school-district-calendar-2026-27]
 assets:
   overlay: true
   kicker: "Alaska PFD 2026 · Next payment Dec. 17"
@@ -199,7 +199,7 @@ On garnishments, the FAQ says the division cannot release them without written p
 
 The division's Nov. 12, 2026 notice says it is closed Thu., Nov. 26, 2026, and closed to the public on Fri., Nov. 27, and reopens Mon., Nov. 30 at 10 a.m. No Christmas closure is announced. The contact page lists Juneau (907) 465-2326, Anchorage (907) 269-0370 and Fairbanks (907) 451-2820, open 10 a.m. to 4 p.m. Alaska time, Monday to Friday.
 
-The division's filing page says application season is Jan. 1 through March 31 each year. It has not printed 2027 dates. Mark the payments on the [November 2026 printable calendar](/november-calendars.html), the [December 2026 printable calendar](/december-calendars.html) and the [January 2027 printable calendar](/january-calendars.html). Other benefit schedules are in our [Social Security payment schedule for December 2026](/news/social-security-payment-schedule-december-2026-ssi-december-31/) and the [Supplemental Nutrition Assistance Program (SNAP) deposit dates by state](/news/snap-payment-schedule-december-2026-deposit-dates-by-state/). Alaska families can also see the [Anchorage School District calendar for 2026-27](/news/anchorage-school-district-calendar-2026-27/).
+The division's filing page says application season is Jan. 1 through March 31 each year. It has not printed 2027 dates. Mark the payments on the [November 2026 printable calendar](/november-calendars.html), the [December 2026 printable calendar](/december-calendars.html) and the [January 2027 printable calendar](/january-calendars.html). Other benefit schedules are in our [Social Security payment schedule for December 2026](/news/social-security-payment-schedule-2027-every-date-pdf-chart/) and the [Supplemental Nutrition Assistance Program (SNAP) deposit dates by state](/news/snap-payment-schedule-december-2026-deposit-dates-by-state/). Alaska families can also see the [Anchorage School District calendar for 2026-27](/news/anchorage-school-district-calendar-2026-27/).
 
 ## PFD payment dates sheet to print
 

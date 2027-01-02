@@ -189,4 +189,4 @@ NFL.com listed five Sunday start times, all ET.
 - 4:25 p.m.: Cardinals at Seahawks, Packers at Patriots and Raiders at 49ers, all on FOX.
 - 8:20 p.m.: Buccaneers at Bears on NBC.
 
-The week before, our [NFL Week 8 schedule](/news/nfl-week-8-schedule-2026-game-times-tv-clock-change/) covers the games on either side of the Nov. 1 clock change. Later weeks are on NFL.com.
+The week before, our [NFL Week 8 schedule](/news/printable-nfl-schedule-2026-2027-pdf/) covers the games on either side of the Nov. 1 clock change. Later weeks are on NFL.com.

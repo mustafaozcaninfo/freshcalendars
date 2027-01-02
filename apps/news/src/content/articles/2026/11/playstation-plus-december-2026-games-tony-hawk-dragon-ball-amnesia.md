@@ -87,6 +87,7 @@ internalLinks:
     label: "January 2027 printable calendar"
 related: [playstation-plus-november-2026-games-dead-island-2-tomb-raider-monster-train-2, video-game-release-dates-december-2026, playstation-plus-january-2027-games-announcement-date]
 draft: false
+noindex: true
 ---
 
 **The PlayStation Blog said on Wednesday, Nov. 25, 2026 that Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker are the PlayStation Plus Monthly Games for December, available from Tuesday, Dec. 1 to Monday, Jan. 4.** The post, by Adam Michel of Sony Interactive Entertainment, says the three games are "available to all PlayStation Plus members" in that window and adds that the lineup "may differ by region." The tables below add the dates and platforms, and a free printable calendar follows.

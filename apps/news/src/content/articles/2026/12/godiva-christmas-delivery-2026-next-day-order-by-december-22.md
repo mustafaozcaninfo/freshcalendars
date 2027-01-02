@@ -97,6 +97,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/godiva-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/godiva-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Godiva's last Next Day order for Christmas shipping is Tuesday, Dec. 22, 2026, by 1 p.m. ET (10 a.m. PT), according to the Holiday 2026 Shipping Cutoffs table on Godiva's shipping page, read Dec. 20, 2026. It is the last date the table lists for Christmas Day, Friday, Dec. 25; the Standard and Two Day deadlines have passed.

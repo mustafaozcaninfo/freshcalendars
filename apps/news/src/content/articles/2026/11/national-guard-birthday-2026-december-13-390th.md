@@ -103,6 +103,7 @@ downloads:
     png: "/news/downloads/national-guard-birthday-2026/national-guard-birthday-2026-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The National Guard turns 390 on Sunday, Dec. 13, 2026, counting from Dec. 13, 1636, the founding date given by the U.S. Army (Army.mil). Its article says "on Dec. 13, 1636, the colonial leaders formed three militia regiments of men between the ages of 16 and 60." The day is not a federal holiday, and the National Guard Bureau (NGB) had not posted 2026 birthday events as of Nov. 21, 2026.

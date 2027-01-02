@@ -87,6 +87,7 @@ downloads:
     png: "/news/downloads/bubba-gump-holiday-2026/bubba-gump-holiday-2026-reward-card-dates-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Bubba Gump Shrimp Co. gives two $10 reward cards for every $50 in gift cards bought online from Oct. 1 to Dec. 31, 2026, and the reward cards are valid Jan. 1 through Mar. 31, 2027, per its Holiday Reward Card page, read Dec. 16.** The dates are in one table, and the amounts by purchase follow in a second.

@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/the-game-awards-2026/the-game-awards-2026-countdown.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Public tickets for The Game Awards 2026 went on sale Thursday, Oct. 29, 2026, at 10 a.m. Pacific Time (PT), which is 1 p.m. Eastern Time (ET), through AXS, and the show is Thursday, Dec. 10, 2026 at the Peacock Theater in Los Angeles, according to The Game Awards.** The opening act starts at 7:30 p.m. ET / 4:30 p.m. PT and the main show at 8 p.m. ET / 5 p.m. PT, per Disney+, and the August announcement says "Limited public tickets to attend will go on sale on October 29 at AXS." Below: the sale time in each time zone, show-night and voting times, the Game of the Year nominees, what is still not announced, and a dated countdown.

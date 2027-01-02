@@ -100,7 +100,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/february-calendars.html"
     label: "February printable calendar for the Feb. 27, 2027 ACT"
-related: [act-december-12-2026-registration-deadline-november-6, sat-act-test-dates-2026-27-registration-deadlines, sat-december-5-2026-test-day-checklist-score-release-december-18]
+related: [sat-act-test-dates-2026-27-registration-deadlines, sat-december-5-2026-test-day-checklist-score-release-december-18]
 downloads:
   - group: "ACT December 12 printables"
     title: "ACT December 12, 2026 Test Day Checklist and Score Dates"
@@ -157,7 +157,7 @@ ACT's [scores page](https://www.act.org/content/act/en/products-and-services/the
 
 ## What did the Dec. 12 ACT deadlines and fees look like?
 
-ACT's [test dates page](https://www.act.org/content/act/en/products-and-services/the-act/registration/test-dates.html) lists November 9 for registration, November 29 for late registration and December 7 for photo upload and standby; deadlines "occur at 11:59 pm Central Time." All three have passed. The [registration story](/news/act-december-12-2026-registration-deadline-november-6/) has the fee math for those who signed up.
+ACT's [test dates page](https://www.act.org/content/act/en/products-and-services/the-act/registration/test-dates.html) lists November 9 for registration, November 29 for late registration and December 7 for photo upload and standby; deadlines "occur at 11:59 pm Central Time." All three have passed. The [registration story](/news/sat-act-test-dates-2026-27-registration-deadlines/) has the fee math for those who signed up.
 
 ACT's [2026-27 fees](https://www.act.org/content/act/en/products-and-services/the-act/registration/fees.html) are $70 for the English, mathematics and reading composite, $95 with writing and $100 with science and writing. A change fee is $49, late registration $42 and standby $75, refunded if you are denied admission or your registration is canceled for no photo.
 

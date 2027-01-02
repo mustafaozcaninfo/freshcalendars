@@ -101,6 +101,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [holiday-menus-2026-every-chain-tracker, wendys-frosty-key-tag-2027-3-dollars-on-sale-until-january-31, dairy-queen-holiday-blizzards-2026-peanut-butter-blossom-through-january-3]
 draft: false
+noindex: true
 ---
 
 **Wendy's added two peppermint Frostys on Nov. 16, 2026, the Peppermint Frosty Swirl and the Peppermint Brownie Frosty Fusion, according to a release from The Wendy's Company.** They arrived with a new Holiday Box at participating U.S. restaurants, "for a limited time." Wendy's has not posted a price or an end date for the peppermint items. The fine print on the $3 Frosty Key Tag adds a limit the release does not stress: the free Jr. Frosty is "not valid for Frosty with mix-ins, swirls or toppings."

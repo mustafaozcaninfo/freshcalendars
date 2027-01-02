@@ -92,6 +92,7 @@ internalLinks:
     label: "Printable school calendar"
 related: [american-education-week-2026-november-16-20-daily-themes, november-2026-important-dates-days-until]
 draft: false
+noindex: true
 ---
 
 National School Psychology Week 2026 ran Nov. 9-13, Monday to Friday, with the theme "Inspire Connection," according to the National Association of School Psychologists (NASP). On its National School Psychology Week (NSPW) page NASP wrote that it "and schools across the United States will celebrate" the week. The 2027 week is Nov. 1-5.

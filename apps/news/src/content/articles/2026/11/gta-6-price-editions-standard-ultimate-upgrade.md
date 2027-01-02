@@ -94,6 +94,7 @@ internalLinks:
     label: "When is Black Friday?"
 related: [gta-6-physical-copy-no-disc-code-in-box, gta-6-october-22-2026-what-is-confirmed-release-countdown, playstation-black-friday-2026-ps-store-deals-november-4-30]
 draft: false
+noindex: true
 ---
 
 **Take-Two Interactive prices Grand Theft Auto (GTA) VI at $79.99 for the Standard Edition and $99.99 for the Ultimate Edition, and the PlayStation Store shows the same two prices.** The Xbox store lists a separate Ultimate Edition Upgrade at $20.00. That matches the $20.00 gap between the editions (our arithmetic: $99.99 minus $79.99). The game launches Thursday, Nov. 19, 2026, on PlayStation 5 and Xbox Series X|S.

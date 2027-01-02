@@ -102,6 +102,7 @@ downloads:
     png: "/news/downloads/lowes-foods-christmas-2026/lowes-foods-christmas-hours-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Lowes Foods had not posted its 2026 holiday hours as of Dec. 4, 2026; in its latest notice, dated Dec. 17, 2024, the Winston-Salem, N.C., grocer said stores close at 6 p.m. on Christmas Eve and are closed on Christmas Day.** That is a 2024 schedule, not a 2026 one. This page is about the Carolinas supermarket chain; for the home improvement store, see [is Lowe's open on Christmas Day 2026](/news/is-lowes-open-christmas-day-2026-christmas-eve-hours/).

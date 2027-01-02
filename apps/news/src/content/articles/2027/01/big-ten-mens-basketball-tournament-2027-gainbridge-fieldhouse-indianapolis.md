@@ -41,7 +41,7 @@ internalLinks:
     label: "March 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [tokyo-marathon-2027-march-7-expo-packet-pickup-dates, college-basketball-2026-27-key-dates-season-start-march-madness-printable, big-ten-championship-game-2026-date-kickoff-time-fox-indianapolis]
+related: [tokyo-marathon-2027-march-7-expo-packet-pickup-dates, college-basketball-2026-27-key-dates-season-start-march-madness-printable, college-football-conference-championship-games-2026-schedule-times-tv]
 draft: false
 assets:
   overlay: false
@@ -98,7 +98,7 @@ Four of the six days are weekdays. The other two, March 13 and 14, make up the w
 
 ## Gainbridge Fieldhouse address in Indianapolis
 
-Gainbridge Fieldhouse is at 125 South Pennsylvania St., Indianapolis, IN 46204. The venue calls the event the "2027 Big Ten Men's Basketball Tournament," and Indianapolis is the host city. For the conference's football title game, see the [Big Ten Championship Game 2026 guide](/news/big-ten-championship-game-2026-date-kickoff-time-fox-indianapolis/).
+Gainbridge Fieldhouse is at 125 South Pennsylvania St., Indianapolis, IN 46204. The venue calls the event the "2027 Big Ten Men's Basketball Tournament," and Indianapolis is the host city. For the conference's football title game, see the [Big Ten Championship Game 2026 guide](/news/college-football-conference-championship-games-2026-schedule-times-tv/).
 
 ## Tip times, TV and why some list March 10
 

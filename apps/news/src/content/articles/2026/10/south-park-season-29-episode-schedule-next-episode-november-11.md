@@ -96,6 +96,7 @@ downloads:
     png: "/news/downloads/tv-2026/south-park-season-29-episode-tracker-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 South Park season 29 episode 5, titled "We Be Clubbin'", aired Wednesday, Nov. 11, 2026 at 10 p.m. Eastern Time (ET) and Pacific Time (PT) on Comedy Central and streams on Paramount+ the next day, Thursday, Nov. 12. The next new episode is Wednesday, Nov. 25, 2026, according to Comedy Central's May 19, 2026 press release.

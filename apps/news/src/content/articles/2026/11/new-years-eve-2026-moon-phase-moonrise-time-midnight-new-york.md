@@ -87,7 +87,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/when-is/new-years-eve/"
     label: "When is New Year's Eve?"
-related: [moon-phases-2027-full-moon-calendar, supermoon-2026-beaver-moon-cold-moon-geminids-solstice, quadrantid-meteor-shower-2027-peak-wolf-moon]
+related: [moon-phases-2027-full-moon-calendar, supermoons-2027-dates-times-january-february, quadrantid-meteor-shower-2027-peak-wolf-moon]
 downloads:
   - group: "New Year's Eve 2026 Moon by City printables"
     title: "New Year's Eve 2026 Moon by City"
@@ -98,6 +98,7 @@ downloads:
     png: "/news/downloads/new-years-eve-2026-moon/new-years-eve-2026-moon-by-city-printable.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 The Moon is below the horizon at midnight on New Year's Eve 2026 in all 12 U.S. cities checked, and in New York it does not rise until 1:46 a.m. Eastern Standard Time (EST) on Friday, Jan. 1, 2027, according to the U.S. Naval Observatory (USNO). USNO lists the phase as a waning crescent on both dates; the Moon is up on the morning of Dec. 31 (rise 12:40 a.m., set 11:42 a.m. in New York) and rises again at 1:46 a.m. on Jan. 1. The printable for this story lists the moonset and moonrise for each city on one page.
@@ -157,7 +158,7 @@ USNO's phase tables are in Universal Time (UT), the clock the observatory's note
 | New Moon | 20:24 UT, Jan. 7, 2027 | 3:24 p.m., Thu., Jan. 7, 2027 |
 | Full Moon (Wolf Moon, a folk name) | 12:17 UT, Jan. 22, 2027 | 7:17 a.m., Fri., Jan. 22, 2027 |
 
-The Cold Moon date is a good example of why the zone matters: it is Dec. 24 in UT and Dec. 23 in New York, as the [Cold Moon section of our supermoon story](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/) explains. The full list of 2027 phases is in the [2027 full moon calendar](/news/moon-phases-2027-full-moon-calendar/).
+The Cold Moon date is a good example of why the zone matters: it is Dec. 24 in UT and Dec. 23 in New York, as the [Cold Moon section of our supermoon story](/news/supermoons-2027-dates-times-january-february/) explains. The full list of 2027 phases is in the [2027 full moon calendar](/news/moon-phases-2027-full-moon-calendar/).
 
 ## How long is the Moon up before sunrise on New Year's Day in New York?
 

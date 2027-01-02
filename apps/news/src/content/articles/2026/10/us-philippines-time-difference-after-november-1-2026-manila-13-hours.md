@@ -104,7 +104,7 @@ internalLinks:
     label: "Printable weekly calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, us-india-time-difference-after-november-1-2026-ist-10-5-hours, us-japan-korea-china-time-difference-after-november-1-2026-tokyo-14-hours]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, us-india-time-difference-after-november-1-2026-ist-10-5-hours, us-japan-korea-china-time-difference-after-november-1-2026-tokyo-14-hours]
 draft: false
 ---
 
@@ -116,7 +116,7 @@ The Philippines' own abbreviation for its standard time is PhST, also written PS
 
 No. The Philippines keeps UTC+8 all year. The time zone database that phones and computers use, kept by the Internet Assigned Numbers Authority (IANA), lists the zone Asia/Manila and shows daylight saving time in the Philippines last in 1990, from May 21 to July 28. The Philippine Atmospheric, Geophysical and Astronomical Services Administration (PAGASA) describes itself on its home page as disseminating the Official Philippine Standard Time.
 
-The US side does change. NIST says that "during 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." Eastern Time (ET) goes from Eastern Daylight Time (EDT, UTC-4) to Eastern Standard Time (EST, UTC-5), and the other zones move the same way. See our [report on the US change](/news/daylight-saving-time-ends-november-1-2026/) for the full rule.
+The US side does change. NIST says that "during 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." Eastern Time (ET) goes from Eastern Daylight Time (EDT, UTC-4) to Eastern Standard Time (EST, UTC-5), and the other zones move the same way. See our [report on the US change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) for the full rule.
 
 ## How far ahead of each US zone is Manila?
 

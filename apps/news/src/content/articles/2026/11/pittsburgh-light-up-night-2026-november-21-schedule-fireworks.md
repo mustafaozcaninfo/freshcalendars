@@ -103,6 +103,7 @@ assets:
         - { start: "2026-11-21T21:30-05:00", title: "Xfinity Fireworks Spectacular with Supersized Zambelli Grand Finale", detail: "Ft. Duquesne Blvd., 9th Street Bridge and Arts Landing", airing: live, src: 1, quote: ["Saturday, Nov. 21, 2026", "9:30 PM | Ft. Duquesne Boulevard, 9th Street Bridge, and Arts Landing"] }
       unconfirmed:
         - { label: "Overall end time", why: "Not posted as of Nov. 18, 2026" }
+noindex: true
 ---
 
 **Light Up Night 2026 in Pittsburgh is Saturday, Nov. 21, starting at 4 p.m. and ending with a 9:30 p.m. fireworks finale**, according to the City of Pittsburgh and the Pittsburgh Downtown Partnership. It is the 65th Highmark Light Up Night, a count that CBS Pittsburgh and a second local newsroom (see sources) both gave on Nov. 5, 2026.

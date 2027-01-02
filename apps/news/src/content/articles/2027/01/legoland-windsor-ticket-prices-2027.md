@@ -88,7 +88,7 @@ internalLinks:
     label: "Printable yearly calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [legoland-annual-pass-holiday-sale-ends-january-3-2027, legoland-black-friday-2026-annual-pass-sale-ends-november-29, london-eye-ticket-prices-2027]
+related: [legoland-annual-pass-holiday-sale-ends-january-3-2027, london-eye-ticket-prices-2027]
 downloads:
   - group: "Legoland Windsor Ticket Prices 2027 PDF printables"
     title: "Legoland Windsor Ticket Prices 2027 PDF"

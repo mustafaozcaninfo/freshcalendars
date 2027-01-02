@@ -91,6 +91,7 @@ assets:
     note: "Source: Visit Manchester; Transport for Greater Manchester; Visit Birmingham."
     description: "A one-page list of the 2026 opening and closing dates of the Manchester Christmas Markets and Birmingham's Frankfurt Christmas Market."
     alt: "Printable list of Manchester and Birmingham Christmas market 2026 opening and closing dates."
+noindex: true
 ---
 
 **Birmingham's Frankfurt Christmas Market opens first, on Thursday 5 November 2026, and Manchester Christmas Markets open the next day, Friday 6 November 2026**, according to Visit Birmingham and Visit Manchester, the cities' official tourism sites. Our side-by-side table and a one-page printable are below.

@@ -136,6 +136,7 @@ assets:
         - { date: "2026-12-23", cells: { Where: "Chester to Manchester Piccadilly", What: "Bus departs Chester 22:00, Mon. Dec. 21 to Wed. Dec. 23" }, src: 6, quote: ["Buses replace late night services between Chester and Manchester Piccadilly from Monday 21 to Wednesday 23 December.", "A rail replacement bus will run from Chester to Manchester Piccadilly, departing at 22:00."] }
       unconfirmed:
         - { label: "Southern and Thameslink Christmas pages", why: "Not readable on Dec. 15, 2026" }
+noindex: true
 ---
 
 **No trains run through Redhill from Sunday, Dec. 20, 2026 to Sunday, Jan. 3, 2027**, according to National Rail and Network Rail pages read on Dec. 15. Ten works are listed for Monday, Dec. 21 to Wednesday, Dec. 23, in the table below with the operator, the hours and the source page. Times are UK time, which is five hours ahead of ET. A one-page printable is attached.

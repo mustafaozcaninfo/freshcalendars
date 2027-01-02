@@ -165,6 +165,7 @@ downloads:
     png: "/news/downloads/yule-2026/yule-2026-activity-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Yule 2026 was tied to the winter solstice on Monday, Dec. 21, which the U.S. Naval Observatory (USNO) put at 20:50 Universal Time (UT): 3:50 p.m. ET in the United States and 8:50 p.m. in the UK.** The Pagan Federation, a UK Pagan organization, says Pagans celebrate Yule from Dec. 21 to Jan. 1, so the window runs through Fri., Jan. 1, 2027. Solstice times for every U.S. zone and the UK, the dates through 2030, day lengths in four cities and a printable activity sheet follow.

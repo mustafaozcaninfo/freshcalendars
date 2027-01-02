@@ -68,6 +68,7 @@ related:
   - gta-6-price-editions-standard-ultimate-upgrade
   - gta-6-october-22-2026-what-is-confirmed-release-countdown
 draft: false
+noindex: true
 ---
 
 **The boxed Grand Theft Auto (GTA) VI has no disc: PlayStation's support page, read Nov. 18, 2026, says "Physical (Code-In-Box) versions will only contain a game download code inside the box to support pre-load. A disc will not be included in the box."** Take-Two Interactive and GameStop describe the box the same way. A disc version has not been announced.

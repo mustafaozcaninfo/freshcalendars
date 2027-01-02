@@ -90,7 +90,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [geminid-meteor-shower-2026-peak-december-13-14-moon-viewing-times, planets-visible-january-2027-night-sky-calendar, moon-phase-tonight-december-2026-moon-calendar]
+related: [meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, planets-visible-january-2027-night-sky-calendar, moon-phase-tonight-december-2026-moon-calendar]
 downloads:
   - group: "December 2026 Night Sky Calendar printables"
     title: "December 2026 Night Sky Calendar"
@@ -161,7 +161,7 @@ Uranus (magnitude 5.6) and Neptune (magnitude 7.9) are evening planets. Uranus i
 
 The Geminid meteor shower was active from Dec. 4 to Dec. 17 and peaked the night of Sunday, Dec. 13 into Monday, Dec. 14, 2026, according to the American Meteor Society (AMS). The AMS says the Geminids are usually the strongest meteor shower of the year and the one major shower with good activity before midnight. The Moon was a thin waxing crescent, 15% illuminated, that night, five days after the Dec. 8 new moon in the U.S. Naval Observatory table.
 
-The AMS says the constellation Gemini is well placed from about 10 p.m. local time. NASA suggested looking east around 11:30 p.m. on Dec. 13 to see Geminids radiating from Gemini, and said the crescent Moon would set early in the evening, leaving dark skies. Our [Cold Moon, Geminids and solstice guide](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/) has the viewing tips and the full list of December sky events.
+The AMS says the constellation Gemini is well placed from about 10 p.m. local time. NASA suggested looking east around 11:30 p.m. on Dec. 13 to see Geminids radiating from Gemini, and said the crescent Moon would set early in the evening, leaving dark skies. Our [Cold Moon, Geminids and solstice guide](/news/supermoons-2027-dates-times-january-february/) has the viewing tips and the full list of December sky events.
 
 The Ursid meteor shower is active from Dec. 17 to Dec. 26 and peaked the night of Dec. 21-22, the AMS says. Observers normally see 5 to 10 Ursids per hour in the hours before dawn, with occasional outbursts above 25 per hour. The Moon was 89% illuminated that night, so the AMS expected significant interference while it was above the horizon.
 

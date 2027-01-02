@@ -124,6 +124,7 @@ downloads:
     png: "/news/downloads/holiday-menus-2026/tim-hortons-holiday-menu-2026-checklist-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Tim Hortons said on Nov. 12, 2026 that its holiday menu, a partnership with Warner Bros. Consumer Products inspired by New Line Cinema's film Elf (ELF), is available starting that day at participating Tims restaurants across Canada.** The lineup has new donuts, Timbits, two Chaos drinks and a Maple Soda Swirl. Below are the items, a 2025 comparison and a printable checklist with Holiday Cheer Day on Saturday, Dec. 12.

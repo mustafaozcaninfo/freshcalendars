@@ -121,6 +121,7 @@ downloads:
     png: "/news/downloads/cbs-sports-classic-2026/cbs-sports-classic-2026-viewing-card.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The CBS Sports Classic 2026 is Saturday, Dec. 19 at Madison Square Garden in New York City, with Kansas vs. Ohio State at 12 p.m. ET and North Carolina vs. Kentucky at 2:30 p.m. ET, according to the event's official frequently asked questions (FAQ) page.** The organizer's Aug. 25, 2026 release calls the second start "approximately" 2:30 p.m. ET, since that game follows the first. Below: the tip times in four U.S. time zones, the matchups set through 2029, last year's results and a one-page viewing card.

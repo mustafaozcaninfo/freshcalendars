@@ -119,6 +119,7 @@ assets:
           cells: { "What happens": "Revealed on BBC Radio 1, 1pm to 3pm GMT (8am to 10am ET), Christmas Day" }
           src: 8
           quote: "The winner will be revealed Friday December 25 - Christmas Day itself - on BBC Radio 1's The Official Chart with Jack Saunders, 1pm-3pm."
+noindex: true
 ---
 
 The Official Christmas Number 1 single of 2026 will be announced on Friday, Dec. 25, Christmas Day, the Official Charts Company says. The date is set. With Christmas falling on a Friday this year, the festive chart reveal lands on the big day itself, rather than on the Friday before it. The race that decides the winner opens on Friday, Dec. 18 and closes at 11.59pm Greenwich Mean Time (GMT) on Thursday, Dec. 24, Christmas Eve.

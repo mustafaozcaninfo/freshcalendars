@@ -126,6 +126,7 @@ downloads:
     png: "/news/downloads/year-end-digital-cleanup-2026/year-end-digital-cleanup-plan-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Apple Support and Google Photos Help both say deleted photos stay recoverable for 30 days, and Microsoft Support says OneDrive keeps deleted files for 30 days on a personal account and 93 days on a work or school account** (pages checked Nov. 4, 2026). That window should set the pace of a year-end digital cleanup. Below: how long each service keeps what you delete, a four-week plan for Dec. 1 to 31, 2026 that ends before Identity Theft Awareness Week, and a free one-page checklist with a source on every line.

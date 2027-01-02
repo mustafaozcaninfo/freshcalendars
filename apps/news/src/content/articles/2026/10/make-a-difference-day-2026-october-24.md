@@ -128,4 +128,4 @@ This is general advice, not a rule from any organizer. Sign up ahead if you can,
 
 Our free printable has four short checklists: find, confirm, bring and after. Mark the day on the [October 2026 printable calendar](/october-calendars.html) or a [weekly planner](/printable-weekly-calendar.html).
 
-Saturday has other dates. See the [Take Back Day guide](/news/dea-drug-take-back-day-october-24-2026-locations/). The clocks also change soon: see [Daylight Saving Time ends Nov. 1](/news/daylight-saving-time-ends-november-1-2026/). World Polio Day is the same date; see our [World Polio Day explainer](/news/world-polio-day-2026-october-24/).
+Saturday has other dates. See the [Take Back Day guide](/news/dea-drug-take-back-day-october-24-2026-locations/). The clocks also change soon: see [Daylight Saving Time ends Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/). World Polio Day is the same date; see our [World Polio Day explainer](/news/world-polio-day-2026-october-24/).

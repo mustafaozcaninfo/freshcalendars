@@ -84,6 +84,7 @@ downloads:
     png: "/news/downloads/churchs-texas-chicken-2026/churchs-texas-chicken-holiday-deals-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Church's Texas Chicken puts $5 off a purchase of $25 or more in its app on Friday, Dec. 11, 2026, the first of three weekly holiday offers in a Dec. 8 release distributed through PR Newswire.** Church's release says the next two arrive on Dec. 18 and Dec. 24. The table gives each offer with its expiry in Pacific and Eastern time.

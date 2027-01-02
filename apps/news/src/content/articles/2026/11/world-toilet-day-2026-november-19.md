@@ -108,6 +108,7 @@ downloads:
     png: "/news/downloads/world-toilet-day-2026/world-toilet-day-2026-facts-actions.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World Toilet Day is Thursday, Nov. 19, 2026,** according to the United Nations (UN), and this year's campaign is "Safe toilets. Equal futures." The UN's observance page says World Toilet Day 2026 "is about sanitation and gender equality." Below are the latest sanitation figures from the World Health Organization (WHO) and the United Nations Children's Fund (UNICEF), the date through 2031 and a free one-page sheet.

@@ -128,6 +128,7 @@ assets:
           airing: live
           src: 4
           quote: ["on Christmas Eve (December 24)."]
+noindex: true
 ---
 
 **All four Thursday, Dec. 24, 2026 Albuquerque Luminaria Tours are marked "sold out" on luminariatour.com, the page run by ABQRide, the City of Albuquerque's transit department, as of Dec. 13, 2026.** Tickets went on sale online only at 8:00 a.m. Mountain Time (MT), 10 a.m. ET, on Black Friday, Nov. 27, at $1.50. The page lists no waitlist, released tickets or extra departures. Mark the tour day on the [December 2026 printable calendar](/december-calendars.html) and the [November 2026 printable calendar](/november-calendars.html).

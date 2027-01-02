@@ -104,6 +104,7 @@ downloads:
     png: "/news/downloads/topgolf-gift-card-deal-december-2026/topgolf-gift-card-deal-december-2026-bonus-hour-dates.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Topgolf gives a one-hour game play Bonus Card, a free hour, when you buy a gift card of $75 or more from Dec. 1 to Dec. 25, 2026, online or in a venue, per Topgolf's gift cards page and its Nov. 19, 2026 press release.** The bonus works only on visits from Dec. 26 to Feb. 28, 2027, and not on New Year's Eve.

@@ -164,7 +164,7 @@ Arizona is on MST, UTC-7, which our conversion puts one hour behind Mexico City 
 
 U.S. clocks fell back at 2 a.m. on Sunday, Nov. 1, the same morning as the race. Friday and Saturday sessions were still on U.S. daylight time, so Eastern viewers were 2 hours ahead of Mexico City for practice and qualifying. On Sunday the United States was on standard time, so the gap was 1 hour. That is why practice ran at 2:30 p.m. EDT on Friday for a 12:30 p.m. local start, while the race at 2 p.m. local was 3 p.m. EST, not 4 p.m.
 
-Mexico City itself stayed on UTC-6 all weekend. Our [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/) story covers the change, and our [Mexico time difference after Nov. 1](/news/mexico-time-difference-after-november-1-2026-us-clocks-fall-back/) story shows the new gap city by city.
+Mexico City itself stayed on UTC-6 all weekend. Our [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) story covers the change, and our [Mexico time difference after Nov. 1](/news/mexico-time-difference-after-november-1-2026-us-clocks-fall-back/) story shows the new gap city by city.
 
 ## Where can you watch the Mexico City Grand Prix in the U.S.?
 

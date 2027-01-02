@@ -106,6 +106,7 @@ assets:
       unconfirmed:
         - { label: "Admission prices", why: "not listed on the organizers' Lucia pages we checked" }
         - { label: "Lindsborg start time", why: "Visit Lindsborg had not posted a time" }
+noindex: true
 ---
 
 **St. Lucia Day 2026 is Sunday, Dec. 13, and four U.S. organizers have posted Lucia events between Dec. 5 and Dec. 20.** Visit Sweden, the Swedish tourism site, says the feast day "commemorates the martyr Lucia of Syracuse." The American Swedish Historical Museum in Philadelphia, the Swedish American Museum in Chicago, Visit Lindsborg in Kansas and Svenska kyrkan i New York list the dates below, which no single organizer page puts together.

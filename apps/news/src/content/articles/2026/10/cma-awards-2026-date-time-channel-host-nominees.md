@@ -123,6 +123,7 @@ downloads:
     png: "/news/downloads/cma-awards-2026/cma-awards-2026-watch-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The 60th Annual CMA Awards air live on Wednesday, Nov. 18, 2026, at 8/7c on American Broadcasting Company (ABC), according to the Country Music Association (CMA).** The show runs 8 to 11 p.m. ET from Bridgestone Arena in Nashville, and Lainey Wilson hosts for a third consecutive year. It also streams on Disney+ and is on Hulu the next day. Taylor Swift was announced as a performer on Nov. 13, and the CMA says Brooks & Dunn will receive the 2026 Willie Nelson Lifetime Achievement Award. Below are the time in each U.S. time zone, the performer list, what is still not announced, and a printable watch sheet.

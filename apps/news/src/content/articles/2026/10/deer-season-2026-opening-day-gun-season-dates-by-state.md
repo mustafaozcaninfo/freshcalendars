@@ -134,6 +134,7 @@ downloads:
     png: "/news/downloads/deer-season-2026/gun-deer-season-dates-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 

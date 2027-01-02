@@ -106,6 +106,7 @@ internalLinks:
     label: "When is Christmas?"
 related: [thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026, thursday-night-football-tonight-ravens-bengals-tnf-december-31-2026, christmas-day-2026-games-nba-nfl-schedule-times-tv]
 draft: false
+noindex: true
 ---
 
 **The Houston Texans play the Philadelphia Eagles on Thursday Night Football (TNF), Thursday, Dec. 24, 2026, at 8:15 p.m. Eastern Time (ET) on Prime Video, according to Amazon's TNF schedule.** The Eagles list the same start as 8:15 p.m. EST, and the Texans list 7:15 p.m. CT.

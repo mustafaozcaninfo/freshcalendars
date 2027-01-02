@@ -204,6 +204,7 @@ internalLinks:
     label: "March 2027 printable calendar"
 related: [sesame-place-season-pass-2027-holiday-sale-prices, topgolf-gift-card-deal-december-2026-free-hour-with-75-card, puttshack-gift-card-deal-2026-10-bonus-per-50-through-december-24]
 draft: false
+noindex: true
 ---
 
 Great Wolf Lodge's Howlin' Holidays Sale on [greatwolf.com](https://www.greatwolf.com/deals/howlin-holidays-sale) must be booked by Sunday, Dec. 20, 2026, for stays from Dec. 14, 2026 to April 1, 2027, with rates starting at $89 per night. The main page shows only that one figure. Each lodge's own deal page shows its starting rate, so the table gathers all 23 lodges in one place, and a free [printable list of the rates](#print-the-list) fits on one sheet.

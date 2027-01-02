@@ -73,6 +73,7 @@ internalLinks:
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
 related: [gta-6-physical-copy-no-disc-code-in-box, gta-6-countdown-release-time-by-time-zone, gta-6-xbox-one-cloud-gaming-ps4-platforms]
+noindex: true
 ---
 
 **PlayStation says Grand Theft Auto (GTA) VI needs a minimum of 212 GB of free storage space on PS5, and its support page lists pre-load as open since midnight local time on Nov. 10, 2026.** The game launches Thursday, Nov. 19, 2026. PlayStation's US game page and the PlayStation Blog both use the same wording: "Get ready by clearing a minimum of 212GB of storage space."

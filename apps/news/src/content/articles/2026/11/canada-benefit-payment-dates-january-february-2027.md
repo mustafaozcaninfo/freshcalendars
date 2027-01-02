@@ -162,7 +162,7 @@ Service Canada says Old Age Security benefits will increase by 0.4% for the Janu
 | GIS, single (Oct.-Dec. 2026) | Up to $1,138.90 a month |
 | CPP maximum monthly retirement pension at 65 (2026) | $1,507.65 |
 
-The 2027 CPP maximum monthly pension is not yet announced. The earlier schedule is in the [November and December 2026 payment dates](/news/canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb/).
+The 2027 CPP maximum monthly pension is not yet announced. The earlier schedule is in the [November and December 2026 payment dates](/news/canada-benefit-payment-dates-2027-cpp-oas-ccb/).
 
 ## What are the 2027 CPP contribution figures?
 

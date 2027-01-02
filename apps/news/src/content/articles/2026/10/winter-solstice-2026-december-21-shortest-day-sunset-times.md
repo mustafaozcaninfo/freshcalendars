@@ -153,7 +153,7 @@ These are USNO times for 2027. The March equinox and June solstice fall during d
 
 The other 2026 events in USNO's data are the March equinox on Mar. 20 at 14:46 UTC, the June solstice on Jun. 21 at 08:24 UTC and the September equinox on Sep. 23 at 00:05 UTC.
 
-For the sky around the same weeks, read our story on the [Cold Moon, Geminids and solstice](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/). Another USNO date list is in our [2027 eclipse dates and times](/news/eclipses-2027-dates-times-total-solar-eclipse-august-2/).
+For the sky around the same weeks, read our story on the [Cold Moon, Geminids and solstice](/news/supermoons-2027-dates-times-january-february/). Another USNO date list is in our [2027 eclipse dates and times](/news/eclipses-2027-dates-times-total-solar-eclipse-august-2/).
 
 ## Printable key dates
 

@@ -78,7 +78,7 @@ Halloween fell on Saturday, Oct. 31, 2026, according to The Old Farmer's Almanac
 
 ## What time does trick-or-treating start in 2026?
 
-The published windows ran from 5 p.m. to 8 p.m., but hours depended on the community. Among the examples below, the earliest start was 5 p.m. in Marion, Indiana, and the latest start was 6 p.m. Clocks fell back at 2 a.m. on Sunday, Nov. 1, hours after trick-or-treating ended; see [when daylight saving time ends](/news/daylight-saving-time-ends-november-1-2026/). For sunset and dark times by city, read our [Halloween sunset guide](/news/halloween-2026-saturday-sunset-trick-or-treat-times/).
+The published windows ran from 5 p.m. to 8 p.m., but hours depended on the community. Among the examples below, the earliest start was 5 p.m. in Marion, Indiana, and the latest start was 6 p.m. Clocks fell back at 2 a.m. on Sunday, Nov. 1, hours after trick-or-treating ended; see [when daylight saving time ends](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/). For sunset and dark times by city, read our [Halloween sunset guide](/news/halloween-2026-saturday-sunset-trick-or-treat-times/).
 
 ### Community schedules checked on Oct. 22, 2026
 

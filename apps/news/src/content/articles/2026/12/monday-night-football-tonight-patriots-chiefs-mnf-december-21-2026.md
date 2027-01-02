@@ -94,6 +94,7 @@ internalLinks:
     label: "printable weekly calendar"
 related: [nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times, monday-night-football-tonight-steelers-jaguars-mnf-december-14-2026, monday-night-football-tonight-giants-lions-mnf-december-28-2026]
 draft: false
+noindex: true
 ---
 
 **The New England Patriots play the Kansas City Chiefs on Monday Night Football (MNF), Monday, Dec. 21, 2026, at 8:15 p.m. Eastern Time (ET) on ESPN, according to the National Football League (NFL) Week 15 schedule on NFL.com.** The game is at Arrowhead Stadium in Kansas City, Missouri, and it is the only Monday game of Week 15.

@@ -97,6 +97,7 @@ downloads:
     png: "/news/downloads/dicks-black-friday-2026/dicks-black-friday-2026-dates-and-hours.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dick's Sporting Goods said its 2026 holiday deals are valid Sunday, Nov. 22, through Saturday, Dec. 5, and that doors opened on Black Friday, Nov. 27, at 6 a.m. local time, according to its Nov. 10 release.** The sale runs 14 days. All Dick's locations were closed on Thanksgiving Day, Nov. 26, and the company did not say when stores close on Black Friday. The timeline, the deals, a 2025 comparison and a one-page printable follow.

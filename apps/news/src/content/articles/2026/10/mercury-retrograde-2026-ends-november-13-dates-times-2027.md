@@ -71,7 +71,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable yearly calendar"
-related: [planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition, november-2026-meteor-showers-taurids-leonids, eclipses-2027-dates-times-total-solar-eclipse-august-2]
+related: [planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition, meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, eclipses-2027-dates-times-total-solar-eclipse-august-2]
 downloads:
   - group: "Mercury Retrograde Dates 2026 and 2027 printables"
     title: "Mercury Retrograde Dates 2026 and 2027"
@@ -122,7 +122,7 @@ Two dates fell inside or just after the period, both from the same Horizons tabl
 | Wed., Nov. 4, 2026, about 10 a.m. EST (7 a.m. PST) | Inferior conjunction (passed) | Mercury was between Earth and the Sun, about 0.4 degrees from the Sun, and could not be observed |
 | Fri., Nov. 20, 2026, about 6 p.m. EST (3 p.m. PST) | Greatest western elongation | Mercury is 19.6 degrees from the Sun; look for it before sunrise in the days that follow |
 
-Mercury turned direct on Nov. 13, a week before it is farthest from the Sun in the morning sky. For the other planets and the Moon that month, see our [November 2026 night sky calendar](/news/planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition/) and the [November 2026 meteor shower guide](/news/november-2026-meteor-showers-taurids-leonids/). Looking further ahead, the [2027 eclipse dates and times](/news/eclipses-2027-dates-times-total-solar-eclipse-august-2/) are also computed.
+Mercury turned direct on Nov. 13, a week before it is farthest from the Sun in the morning sky. For the other planets and the Moon that month, see our [November 2026 night sky calendar](/news/planets-visible-november-2026-night-sky-calendar-moon-venus-uranus-opposition/) and the [November 2026 meteor shower guide](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/). Looking further ahead, the [2027 eclipse dates and times](/news/eclipses-2027-dates-times-total-solar-eclipse-august-2/) are also computed.
 
 ## How were these times calculated?
 

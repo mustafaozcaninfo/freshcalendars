@@ -95,6 +95,7 @@ downloads:
     png: "/news/downloads/psat-2026/psat-nmsqt-score-dates-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **College Board scheduled Fall 2026 Preliminary SAT (PSAT) and National Merit Scholarship Qualifying Test (NMSQT) scores for students on Thursday, Oct. 22, Thursday, Nov. 5 or Thursday, Nov. 12, 2026**, according to its score release table for in-school testing. Which date was yours depended on when your school submitted its tests. All three dates have now passed; educators' electronic score reports for the last wave are due Wednesday, Nov. 18.
@@ -151,4 +152,4 @@ College Board says about 1.3 million test takers meet the entry requirements eac
 
 Print the one-page timeline below to keep the three score dates and the September 2027 notice in one place. The [November 2026 printable calendar](/november-calendars.html) shows where Nov. 5 and Nov. 12 fell, in the weeks before the [Thanksgiving holiday on Nov. 26](/when-is/thanksgiving/). School break dates are in our [Thanksgiving break guide for school districts](/news/thanksgiving-break-2026-school-districts-dates/).
 
-Planning the next exams? See the [SAT and ACT test dates for 2026-27](/news/sat-act-test-dates-2026-27-registration-deadlines/) and the [AP exam schedule for 2027](/news/ap-exam-schedule-2027-dates-times-registration-deadline/). Our [SAT November 7 test-day checklist](/news/sat-november-7-2026-test-day-checklist-what-to-bring-score-release-date/) covers what to bring.
+Planning the next exams? See the [SAT and ACT test dates for 2026-27](/news/sat-act-test-dates-2026-27-registration-deadlines/) and the [AP exam schedule for 2027](/news/ap-exam-schedule-2027-dates-times-registration-deadline/). Our [SAT November 7 test-day checklist](/news/sat-act-test-dates-2026-27-registration-deadlines/) covers what to bring.

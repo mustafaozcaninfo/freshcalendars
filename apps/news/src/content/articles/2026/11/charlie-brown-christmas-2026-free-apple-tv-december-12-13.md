@@ -98,6 +98,7 @@ downloads:
     png: "/news/downloads/charlie-brown-christmas-2026/apple-tv-holiday-watch-list-2026-charlie-brown-christmas.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 Apple TV Press says A Charlie Brown Christmas will be free to stream on Saturday, Dec. 12 and Sunday, Dec. 13, 2026, in its Sept. 24 release "There's no place like Apple TV for the holidays." The table below lists every dated Apple TV holiday item for 2026, and the printable watch list on this page puts them on one sheet.

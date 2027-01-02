@@ -80,7 +80,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [arizona-time-after-november-1-2026-one-hour-ahead-of-california, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, daylight-saving-time-ends-november-1-2026]
+related: [arizona-time-after-november-1-2026-one-hour-ahead-of-california, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 downloads:
   - group: "U.S. Time Zone Converter Chart printables"
     title: "U.S. Time Zone Converter Chart, Winter 2026-27"
@@ -169,7 +169,7 @@ At 2 a.m. on Sunday, March 14, 2027, the second Sunday of March, daylight saving
 | American Samoa | No | 6 hours behind | 7 hours behind |
 | Guam, Northern Mariana Islands | No | 15 hours ahead | 14 hours ahead |
 
-Arizona's entry covers the state except the Navajo Nation, which the IANA database lists separately. For how Phoenix compares with California, see the [Arizona time story](/news/arizona-time-after-november-1-2026-one-hour-ahead-of-california/). The date itself is covered in [clock changes in 2027](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/), and the fall change in [daylight saving time ends Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/). Mark Nov. 1 on the [November 2026 printable calendar](/november-calendars.html) and March 14 on the [March 2027 printable calendar](/march-calendars.html).
+Arizona's entry covers the state except the Navajo Nation, which the IANA database lists separately. For how Phoenix compares with California, see the [Arizona time story](/news/arizona-time-after-november-1-2026-one-hour-ahead-of-california/). The date itself is covered in [clock changes in 2027](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/), and the fall change in [daylight saving time ends Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/). Mark Nov. 1 on the [November 2026 printable calendar](/november-calendars.html) and March 14 on the [March 2027 printable calendar](/march-calendars.html).
 
 ## Which states can skip daylight saving time?
 

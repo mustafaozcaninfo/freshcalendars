@@ -105,6 +105,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
 related: [dunkin-christmas-day-2026-open-hours, el-pollo-loco-twelve-days-of-pollo-2026, 7-brew-7-days-of-7-brew-december-2026]
 draft: false
+noindex: true
 ---
 
 **Dunkin' Rewards members get a free classic donut with the purchase of any beverage on Friday, Dec. 11, 2026, at participating U.S. Dunkin' restaurants, per Dunkin's Dec. 2 holiday release.** It is the second and last Free Donut Friday named in the release; the first was Dec. 4. The table lists every dated Dunkin' Rewards offer from Dec. 11 to Dec. 24, with the terms from the release's footnotes, and a printable checklist follows.

@@ -93,7 +93,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "2027 printable calendar on one page"
-related: [seaworld-black-friday-2026-annual-pass-prices-busch-gardens, legoland-annual-pass-holiday-sale-ends-january-3-2027, hersheypark-2027-season-pass-prices-free-christmas-candylane]
+related: [seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices, legoland-annual-pass-holiday-sale-ends-january-3-2027, hersheypark-2027-season-pass-prices-free-christmas-candylane]
 downloads:
   - group: "Sesame Place 2027 Season Pass Price Sheet printables"
     title: "Sesame Place 2027 Season Pass Price Sheet"
@@ -149,7 +149,7 @@ Two other holiday dates are listed there:
 
 The [December 2026 calendar](/december-calendars.html) and [January 2027 calendar](/january-calendars.html) have space for a visit. The parks have not announced 2027 opening days; add them to the [2027 one-page calendar](/printable-yearly-calendar.html) when they are posted.
 
-Pass prices at other parks are in our stories on [SeaWorld and Busch Gardens](/news/seaworld-black-friday-2026-annual-pass-prices-busch-gardens/), [Legoland](/news/legoland-annual-pass-holiday-sale-ends-january-3-2027/) and [Hersheypark](/news/hersheypark-2027-season-pass-prices-free-christmas-candylane/).
+Pass prices at other parks are in our stories on [SeaWorld and Busch Gardens](/news/seaworld-busch-gardens-annual-pass-holiday-sale-2026-prices/), [Legoland](/news/legoland-annual-pass-holiday-sale-ends-january-3-2027/) and [Hersheypark](/news/hersheypark-2027-season-pass-prices-free-christmas-candylane/).
 
 ## Print the Sesame Place 2027 price sheet
 

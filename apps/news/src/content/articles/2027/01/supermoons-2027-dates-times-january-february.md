@@ -84,7 +84,7 @@ The two dates are 29 days apart by our count. One falls on a Friday and the othe
 | January 2027 | Friday, Jan. 22 | 12:17 | 12:17 |
 | February 2027 | Saturday, Feb. 20 | 23:24 | 23:23 |
 
-NASA's entry before these is December 24, 2026, at 01:28 UTC. American clocks still read Wednesday, Dec. 23, at that moment: 8:28 p.m. EST. We covered it with the [2026 supermoon dates](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/).
+NASA's entry before these is December 24, 2026, at 01:28 UTC. American clocks still read Wednesday, Dec. 23, at that moment: 8:28 p.m. EST. We covered it with the 2026 supermoon dates.
 
 ## Full Moon dates for the rest of 2027
 

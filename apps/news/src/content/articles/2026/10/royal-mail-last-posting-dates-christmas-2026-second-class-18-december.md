@@ -98,6 +98,7 @@ assets:
         - { label: "International and BFPO dates", why: "Not confirmed in our sources" }
     description: "A one-page list of Royal Mail's last recommended posting dates for Christmas 2026, with Christmas Day and the Boxing Day substitute bank holiday."
     alt: "Printable list of Royal Mail last recommended posting dates for Christmas 2026 by service."
+noindex: true
 ---
 
 **Royal Mail's last recommended posting date for 2nd Class and 2nd Class Signed For at Christmas 2026 is Friday 18 December, and the safe date for 1st Class is Saturday 19 December**, according to the Royal Mail press release of 27 October 2026, whose text also gives Monday 21 December for 1st Class. Our table below adds the weekday and the days left, the Post Office's Parcelforce dates are included, and a one-page printable follows.

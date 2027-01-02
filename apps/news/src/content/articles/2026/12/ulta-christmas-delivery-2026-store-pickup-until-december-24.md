@@ -100,6 +100,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/ulta-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/ulta-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Ulta Beauty takes store pickup orders until 5 p.m. local time on Thursday, Dec. 24, 2026, for collection by 6 p.m., according to the company's [2026 holiday shipping deadlines](https://www.ulta.com/guestservices/shipping-cutoff). Free same day delivery closes earlier that day, at 11 a.m. local time. Standard shipping closes at 10 a.m. CT (11 a.m. ET) Tue., Dec. 22.

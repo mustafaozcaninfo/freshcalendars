@@ -89,7 +89,7 @@ draft: false
 
 **The next Friday the 13th is Friday, Aug. 13, 2027, 273 days after Nov. 13, 2026, the third and last of 2026.** We computed every date in this story from the Gregorian calendar, using the leap-year rule the U.S. Naval Observatory (USNO) publishes.
 
-November 2026 starts on a Sunday, Nov. 1, which is also the day [daylight saving time ends in the U.S.](/news/daylight-saving-time-ends-november-1-2026/) That Sunday start is what puts a Friday on the 13th. Many people consider the date unlucky; the calendar part is simple arithmetic.
+November 2026 starts on a Sunday, Nov. 1, which is also the day [daylight saving time ends in the U.S.](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) That Sunday start is what puts a Friday on the 13th. Many people consider the date unlucky; the calendar part is simple arithmetic.
 
 ## When is the next Friday the 13th after November 2026?
 

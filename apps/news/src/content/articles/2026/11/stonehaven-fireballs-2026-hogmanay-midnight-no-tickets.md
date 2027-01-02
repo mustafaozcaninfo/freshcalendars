@@ -124,6 +124,7 @@ assets:
           quote: ["Up Helly Aa 2027 is on Tuesday 26th January 2027.", "19:30 Procession commences."]
       unconfirmed:
         - { label: "Comrie Flambeaux and Biggar Hogmanay Bonfire", why: "2026-27 timings not yet announced" }
+noindex: true
 ---
 
 **The Stonehaven fireball festival starts at midnight on December 31st and lasts approximately 20 minutes, the organisers say, which is 7 p.m. ET and 4 p.m. PT on Thursday, Dec. 31, 2026.** There is no entry fee and tickets are not required, according to the [Stonehaven Fireballs site](https://stonehavenfireballs.com/). The table below puts it beside Scotland's other fire festivals through Jan. 26, 2027, and a printable timeline keeps the dates together.

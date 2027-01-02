@@ -110,6 +110,7 @@ downloads:
     png: "/news/downloads/world-nursery-rhyme-week-2026/world-nursery-rhyme-week-2026-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **World Nursery Rhyme Week 2026 ran Monday, Nov. 9, to Friday, Nov. 13, according to the organiser's official website, worldnurseryrhymeweek.com.** The site listed five official rhymes for 2026 and said people who registered received a free resource pack. It did not publish a day-by-day rhyme plan, a registration deadline or a time of day. The organiser had not posted dates for 2027 when we checked.

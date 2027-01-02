@@ -132,6 +132,7 @@ downloads:
     pdf: "/news/downloads/canada-budget-2026/canada-budget-2026-timeline-a4.pdf"
     png: "/news/downloads/canada-budget-2026/canada-budget-2026-timeline-a4.png"
     pages: 1
+noindex: true
 ---
 
 
@@ -162,7 +163,7 @@ CP24 described it, before the budget, as the second budget under Prime Minister 
 | Flat-rate claim methods for certain deductions and credits | "For the 2027 and subsequent taxation years" | Budget 2026, chapter 6 |
 | Common cannabis excise stamp | Provinces "may indicate their desire to do so by January 31, 2027"; stamp available to licensed producers "on January 1, 2028" | Budget 2026, chapter 6 |
 
-The [Budget 2026 documents](https://budget.canada.ca/2026/home-accueil-en.html) and the [Key Measures backgrounder](https://www.canada.ca/en/department-finance/news/2026/11/budget-2026-key-measures.html) have the full text. For related Canadian payroll and benefit dates, see the [Employment Insurance (EI) premium rate for 2027](/news/ei-premium-rate-2027-maximum-insurable-earnings-canada/) and the [November and December 2026 benefit payment dates](/news/canada-benefit-payment-dates-november-december-2026-cpp-oas-ccb/).
+The [Budget 2026 documents](https://budget.canada.ca/2026/home-accueil-en.html) and the [Key Measures backgrounder](https://www.canada.ca/en/department-finance/news/2026/11/budget-2026-key-measures.html) have the full text. For related Canadian payroll and benefit dates, see the [Employment Insurance (EI) premium rate for 2027](/news/ei-premium-rate-2027-maximum-insurable-earnings-canada/) and the [November and December 2026 benefit payment dates](/news/canada-benefit-payment-dates-2027-cpp-oas-ccb/).
 
 ## Why is the federal budget in the fall now?
 

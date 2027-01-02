@@ -159,7 +159,7 @@ Our [leap year explainer](/news/what-is-a-leap-year/) covers the rule in full. T
 
 Divide by 7 for weeks and keep the remainder as days: 47 days is 6 weeks and 5 days. Months do not convert cleanly, because they run 28 to 31 days; from Nov. 14 the days left cover the rest of November (16 days, Nov. 15 to 30) and all of December (31 days). The full weeks in a year are a separate question, covered in [how many weeks are in a year](/news/how-many-weeks-in-a-year/).
 
-The count above is calendar days, weekends included. A working-days count removes weekends and, depending on the employer, holidays. The 34 weekdays from Nov. 15 to Dec. 31 still include Thanksgiving, Christmas and any other weekday holiday, so use it as a ceiling, not as a count of days worked. Our [business days for November and December 2026](/news/business-days-november-december-2026-working-days-calendar/) story lists working days for that period.
+The count above is calendar days, weekends included. A working-days count removes weekends and, depending on the employer, holidays. The 34 weekdays from Nov. 15 to Dec. 31 still include Thanksgiving, Christmas and any other weekday holiday, so use it as a ceiling, not as a count of days worked. Our [business days for November and December 2026](/news/working-days-2027-business-days-by-month-federal-nyse/) story lists working days for that period.
 
 ## How do you set up a year-end countdown?
 

@@ -116,6 +116,7 @@ downloads:
     png: "/news/downloads/barnes-noble-black-friday-2026/barnes-noble-black-friday-2026-offers.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Barnes & Noble's Black Friday page offers "up to 50% off the year's biggest reads" ahead of Black Friday, Friday, Nov. 27, 2026, and lists 50% off the biggest hardcovers, select paperbacks and the Criterion Collection, plus buy one, get one 50% off collectible editions, holiday boxed cards and kids' series (barnesandnoble.com, read Nov. 25).** The pages give no start or end dates. The table below lists every offer, and a one-page printable follows.

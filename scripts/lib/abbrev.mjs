@@ -37,6 +37,8 @@ export const COMMON = new Set(["US", "AXS", "U.S.", "UK", "EU", "ET", "AM", "PM"
   "ZIP",
   // Show titles styled in capitals (Hulu November 2026 list: "MAO", "LOL Live with Comedian CP").
   "MAO", "LOL",
+  // "DTF St. Louis", a series title (Golden Globes 2027 nominee; owner, 2027-01-02).
+  "DTF",
   // Arena names built on company names written in capitals (PPG Paints Arena, SAP Center).
   "PPG", "SAP", "UBS",
   // Broadcast call letters and a transit route name styled in capitals (WISN 12 News, WUWM, MCTS CONNECT 1).

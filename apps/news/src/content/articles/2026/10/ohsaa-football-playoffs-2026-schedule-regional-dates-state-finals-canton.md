@@ -109,6 +109,7 @@ downloads:
     png: "/news/downloads/ohsaa-football-2026/ohsaa-football-playoffs-2026-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Ohio High School Athletic Association (OHSAA) football state championships are Thursday to Saturday, Dec. 3-5, 2026, at Tom Benson Hall of Fame Stadium in Canton, with Division II kicking off first at 7 p.m. ET on Thursday, the OHSAA says.** Below: the seven matchups with records, the earlier rounds with dates and ticket prices, the 2025 title game scores and where to watch. The OHSAA's [2026 tournament coverage hub](https://www.ohsaa.org/Sports-Tournaments/Football/Football-2026/2026-OHSAA-Football-Tournament-Coverage) lists the games.

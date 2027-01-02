@@ -100,7 +100,7 @@ Texas's registration deadline for this election was Monday, Oct. 5. On Oct. 16 t
 
 Polls in Pennsylvania and Michigan were open from 7 a.m. to 8 p.m. on Election Day; Connecticut's polls were open from 6 a.m. to 8 p.m.
 
-The clocks changed two days before the election. Our [daylight saving time report](/news/daylight-saving-time-ends-november-1-2026/) explains the Nov. 1 switch.
+The clocks changed two days before the election. Our [daylight saving time report](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) explains the Nov. 1 switch.
 
 ## How to check your own state
 

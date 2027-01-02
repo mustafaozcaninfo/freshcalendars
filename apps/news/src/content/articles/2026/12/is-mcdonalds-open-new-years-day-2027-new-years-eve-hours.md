@@ -107,6 +107,7 @@ downloads:
     png: "/news/downloads/mcdonalds-hours-2027/mcdonalds-new-years-hours-2027.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **McDonald's has not announced hours for New Year's Eve, Thursday, Dec. 31, 2026, or New Year's Day, Friday, Jan. 1, 2027, as of Dec. 14, 2026.** Last year a company spokesperson confirmed to USA Today that McDonald's would be open on Jan. 1, 2026, with hours that vary by location. That is last year's record, not a 2027 confirmation.

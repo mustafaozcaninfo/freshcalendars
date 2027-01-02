@@ -93,7 +93,7 @@ internalLinks:
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
 draft: false
-related: [daylight-saving-time-ends-november-1-2026, sunset-times-after-daylight-saving-time-ends-2026, home-maintenance-calendar-2027-monthly-checklist]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, sunset-times-after-daylight-saving-time-ends-2026, home-maintenance-calendar-2027-monthly-checklist]
 ---
 
 U.S. clocks fell back at 2 a.m. local time on Sunday, Nov. 1, 2026 (daylight saving time ended; Hawaii and most of Arizona did not change), and the U.S. Fire Administration (USFA), part of the Federal Emergency Management Agency (FEMA), says to test smoke alarms monthly. The clock change works as a twice-a-year reminder to do the full check, and the days after the change are a good time for it: test every alarm, look at its age and decide what needs replacing. Our one-page printable below turns that into ticks.
@@ -152,7 +152,7 @@ Interconnected alarms are the USFA's pick because one alarm sounding sets off al
 
 ## Smoke alarm check dates: this clock change and the next two
 
-U.S. daylight saving time runs from the second Sunday in March to the first Sunday in November. The Nov. 1, 2026 end date and the 2 a.m. switch are in the [daylight saving time story](/news/daylight-saving-time-ends-november-1-2026/), which cites the National Institute of Standards and Technology (NIST) and the U.S. Naval Observatory. The next two switches, with weekdays computed:
+U.S. daylight saving time runs from the second Sunday in March to the first Sunday in November. The Nov. 1, 2026 end date and the 2 a.m. switch are in the [daylight saving time story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/), which cites the National Institute of Standards and Technology (NIST) and the U.S. Naval Observatory. The next two switches, with weekdays computed:
 
 | Clock change | Date | Smoke alarm check |
 |---|---|---|

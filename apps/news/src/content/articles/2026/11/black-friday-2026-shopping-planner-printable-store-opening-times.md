@@ -165,6 +165,7 @@ internalLinks:
     label: "November 2026 printable calendar"
 related: [black-friday-2026-store-hours-walmart-target-best-buy, black-friday-2026-price-match-policy-stores, peloton-black-friday-2026-sale-tread-bike-prices]
 draft: false
+noindex: true
 ---
 
 On Friday, Nov. 27, 2026, Kohl's and JCPenney reopen at 5 a.m. local time, and Walmart, Target, The Home Depot, Best Buy and Dick's Sporting Goods open at 6 a.m., according to each company's own 2026 announcement. The free Black Friday 2026 shopping planner (PDF) puts those times in order and leaves blank rows for your route, items, budget, ad price and each store's price-match rule.

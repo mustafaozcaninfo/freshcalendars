@@ -114,7 +114,7 @@ NBA.com did not list local TV for any of the four games. Our [NBA Cup 2026 sched
 
 ## Times after the clock change
 
-The National Institute of Standards and Technology (NIST) says: "During 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." All four tip-offs on Sunday came after that switch, so every time on this page is Eastern Standard Time (EST). Our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) has the full details.
+The National Institute of Standards and Technology (NIST) says: "During 2026, daylight saving time is in effect from March 8 at 2 a.m. (local time) to November 1 at 2 a.m. (local time)." All four tip-offs on Sunday came after that switch, so every time on this page is Eastern Standard Time (EST). Our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the full details.
 
 Most of Arizona (the Navajo Nation excepted) and Hawaii do not change their clocks. Since Nov. 1, Arizona is 2 hours behind Eastern Time instead of 3, and Hawaii is 5 hours behind instead of 6.
 

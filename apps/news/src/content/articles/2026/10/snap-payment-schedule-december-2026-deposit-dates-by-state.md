@@ -64,7 +64,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "printable weekly calendar"
-related: [snap-maximum-benefit-2027-allotments-income-limits-by-household-size, social-security-payment-schedule-december-2026-ssi-december-31, ebt-snap-discounts-2026-amazon-prime-access-walmart-plus-assist-museums]
+related: [snap-maximum-benefit-2027-allotments-income-limits-by-household-size, social-security-payment-schedule-2027-every-date-pdf-chart, ebt-snap-discounts-2026-amazon-prime-access-walmart-plus-assist-museums]
 assets:
   overlay: true
   kicker: "SNAP December 2026"
@@ -178,7 +178,7 @@ Pennsylvania counts business days, so its first 10 business days run from Tuesda
 
 Christmas Day, Friday, Dec. 25, 2026, and New Year's Day, Friday, Jan. 1, 2027, are federal holidays, according to the Office of Personnel Management (OPM). Whether a state moves a deposit that falls on a holiday depends on the state, so check your state agency.
 
-The FNS document names no Christmas shift for any state. It does say Pennsylvania's first 10 business days exclude weekends and holidays, and that New York City posts on days that are not Sundays or holidays. For Puerto Rico it says: "Usually for Holy Friday, Thanksgiving and New Year, benefits are available another day instead the holiday." That sentence does not name Christmas Day. Our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story covers the holiday hours. For another federal benefit, see our [December 2026 Social Security payment schedule](/news/social-security-payment-schedule-december-2026-ssi-december-31/).
+The FNS document names no Christmas shift for any state. It does say Pennsylvania's first 10 business days exclude weekends and holidays, and that New York City posts on days that are not Sundays or holidays. For Puerto Rico it says: "Usually for Holy Friday, Thanksgiving and New Year, benefits are available another day instead the holiday." That sentence does not name Christmas Day. Our [Christmas Eve and Christmas Day 2026 store hours](/news/christmas-eve-christmas-day-2026-store-hours/) story covers the holiday hours. For another federal benefit, see our [December 2026 Social Security payment schedule](/news/social-security-payment-schedule-2027-every-date-pdf-chart/).
 
 ## How much SNAP can a household get in December 2026?
 

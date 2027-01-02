@@ -92,6 +92,7 @@ internalLinks:
     label: "When is Christmas?"
 related: [advent-calendar-2026-dates-free-printable, december-2026-calendar-printable, video-game-release-dates-december-2026]
 draft: false
+noindex: true
 ---
 
 **Advent of Code 2026 unlocks its first puzzles on Tuesday, Dec. 1, 2026 at midnight Eastern Standard Time (EST), which is 05:00 Coordinated Universal Time (UTC), according to the event's own site, adventofcode.com.** For readers in the Pacific, Mountain and Central zones that moment falls on the evening of Monday, Nov. 30. The table below converts it for 17 rows of cities, from Honolulu to Auckland, and a printable at the end tracks the open.

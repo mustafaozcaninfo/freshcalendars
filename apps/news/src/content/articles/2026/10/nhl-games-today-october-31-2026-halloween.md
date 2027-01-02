@@ -152,7 +152,7 @@ Oct. 31 is before the U.S. clock change on Sunday, Nov. 1, 2026, so daylight tim
 | 8:00 p.m. | 7:00 p.m. | 6:00 p.m. | 5:00 p.m. | Blue Jackets at Stars |
 | 10:00 p.m. | 9:00 p.m. | 8:00 p.m. | 7:00 p.m. | Flames at Avalanche |
 
-The clocks fell back one hour at 2 a.m. local time on Sunday, Nov. 1, after every Saturday game had started. Our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) has the details.
+The clocks fell back one hour at 2 a.m. local time on Sunday, Nov. 1, after every Saturday game had started. Our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the details.
 
 ## How the NHL games on Halloween were televised
 

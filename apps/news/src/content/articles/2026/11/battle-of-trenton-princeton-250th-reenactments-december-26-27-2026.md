@@ -122,6 +122,7 @@ assets:
           quote: "December 27, 2026 @ 11:00 AM - 3:00 PM EST"
       unconfirmed:
         - { label: "Battle tickets, Trenton", why: "The Patriots Week listings say Free, but its general note says battles need tickets; check patriotsweek.com or the Old Barracks box office" }
+noindex: true
 ---
 
 **The Old Barracks Museum lists the Battles of Trenton Reenactments for Saturday, Dec. 26, 2026, from 11 a.m. to 3 p.m., and the Princeton Battlefield Society's Battle of Princeton reenactment follows on Sunday, Dec. 27.** The museum's home page, read Dec. 3, also lists a Colonial Ball at 7 p.m. Whether the Trenton battles need tickets is unclear: the Patriots Week listings say "Free," while the site's general note says they need tickets. Princeton requires registration at $10 for adults. This story lines up Dec. 25 to 31 across Washington Crossing, Trenton and Princeton, with a printable planner.

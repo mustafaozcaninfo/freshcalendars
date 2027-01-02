@@ -118,6 +118,7 @@ downloads:
     png: "/news/downloads/video-games-2026/video-game-releases-november-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Eight video games have a November 2026 release date on their publishers' own pages, and the last is Rockstar Games' Grand Theft Auto (GTA) VI on Thursday, Nov. 19.** Nintendo, Blizzard Entertainment, Sega, Sports Interactive and Aspyr have posted the rest. The table puts them in date order with weekdays, platforms and sources, and the printable on this page turns it into a month sheet you can tick off.

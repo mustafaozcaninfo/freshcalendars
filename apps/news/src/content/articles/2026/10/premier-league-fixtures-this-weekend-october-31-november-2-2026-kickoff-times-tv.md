@@ -138,7 +138,7 @@ The home club is named first. UK channels are from the Premier League; US channe
 
 ## Why is the time gap different on Saturday, Sunday and Monday?
 
-The UK went back to GMT on Oct. 25, 2026, according to GOV.UK. U.S. clocks went back on Sunday, Nov. 1 at 2 a.m., when daylight saving time ended (see [when daylight saving time ends on Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/)). So the UK was 4 hours ahead of ET on Saturday and 5 hours ahead on Sunday and Monday.
+The UK went back to GMT on Oct. 25, 2026, according to GOV.UK. U.S. clocks went back on Sunday, Nov. 1 at 2 a.m., when daylight saving time ended (see [when daylight saving time ends on Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/)). So the UK was 4 hours ahead of ET on Saturday and 5 hours ahead on Sunday and Monday.
 
 That is why the same 8pm UK start is 4 p.m. ET on Saturday (Aston Villa v Fulham) and 3 p.m. ET on Monday (Newcastle United v Everton). Our [guide to the UK and Europe clock change](/news/uk-europe-clocks-go-back-october-25-2026-time-difference/) explains the week in between.
 

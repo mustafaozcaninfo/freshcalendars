@@ -93,6 +93,7 @@ downloads:
     png: "/news/downloads/cma-country-christmas-2026/abc-december-holiday-tv-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Country Music Association (CMA) special "CMA Country Christmas," hosted by Lady A, airs Tuesday, Dec. 1, 2026 at 9/8c on American Broadcasting Company (ABC), according to a CMA and ABC release dated Nov. 4, 2026.** That is 9 p.m. Eastern Time (ET). The special streams the next day on Disney+ and Hulu, and ABC's show page lists the show on Tuesday, Dec. 1 at 9/8c as of Nov. 13.

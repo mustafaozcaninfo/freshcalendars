@@ -69,7 +69,7 @@ internalLinks:
     label: "Holidays on the Fresh Calendars site"
   - href: "/guides/fiscal-year-calendar.html"
     label: "Fiscal year calendar guide"
-related: [working-days-2027-business-days-by-month-federal-nyse, business-days-november-december-2026-working-days-calendar, count-court-deadlines-rule-6-days]
+related: [working-days-2027-business-days-by-month-federal-nyse, count-court-deadlines-rule-6-days]
 assets:
   overlay: true
   kicker: "Calendar guide · Business days"
@@ -178,7 +178,7 @@ Inauguration Day is separate. Under 5 U.S. Code 6103(c), January 20 of each four
 
 There are 261 weekdays in 2026. The 11 federal holidays all land on weekdays after the observed-date rule, so the federal count is 261 minus 11, or 250. The observed dates are Jan. 1, Jan. 19, Feb. 16, May 25, June 19, July 3, Sept. 7, Oct. 12, Nov. 11, Nov. 26 and Dec. 25. OPM lists Friday, July 3 as the observed date for Independence Day, because July 4, 2026 is a Saturday.
 
-The NYSE calendar for 2026 lists 10 market holidays: Jan. 1, Jan. 19, Feb. 16, Good Friday on April 3, May 25, June 19, July 3, Sept. 7, Nov. 26 and Dec. 25. All fall on weekdays, so 261 minus 10 gives 251 trading days by our arithmetic. The exchange also lists 1:00 p.m. Eastern Time (ET) early closes on Friday, Nov. 27 and Thursday, Dec. 24, 2026; those are shortened trading days, not holidays. For the last two months of the year, see [business days in November and December 2026](/news/business-days-november-december-2026-working-days-calendar/).
+The NYSE calendar for 2026 lists 10 market holidays: Jan. 1, Jan. 19, Feb. 16, Good Friday on April 3, May 25, June 19, July 3, Sept. 7, Nov. 26 and Dec. 25. All fall on weekdays, so 261 minus 10 gives 251 trading days by our arithmetic. The exchange also lists 1:00 p.m. Eastern Time (ET) early closes on Friday, Nov. 27 and Thursday, Dec. 24, 2026; those are shortened trading days, not holidays. For the last two months of the year, see [business days in November and December 2026](/news/working-days-2027-business-days-by-month-federal-nyse/).
 
 ## How do federal, Federal Reserve and NYSE calendars differ?
 

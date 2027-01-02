@@ -135,6 +135,7 @@ downloads:
     png: "/news/downloads/national-days-dec-14-20-2026/national-days-this-week-dec-14-20-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Twelve observances fall between Monday, Dec. 14 and Sunday, Dec. 20, 2026, and Thursday, Dec. 17 holds two aviation days: Wright Brothers Day and Pan American Aviation Day.** Each comes from the United Nations (UN) observances list, U.S. law, a presidential proclamation, a church calendar or an organizer's own page. The Dec. 14-20 week planner is under the table.

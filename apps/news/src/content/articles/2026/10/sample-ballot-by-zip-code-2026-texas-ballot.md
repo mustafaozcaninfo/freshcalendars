@@ -367,7 +367,7 @@ The ballot at an early voting site was the same ballot style as your precinct's 
 
 Our free ballot worksheet has a line for each common office and five lines for ballot measures. Copy your picks from the official sample ballot and take the sheet with you; that works in Texas and in states that are just as strict about phones. The one-page state lookup sheet puts every official portal on paper, and the voting plan covers the rest: when and where you will vote, the ID you will bring and how you will get there.
 
-Our [voter registration deadline report](/news/voter-registration-deadline-october-19-2026-early-voting/) lists the deadlines that have passed and the states that still allow same-day registration. Clocks fell back on Sunday, Nov. 1, two days before the election; the [daylight saving time story](/news/daylight-saving-time-ends-november-1-2026/) has the details.
+Our [voter registration deadline report](/news/voter-registration-deadline-october-19-2026-early-voting/) lists the deadlines that have passed and the states that still allow same-day registration. Clocks fell back on Sunday, Nov. 1, two days before the election; the [daylight saving time story](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the details.
 
 ## State ballot guides
 

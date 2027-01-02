@@ -105,6 +105,7 @@ downloads:
     png: "/news/downloads/harbor-freight-2026/harbor-freight-black-friday-2026-sale-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Harbor Freight's homepage on Nov. 24, 2026 lists early access for Inside Track Club members on Monday, Nov. 23, Tuesday, Nov. 24 and Wednesday, Nov. 25, and says "Everyone saves Thursday, 11/26 - Monday, 11/30."** The company is based in Calabasas, Calif. The public sale starts on Thanksgiving Day and runs through Cyber Monday. Store hours, items and prices are not posted yet.

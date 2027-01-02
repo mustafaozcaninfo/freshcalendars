@@ -96,6 +96,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/gap-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/gap-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Gap's $25 Priority Shipping, ordered by 11:59 a.m. PT (2:59 p.m. ET) on Tue., Dec. 22, 2026, is the last option in the company's holiday terms for delivery by Thu., Dec. 24. The terms are on Gap's [shipping page](https://www.gap.com/customerService/info.do?cid=2019), read Dec. 21.

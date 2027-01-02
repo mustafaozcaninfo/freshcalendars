@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/christmas-racing-2026/christmas-racing-2026-watch-guide.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Ladbrokes King George VI Chase is on Saturday, Dec. 26, 2026 at Kempton Park, off at 2:30 p.m. UK time, which is 9:30 a.m. Eastern Time (ET), according to The Jockey Club's race card.** Two days later, on Monday, Dec. 28, the Coral Welsh Grand National moves to Chepstow, a day later than Dec. 27, when it was run in 2025. The British Horseracing Authority (BHA) says Independent Television (ITV) will cover four consecutive days, Dec. 26 to 29.

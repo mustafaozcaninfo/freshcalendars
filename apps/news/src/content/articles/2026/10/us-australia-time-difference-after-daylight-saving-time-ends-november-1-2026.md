@@ -81,7 +81,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [daylight-saving-time-ends-november-1-2026, boxing-day-test-2026-australia-vs-new-zealand-mcg-start-times, melbourne-cup-2026-time-us-uk-derby-day-oaks-carnival-schedule]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, boxing-day-test-2026-australia-vs-new-zealand-mcg-start-times, melbourne-cup-2026-time-us-uk-derby-day-oaks-carnival-schedule]
 downloads:
   - group: "US-Australia Time Difference printables"
     title: "US-Australia Time Difference, Oct. 2026 to April 2027"
@@ -169,7 +169,7 @@ For other US cities, use the first table in this story and add the hours shown.
 
 ## Which stories cover other places that change clocks?
 
-The same Nov. 1 change shifts the gap with Mexico, whose time zones mostly stay put; see our [Mexico time difference story](/news/mexico-time-difference-after-november-1-2026-us-clocks-fall-back/). For the US change itself, read [when daylight saving time ends on Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/) and the [daylight saving time guide](/when-is/daylight-savings/). For the UK and Europe, the [time difference story](/news/uk-europe-clocks-go-back-october-25-2026-time-difference/) covers that gap.
+The same Nov. 1 change shifts the gap with Mexico, whose time zones mostly stay put; see our [Mexico time difference story](/news/mexico-time-difference-after-november-1-2026-us-clocks-fall-back/). For the US change itself, read [when daylight saving time ends on Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) and the [daylight saving time guide](/when-is/daylight-savings/). For the UK and Europe, the [time difference story](/news/uk-europe-clocks-go-back-october-25-2026-time-difference/) covers that gap.
 
 ## Quick checklist for Nov. 1
 

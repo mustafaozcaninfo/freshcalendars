@@ -87,6 +87,7 @@ assets:
     description: "A one-page tracker of the listed Blue Planet III showings on BBC One from 15 November with Greenwich Mean Time and US Eastern Standard Time."
     noKit: "printable predates the kits; a silent update keeps its layout and changes the facts only"
     alt: "Printable tracker of Blue Planet III showings from Nov. 15 to Dec. 6, 2026, with UK and US Eastern times."
+noindex: true
 ---
 
 **Blue Planet III began on Sunday 1 November 2026 at 8pm Greenwich Mean Time (GMT) on British Broadcasting Corporation (BBC) One and BBC iPlayer, which was 3 p.m. Eastern Standard Time (EST), also called Eastern Time (ET), according to the BBC One schedule.** Episode 2, "Open Ocean", aired on Sunday 8 November and episode 3, "Seasonal Seas", on Sunday 15 November. Episode 4, "Polar Waters", is listed for Sunday 22 November in the same 8pm to 9pm slot, which is 3 p.m. EST. The BBC series page said Blue Planet III "begins Sunday 1 November on BBC One and iPlayer".

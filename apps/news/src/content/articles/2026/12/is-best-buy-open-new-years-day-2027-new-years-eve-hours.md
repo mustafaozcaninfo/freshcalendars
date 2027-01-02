@@ -120,7 +120,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [is-best-buy-open-christmas-day-2026-christmas-eve-hours, best-buy-holiday-return-policy-2026-january-15, is-home-depot-open-new-years-day-2027-new-years-eve-hours]
+related: [is-best-buy-open-christmas-day-2026-christmas-eve-hours, best-buy-holiday-return-policy-2026-january-15, is-hobby-lobby-open-new-years-day-2027-new-years-eve-hours]
 downloads:
   - group: "Best Buy New Year's 2027 Hours and Return Deadline printables"
     title: "Best Buy New Year's 2027 Hours and Return Deadline"

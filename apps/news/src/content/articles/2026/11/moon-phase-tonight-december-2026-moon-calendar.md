@@ -57,7 +57,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [geminid-meteor-shower-2026-peak-december-13-14-moon-viewing-times, ursid-meteor-shower-2026-peak-december-21-22-moonset-times, moon-phase-tonight-january-2027-moon-calendar]
+related: [meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights, moon-phase-tonight-january-2027-moon-calendar]
 assets:
   overlay: true
   kicker: "Full moon · December 2026"
@@ -150,7 +150,7 @@ The full moon is one instant, 01:28 UTC on Dec. 24. Every U.S. zone is behind UT
 
 ## Is the December 2026 full moon a supermoon?
 
-NASA's supermoon page lists "December 24, 2026 (01:28 UTC)" among its upcoming supermoons, and the Nov. 24 full moon as well. NASA defines a supermoon as a full moon that happens when the Moon's orbit is closest to Earth, called perigee. The page gives no perigee distance or date for December, so this story gives none. For the other full moon names and the supermoon season, see our [supermoon guide for November and December](/news/supermoon-2026-beaver-moon-cold-moon-geminids-solstice/).
+NASA's supermoon page lists "December 24, 2026 (01:28 UTC)" among its upcoming supermoons, and the Nov. 24 full moon as well. NASA defines a supermoon as a full moon that happens when the Moon's orbit is closest to Earth, called perigee. The page gives no perigee distance or date for December, so this story gives none. For the other full moon names and the supermoon season, see our [supermoon guide for November and December](/news/supermoons-2027-dates-times-january-february/).
 
 ## Moon phases in December 2026: day-by-day calendar
 
@@ -198,7 +198,7 @@ On Thursday, Dec. 24 the Moon is a waning gibbous, 99% lit, and rises at 5:15 p.
 
 ## How bright is the Moon on the December sky dates?
 
-The Moon's light matters most on the meteor shower nights. USNO puts the Moon at 18% lit on Sunday, Dec. 13 and 26% on Monday, Dec. 14, when the American Meteor Society (AMS) lists the Geminids peak as Dec. 13-14; see our [Geminid moon viewing times](/news/geminid-meteor-shower-2026-peak-december-13-14-moon-viewing-times/). The AMS lists the Ursids peak as Dec. 21-22, and USNO has the Moon 92% lit on Dec. 21 and 97% on Dec. 22, so it is bright; our [Ursid moonset times](/news/ursid-meteor-shower-2026-peak-december-21-22-moonset-times/) story has the city table. The AMS figures on its own page differ from USNO's, so we use USNO's throughout.
+The Moon's light matters most on the meteor shower nights. USNO puts the Moon at 18% lit on Sunday, Dec. 13 and 26% on Monday, Dec. 14, when the American Meteor Society (AMS) lists the Geminids peak as Dec. 13-14; see our [Geminid moon viewing times](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/). The AMS lists the Ursids peak as Dec. 21-22, and USNO has the Moon 92% lit on Dec. 21 and 97% on Dec. 22, so it is bright; our [Ursid moonset times](/news/meteor-showers-2027-calendar-peak-dates-moon-phase-best-nights/) story has the city table. The AMS figures on its own page differ from USNO's, so we use USNO's throughout.
 
 ## What else is in the December sky?
 

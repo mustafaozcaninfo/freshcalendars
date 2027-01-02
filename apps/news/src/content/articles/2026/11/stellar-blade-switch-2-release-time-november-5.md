@@ -95,6 +95,7 @@ downloads:
     png: "/news/downloads/stellar-blade-switch-2-2026/stellar-blade-switch-2-launch-times-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Stellar Blade Complete Edition was scheduled to launch on Nintendo Switch 2 at 10 a.m. Eastern Time (ET) on Thursday, Nov. 5, 2026, according to a Shift Up Corp. press release dated Sept. 10.** The company gave the moment as 00:00 Korea Standard Time (KST) and Japan Standard Time (JST) on Nov. 6, so the game carries two dates depending on where you live. The list price was $59.99.

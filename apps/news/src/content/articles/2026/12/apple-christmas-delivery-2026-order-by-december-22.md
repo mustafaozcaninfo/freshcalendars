@@ -102,6 +102,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/apple-christmas-delivery-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/apple-christmas-delivery-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Apple customers in the U.S. need to order by Tuesday, Dec. 22, 2026 for free delivery of in-stock items by Christmas Eve, Thursday, Dec. 24, according to MacRumors and iClarified, which reported Apple's holiday shipping deadlines on Dec. 15 and 16. Apple's own store and shipping pages did not show the 2026 cutoffs when read on Dec. 20, so this story relies on those two newsrooms. Apple's checkout shows the delivery date for each item.

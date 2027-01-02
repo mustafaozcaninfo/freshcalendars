@@ -97,6 +97,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/anthropologie-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/anthropologie-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Anthropologie's last Christmas shipping cutoff is 9 a.m. ET on Wednesday, Dec. 23, 2026, for US Express orders to the 48 contiguous states, according to the company's [shipping page](https://www.anthropologie.com/help/shipping-info). Store pickup runs later: items ready in 24 hours can be ordered until 9 a.m. local time on Thursday, Dec. 24. The page was read Dec. 21 under the heading "Ensure your order arrives by December 24, 2026 in time for Christmas!"

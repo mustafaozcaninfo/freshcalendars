@@ -108,6 +108,7 @@ assets:
         - { label: "PBS air time", why: "Not yet announced as of Dec. 5, 2026" }
         - { label: "Road closures", why: "No Transport for London notice found as of Dec. 5, 2026" }
 draft: false
+noindex: true
 ---
 
 **London's New Year's Day Parade is on Friday, Jan. 1, 2027, and starts at 1 p.m. Greenwich Mean Time (GMT), which is 8 a.m. Eastern Time (ET)**, according to Time Out and The Late Edition. Time Out lists a 1pm start; The Late Edition lists 13:00 to 16:30. We could not open the organiser's own site, londonparade.com, which refused automated access, so confirm the details there before you travel. Below: the start in U.S. time zones, the route, what is free and what is not yet announced.

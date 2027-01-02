@@ -125,7 +125,7 @@ Arizona does not observe daylight saving time and is on UTC-7, so by our convers
 
 Europe and the United States change clocks on different dates. Europe moved back on Sunday, Oct. 25, and the United States moves back on Sunday, Nov. 1, 2026. Between those dates the gap was 5 hours for Madrid and Munich and 4 hours for London, by our conversion. From Nov. 1 the gap is 6 hours for Madrid and Munich and 5 hours for London, which is why 9:30 a.m. ET was 3:30 p.m. in Munich.
 
-The clock change does not move the kickoff; the Eastern times above are the ones NFL.com lists. It only changes the hours between you and the stadium. Our stories on the [UK and Europe clocks going back on Oct. 25](/news/uk-europe-clocks-go-back-october-25-2026-time-difference/) and [daylight saving time ending Nov. 1, 2026](/news/daylight-saving-time-ends-november-1-2026/) cover each change.
+The clock change does not move the kickoff; the Eastern times above are the ones NFL.com lists. It only changes the hours between you and the stadium. Our stories on the [UK and Europe clocks going back on Oct. 25](/news/uk-europe-clocks-go-back-october-25-2026-time-difference/) and [daylight saving time ending Nov. 1, 2026](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) cover each change.
 
 ## Where can you watch each game?
 

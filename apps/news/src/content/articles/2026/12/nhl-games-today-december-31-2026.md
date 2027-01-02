@@ -88,6 +88,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city, sports-on-tv-today-december-31-2026, nhl-games-today-january-1-2027]
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) has 8 games on Thursday, Dec. 31, 2026: four start at 2:00 p.m. Eastern Time (ET), and the Winter Classic follows at 6:00 p.m., according to the NHL's schedule data.** The last puck drop is Rangers at Stars at 9:00 p.m. ET.

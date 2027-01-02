@@ -98,6 +98,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/wolfermans-christmas-order-deadline-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/wolfermans-christmas-order-deadline-2026.png"
     pages: 1
+noindex: true
 ---
 
 Wolferman's lists Wednesday, 12/23 as the last day to order Overnight shipping for arrival by Christmas Day, Friday, Dec. 25, on its Shipping Cut-Off Dates page, read Dec. 21, 2026. Express orders are due by 1 p.m. ET. The page prints no year; its weekdays match 2026.

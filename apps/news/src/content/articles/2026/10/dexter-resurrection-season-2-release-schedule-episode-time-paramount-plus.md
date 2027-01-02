@@ -115,6 +115,7 @@ downloads:
     png: "/news/downloads/tv-2026/dexter-resurrection-season-2-watch-tracker-2026-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Dexter: Resurrection Season 2 premiered Friday, Oct. 30, 2026, on Paramount+ with the Premium plan, according to Paramount Press Express, and continues weekly on Fridays.** Paramount+ dates episode 2 as Nov. 6 and episode 3 as Nov. 13, and lists episode 4 for Friday, Nov. 20, 2026. It says one new episode drops weekly through the season finale. TheWrap reports a 10-episode run with the finale on Jan. 1, 2027, and HollywoodLife reports a 3:01 a.m. Eastern Time (ET) release.

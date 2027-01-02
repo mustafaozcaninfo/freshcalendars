@@ -99,6 +99,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nfl-week-17-schedule-2026-printable-pick-em-sheet-game-times, nfl-saturday-games-january-2-2027-times-tv, sports-on-tv-today-december-30-2026]
 draft: false
+noindex: true
 ---
 
 **The Baltimore Ravens play the Cincinnati Bengals on Thursday Night Football (TNF), Thursday, Dec. 31, 2026, at 8:15 p.m. Eastern Time (ET) on Prime Video, according to Amazon's TNF schedule.** NFL.com lists the same start for Week 17, and both teams list 8:15 p.m. EST.

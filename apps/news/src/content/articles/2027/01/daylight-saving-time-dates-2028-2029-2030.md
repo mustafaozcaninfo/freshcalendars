@@ -33,7 +33,7 @@ internalLinks:
     label: "March printable calendars"
   - href: "/november-calendars.html"
     label: "November printable calendars"
-related: [long-weekends-2028-federal-monday-holidays-dates, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, daylight-saving-time-ends-november-1-2026]
+related: [long-weekends-2028-federal-monday-holidays-dates, clock-changes-2027-when-does-daylight-saving-time-start-again-march-14]
 assets:
   noKit: "NIST prints the rule but no 2028 to 2030 dates, so no dated sheet row could carry a source quote."
   overlay: false

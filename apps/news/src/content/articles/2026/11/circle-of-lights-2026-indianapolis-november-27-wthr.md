@@ -95,6 +95,7 @@ assets:
           airing: live
           src: 1
           quote: ["On November 27, 2026, Monument Circle will welcome thousands of residents and visitors alike for a special celebration", "continuing until 8PM."]
+noindex: true
 ---
 
 **Circle of Lights in Indianapolis is Friday, Nov. 27, 2026, with festivities from 5 p.m. to 8 p.m. ET on Monument Circle**, the Downtown Indy Alliance says. A child picked through the coloring contest of the city's electric utility flips the switch before 7 p.m., and Indianapolis television station (WTHR) Channel 13 broadcasts the ceremony exclusively from 6 p.m. to 7 p.m.

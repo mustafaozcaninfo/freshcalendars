@@ -90,6 +90,7 @@ downloads:
     png: "/news/downloads/prep-bowl-2026/prep-bowl-2026-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Minnesota State High School League (MSHSL) Prep Bowl on Friday, Nov. 27, and Saturday, Nov. 28, 2026, puts seven football state title games at U.S. Bank Stadium in Minneapolis, according to 5 Eyewitness News (KSTP) and Bring Me The Sports.** Kickoffs are 10 a.m., 1 p.m. and 4 p.m. Central Time (CT) on both days, plus 7 p.m. CT on Friday. The table lists every matchup with Eastern Time (ET) kickoffs, and a printable watch guide follows it.

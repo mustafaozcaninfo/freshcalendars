@@ -125,6 +125,7 @@ downloads:
     png: "/news/downloads/les-schwab-invitational-2026/les-schwab-invitational-2026-game-schedule.png"
     pages: 3
 draft: false
+noindex: true
 ---
 
 **Millennium (Goodyear, Ariz.) plays Clackamas for the Les Schwab Invitational championship on Wednesday, Dec. 30, at 8:30 p.m. PT (11:30 p.m. ET), per the tournament's schedule page.** The game is Game 32 at Viking Pavilion at Portland State University. Millennium beat Wheeler 72-67 and Clackamas beat Southridge 76-71 in Tuesday's semifinals. The site prints no time zone, so its times are read as local Pacific Time (PT) in Portland, and Eastern Time (ET) is three hours later.

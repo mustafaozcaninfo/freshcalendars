@@ -99,6 +99,7 @@ assets:
         - { start: "2026-12-20T19:00-08:00", title: "Los Angeles Master Chorale, Messiah Sing-Along", detail: "Walt Disney Concert Hall", airing: live, src: 1, quote: ["Dec 20, 2026", "7:00 PM"] }
       unconfirmed:
         - { label: "London and Kennedy Center Messiah Sing-Along dates", why: "Not confirmed from official pages as of Dec. 14, 2026" }
+noindex: true
 ---
 
 **Still ahead on Dec. 14, 2026: the Chicago Symphony Orchestra's Messiah on Dec. 17-19, the National Symphony Orchestra (NSO) on Dec. 18-19 and the Los Angeles Master Chorale's Great Messiah Sing-Along on Sunday, Dec. 20, at 7 p.m. PT (10 p.m. ET) at Walt Disney Concert Hall**, according to each organization's page. The Los Angeles event is the one sing-along among the six Messiah listings confirmed from official pages for 2026; Boston, Philadelphia and New York have already played. The table puts them side by side, and a one-page printable keeps the dates.

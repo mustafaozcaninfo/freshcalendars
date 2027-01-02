@@ -90,6 +90,7 @@ downloads:
     png: "/news/downloads/7-brew-2026/7-brew-7-days-of-7-brew-remaining-days-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **7 Brew's buy-one-get-one 7 Brew Energy offer falls on Friday, Dec. 11, 2026, part of the 7 Days of 7 Brew that runs Dec. 7 to 13, according to the terms on 7 Brew's own terms page.** Some third-party lists put the energy offer on Dec. 12; the official terms date it 12/11. The table lists the days still ahead first, then the two that have passed.

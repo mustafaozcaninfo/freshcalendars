@@ -48,7 +48,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [baltimore-restaurant-week-2027-january-15-24-dates-menus, nyc-restaurant-week-winter-2027-january-19-february-11-prices]
+related: [baltimore-restaurant-week-2027-january-15-24-dates-menus, nyc-restaurant-week-winter-2027-january-19-february-11-prices, dine-downtown-sacramento-2027]
 draft: false
 assets:
   overlay: false

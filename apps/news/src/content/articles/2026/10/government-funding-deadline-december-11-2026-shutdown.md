@@ -147,7 +147,7 @@ Before the signing, a lapse after Dec. 11 would have started at 12:01 a.m. on Sa
 
 Congress came back on Monday, Nov. 9, for what ABC News and the Rapid City, S.D., station site kotatv.com both described as a five-week session. ABC News reported that day that lawmakers were "far from striking a deal to avert a government shutdown." The Senate's tentative 2026 schedule marked Nov. 23 to 27 as a state work period for Thanksgiving and marks Dec. 21 to 31 as another, so the Senate had about four weeks of session before the deadline. House Appropriations Committee Chairman Tom Cole of Oklahoma has said the time before the deadline is not enough to finish full-year bills, Fox News reported. The law signed Dec. 12 gives most agencies continuing funding instead of full-year bills. On Nov. 18, after the Senate made all twelve of its fiscal 2027 spending bills public, Cole said in a committee statement that he is "ready and determined to move as many full-year FY27 bills as possible before the end of the year" and is working with his counterparts to "avoid an unnecessary shutdown."
 
-Spending is not the only item waiting. The Senate has also not voted on the House-passed bill to make daylight saving time permanent; our [daylight saving time report](/news/daylight-saving-time-ends-november-1-2026/) covers that bill. Any bill not passed by Jan. 3, 2027 dies with the 119th Congress.
+Spending is not the only item waiting. The Senate has also not voted on the House-passed bill to make daylight saving time permanent; our [daylight saving time report](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers that bill. Any bill not passed by Jan. 3, 2027 dies with the 119th Congress.
 
 ## What a lapse in March 2027 would affect
 

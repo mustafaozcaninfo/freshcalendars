@@ -99,6 +99,7 @@ assets:
         - { date: "2027-01-01", label: "Emancipation Proclamation, 164th year", src: 2, quote: "President Abraham Lincoln issued the Emancipation Proclamation on January 1, 1863" }
         - { date: "2027-06-18", label: "Juneteenth observed (federal)", src: 8, quote: "Friday, June 18 ** | Juneteenth National Independence Day" }
         - { date: "2027-06-19", label: "Juneteenth, a Saturday", src: 7, quote: "Juneteenth National Independence Day, June 19." }
+noindex: true
 ---
 
 **Watch Night 2026 falls on Thursday, Dec. 31, the date of the night the National Park Service (NPS) says enslaved and free Black Americans stayed up until midnight in 1862.** The NPS says that tradition "became known as Watch Night, or 'Freedom's Eve,'" and that Black church communities still celebrate it today. The timeline below runs from 1755 to 2021, and a printable marks the 2027 dates that follow.

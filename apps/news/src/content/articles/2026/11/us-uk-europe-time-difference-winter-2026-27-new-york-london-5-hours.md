@@ -86,7 +86,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/march-calendars.html"
     label: "March 2027 printable calendar"
-related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, uk-clocks-go-forward-2027-march-28-bst, daylight-saving-time-ends-november-1-2026]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, uk-clocks-go-forward-2027-march-28-bst]
 draft: false
 ---
 

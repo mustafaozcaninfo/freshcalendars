@@ -103,6 +103,7 @@ internalLinks:
     label: "When is Christmas Day 2026?"
 related: [krispy-kreme-holiday-doughnuts-2026, dunkin-free-donut-friday-december-11-2026, krispy-kreme-new-years-deal-2027-two-dozen-for-20-27]
 draft: false
+noindex: true
 ---
 
 **Krispy Kreme sells a dozen Original Glazed doughnuts for $1 with the purchase of any dozen at regular price on Saturday, Dec. 12, 2026, per its Dec. 9 "Day of the Dozens" release.** The limit is two $1 dozens per guest in shop and at the drive-thru, and one per guest for pickup or delivery with promo code 12.

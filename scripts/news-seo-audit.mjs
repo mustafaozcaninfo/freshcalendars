@@ -791,6 +791,22 @@ const storyFiles = (function walk(d) { return readdirSync(d, { withFileTypes: tr
 const storyResults = storyFiles.map((f) => { const md = readFileSync(f, "utf8"); const text = storyText(md); return { slug: path.basename(f, ".md"), md, text, ...storyRules(md, text) }; }).filter((s) => !/^draft:\s*true/m.test(s.md));
 check("02-WRITING-NEW", `Stories published from ${RULES_SINCE} on: no AI tells or promotional words, the page talks about itself at most twice, FAQ answers do not repeat the description; no story keeps a "Last updated" callout`, () =>
   storyResults.flatMap((s) => s.errors.map((e) => `${s.slug}: ${e}`)));
+// Closed story types (owner's decision, 2027-01-02; docs/DESK.md "What earns and what is closed"): types that
+// earned under 0.05 a story in 90 days are not written any more. Stories already scheduled before the cutoff publish.
+const CLOSED_SINCE = "2027-01-20";
+const OPEN_PUZZLES = /wordle|(?<!sports-edition-)connections(?!-sports)|strands|spelling-bee/;
+check("13-CLOSED-TYPE", `Stories published from ${CLOSED_SINCE} on: no closed type (daily puzzle pages other than Wordle, Connections, Strands and Spelling Bee; Gaming & Tech; dated "NHL/NBA games today" pages) (docs/DESK.md)`, () =>
+  storyFiles.flatMap((file) => {
+    const fm = readFileSync(file, "utf8").split("\n---\n")[0];
+    const pub = (/^publishedAt:\s*"?(\d{4}-\d{2}-\d{2})/m.exec(fm) || [])[1];
+    if (!pub || pub < CLOSED_SINCE) return [];
+    const slug = path.basename(file, ".md");
+    const cat = (/^category:\s*"?([a-z-]+)/m.exec(fm) || [])[1];
+    if (cat === "puzzles" && (!OPEN_PUZZLES.test(slug) || /connections-sports/.test(slug))) return [`${slug}: this puzzle game is closed; only Wordle, Connections, Strands and Spelling Bee pages are written`];
+    if (cat === "gaming-tech") return [`${slug}: Gaming & Tech is closed to new stories`];
+    if (/^(nhl|nba)-games-today/.test(slug)) return [`${slug}: dated "games today" pages are closed`];
+    return [];
+  }));
 warn("02-WRITING-WATCH", "Writing habits to cut (older stories, and warnings on new ones): self-reference, repeated FAQ, hedge frames, CTA, attribution verbs, stale time words — review", () => {
   const all = storyResults.flatMap((s) => s.warnings.map((w) => [s.slug, w]));
   if (!all.length) return [];

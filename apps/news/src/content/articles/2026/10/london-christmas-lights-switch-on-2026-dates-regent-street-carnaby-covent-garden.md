@@ -147,6 +147,7 @@ assets:
       unconfirmed:
         - { label: "Leicester Square switch-on", why: "Time Out and Fact Magazines reported Nov. 1, 2026; the square's own site shows no date" }
         - { label: "Trafalgar Square tree lighting", why: "the 2026 date has not been announced" }
+noindex: true
 ---
 
 **Carnaby Street switched on its Christmas lights on Wednesday 4 November 2026, Regent Street's lights returned on Thursday 5 November, Oxford Street's followed on Monday 9 November and Bond Street's on Thursday 12 November**, according to each district's own site. Covent Garden's page set its switch-on for 12 November too. The next dated event is Belfast City Hall on Saturday 14 November. The table puts each date in order, with the official source, ticket needs and Eastern Time (ET). None of the London districts says when its display goes off. A printable is further down.

@@ -96,6 +96,7 @@ downloads:
     png: "/news/downloads/bluecross-bowl-2026/bluecross-bowl-2026-game-schedule.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Tennessee Secondary School Athletic Association (TSSAA) lists all nine BlueCross Bowl state football championships at W. Max Finley Stadium in Chattanooga on Thursday through Saturday, Dec. 3-5, 2026, with kickoffs at 11 a.m., 3 p.m. and 7 p.m. ET each day.** All nine matchups are listed, and two of the three Division II games are rematches of the 2025 finals.

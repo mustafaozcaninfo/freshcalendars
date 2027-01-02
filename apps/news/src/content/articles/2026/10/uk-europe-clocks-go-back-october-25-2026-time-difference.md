@@ -49,7 +49,7 @@ internalLinks:
     label: "Daylight saving time guide"
   - href: "/october-calendars.html"
     label: "October 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, uk-clocks-go-forward-2027-march-28-bst, us-uk-europe-time-difference-winter-2026-27-new-york-london-5-hours]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, uk-clocks-go-forward-2027-march-28-bst, us-uk-europe-time-difference-winter-2026-27-new-york-london-5-hours]
 draft: false
 noindex: true
 ---
@@ -104,7 +104,7 @@ The same mismatch happens in spring, and it lasts longer. U.S. clocks go forward
 
 The European Parliament voted in 2019 to end seasonal clock changes in the EU, but member governments never agreed on a final plan, Royal Museums Greenwich notes, so the twice-yearly change continues. The UK, outside the EU since 2020, keeps its own rules under the Summer Time Act.
 
-In the U.S., the House passed a bill in July 2026 to make daylight saving time permanent, but the Senate has not voted on it. Our [report on the Nov. 1 clock change](/news/daylight-saving-time-ends-november-1-2026/) covers where that bill stands.
+In the U.S., the House passed a bill in July 2026 to make daylight saving time permanent, but the Senate has not voted on it. Our [report on the Nov. 1 clock change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers where that bill stands.
 
 ## Checklist for the next gap in March 2027
 
@@ -112,4 +112,4 @@ In the U.S., the House passed a bill in July 2026 to make daylight saving time p
 - If you travel between Europe and North America in those two weeks, double-check pickup and check-in times.
 - The [October 2026 printable calendar](/october-calendars.html) shows Oct. 25 and Nov. 1, the two dates of this year's gap; mark March 14 and March 28, 2027 for the next one.
 
-The U.S. change came on Nov. 1; see [daylight saving time ends](/news/daylight-saving-time-ends-november-1-2026/). Our [daylight saving time guide](/page/daylight-savings/) has the U.S. dates for 2027. For next year's days off, see the [UK holiday list](/uk-holidays/), [UK bank holidays 2027](/news/uk-bank-holidays-2027-dates-england-scotland-northern-ireland/) and [Canada statutory holidays 2027](/news/canada-statutory-holidays-2027-federal-general-holidays/).
+The U.S. change came on Nov. 1; see [daylight saving time ends](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/). Our [daylight saving time guide](/page/daylight-savings/) has the U.S. dates for 2027. For next year's days off, see the [UK holiday list](/uk-holidays/), [UK bank holidays 2027](/news/uk-bank-holidays-2027-dates-england-scotland-northern-ireland/) and [Canada statutory holidays 2027](/news/canada-statutory-holidays-2027-federal-general-holidays/).

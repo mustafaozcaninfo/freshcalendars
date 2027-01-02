@@ -56,7 +56,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [social-security-cola-2027-3-6-percent-payment-dates, social-security-payment-schedule-december-2026-ssi-december-31, social-security-payment-schedule-2027-every-date-pdf-chart]
+related: [social-security-cola-2027-3-6-percent-payment-dates, social-security-payment-schedule-2027-every-date-pdf-chart]
 assets:
   kicker: "Social Security January 2027"
   date: "2027-01-13"
@@ -118,7 +118,7 @@ SSA pays retirement, survivor and disability benefits on the second, third and f
 - **SSI recipients:** SSI is normally paid on the 1st. Jan. 1 is a federal holiday, so January's SSI is also paid Dec. 31.
 - **What you will see:** the money shows on the December statement. No SSI payment is dated in January 2027, and February's SSI arrives Monday, Feb. 1, a weekday, so it does not shift.
 
-SSI recipients see the 3.6% raise first, on Dec. 31, 2026. Our [December schedule](/news/social-security-payment-schedule-december-2026-ssi-december-31/) lists that month's dates, and the [December 2026 printable calendar](/december-calendars.html) has room to mark them.
+SSI recipients see the 3.6% raise first, on Dec. 31, 2026. Our [December schedule](/news/social-security-payment-schedule-2027-every-date-pdf-chart/) lists that month's dates, and the [December 2026 printable calendar](/december-calendars.html) has room to mark them.
 
 ## What does a 3.6% raise look like on a monthly benefit?
 

@@ -73,6 +73,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [noodles-and-company-december-2026-deals-gift-card-bonus, churchs-texas-chicken-holiday-deals-december-2026, dennys-12-days-of-dennys-2026]
 draft: false
+noindex: true
 ---
 
 **Potbelly Perks members get a free Original-size sandwich or wrap when they buy any Big or Original-size sandwich or wrap, Monday, Dec. 14, through Friday, Dec. 18, 2026, Potbelly said in a Dec. 11 release.** The buy-one-get-one (BOGO) treat is limited to once per member. The table lists the five days and where each can be redeemed, and a free printable checklist follows.

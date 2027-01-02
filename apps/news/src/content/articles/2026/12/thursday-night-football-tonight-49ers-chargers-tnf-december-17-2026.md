@@ -92,6 +92,7 @@ internalLinks:
     label: "January 2027 printable calendar"
 related: [thursday-night-football-tonight-texans-eagles-tnf-december-24-2026, thursday-night-football-schedule-2026-remaining-games, nfl-week-15-schedule-2026-printable-pick-em-sheet-game-times]
 draft: false
+noindex: true
 ---
 
 **The San Francisco 49ers play the Los Angeles Chargers on Thursday Night Football (TNF), Thursday, Dec. 17, 2026, at 8:15 p.m. Eastern Time (ET) on Prime Video, according to Amazon's TNF schedule.** Both teams list the Week 15 game at SoFi Stadium, with a 5:15 p.m. Pacific start.

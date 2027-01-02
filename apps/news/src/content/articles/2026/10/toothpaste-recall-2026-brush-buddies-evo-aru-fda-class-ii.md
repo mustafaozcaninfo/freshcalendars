@@ -105,6 +105,7 @@ downloads:
     png: "/news/downloads/toothpaste-recall-2026/toothpaste-recall-2026-checklist.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The Food and Drug Administration (FDA) classified a recall of toothpaste sold under the Brush Buddies, Crayola, Hot Wheels and My Little Pony brands as Class II on Oct. 19, 2026, according to NBC News.** NBC News and FOX 4 both reported more than 4.3 million tubes, and FOX 4 added evo, Aru and BB to the brand list. The FDA record itself is now in the openFDA feed (updated Nov. 4, 2026): event 99849 lists 17 products, 4,301,700 tubes, a nationwide distribution and the reason given as Current Good Manufacturing Practice (CGMP) deviations, with lot numbers and Universal Product Code (UPC) numbers for each product. The recall status in the record is "Ongoing."

@@ -100,6 +100,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/brooklinen-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/brooklinen-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Brooklinen's last Rush order for delivery by Dec. 24, 2026 is Tuesday, Dec. 22 by 12 p.m. ET (9 a.m. PT), according to the 2026 Holiday Orders section of the company's shipping guide, read Dec. 20, 2026. Rush costs $65.

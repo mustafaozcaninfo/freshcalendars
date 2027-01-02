@@ -126,7 +126,7 @@ Oct. 31 was still daylight time, so these are daylight times. We worked them out
 | Alaska | 11:00 a.m. | 2:00 p.m. | 3:00 p.m. | 4:00 p.m. | 4:30 p.m. |
 | Hawaii | 9:00 a.m. | 12:00 p.m. | 1:00 p.m. | 2:00 p.m. | 2:30 p.m. |
 
-Clocks fell back at 2 a.m. on Sunday, Nov. 1, 2026, so times for Sunday's games were on standard time. Our story on [daylight saving time ending Nov. 1](/news/daylight-saving-time-ends-november-1-2026/) has the details.
+Clocks fell back at 2 a.m. on Sunday, Nov. 1, 2026, so times for Sunday's games were on standard time. Our story on [daylight saving time ending Nov. 1](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) has the details.
 
 ## Do the games overlap with trick-or-treating?
 

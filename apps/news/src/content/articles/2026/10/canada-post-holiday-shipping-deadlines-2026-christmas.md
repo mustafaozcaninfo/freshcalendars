@@ -98,6 +98,7 @@ downloads:
     png: "/news/downloads/canada-post-christmas-2026/canada-post-christmas-send-by-dates-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Canada Post's first 2026 Christmas send-by date for parcels and cards is Thursday, Dec. 3**, for Tracked Packet or Small Packet to Africa and to Central and South America and the Caribbean, and for cards to those regions. Letters to Santa have to go by **Wednesday, Dec. 9** (**Wednesday, Dec. 2** for class letters), and Priority parcels within Canada by **Wednesday, Dec. 23**, according to Canada Post's "Plan your holiday sending" page.

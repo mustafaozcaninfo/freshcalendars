@@ -69,6 +69,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [gta-6-october-22-2026-what-is-confirmed-release-countdown, gta-6-price-editions-standard-ultimate-upgrade, gta-6-xbox-one-cloud-gaming-ps4-platforms]
 draft: false
+noindex: true
 ---
 
 **The Entertainment Software Rating Board (ESRB) rates Grand Theft Auto (GTA) VI M for Mature 17+ on PlayStation 5 and Xbox Series, according to its rating page for the game.** The ESRB's summary lists Blood and Gore, Intense Violence, Mature Humor, Nudity, Strong Language, Strong Sexual Content, and Use of Drugs and Alcohol, and adds that the game includes In-Game Purchases. The game launches Thursday, Nov. 19 (see [every confirmed GTA 6 date](/news/gta-6-october-22-2026-what-is-confirmed-release-countdown/)). Below are the ESRB's definitions and the console steps for limiting games by age.

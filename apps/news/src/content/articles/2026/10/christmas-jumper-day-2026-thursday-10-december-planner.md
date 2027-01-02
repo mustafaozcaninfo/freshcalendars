@@ -89,6 +89,7 @@ downloads:
     png: "/news/downloads/christmas-jumper-day-2026/christmas-jumper-day-2026-planner-ink.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Save the Children UK's Christmas Jumper Day 2026 is Thursday 10 December 2026,** according to the charity's official Christmas Jumper Day page (read Nov. 14, 2026), and groups may pick another day. Below is a countdown with suggested dates for a school or workplace organiser, the facts from the page in one table, and a one-page printable planner.

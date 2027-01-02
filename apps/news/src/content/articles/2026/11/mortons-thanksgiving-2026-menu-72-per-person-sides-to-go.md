@@ -84,6 +84,7 @@ downloads:
     png: "/news/downloads/mortons-thanksgiving-2026/mortons-thanksgiving-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Morton's The Steakhouse is serving a dine-in Four-Course Feast for $72 per person on Thanksgiving, Thursday, Nov. 26, 2026, and says reservations are strongly encouraged.** Its Thanksgiving page lists a dine-in menu at "$72 per person" and marks it "Dine In" "Thursday, November 26" and "Available while supplies last. Valid dine-in only."

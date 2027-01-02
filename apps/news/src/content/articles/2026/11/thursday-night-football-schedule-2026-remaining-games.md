@@ -120,6 +120,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [thursday-night-football-tonight-chiefs-rams-tnf-december-3-2026, thanksgiving-football-schedule-2026-nfl-college-games, thursday-night-football-tonight-49ers-chargers-tnf-december-17-2026]
 draft: false
+noindex: true
 ---
 
 **Thursday Night Football (TNF) has Vikings at Patriots tonight, Thu., Dec. 10, 2026, at 8:15 p.m. Eastern Time (ET) on Prime Video, according to the National Football League (NFL) and Amazon.** Chiefs at Rams was played on Dec. 3. Four Prime Video Thursdays remain, tonight through Ravens at Bengals on Dec. 31, and a one-page printable with score boxes is further down.

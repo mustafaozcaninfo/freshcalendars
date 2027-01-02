@@ -114,6 +114,7 @@ downloads:
     png: "/news/downloads/einstein-bros-2026/einstein-bros-12-days-of-everything-2026-deal-calendar.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **On Wednesday, Dec. 9, 2026, Einstein Bros. Rewards members can get a $7 Half Dozen, one of the daily offers of the 12 Days of Everything that runs Dec. 1-12, according to a company release distributed by PR Newswire on Dec. 1.** The days left are Dec. 8 to 12; the table lists all twelve.

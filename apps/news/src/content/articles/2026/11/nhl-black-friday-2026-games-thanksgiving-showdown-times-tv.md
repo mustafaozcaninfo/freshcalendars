@@ -101,6 +101,7 @@ downloads:
     png: "/news/downloads/nhl-black-friday-2026/nhl-black-friday-2026-game-schedule.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) plays 15 games on Black Friday, Friday, Nov. 27, 2026, from 1 p.m. to 8 p.m. ET, according to the NHL schedule.** The Thanksgiving Showdown on Turner Network Television (TNT) is the evening doubleheader: the Rangers visit the Blackhawks at 5:30 p.m. ET, then the Penguins visit the Sabres at 8 p.m. ET, per NHL.com.

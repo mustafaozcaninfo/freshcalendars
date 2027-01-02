@@ -103,7 +103,7 @@ internalLinks:
     label: "December 2026 printable calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [college-football-conference-championship-games-2026-schedule-times-tv, big-12-championship-game-2026-friday-december-4-kickoff-time-abc, mountain-west-championship-game-2026-date-kickoff-time-fox]
+related: [college-football-conference-championship-games-2026-schedule-times-tv]
 downloads:
   - group: "Pac-12 Championship Game 2026 Watch Guide printables"
     title: "Pac-12 Championship Game 2026 Watch Guide, Dec. 4"
@@ -156,7 +156,7 @@ Washington beat Oregon 34-31 on Dec. 1, 2023, University of Washington Athletics
 
 ## Does the Pac-12 game clash with other title games?
 
-The Big 12 Championship Game also kicks off at 8 p.m. ET on Friday, Dec. 4, on ABC at AT&T Stadium, per the Big 12's Nov. 9, 2026 release. Both games share the same Friday night start. See our [conference championship games schedule](/news/college-football-conference-championship-games-2026-schedule-times-tv/), the [Big 12 Championship Game kickoff guide](/news/big-12-championship-game-2026-friday-december-4-kickoff-time-abc/) and the [Atlantic Coast Conference title game](/news/acc-championship-game-2026-noon-et-abc-charlotte/) on Dec. 5. Mark both Fridays on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
+The Big 12 Championship Game also kicks off at 8 p.m. ET on Friday, Dec. 4, on ABC at AT&T Stadium, per the Big 12's Nov. 9, 2026 release. Both games share the same Friday night start. See our [conference championship games schedule](/news/college-football-conference-championship-games-2026-schedule-times-tv/), the [Big 12 Championship Game kickoff guide](/news/college-football-conference-championship-games-2026-schedule-times-tv/) and the [Atlantic Coast Conference title game](/news/college-football-conference-championship-games-2026-schedule-times-tv/) on Dec. 5. Mark both Fridays on the [November 2026 printable calendar](/november-calendars.html) and the [December 2026 printable calendar](/december-calendars.html).
 
 ## What is on the Pac-12 watch guide?
 

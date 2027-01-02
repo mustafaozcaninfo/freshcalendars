@@ -108,7 +108,7 @@ internalLinks:
     label: "Canada holidays calendar"
   - href: "/november-calendars.html"
     label: "November 2026 printable calendar"
-related: [daylight-saving-time-ends-november-1-2026, uk-europe-clocks-go-back-october-25-2026-time-difference, bc-sunrise-times-winter-2026-27-vancouver-no-fall-back-pacific-time]
+related: [clock-changes-2027-when-does-daylight-saving-time-start-again-march-14, uk-europe-clocks-go-back-october-25-2026-time-difference, bc-sunrise-times-winter-2026-27-vancouver-no-fall-back-pacific-time]
 draft: false
 ---
 
@@ -159,7 +159,7 @@ In northwestern Ontario, the City of Kenora said on Oct. 13, 2026, that the Prov
 
 ## How big is the time difference across Canada this winter?
 
-The gaps changed on Nov. 1 because some places moved and others did not. This table compares each city with Toronto, which is on Eastern Daylight Time (UTC-4) until Oct. 31 and Eastern Standard Time (UTC-5) after. U.S. clocks also went back at 2 a.m. local time on Nov. 1, as our [report on the U.S. change](/news/daylight-saving-time-ends-november-1-2026/) explains.
+The gaps changed on Nov. 1 because some places moved and others did not. This table compares each city with Toronto, which is on Eastern Daylight Time (UTC-4) until Oct. 31 and Eastern Standard Time (UTC-5) after. U.S. clocks also went back at 2 a.m. local time on Nov. 1, as our [report on the U.S. change](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) explains.
 
 | City | UTC offset from Nov. 1 | Behind or ahead of Toronto until Oct. 31 | Behind or ahead of Toronto from Nov. 1 | Same time as, this winter |
 |---|---|---|---|---|

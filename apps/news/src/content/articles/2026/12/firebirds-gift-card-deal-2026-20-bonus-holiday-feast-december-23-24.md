@@ -93,6 +93,7 @@ downloads:
     png: "/news/downloads/firebirds-holiday-2026/firebirds-holiday-2026-gift-card-deal-sheet.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Firebirds Wood Fired Grill gives a $20 bonus when you buy $100 in gift cards, through Dec. 31, 2026, according to the restaurant's homepage.** The same page offered a Holiday Feast for pickup on Dec. 23 or 24. Both come from Firebirds' own pages, read Dec. 16, 2026; the bonus line was still on the homepage on Dec. 28.

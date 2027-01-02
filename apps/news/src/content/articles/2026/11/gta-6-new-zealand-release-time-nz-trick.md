@@ -65,6 +65,7 @@ faq:
   - q: "When does GTA 6 come out in New Zealand?"
     a: "At midnight local time on Nov. 19 per PlayStation, which Make Tech Easier lists as 11:00 UTC on Nov. 18. That is 6 a.m. ET on Wednesday, Nov. 18 by our conversion."
 draft: false
+noindex: true
 ---
 
 **PlayStation says Grand Theft Auto (GTA) VI "releases at midnight local time on November 19, 2026," on PlayStation 5 consoles, and New Zealand's midnight is 6 a.m. ET (3 a.m. PT) on Wednesday, Nov. 18 by our conversion.** That is 18 hours before the 12 a.m. ET Thursday release time that Vice reported on the U.S. PlayStation Store. PlayStation's page prints no single worldwide hour; a midnight that follows the clock gives each place its own moment.

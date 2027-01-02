@@ -90,6 +90,7 @@ downloads:
     png: "/news/downloads/election-2026/new-york-ballot-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **New Yorkers voted Tuesday, Nov. 3, 2026, for governor, attorney general and comptroller, and for every seat in the U.S. House and the state Legislature.** Gov. Kathy Hochul won a second full term over Bruce Blakeman, and Attorney General Letitia James and Comptroller Thomas DiNapoli were re-elected, according to Gothamist, ABC7 New York and FOX 5 New York. There was no U.S. Senate race. New York City voters also passed all five city charter questions in unofficial results. Below: every statewide candidate with party lines and result, the city questions in plain terms, and the dates that mattered.

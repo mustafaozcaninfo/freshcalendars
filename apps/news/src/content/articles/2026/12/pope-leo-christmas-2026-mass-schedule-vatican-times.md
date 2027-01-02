@@ -85,6 +85,7 @@ internalLinks:
     label: "2026 holidays list"
 related: [twelve-days-of-christmas-2026-dates-epiphany-printable, westminster-abbey-st-pauls-christmas-services-2026-times-tickets, simbang-gabi-2026-december-16-24-mass-schedule]
 draft: false
+noindex: true
 ---
 
 **Pope Leo celebrated Christmas Eve Mass on Thursday, Dec. 24, 2026 at 10 p.m. Rome time, which was 4 p.m. ET, in St. Peter's Basilica, per Vatican News.** The Catholic Sun calls it "the Mass during the Night, traditionally known as midnight Mass." The Mass of the Nativity of the Lord follows on Friday, Dec. 25 at 10 a.m. Rome time, 4 a.m. ET.

@@ -61,6 +61,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [gta-6-countdown-release-time-by-time-zone, gta-6-new-zealand-release-time-nz-trick, gta-6-october-22-2026-what-is-confirmed-release-countdown]
 draft: false
+noindex: true
 ---
 
 **YouTube says a 24-hour Grand Theft Auto (GTA) VI launch stream starts Thursday, Nov. 19 at 12 a.m. ET on youtube.com/youtube, with a pre-show hosted by RDCWorld at 11 p.m. ET on Wednesday, Nov. 18,** according to the YouTube Official Blog post of Nov. 12, 2026. The stream runs 24 hours, so by our conversion it ends at 12 a.m. ET on Friday, Nov. 20.

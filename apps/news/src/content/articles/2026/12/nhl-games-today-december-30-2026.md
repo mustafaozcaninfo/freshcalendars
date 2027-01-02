@@ -81,6 +81,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nhl-games-today-december-29-2026, sports-on-tv-today-december-30-2026, nhl-games-today-december-31-2026]
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) has 5 games on Wednesday, Dec. 30, 2026, starting with Capitals at Islanders at 4:00 p.m. Eastern Time (ET), according to the NHL's schedule data.** Maple Leafs at Kings is the latest, at 10:00 p.m. ET.

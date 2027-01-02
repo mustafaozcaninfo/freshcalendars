@@ -117,6 +117,7 @@ downloads:
     pdf: "/news/downloads/sports-tv-2026/sports-on-tv-monday-december-14-2026.pdf"
     png: "/news/downloads/sports-tv-2026/sports-on-tv-monday-december-14-2026.png"
     pages: 2
+noindex: true
 ---
 
 **Monday, Dec. 14, 2026 has 19 events on our list, led by Steelers at Jaguars at 8:15 p.m. ET on ESPN, per the National Football League (NFL) Week 14 schedule.**

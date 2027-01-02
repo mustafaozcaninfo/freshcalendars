@@ -98,6 +98,7 @@ assets:
     note: "Source: Walt Disney World, Mickey's Very Merry Christmas Party event page, checked Nov. 14, 2026."
     description: "A one-page calendar of the 25 Mickey's Very Merry Christmas Party nights in November and December 2026, marking the Passholder and Disney Vacation Club discount nights."
     alt: "Printable calendar of the 25 Mickey's Very Merry Christmas Party nights at Magic Kingdom in November and December 2026."
+noindex: true
 ---
 
 **Mickey's Very Merry Christmas Party 2026 began Sunday, Nov. 8, at Magic Kingdom, and runs 7 p.m. to midnight Eastern Time (ET) on select nights through Tuesday, Dec. 22, 25 nights in all, according to Walt Disney World.** Four nights (Nov. 8, 9, 12 and 13) have passed. The table below lists every night with its weekday and whether the $10 Annual Passholder and Disney Vacation Club (DVC) discount applies, and a printable calendar carries the same dates.

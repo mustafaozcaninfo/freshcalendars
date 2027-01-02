@@ -99,7 +99,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [nfl-week-8-schedule-2026-game-times-tv-clock-change, nba-games-today-october-29-2026, thursday-night-football-schedule-2026-remaining-games]
+related: [printable-nfl-schedule-2026-2027-pdf, nba-games-today-october-29-2026, thursday-night-football-schedule-2026-remaining-games]
 downloads:
   - group: "Thursday Night Football Schedule 2026 (Weeks 8 to 17) printables"
     title: "Thursday Night Football Schedule 2026 (Weeks 8 to 17)"
@@ -119,7 +119,7 @@ By the NFL.com standings, checked Oct. 28, the Panthers were 3-3 in the National
 
 ## What time is Panthers at Packers in my time zone?
 
-Kickoff was 8:15 p.m. ET on Thu., Oct. 29. That date was before the U.S. clock change on Sunday, Nov. 1, 2026, when daylight saving time ended, so Eastern Daylight Time (EDT) applied. Our [guide to when daylight saving time ends](/news/daylight-saving-time-ends-november-1-2026/) covers the change itself.
+Kickoff was 8:15 p.m. ET on Thu., Oct. 29. That date was before the U.S. clock change on Sunday, Nov. 1, 2026, when daylight saving time ended, so Eastern Daylight Time (EDT) applied. Our [guide to when daylight saving time ends](/news/clock-changes-2027-when-does-daylight-saving-time-start-again-march-14/) covers the change itself.
 
 | Time zone | Thu., Oct. 29 (Panthers at Packers) |
 |---|---|

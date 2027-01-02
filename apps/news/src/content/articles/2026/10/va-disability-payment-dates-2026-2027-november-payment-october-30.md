@@ -64,7 +64,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable 2027 yearly calendar"
-related: [social-security-payment-schedule-november-2026-veterans-day-shift, veterans-day-2026-wednesday-november-11, va-disability-rates-2027-chart-100-percent-4080]
+related: [social-security-payment-schedule-2027-every-date-pdf-chart, veterans-day-2026-wednesday-november-11, va-disability-rates-2027-chart-100-percent-4080]
 assets:
   overlay: true
   kicker: "VA disability pay · Fri., Oct. 30, 2026"
@@ -113,6 +113,7 @@ downloads:
     pdf: "/news/downloads/va-payments-2026/va-disability-payment-dates-2026-2027-ink.pdf"
     png: "/news/downloads/va-payments-2026/va-disability-payment-dates-2026-2027-ink.png"
     pages: 1
+noindex: true
 ---
 
 **The Department of Veterans Affairs (VA) disability compensation payment normally due Sunday, Nov. 1, 2026 was scheduled to arrive on Friday, Oct. 30, 2026, because federal law moves it to the Friday before a weekend first-of-month.** The rule is 38 U.S.C. 5120(e), published by the Legal Information Institute at Cornell Law School. Banks post deposits at different times, so check your own account if you have not seen it.
@@ -161,7 +162,7 @@ The October 2026 date of Thursday, Oct. 1 follows the same first-of-the-month ru
 
 VA's rate page says, "We're required by law to match the percentage of cost-of-living adjustments made to Social Security benefits." The Social Security Administration (SSA) announced a 3.6% cost-of-living adjustment (COLA) for 2027 on Oct. 14, 2026. VA's 2027 rate table is not posted on va.gov as of Nov. 14, 2026, so we give no 2027 amounts.
 
-Last year's pattern, labeled as last year's: the 2026 rates on va.gov are still marked "Effective December 1, 2025," and the page shows "Last updated: November 2, 2026." For the Social Security side of the same announcement, see [Social Security COLA 2027 is 3.6%](/news/social-security-cola-2027-3-6-percent-payment-dates/) and the [Social Security November 2026 schedule](/news/social-security-payment-schedule-november-2026-veterans-day-shift/). The Veterans Day holiday on Wednesday, Nov. 11 is covered in [Veterans Day 2026](/news/veterans-day-2026-wednesday-november-11/). Our [Veterans Day printables](/news/veterans-day-printables-2026-activity-sheet-quiz-thank-you-note/) page has a free activity sheet and quiz.
+Last year's pattern, labeled as last year's: the 2026 rates on va.gov are still marked "Effective December 1, 2025," and the page shows "Last updated: November 2, 2026." For the Social Security side of the same announcement, see [Social Security COLA 2027 is 3.6%](/news/social-security-cola-2027-3-6-percent-payment-dates/) and the [Social Security November 2026 schedule](/news/social-security-payment-schedule-2027-every-date-pdf-chart/). The Veterans Day holiday on Wednesday, Nov. 11 is covered in [Veterans Day 2026](/news/veterans-day-2026-wednesday-november-11/). Our [Veterans Day printables](/news/veterans-day-printables-2026-activity-sheet-quiz-thank-you-note/) page has a free activity sheet and quiz.
 
 ## How do I check a VA payment?
 

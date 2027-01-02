@@ -118,6 +118,7 @@ assets:
           quote: "January 2, 2027 @ 9:00 am - 5:00 pm"
       unconfirmed:
         - { label: "Shuttle service and a recommended arrival time", why: "Not posted on the park's crossing page as of Dec. 10, 2026" }
+noindex: true
 ---
 
 **The Christmas Crossing reenactment at Washington Crossing Historic Park is Friday, Dec. 25, 2026, from noon to 3 p.m., with the river crossing at approximately 1 p.m., and the park says admission is free.** For the 250th anniversary of the 1776 crossing, the park requires advance registration for both the Christmas Crossing and the First Crossing on Sunday, Dec. 13, and caps attendance. This story sets both crossings side by side, lists every park event from Dec. 6 to Jan. 2 and adds a printable. The facts come from the park's pages, checked Dec. 10, 2026.

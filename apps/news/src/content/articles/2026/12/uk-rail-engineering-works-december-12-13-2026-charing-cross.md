@@ -116,6 +116,7 @@ assets:
         - { date: "2026-12-13", cells: { Where: "Charing Cross, Cannon Street, Waterloo East; Margate to Sandwich; Wareham to Weymouth", What: "No Southeastern trains all day; Margate and Weymouth lines shut" }, src: 6, quote: "No Southeastern trains to or from London Charing Cross, London Waterloo East and London Cannon Street on Sunday 13 December." }
       unconfirmed:
         - { label: "TfL Underground closures and other operators' works", why: "Not checked on Dec. 9" }
+noindex: true
 ---
 
 **No Southeastern trains run to or from London Charing Cross, London Cannon Street and London Waterloo East all day on Sunday, Dec. 13, 2026**, according to Southeastern and National Rail pages read on Dec. 9. Seven works are listed for Saturday, Dec. 12 and Sunday, Dec. 13. All times below are UK time (GMT), five hours ahead of ET.

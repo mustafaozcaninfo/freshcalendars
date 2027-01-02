@@ -127,6 +127,7 @@ downloads:
     png: "/news/downloads/stew-leonards-christmas-2026/stew-leonards-christmas-dinners-2026-prices.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Stew Leonard's catering site, read Dec. 19, 2026, lists Christmas dinners for 4 from $99 and dinners for 8 from $189, and says all catering orders for Wednesday 12/23 and Thursday 12/24 come cold.** Stew Leonard's is a grocery chain; its catering site sells the dinners for pickup. Prices are as listed on Dec. 19 and may change. The catering pages print no year beside their dates, so we read them as this Christmas week (see [when is Christmas](/when-is/christmas/)).

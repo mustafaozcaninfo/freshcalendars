@@ -92,6 +92,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/harry-and-david-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/harry-and-david-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Harry & David's Holiday Order Cut-Off Dates page gives three express deadlines for delivery by Christmas Day, Friday, Dec. 25, 2026: Monday, Dec. 21 for 3 Day Express, Tuesday, Dec. 22 for 2 Express and Wednesday, Dec. 23 for Overnight. Express orders must be in by 1:00 p.m. ET (10:00 a.m. PT) on the date shown, per the company's Shipping help page, read Dec. 19, 2026.

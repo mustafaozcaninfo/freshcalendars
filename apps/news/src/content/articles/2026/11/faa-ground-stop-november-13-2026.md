@@ -104,6 +104,7 @@ internalLinks:
     label: "When is Thanksgiving?"
 related: [thanksgiving-travel-2026-best-days-to-fly-and-drive, christmas-travel-2026-busiest-days-to-fly-tsa-checkpoint-counts, tsa-confirmid-45-fee-no-real-id-holiday-travel-2026]
 draft: false
+noindex: true
 ---
 
 **The Federal Aviation Administration (FAA) ground-stopped all U.S. airports at 3:54 p.m. ET on Friday, Nov. 13, 2026, and lifted the order that evening, more than four hours later.** Its National Ground Stop advisory, number 111, had told every aircraft operator that departing traffic should stay on the ground until further notice; ABC News reported the FAA said the nationwide stop was over by about 8:10 p.m. ET, and the FAA's status page no longer listed a nationwide program. Airlines said cancellations would continue into Saturday, Nov. 14.
