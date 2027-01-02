@@ -47,7 +47,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wednesday-tv-january-6-2027-uk, the-traitors-2027-start-date-series-5-bbc, thursday-tv-january-14-2027-uk]
+related: [am-i-being-unreasonable-series-3-bbc-one-january-7-2027, the-traitors-2027-start-date-series-5-bbc, thursday-tv-january-14-2027-uk]
 assets:
   overlay: true
   kicker: "TV guide, Thu., Jan. 7, 2027"
@@ -115,7 +115,7 @@ Rows follow listed start times from 5:15pm. A dash means that channel has no new
 | 7:30pm | EastEnders | - |
 | 8pm | The Traitors | Celebrity Antiques Road Trip |
 | 9pm | The Traitors: Uncloaked | Murder Trial: A Dangerous Affair |
-| 9:30pm | Am I Being Unreasonable? | - |
+| 9:30pm | [Am I Being Unreasonable?](/news/am-i-being-unreasonable-series-3-bbc-one-january-7-2027/) | - |
 | 10pm | BBC News at Ten | Daisy May and Charlie Cooper's NightWatch |
 | 10:30pm | BBC London | Newsnight |
 | 10:40pm | Bridget Jones: The Edge of Reason | - |

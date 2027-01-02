@@ -51,7 +51,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wednesday-tv-january-13-2027-uk, thursday-tv-january-7-2027-uk, friday-tv-january-8-2027-uk]
+related: [wednesday-tv-january-13-2027-uk, thursday-tv-january-7-2027-uk, am-i-being-unreasonable-series-3-bbc-one-january-7-2027]
 assets:
   overlay: true
   kicker: "TV guide, Thu., Jan. 14, 2027"
@@ -118,7 +118,7 @@ BBC Two lists Day 5, Part 2 of the 2027 Masters from 7pm, and its next programme
 | 7:30pm | 2:30 p.m. | EastEnders | - |
 | 8pm | 3 p.m. | The Traitors | - |
 | 9pm | 4 p.m. | The Traitors: Uncloaked | - |
-| 9:30pm | 4:30 p.m. | Am I Being Unreasonable? | - |
+| 9:30pm | 4:30 p.m. | [Am I Being Unreasonable?](/news/am-i-being-unreasonable-series-3-bbc-one-january-7-2027/) | - |
 | 10pm | 5 p.m. | BBC News at Ten | Daisy May and Charlie Cooper's NightWatch |
 | 10:30pm | 5:30 p.m. | BBC London | Newsnight |
 | 10:40pm | 5:40 p.m. | Question Time | - |

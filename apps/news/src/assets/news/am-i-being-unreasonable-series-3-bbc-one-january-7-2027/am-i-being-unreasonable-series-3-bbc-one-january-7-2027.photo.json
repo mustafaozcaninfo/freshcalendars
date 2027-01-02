@@ -1,0 +1,22 @@
+{
+  "ref": "openverse:35fc9725-3f7e-4996-afc3-c2892b720081",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "BBC Broadcasting House, London, 2025-11-17",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=178711287",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d3/BBC_Broadcasting_House%2C_London%2C_2025-11-17.jpg",
+  "width": 3000,
+  "height": 4000,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "thumb": "https://api.openverse.org/v1/images/35fc9725-3f7e-4996-afc3-c2892b720081/thumb/",
+  "author": "Cory Doctorow",
+  "ok": true,
+  "slug": "am-i-being-unreasonable-series-3-bbc-one-january-7-2027",
+  "fetchedAt": "2027-01-02T05:58:03.538Z",
+  "original": "3000×4000",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Cory Doctorow / wikimedia, cropped, edited",
+  "overlay": true
+}
