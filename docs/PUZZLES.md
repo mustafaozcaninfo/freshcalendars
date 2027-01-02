@@ -4,7 +4,7 @@ Reference for writing the daily puzzle hint pages on /news/ (category `puzzles`)
 
 ## Games we write (owner's decision, Jan. 2, 2027)
 
-Only **Wordle, Connections, Strands and Spelling Bee** get daily pages, plus their monthly roundups. Pips, the Mini, the Midi, the Crossword, Connections: Sports Edition, Quordle, Blossom, Contexto, Letter Boxed, Waffle and the LinkedIn games are closed: 589 such pages earned 1% of the section's ad revenue in 90 days (`docs/DESK.md`, "What earns and what is closed"). Pages already scheduled publish; the audit's `13-CLOSED-TYPE` fails a closed game's page dated Jan. 20, 2027 or later. The rest of this file stays as the record of how each game's data is read.
+Only **Wordle, Connections, Strands and Spelling Bee** get daily pages, plus their monthly roundups. Pips, the Mini, the Midi, the Crossword, Connections: Sports Edition, Quordle, Blossom, Contexto, Letter Boxed, Waffle and the LinkedIn games are closed: 589 such pages earned 1.1% of the section's ad revenue in 90 days (`docs/DESK.md`, "What earns and what is closed"). Pages already scheduled publish; the audit's `13-CLOSED-TYPE` fails a closed game's page dated Jan. 20, 2027 or later. The rest of this file stays as the record of how each game's data is read.
 
 ## Summary
 

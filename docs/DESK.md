@@ -59,8 +59,8 @@ Measured on the 2,982 stories published by Dec. 25, 2026: Google Analytics ad re
 | Schedules: fixtures, game times, parades, event timetables | 256 | 0.98 | 8.6%, 20.5% |
 | Printables a reader keeps: planners, trackers, month and season sheets | 190 | 0.88 | 6.4%, 13.7% |
 | Store hours and "is it open" | 288 | 0.36 | 9.7%, 8.4% |
-| Wordle, Connections, Strands, Spelling Bee | 307 | 0.11 | 10.3%, 2.8% |
-| Other daily puzzle games, Pips, the Mini and the crosswords | 589 | 0.02 | 19.8%, 1.0% |
+| Wordle, Connections, Strands, Spelling Bee | 307 | 0.11 | 10.3%, 2.7% |
+| Other daily puzzle games, Pips, the Mini and the crosswords | 589 | 0.02 | 19.8%, 1.1% |
 | Dated "NHL/NBA games today" pages | 59 | 0.03 | 2.0%, 0.1% |
 | Gaming & Tech | 52 | 0.03 | 1.7%, 0.1% |
 
