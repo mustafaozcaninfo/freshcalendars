@@ -1242,6 +1242,12 @@ export const PUZZLE_HEROES: [string, string, string, string, string, string, str
   ["nyt-connections-hints-answers-january-13-2027-1312", "connections", "#1e1a3a", "#fdba74", "Connections #1312 · Wed., Jan. 13, 2027", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-january-13-a"],
   ["nyt-letter-boxed-answer-hints-january-7-2027", "letterboxed", "#3d1f1a", "#fca5a5", "Letter Boxed · Thu., Jan. 7, 2027", "Letter Boxed hints", "First letters and lengths first, the Times' route at the end.", "nyt-letter-boxed-january-7-a"],
   ["contexto-answer-hints-january-7-2027-1572", "contexto", "#1f0f2a", "#fdba74", "Contexto #1572 · Thu., Jan. 7, 2027", "Contexto hints", "Close words and hints first, the secret word only at the end.", "contexto-january-7-a"],
+  ["wordle-hint-answer-today-january-14-2027-2035", "wordle", "#121213", "#fde68a", "Wordle #2035 · Thu., Jan. 14, 2027", "Wordle hints today", "Clues from gentle to strong, the answer only at the end.", "wordle-january-14-a"],
+  ["nyt-connections-hints-answers-january-14-2027-1313", "connections", "#1e1a3a", "#f9a8d4", "Connections #1313 · Thu., Jan. 14, 2027", "Connections hints", "Two hints for every group first, answers only at the end.", "nyt-connections-january-14-a"],
+  ["nyt-strands-hints-answers-january-14-2027-1047", "strands", "#0f2f3a", "#86efac", "Strands #1047 · Thu., Jan. 14, 2027", "Strands hints today", "Spangram and theme-word hints first, answers at the end.", "nyt-strands-january-14-a"],
+  ["nyt-pips-hints-answers-january-14-2027", "pips", "#1e293b", "#fca5a5", "Pips · Thu., Jan. 14, 2027", "Pips hints today", "Hints for Easy, Medium and Hard, placements at the end.", "nyt-pips-january-14-a"],
+  ["nyt-spelling-bee-hints-answers-january-14-2027", "bee", "#1c1917", "#c4b5fd", "Spelling Bee · Thu., Jan. 14, 2027", "Spelling Bee hints", "Hint grid and two-letter list first, the word list at the end.", "nyt-bee-january-14-a"],
+  ["nyt-letter-boxed-answer-hints-january-8-2027", "letterboxed", "#3d1f1a", "#a5f3fc", "Letter Boxed · Fri., Jan. 8, 2027", "Letter Boxed hints", "First letters and lengths first, the Times' route at the end.", "nyt-letter-boxed-january-8-a"],
 ];
 
 export async function buildHeroes5(only?: string): Promise<void> {
