@@ -1,10 +1,10 @@
 # Search Console (generated, do not edit)
 
-Read 2027-01-02T09:14 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
+Read 2027-01-02T16:15 UTC for sc-domain:freshcalendars.com. Windows end 3 days before the read (Search Console data is late). Source: `scripts/news-gsc.mjs`, daily. Web, image and Discover results are separate: each section says which.
 
 ## Gate for the phase decision (docs/DESK.md)
 
-- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 94% (59 of 63 sampled)
+- PASS: At least 60% of /news/ URLs published 7 to 21 days ago are indexed — 94% (58 of 62 sampled)
 - PASS: /news/ clicks and impressions did not fall two weeks in a row — no
 - CHECK: No manual action and no security issue — not in the API: check Search Console > Security & Manual Actions
 
@@ -336,23 +336,22 @@ Ranking in web results but absent from image results (hero alt text, caption, fi
 
 ## Indexing
 
-Sample of 90 stories published 2 to 21 days ago (the gate counts the 63 that are 7 to 21 days old): 86 Submitted and indexed, 4 Excluded by ‘noindex’ tag.
+Sample of 90 stories published 2 to 21 days ago (the gate counts the 62 that are 7 to 21 days old): 86 Submitted and indexed, 4 Excluded by ‘noindex’ tag.
 
-- not indexed: /news/blossom-word-game-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 20 days old
-- not indexed: /news/nyt-crossword-answers-december-14-2026/ (Excluded by ‘noindex’ tag), 19 days old
-- not indexed: /news/nyt-connections-hints-answers-december-16-2026-1284/ (Excluded by ‘noindex’ tag), 18 days old
+- not indexed: /news/nyt-mini-crossword-answers-december-13-2026/ (Excluded by ‘noindex’ tag), 21 days old
+- not indexed: /news/blossom-word-game-answers-december-14-2026/ (Excluded by ‘noindex’ tag), 19 days old
 - not indexed: /news/quordle-hints-answers-december-19-2026-1790/ (Excluded by ‘noindex’ tag), 14 days old
+- not indexed: /news/nyt-pips-hints-answers-december-21-2026/ (Excluded by ‘noindex’ tag), 13 days old
 
 ## Sitemaps
 
-- /news/sitemap.xml: 0 errors, 0 warnings, 2,587 URLs submitted, last read 2027-01-02
-- /sitemap.xml: 0 errors, 0 warnings, 7,910 URLs submitted, last read 2027-01-01
+- /news/sitemap.xml: 0 errors, 0 warnings, 2,662 URLs submitted, last read 2027-01-02
+- /sitemap.xml: 0 errors, 0 warnings, 7,867 URLs submitted, last read 2027-01-01
 - /sitemap.xml: 0 errors, 0 warnings, 201 URLs submitted, last read 2026-12-31
 - /news/news-sitemap.xml: 0 errors, 0 warnings, 231 URLs submitted, last read 2027-01-01
 
 ## Experiments (title and snippet changes of the search desk, 14 days before against 14 days after)
 
-- college-spring-break-2027-dates-universities (changed 2026-12-16): before 3 clicks, 1,069 impressions, CTR 0.28%, position 19.9; after 0 clicks, 938 impressions, CTR 0%, position 22.3
 - omaha-public-schools-calendar-2026-27-breaks (changed 2026-12-21): before 0 clicks, 171 impressions, CTR 0%, position 20.8; after: not yet (9 of 15 days)
 - whats-open-new-years-eve-new-years-day-2027 (changed 2026-12-28): before 0 clicks, 724 impressions, CTR 0%, position 23.1; after: not yet (2 of 15 days)
 - outback-steakhouse-closing-locations-list-2026 (changed 2026-12-28): before 0 clicks, 1,813 impressions, CTR 0%, position 8.8; after: not yet (2 of 15 days)

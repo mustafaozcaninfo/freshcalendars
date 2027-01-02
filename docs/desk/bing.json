@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T09:16:22.305Z",
+ "generatedAt": "2027-01-02T16:18:56.795Z",
  "site": "https://freshcalendars.com/",
  "daily": [
   {
@@ -3801,7 +3801,7 @@
    "ctr": 0.030303030303030304
   },
   {
-   "key": "holiday  train schedule",
+   "key": "holiday train schedule",
    "clicks": 3,
    "impressions": 97,
    "posW": 485,
@@ -4321,19 +4321,19 @@
    "ctr": 0.10810810810810811
   },
   {
-   "key": "asda christmas 2026 opening hours",
-   "clicks": 2,
-   "impressions": 36,
-   "posW": 180,
-   "position": 5,
-   "ctr": 0.05555555555555555
-  },
-  {
    "key": "national popcorn day 2027",
    "clicks": 2,
    "impressions": 36,
    "posW": 288,
    "position": 8,
+   "ctr": 0.05555555555555555
+  },
+  {
+   "key": "asda christmas 2026 opening hours",
+   "clicks": 2,
+   "impressions": 36,
+   "posW": 180,
+   "position": 5,
    "ctr": 0.05555555555555555
   },
   {
@@ -4705,14 +4705,6 @@
    "ctr": 0.35714285714285715
   },
   {
-   "key": "governor moore christmas eve holiday",
-   "clicks": 2,
-   "impressions": 14,
-   "posW": 112,
-   "position": 8,
-   "ctr": 0.14285714285714285
-  },
-  {
    "key": "december 2026 calendar printable free pdf",
    "clicks": 2,
    "impressions": 14,
@@ -4721,12 +4713,12 @@
    "ctr": 0.14285714285714285
   },
   {
-   "key": "calendar with weeks 2027",
-   "clicks": 3,
+   "key": "governor moore christmas eve holiday",
+   "clicks": 2,
    "impressions": 14,
-   "posW": 42,
-   "position": 3,
-   "ctr": 0.21428571428571427
+   "posW": 112,
+   "position": 8,
+   "ctr": 0.14285714285714285
   },
   {
    "key": "new year eve tv specials",
@@ -4734,6 +4726,14 @@
    "impressions": 14,
    "posW": 14,
    "position": 1,
+   "ctr": 0.21428571428571427
+  },
+  {
+   "key": "calendar with weeks 2027",
+   "clicks": 3,
+   "impressions": 14,
+   "posW": 42,
+   "position": 3,
    "ctr": 0.21428571428571427
   },
   {
@@ -4809,19 +4809,19 @@
    "ctr": 0.16666666666666666
   },
   {
-   "key": "2027 calender with weeks",
-   "clicks": 2,
-   "impressions": 11,
-   "posW": 11,
-   "position": 1,
-   "ctr": 0.18181818181818182
-  },
-  {
    "key": "connections december 7 2026",
    "clicks": 2,
    "impressions": 11,
    "posW": 44,
    "position": 4,
+   "ctr": 0.18181818181818182
+  },
+  {
+   "key": "2027 calender with weeks",
+   "clicks": 2,
+   "impressions": 11,
+   "posW": 11,
+   "position": 1,
    "ctr": 0.18181818181818182
   },
   {
@@ -4977,7 +4977,7 @@
    "ctr": 0.3333333333333333
   },
   {
-   "key": "beach ball classic 2026 schedule",
+   "key": "work week calendar 2027",
    "clicks": 3,
    "impressions": 6,
    "posW": 12,
@@ -4985,7 +4985,7 @@
    "ctr": 0.5
   },
   {
-   "key": "work week calendar 2027",
+   "key": "beach ball classic 2026 schedule",
    "clicks": 3,
    "impressions": 6,
    "posW": 12,
@@ -5081,30 +5081,6 @@
    "ctr": 0.6666666666666666
   },
   {
-   "key": "when are the sens games in germany 2026",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 9,
-   "position": 3,
-   "ctr": 0.6666666666666666
-  },
-  {
-   "key": "bentalls kingston christmas opening times",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 6,
-   "position": 2,
-   "ctr": 0.6666666666666666
-  },
-  {
-   "key": "what channel is the scottish cup final on",
-   "clicks": 2,
-   "impressions": 3,
-   "posW": 15,
-   "position": 5,
-   "ctr": 0.6666666666666666
-  },
-  {
    "key": "upper canada mall holiday hours",
    "clicks": 2,
    "impressions": 3,
@@ -5118,6 +5094,30 @@
    "impressions": 3,
    "posW": 21,
    "position": 7,
+   "ctr": 0.6666666666666666
+  },
+  {
+   "key": "what channel is the scottish cup final on",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 15,
+   "position": 5,
+   "ctr": 0.6666666666666666
+  },
+  {
+   "key": "when are the sens games in germany 2026",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 9,
+   "position": 3,
+   "ctr": 0.6666666666666666
+  },
+  {
+   "key": "bentalls kingston christmas opening times",
+   "clicks": 2,
+   "impressions": 3,
+   "posW": 6,
+   "position": 2,
    "ctr": 0.6666666666666666
   },
   {
@@ -5142,6 +5142,14 @@
    "impressions": 3,
    "posW": 9,
    "position": 3,
+   "ctr": 1
+  },
+  {
+   "key": "2027 pdf",
+   "clicks": 2,
+   "impressions": 2,
+   "posW": 238,
+   "position": 119,
    "ctr": 1
   },
   {
@@ -5174,14 +5182,6 @@
    "impressions": 2,
    "posW": 2,
    "position": 1,
-   "ctr": 1
-  },
-  {
-   "key": "2027 pdf",
-   "clicks": 2,
-   "impressions": 2,
-   "posW": 238,
-   "position": 119,
    "ctr": 1
   },
   {
@@ -5241,19 +5241,19 @@
    "ctr": 2
   },
   {
-   "key": "december 24: dubai boxing schedule jake paul",
-   "clicks": 3,
-   "impressions": 1,
-   "posW": 1,
-   "position": 1,
-   "ctr": 3
-  },
-  {
    "key": "st davids cathedral cardiff xmas mass times",
    "clicks": 3,
    "impressions": 1,
    "posW": 4,
    "position": 4,
+   "ctr": 3
+  },
+  {
+   "key": "december 24: dubai boxing schedule jake paul",
+   "clicks": 3,
+   "impressions": 1,
+   "posW": 1,
+   "position": 1,
    "ctr": 3
   }
  ],

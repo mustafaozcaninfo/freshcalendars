@@ -1,6 +1,6 @@
 # Bing Webmaster Tools, shop (generated, do not edit)
 
-Read 2027-01-02 09:16 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
+Read 2027-01-02 16:18 UTC for https://shop.freshcalendars.com/. "In index" is the number of the shop's pages Bing holds; ChatGPT search takes its sources from Bing. Bing's data lags a few days. Source: `scripts/news-bing.mjs`, daily.
 
 ## Pages in Bing's index and crawl, last 14 days
 
@@ -116,16 +116,16 @@ Read 2027-01-02 09:16 UTC for https://shop.freshcalendars.com/. "In index" is th
 | cavallini calendars 2027 desk easel | 0 | 6 | 6 |
 | 3 month wall calendar 2027 | 2 | 5 | 4 |
 | golden retriever 2027 calendar | 0 | 5 | 8 |
-| wall calendar lang calendars 2027 | 0 | 5 | 9 |
 | lang puppy 2027 | 0 | 5 | 9 |
-| 2027 french language wall calendar | 0 | 5 | 81 |
 | category calendar pages squirrel.com | 0 | 5 | 9 |
+| 2027 french language wall calendar | 0 | 5 | 81 |
+| wall calendar lang calendars 2027 | 0 | 5 | 9 |
 | best colour pencils for journalljng | 1 | 5 | 3 |
 | projection alarm clock | 0 | 5 | 6 |
 | artcalanders27 | 0 | 5 | 3 |
 | https://shop.freshcalendars.com/products/ensight-2027-appointment-book-15-minute-slots-8-5-x-11-in-floral | 2 | 4 | 2 |
-| advent calendar journal set | 0 | 4 | 5 |
 | fresh calendar shops | 0 | 4 | 2 |
 | harry potter hogwarts 24 day premium advent calendar | 0 | 4 | 10 |
 | funko pop advent calendar | 0 | 4 | 8 |
+| advent calendar journal set | 0 | 4 | 5 |
 | https://shop.freshcalendars.com/categories/calendars | 2 | 4 | 2 |
