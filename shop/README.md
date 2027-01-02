@@ -982,3 +982,12 @@ The owner's order: nothing about advent or gifts on the homepage, more of what s
 - Control: 9981, 10087, 9661, 10363, 5077, 10351, 9959, 9688, 9989, 10334
 - Read on Jan. 15: ChatGPT sessions and retailer clicks per group, Jan. 1 to 14 against the 14 days before. 10353 is read by sessions only, because its button goes straight to Amazon since Jan. 1 and the shop no longer counts its clicks. 10087 was out of stock on Jan. 1; leave it out if it still is. Visits per page are small, so only a clear gap counts. An earlier reading found that page format made no difference inside a family, so no gain is a likely result; then the other 170 or so short pages are left alone.
 - Undo: `.cache/shop/backup/product-<id>-before-compare-2027-01-01.json`.
+
+**Digital calendar guides, first step (Jan. 2, the owner's yes).** Search Console, three months without Christmas pages: "alternatives" guides are 4% of the pages and 18% of the clicks, but the wins are planner brands; the digital ones sat at positions 8 to 24. Our Skylight guides said the plan price was not in the listing, so the question people ask most had no answer.
+- **Added, from the makers' own sites:** Skylight Plus at $79 a year, which services sync both ways (Google and iCloud only, by Skylight's help page), three-year totals of screen and plan, a table of what the paid plans charge, and the Echo Show 16. Guides 180, 181, 243, 244, 257, 275, 285, 344, 345. Titles and layout unchanged.
+- **Prices:** the changed ones in guides 180, 181, 244, 257 and 285 were corrected to Jan. 2.
+- **Links:** `<!--fc-brands-->` line on digital calendar product pages (none on the 20 test pages), and guide links on categories 129, 240, 241, 243, 294 and 414.
+- **Not done:** guide 297 (Dragon Touch). Its maker's help pages refuse automated reading, so it got no new facts.
+- **Baseline positions (Search Console, to Dec. 31):** Skylight alternatives 19.1, Hearth 23.3, Cozyla 10.6, no subscription 10.9, Skylight vs Dragon Touch 9.7. Read Jan. 11, 18 and 25; a guide that has not moved by Jan. 25 gets no more work.
+- Undo: `.cache/shop/backup/article-<id>-before-plancost-2027-01-02.json`, `products-brand-links-before-2027-01-02.json`, `categories-guide-links-before-2027-01-02.json` (main checkout).
+- When Skylight, Hearth or Cozyla change a plan price, these guides and 328 change together.
