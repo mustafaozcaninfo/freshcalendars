@@ -128,7 +128,7 @@ The UK channels are Sky Sports and, for the FA Cup tie, Turner Network Televisio
 
 | Date | Competition | Game | UK (GMT) | ET | UK TV |
 |---|---|---|---|---|---|
-| Sat., Jan. 2 | Premier League | Arsenal 2, Ipswich Town 0 (Emirates Stadium) | 15:00 | 10 a.m. | None listed |
+| Sat., Jan. 2 | Premier League | Full time: Arsenal 2, Ipswich Town 0 (Emirates Stadium) | 15:00 | 10 a.m. | None listed |
 | Tue., Jan. 5 | Premier League | Arsenal v Brentford (Emirates Stadium) | 19:30 | 2:30 p.m. | Sky Sports |
 | Fri., Jan. 8 | FA Cup third round | Bradford City v Arsenal (away) | 19:45 | 2:45 p.m. | TNT Sports 1, HBO Max |
 | Sat., Jan. 16 | Premier League | Hull City v Arsenal (away) | 15:00 | 10 a.m. | None listed |
