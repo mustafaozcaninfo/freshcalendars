@@ -1,0 +1,37 @@
+{
+ "center_letter": "r",
+ "outer_letters": "dhioty",
+ "pangrams": [
+  "thyroid"
+ ],
+ "answers": [
+  "dirt",
+  "dirty",
+  "door",
+  "dory",
+  "droid",
+  "horrid",
+  "horror",
+  "hydro",
+  "odor",
+  "riot",
+  "rood",
+  "root",
+  "roti",
+  "rotor",
+  "third",
+  "thirty",
+  "tori",
+  "torii",
+  "toro",
+  "toroid",
+  "torrid",
+  "tort",
+  "trio",
+  "trod",
+  "trot",
+  "troth",
+  "troy",
+  "tyro"
+ ]
+}
