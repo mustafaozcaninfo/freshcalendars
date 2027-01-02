@@ -60,7 +60,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [when-do-2026-election-winners-take-office-congress-governors, 2027-elections-calendar-governor-races-kentucky-louisiana-mississippi, rhode-island-governor-inauguration-january-5-2027-time]
+related: [when-do-2026-election-winners-take-office-congress-governors, illinois-governor-inauguration-january-11-2027-time, rhode-island-governor-inauguration-january-5-2027-time]
 assets:
   overlay: true
   kicker: "Governor inaugurations, January 2027"

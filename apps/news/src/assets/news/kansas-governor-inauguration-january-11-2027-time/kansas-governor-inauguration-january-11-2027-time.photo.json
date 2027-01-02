@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:af1c0498-c171-4b78-85fb-a4579b7e69b1",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Dome of Kansas State Capitol - Topeka - Kansas - USA (40050885220)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=72021659",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dome_of_Kansas_State_Capitol_-_Topeka_-_Kansas_-_USA_%2840050885220%29.jpg",
+  "width": 3648,
+  "height": 2736,
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "thumb": "https://api.openverse.org/v1/images/af1c0498-c171-4b78-85fb-a4579b7e69b1/thumb/",
+  "author": "Adam Jones from Kelowna, BC, Canada",
+  "authorUrl": "https://www.flickr.com/people/41000732@N04",
+  "ok": true,
+  "slug": "kansas-governor-inauguration-january-11-2027-time",
+  "fetchedAt": "2027-01-02T11:44:51.502Z",
+  "original": "3648×2736",
+  "output": "2400×1350",
+  "cropped": true,
+  "credit": "Photo: Adam Jones from Kelowna, BC, Canada / wikimedia, cropped, edited",
+  "overlay": true
+}

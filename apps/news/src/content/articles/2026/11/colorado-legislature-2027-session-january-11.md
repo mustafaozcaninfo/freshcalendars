@@ -65,7 +65,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "Printable yearly calendar"
-related: [montana-legislature-2027-session-january-4-bill-request-deadlines, north-dakota-legislature-2027-session-january-5-bill-prefiling-december-18, washington-legislature-2027-session-january-11-prefiling-december-7]
+related: [montana-legislature-2027-session-january-4-bill-request-deadlines, north-dakota-legislature-2027-session-january-5-bill-prefiling-december-18, colorado-governor-inauguration-january-12-2027-time]
 assets:
   overlay: true
   kicker: "Colorado General Assembly · 2027 session"
