@@ -58,7 +58,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, when-do-2026-election-winners-take-office-congress-governors, kansas-governor-inauguration-january-11-2027-time]
+related: [governor-inaugurations-january-2027-connecticut-georgia-texas-dates, oklahoma-governor-inauguration-january-11-2027-time, kansas-governor-inauguration-january-11-2027-time]
 assets:
   overlay: true
   kicker: "Illinois inauguration, Jan. 11, 2027"

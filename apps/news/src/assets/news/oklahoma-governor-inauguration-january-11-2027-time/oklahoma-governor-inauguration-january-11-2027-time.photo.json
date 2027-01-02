@@ -1,0 +1,23 @@
+{
+  "ref": "openverse:c0721d78-f2ea-4c9f-8af6-e1e11cfe3909",
+  "source": "Openverse",
+  "provider": "wikimedia",
+  "title": "Oklahoma State Capitol April 3, 2007",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=4732470",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/9/93/Oklahoma_State_Capitol_April_3%2C_2007.jpg",
+  "width": 2272,
+  "height": 1704,
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+  "thumb": "https://api.openverse.org/v1/images/c0721d78-f2ea-4c9f-8af6-e1e11cfe3909/thumb/",
+  "author": "Caleb Long",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:CPacker",
+  "ok": true,
+  "slug": "oklahoma-governor-inauguration-january-11-2027-time",
+  "fetchedAt": "2027-01-02T17:42:30.256Z",
+  "original": "2272×1704",
+  "output": "2272×1278",
+  "cropped": true,
+  "credit": "Photo: Caleb Long / wikimedia, cropped, edited",
+  "overlay": true
+}
