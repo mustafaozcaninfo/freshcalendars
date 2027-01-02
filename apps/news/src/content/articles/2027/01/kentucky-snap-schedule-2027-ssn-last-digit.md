@@ -53,7 +53,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [tennessee-snap-schedule-2027-ssn-last-two-digits, snap-payment-schedule-january-2027-deposit-dates-by-state, missouri-snap-schedule-2027-birth-month-last-name]
+related: [oregon-snap-schedule-2027-ssn-last-digit, snap-payment-schedule-january-2027-deposit-dates-by-state, missouri-snap-schedule-2027-birth-month-last-name]
 assets:
   overlay: false
   kicker: "Kentucky SNAP 2027"

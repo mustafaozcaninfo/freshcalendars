@@ -46,7 +46,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-yearly-calendar.html"
     label: "printable yearly calendar"
-related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, medicaid-work-requirements-january-2027-80-hours-who-is-exempt]
+related: [snap-payment-schedule-january-2027-deposit-dates-by-state, snap-maximum-benefit-2027-allotments-income-limits-by-household-size, utah-snap-schedule-2027-last-name-letter]
 assets:
   overlay: false
   kicker: "Maryland SNAP 2027"
