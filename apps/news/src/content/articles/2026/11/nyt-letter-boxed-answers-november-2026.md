@@ -37,7 +37,7 @@ internalLinks:
     label: "November 2026 printable calendar"
   - href: "/december-calendars.html"
     label: "December 2026 printable calendar"
-related: [nyt-letter-boxed-answers-october-2026, nyt-spelling-bee-answers-october-2026-all-pangrams]
+related: [nyt-letter-boxed-answers-december-2026, nyt-letter-boxed-answers-october-2026, nyt-spelling-bee-answers-october-2026-all-pangrams]
 draft: false
 downloads:
   - group: "NYT Letter Boxed Answers printables"
