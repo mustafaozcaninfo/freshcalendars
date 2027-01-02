@@ -122,6 +122,7 @@ assets:
         - { date: "2026-12-31", cells: { Where: "Some routes; TransPennine Express", What: "Services finish earlier than normal on New Year's Eve; TransPennine Express strike date" }, src: 1, quote: ["Thursday 31 December – train services on some routes will finish earlier than normal on New Year's Eve.", "Thursday 31 December (New Year's Eve)"] }
       unconfirmed:
         - { label: "Clock times of the closures", why: "Not printed on the pages read Dec. 15, 2026" }
+noindex: true
 ---
 
 **Greater Anglia trains cannot run between London Liverpool Street and Shenfield from Sunday, Dec. 27, 2026 to Sunday, Jan. 3, 2027**, National Rail says, so no trains run on that line from Tuesday, Dec. 29 to Thursday, Dec. 31. Eight works are in force on those three days, listed with operator, dates and alternative, each linked to its source page, and a second table covers New Year's Eve. Times are UK time, which is five hours ahead of ET. A one-page printable is attached.

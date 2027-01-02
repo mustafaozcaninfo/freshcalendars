@@ -133,6 +133,7 @@ downloads:
     png: "/news/downloads/gta-6-countdown/gta-6-launch-week-checklist-2026.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **Grand Theft Auto (GTA) VI launches tomorrow, Thursday, Nov. 19, 2026.** PlayStation's official wording is "Grand Theft Auto VI releases at midnight local time on November 19, 2026, on PlayStation®5 consoles." The US PlayStation Store lists 12:00 a.m. Eastern Time (ET), which is 9 p.m. Pacific Time (PT) on Wednesday, Nov. 18. On Xbox, Microsoft says "Streaming for Grand Theft Auto VI begins at 1am ET on November 19" through Xbox Cloud Gaming. The clock below counts down to the store you pick.

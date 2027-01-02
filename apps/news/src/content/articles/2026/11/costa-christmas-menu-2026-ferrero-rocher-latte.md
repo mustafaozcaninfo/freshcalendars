@@ -162,7 +162,6 @@ downloads:
     png: "/news/downloads/costa-christmas-menu-2026/costa-christmas-menu-2026-card-a4.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **Costa Coffee's Christmas menu launched in stores across the UK and Ireland on Thursday, 22 October 2026, while stocks last, according to Retail Times and What's The Jam.** Costa's own Christmas page returned an error when we checked, so every fact here rests on those two newsrooms, which agree on the list. The new hot drink is a Golden Hazel Latte, which Retail Times says is served with a Ferrero Rocher.

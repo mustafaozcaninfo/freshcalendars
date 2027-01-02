@@ -121,7 +121,6 @@ downloads:
     png: "/news/downloads/wetherspoon-christmas-menu-2026/wetherspoon-christmas-menu-2026-card-a4.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **J D Wetherspoon's Christmas menu is on sale from Thursday 12 November until Thursday 31 December 2026, excluding Christmas Day, according to its "Christmas at Wetherspoon 2026" page of 15 September.** The page names a turkey main, four burgers, two pizzas and four small plates. It prints no prices. Wetherspoon's website blocks scripted access, so our research desk read the page on 14 November and the dishes below follow its wording.

@@ -110,7 +110,6 @@ downloads:
     png: "/news/downloads/njsiaa-football-state-finals-2026/njsiaa-football-state-finals-2026-game-sheet.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **The New Jersey State Interscholastic Athletic Association (NJSIAA) lists the 2026 football state finals at MetLife Stadium on Nov. 28 or 29, and newsrooms report seven games: four on Saturday, Nov. 28, from 10 a.m. to 7 p.m. ET and three on Sunday, Nov. 29, from noon to 6 p.m. ET.** The NJSIAA page names the venue and the two days but gives no kickoff times. The times and pairings below come from Central Jersey Sports Radio and the Courier-Post, both Nov. 18, 2026, and NorthJersey.com on Nov. 22 lists the same times and pairings.

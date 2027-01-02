@@ -107,6 +107,7 @@ downloads:
     png: "/news/downloads/national-days-dec-21-27-2026/national-days-this-week-dec-21-27-2026-planner.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The winter solstice, Christmas Day and the start of Kwanzaa fall between Monday, Dec. 21 and Sunday, Dec. 27, 2026, and each comes from a different official source.** The U.S. Naval Observatory (USNO) sets the solstice, the Office of Personnel Management (OPM) the federal holiday, and GOV.UK and the Canada Revenue Agency (CRA) the UK and Canadian days. The Dec. 21-27 planner to print comes after the table.

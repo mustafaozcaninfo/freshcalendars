@@ -120,6 +120,7 @@ assets:
         - { date: "2026-12-20", cells: { Where: "Cannon Street; Southampton to Portsmouth; Redhill", What: "No Cannon Street trains; St Denys to Fratton closed; Redhill line closes" }, src: 6, quote: ["Sun 20 Dec", "Engineering work is taking place between St Denys and Fratton, closing all lines."] }
       unconfirmed:
         - { label: "Clock times for the Cannon Street, Thameslink, Canterbury and Southampton works", why: "National Rail pages gave dates only" }
+noindex: true
 ---
 
 **No trains run to or from London Cannon Street on Saturday, Dec. 19 and Sunday, Dec. 20, 2026**, according to Southeastern wording on National Rail pages read on Dec. 13. Seven works are listed for the weekend, and a Tube strike is reported to start at noon UK time on Saturday. National Rail's pages give dates but mostly no clock times. UK time (GMT) is five hours ahead of ET.

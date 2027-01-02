@@ -121,7 +121,6 @@ downloads:
     png: "/news/downloads/wvssac-football-championships-2026/wvssac-football-championships-2026-schedule.png"
     pages: 2
 draft: false
-noindex: true
 ---
 
 **The West Virginia Secondary School Activities Commission (WVSSAC) lists its 2026 football championships for Fri., Dec. 4 and Sat., Dec. 5 at Laidley Field in Charleston, in a table that reads "Football | Dec. 4-5 | Charleston | Laidley Field / UC Stadium."** The eight semifinals come first, on Fri., Nov. 27 and Sat., Nov. 28, in four classes: Class Four-A (AAAA), AAA, AA and A. Which class plays on which finals day, and the kickoff times, are not yet announced.

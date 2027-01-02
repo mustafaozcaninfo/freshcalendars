@@ -149,6 +149,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [pokemon-go-november-2026-events-calendar-community-day-pawniard, mcdonalds-pokemon-happy-meal-2026-release-date-toys-cards, pokemon-go-january-2027-events-calendar-every-date-and-time]
 draft: false
+noindex: true
 ---
 
 **Pokémon GO's official site lists December 2026 Community Day for Saturday, Dec. 12, and Sunday, Dec. 13, from 2 to 5 p.m. local time on both days.** Saturday features Vulpix and Alolan Vulpix, Sunday features Zorua and Pawniard. Max Battle Day was Dec. 5; the dates for Raid Day and Hatch Day are set too. This page puts every official December date in one table and adds a printable to tick off.

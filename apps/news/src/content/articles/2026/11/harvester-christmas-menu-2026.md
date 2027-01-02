@@ -111,7 +111,6 @@ downloads:
     png: "/news/downloads/harvester-christmas-menu-2026/harvester-christmas-menu-2026-card-a4.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **Harvester lists its Christmas Day 2026 menu from £69.99 per adult and asks for full payment and pre-order by 1 December, according to the pub restaurant chain's own pages read on 22 November 2026.** Christmas Day is Friday 25 December, and 1 December is a Tuesday. Festive dining is from £20.99, and deposits range from £5 to £10 per person depending on the day.

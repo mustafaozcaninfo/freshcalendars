@@ -83,6 +83,7 @@ internalLinks:
     label: "When is New Year's Day?"
 related: [nhl-games-today-december-31-2026, sports-on-tv-today-january-1-2027, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city]
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) has 5 games on Friday, Jan. 1, 2027, New Year's Day, starting from 2:00 p.m. to 6:00 p.m. Eastern Time (ET), according to the NHL's schedule data.** Panthers at Predators opens the day and Wild at Penguins starts last.

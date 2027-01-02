@@ -95,7 +95,6 @@ downloads:
     png: "/news/downloads/mcdonalds-home-alone-meal-2026/mcdonalds-home-alone-meal-2026-checklist.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **McDonald's Home Alone Meal starts Tuesday, Dec. 1, 2026, at participating US restaurants nationwide while supplies last, according to McDonald's release on PR Newswire dated Nov. 17.** Each meal has an entree, one of four collectible pairs of socks and, at lunch and dinner, Little Nero's Pizza McShaker Fries. Today.com, 6abc and Dexerto reported the same Dec. 1 start.

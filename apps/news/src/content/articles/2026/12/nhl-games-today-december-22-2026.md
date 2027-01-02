@@ -105,6 +105,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [sports-on-tv-today-december-22-2026, nhl-games-today-december-26-2026, nhl-winter-classic-2027-date-time-avalanche-mammoth-salt-lake-city]
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) has 11 games on Tuesday, Dec. 22, 2026, the first six at 7:00 p.m. Eastern Time (ET), according to the NHL's schedule data.** It is the last NHL night before the holiday break: the same feed lists no games on Dec. 23, 24 or 25.

@@ -108,6 +108,7 @@ downloads:
     png: "/news/downloads/tuesday-tv-december-22-2026/tuesday-tv-december-22-2026-uk-viewing-planner-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **BBC One's schedule for Tuesday, Dec. 22, 2026 lists The Cleaner, "Death in the Dolomites", at 9pm, UK time, which is 4 p.m. ET.** The British Broadcasting Corporation (BBC) describes the episode in one line: "Wicky joins his girlfriend on a Dolomites hiking holiday." Below are the evening's starts on BBC One, BBC Two and Channel 4, read on Dec. 22 from the two BBC pages and the Channel 4 guide. Channels can change them.

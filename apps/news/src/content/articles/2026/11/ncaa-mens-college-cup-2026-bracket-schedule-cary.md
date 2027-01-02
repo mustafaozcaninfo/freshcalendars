@@ -137,7 +137,6 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [ncaa-womens-college-cup-2026-bracket-schedule, ncaa-volleyball-tournament-2026-bracket-schedule-final-four-san-antonio]
 draft: false
-noindex: true
 ---
 
 **The 2026 National Collegiate Athletic Association (NCAA) Division I men's soccer tournament opened Thursday, Nov. 19, and ends with the final on Monday, Dec. 14, at 7 p.m. ET at WakeMed Soccer Park in Cary, North Carolina, according to the NCAA's printed bracket.** Georgetown is the No. 1 national seed. Below: all 16 first-round kickoffs in four U.S. time zones, the 16 second-round hosts with their times, the round dates and a printable watch guide.

@@ -106,6 +106,7 @@ internalLinks:
     label: "December 2026 printable calendar"
 related: [nfl-week-13-schedule-2026-printable-pick-em-sheet-game-times, thursday-night-football-schedule-2026-remaining-games, black-friday-nfl-game-2026-broncos-steelers-time-prime-video]
 draft: false
+noindex: true
 ---
 
 **The Kansas City Chiefs play the Los Angeles Rams on Thursday Night Football (TNF), Thursday, Dec. 3, 2026, at 8:15 p.m. Eastern Time (ET) on Prime Video, according to the National Football League (NFL) Week 13 schedule on NFL.com.** The Rams' schedule shows the same game at 5:15 p.m. PST, and the Chiefs' schedule puts it at SoFi Stadium.

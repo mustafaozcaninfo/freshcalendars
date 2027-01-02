@@ -108,7 +108,6 @@ assets:
     description: "A one-page Davis Cup Final 8 2026 bracket with all seven sessions in CET, GMT, ET and PT and blank lines for each winner."
     alt: "Davis Cup Final 8 2026 bracket and schedule with times in four time zones and blank winner lines"
 draft: false
-noindex: true
 ---
 
 **The Davis Cup by Generali Final 8 takes place Nov. 24-29, 2026 at the BolognaFiere in Bologna, Italy, and the first quarterfinal, Czechia v Canada, started Tue., Nov. 24 at 16:00 Central European Time (CET), which was 10 a.m. Eastern Time (ET), according to the schedule daviscup.com confirmed on Sept. 23, 2026.** "All times are CET," the organizer says. The table below converts every session to Greenwich Mean Time (GMT), ET and Pacific Time (PT). Tennis Channel holds U.S. rights to the Davis Cup through 2028, and Tennis Canada (Nov. 17, 2026) listed The Sports Network (TSN) and Télé-Diffuseurs Associés (TVA) Sports for Canada, with Canada v Czechia on TSN 5. The quarterfinals (Nov. 24, 25 and 26) and semifinal 1 (Nov. 27) have been played; semifinal 2 is today, Sat., Nov. 28, and the final is tomorrow, Sun., Nov. 29. The pages we read gave no per-tie U.S. listings.

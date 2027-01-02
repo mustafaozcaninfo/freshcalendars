@@ -155,6 +155,7 @@ downloads:
     png: "/news/downloads/video-games-2026/video-game-releases-december-2026.png"
     pages: 2
 draft: false
+noindex: true
 ---
 
 **Fifteen video games have a December 2026 release date on their publishers' own pages, and seven of them share Thursday, Dec. 3.** Square Enix, Ubisoft, Nintendo, Deep Silver, Nacon and others posted those; Capcom says Monster Hunter Wilds launched on Nintendo Switch 2 on Friday, Dec. 4, and Elements Destiny splits its date between Tuesday, Dec. 8 and Tuesday, Dec. 15. The table gives each date a weekday, platforms and the publisher's own source.

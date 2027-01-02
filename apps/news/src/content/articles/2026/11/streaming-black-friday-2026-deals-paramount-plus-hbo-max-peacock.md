@@ -117,7 +117,6 @@ downloads:
     png: "/news/downloads/streaming-black-friday-2026/streaming-black-friday-2026-sign-up-by-dates.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **HBO Max's home page lists its Basic With Ads plan at "$5.49 per month" for the first 12 months, valid "from November 23, 2026, through November 30, 2026," and Paramount+ offers any monthly plan at $2.99 a month for the first 2 months, ending 11/30/26.** Both pages were read again on Nov. 25, 2026, and neither shows a time of day for the end. Black Friday is Friday, Nov. 27, 2026, and Cyber Monday is Monday, Nov. 30; see [when Black Friday falls](/when-is/black-friday/) and [when Cyber Monday falls](/when-is/cyber-monday/).

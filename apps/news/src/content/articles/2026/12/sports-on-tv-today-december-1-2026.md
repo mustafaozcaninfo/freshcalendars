@@ -165,6 +165,7 @@ downloads:
     pdf: "/news/downloads/sports-tv-2026/sports-on-tv-tuesday-december-1-2026.pdf"
     png: "/news/downloads/sports-tv-2026/sports-on-tv-tuesday-december-1-2026.png"
     pages: 3
+noindex: true
 ---
 
 **Tuesday, Dec. 1, 2026 has 41 sports events on our list, from a snooker session at 8 a.m. Eastern Time (ET) to Timberwolves at Trail Blazers at 11 p.m. ET, with Duke at Florida at 9:30 p.m. ET on ESPN, according to ESPN's schedule for the Southeastern Conference (SEC) and Atlantic Coast Conference (ACC) men's challenge.** The table puts them in time order with the channel.

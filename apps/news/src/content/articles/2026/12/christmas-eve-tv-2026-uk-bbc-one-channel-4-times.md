@@ -113,7 +113,6 @@ downloads:
     png: "/news/downloads/christmas-eve-tv-2026/christmas-eve-tv-2026-uk-viewing-planner-a4.png"
     pages: 2
 draft: false
-noindex: true
 ---
 
 **BBC Two's schedule for Thursday, Dec. 24, 2026 lists Carols from King's (2026) at 5:45pm, and BBC One's lists EastEnders at 7:30pm, UK time.** The British Broadcasting Corporation (BBC) schedules for BBC One and BBC Two and the Channel 4 TV guide were read on Dec. 19, 2026, and broadcasters can change them. UK time on Christmas Eve is Greenwich Mean Time (GMT), five hours ahead of Eastern Time, so 5:45pm is 12:45 p.m. ET. The three channels are listed below, with a free printable planner.

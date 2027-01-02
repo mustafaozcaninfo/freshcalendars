@@ -101,6 +101,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nfl-week-16-schedule-2026-printable-pick-em-sheet-game-times, sports-on-tv-today-december-27-2026, sunday-night-football-tonight-eagles-49ers-snf-january-3-2027]
 draft: false
+noindex: true
 ---
 
 **The Jacksonville Jaguars play the Dallas Cowboys on Sunday Night Football (SNF), Sunday, Dec. 27, 2026, at 8:20 p.m. Eastern Time (ET) on NBC, according to NFL.com.** The game is at AT&T Stadium in Arlington, Texas.

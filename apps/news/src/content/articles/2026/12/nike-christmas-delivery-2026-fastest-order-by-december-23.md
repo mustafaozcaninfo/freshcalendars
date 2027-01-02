@@ -102,6 +102,7 @@ downloads:
     pdf: "/news/downloads/christmas-shipping-2026/nike-christmas-order-deadlines-2026.pdf"
     png: "/news/downloads/christmas-shipping-2026/nike-christmas-order-deadlines-2026.png"
     pages: 1
+noindex: true
 ---
 
 Nike's last Fastest Shipping order to aim for delivery by Dec. 24, 2026 is Wednesday, Dec. 23, by 7 a.m. PT (10 a.m. ET), according to the holiday shipping page on Nike Help, read Dec. 20. The Faster Shipping deadline is Tuesday, Dec. 22 at the same hour, and the Standard deadline passed on Saturday, Dec. 19.

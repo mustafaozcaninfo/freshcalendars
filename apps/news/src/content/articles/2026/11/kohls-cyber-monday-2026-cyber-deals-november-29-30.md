@@ -118,7 +118,6 @@ downloads:
     png: "/news/downloads/kohls-cyber-deals-2026/kohls-holiday-dates-2026-cyber-deals-return-deadline.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **Kohl's Cyber Deals run Sunday, Nov. 29 through Monday, Nov. 30, 2026: 40% off qualifying purchases with a coupon, up to 50% off deals and $15 Kohl's Cash for every $50 spent, according to Kohl's Oct. 30 release.** Kohl's calls its Cyber Monday event Cyber Deals; the release never uses the words "Cyber Monday." Kohl's has not posted exact start or end times.

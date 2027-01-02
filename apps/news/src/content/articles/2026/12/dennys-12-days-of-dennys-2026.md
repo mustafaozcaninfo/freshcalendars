@@ -117,7 +117,6 @@ downloads:
     png: "/news/downloads/dennys-2026/dennys-12-days-of-dennys-2026-deals.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **Denny's 12 Days of Denny's runs from Saturday, Dec. 12 through Wednesday, Dec. 23, 2026, with a new deal every day for Denny's Rewards members, according to Denny's Dec. 9 release.** Buy one, get one (BOGO) on entrées is Wednesday, Dec. 16, and kids eat free with an adult entrée purchase on Tuesday, Dec. 22. Joining the rewards program is free, and Denny's says every offer can be redeemed in-restaurant and online.

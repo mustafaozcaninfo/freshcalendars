@@ -140,7 +140,6 @@ downloads:
     png: "/news/downloads/survivor-series-2026/wwe-survivor-series-wargames-2026-watch-plan.png"
     pages: 1
 draft: false
-noindex: true
 ---
 
 **WWE lists Survivor Series: WarGames for Saturday, Nov. 28, 2026, at Daikin Park in Houston, streaming live on the ESPN App at 6 p.m. Eastern Time (ET), according to WWE's event page.** That is 5 p.m. in Houston and 3 p.m. Pacific Time (PT), by our conversion. Below: the start time in every U.S. zone, the UK and Japan, how to watch, and the other WWE events on the calendar before the end of the year.

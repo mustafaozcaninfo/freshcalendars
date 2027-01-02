@@ -109,6 +109,7 @@ downloads:
     png: "/news/downloads/wednesday-tv-december-23-2026/wednesday-tv-december-23-2026-uk-viewing-planner-a4.png"
     pages: 1
 draft: false
+noindex: true
 ---
 
 **The BBC lists the Beyond Paradise Christmas Special 2026 on BBC One at 9pm UK time on Wednesday, Dec. 23, 2026.** In it, Humphrey faces a street rife with burglaries, warring neighbours and a rogue Santa. UK time is Greenwich Mean Time (GMT), five hours ahead of Eastern Time, so the start is 4 p.m. ET. The BBC One London and BBC Two schedules and Channel 4's TV guide were read on Dec. 22, and channels can change them.

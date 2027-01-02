@@ -141,6 +141,7 @@ downloads:
     pdf: "/news/downloads/sports-tv-2026/sports-on-tv-monday-november-30-2026.pdf"
     png: "/news/downloads/sports-tv-2026/sports-on-tv-monday-november-30-2026.png"
     pages: 2
+noindex: true
 ---
 
 **Monday, Nov. 30, 2026 has 20 sports events on our list, from a snooker session at 8 a.m. Eastern Time (ET) to Pelicans at Kings at 10 p.m. ET, with Monday Night Football (MNF), Panthers at Buccaneers, at 8:15 p.m. ET on ESPN, according to NFL.com.** The table below puts them in time order with the channel.

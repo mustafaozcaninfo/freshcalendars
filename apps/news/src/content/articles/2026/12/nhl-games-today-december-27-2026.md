@@ -93,6 +93,7 @@ internalLinks:
     label: "Printable weekly calendar"
 related: [nhl-games-today-december-26-2026, sports-on-tv-today-december-27-2026, nhl-games-today-december-28-2026]
 draft: false
+noindex: true
 ---
 
 **The National Hockey League (NHL) has 7 games on Sunday, Dec. 27, 2026, starting with Flyers at Blackhawks at 3:00 p.m. Eastern Time (ET), according to the NHL's schedule data.** Three games share the 7:00 p.m. start, and Avalanche at Ducks closes the day at 8:00 p.m.
