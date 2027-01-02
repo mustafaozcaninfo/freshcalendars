@@ -51,7 +51,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [wednesday-tv-january-13-2027-uk, thursday-tv-january-7-2027-uk, friday-tv-january-8-2027-uk]
+related: [wednesday-tv-january-13-2027-uk, thursday-tv-january-7-2027-uk, am-i-being-unreasonable-series-3-bbc-one-january-7-2027]
 assets:
   overlay: true
   kicker: "TV guide, Thu., Jan. 14, 2027"
