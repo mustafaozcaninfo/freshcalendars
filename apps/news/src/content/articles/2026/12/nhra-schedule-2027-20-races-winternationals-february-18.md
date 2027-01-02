@@ -106,7 +106,7 @@ internalLinks:
     label: "February printable calendar"
   - href: "/march-calendars.html"
     label: "March printable calendar"
-related: [nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, indycar-schedule-2027-17-races-indy-500-may-30, f1-calendar-2027-race-dates-sprint-weekends-printable]
+related: [nascar-cup-schedule-2027-daytona-500-february-21-full-race-list, indycar-schedule-2027-17-races-indy-500-may-30, chili-bowl-nationals-2027-schedule-tulsa-january-11-16]
 draft: false
 downloads:
   - group: "NHRA Schedule 2027 printables"

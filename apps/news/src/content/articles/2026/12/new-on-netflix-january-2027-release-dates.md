@@ -63,7 +63,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [3-body-problem-season-2-netflix-january-14-2027, grown-ups-netflix-release-date-january-14-2027, poser-netflix-release-date-january-7-2027]
+related: [3-body-problem-season-2-netflix-january-14-2027, grown-ups-netflix-release-date-january-14-2027, gypsy-rose-life-after-lock-up-netflix-january-15-2027]
 draft: false
 ---
 
@@ -105,7 +105,7 @@ Two other series arrive with two seasons at once: Gypsy Rose: Life After Lock Up
 | Tue., Jan. 12 | Jon Rudnitsky: Special Boy | None |
 | Wed., Jan. 13 | Mat Franco: Magic Reinvented | None |
 | Thu., Jan. 14 | 3 Body Problem S2; Cold Case Files S4; Grown Ups | Strings That Bind |
-| Fri., Jan. 15 | Gypsy Rose: Life After Lock Up S1-2; The Take | None |
+| Fri., Jan. 15 | [Gypsy Rose: Life After Lock Up](/news/gypsy-rose-life-after-lock-up-netflix-january-15-2027/) S1-2; The Take | None |
 | Mon., Jan. 18 | Elsbeth S1-2 | Sakamoto Days S2 |
 | Tue., Jan. 19 | Blue Eye Samurai S2 | None |
 | Wed., Jan. 20 | Arctic | The Stranger in My Bed |

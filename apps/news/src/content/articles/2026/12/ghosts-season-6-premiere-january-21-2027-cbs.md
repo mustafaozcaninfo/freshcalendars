@@ -65,7 +65,7 @@ internalLinks:
     label: "January 2027 printable calendar"
   - href: "/printable-weekly-calendar.html"
     label: "Printable weekly calendar"
-related: [midseason-tv-premiere-dates-2027-every-network-show, one-chicago-winter-premiere-january-6-2027-nbc, the-rookie-north-premiere-january-6-10pm-et-abc]
+related: [midseason-tv-premiere-dates-2027-every-network-show, one-chicago-winter-premiere-january-6-2027-nbc, elsbeth-season-4-return-date-january-14-2027-cbs]
 draft: false
 ---
 
