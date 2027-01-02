@@ -3,7 +3,7 @@ title: "Scottish Cup Fourth Round 2027: All 16 Ties, 5 Live on TV"
 description: "Scottish Cup fourth round is Jan. 15-18, 2027: Motherwell v Celtic Sun. at 4 p.m. UK. All 16 ties, TV kick-offs in ET and PT, and a free printable."
 type: news
 publishedAt: "2026-12-17T07:50:00-05:00"
-updatedAt: "2026-12-17T07:50:00-05:00"
+updatedAt: "2027-01-02T03:42:00-05:00"
 authors: [jessica-hartwell]
 category: sports
 keywords: ["scottish cup fourth round 2027", "scottish cup tv picks january 2027", "motherwell v celtic scottish cup kick off", "ross county v rangers scottish cup tv"]
@@ -19,7 +19,7 @@ assets:
     group: scottish-cup-2026-27
     title: "Scottish Cup Fourth Round 2027 Watch Guide: Jan. 15-18 TV Ties"
     subtitle: "Five live games on BBC and Premier Sports, with U.S. kick-off times"
-    note: "Source: Scottish Football Association (Scottish FA), Scottish Cup television selections, Dec. 4, 2026. U.S. zones are computed from UK times (GMT)."
+    note: "Source: Scottish Football Association (Scottish FA), Scottish Cup television selections, Dec. 4, 2026, and fixtures page, read Jan. 2, 2027. Times are subject to change. U.S. zones are computed from UK times (GMT). The other 11 ties: Sat., Jan. 16, 3 p.m. UK (10 a.m. ET)."
     description: "Watch guide for the five televised Scottish Cup fourth round ties on Jan. 15-18, 2027, with UK kick-off times and four U.S. time zones."
     alt: "Printable watch guide for the five televised Scottish Cup fourth round ties, Jan. 15 to 18, 2027"
     data:
@@ -32,7 +32,6 @@ assets:
         - { start: "2027-01-18T19:45+00:00", tz: "Europe/London", title: "Partick Thistle v St Mirren", detail: "Firhill", channel: "Premier Sports", airing: live, src: 2, quote: "Monday, 18 January 2027 (Kick-off 7:45pm) - Partick Thistle v St Mirren, Firhill | Live on Premier Sports" }
       fill: { title: "My scores", labels: ["Home", "Away"] }
       unconfirmed:
-        - { label: "Kick-off times of the other 11 ties", why: "kick-off not posted by the Scottish FA" }
         - { label: "U.S. broadcaster", why: "not confirmed" }
 hero:
   src: ../../../../assets/news/scottish-cup-fourth-round-2027-fixtures-tv-kick-off-times/scottish-cup-fourth-round-2027-fixtures-tv-kick-off-times.webp
@@ -44,14 +43,14 @@ summary:
   - "The Scottish Cup fourth round is played on the weekend of Saturday, Jan. 16, 2027, with all 16 ties set by the Nov. 29 draw, per the Scottish Football Association (Scottish FA)."
   - "Five ties are live on TV, from Fri., Jan. 15 to Mon., Jan. 18: two on BBC and three on Premier Sports."
   - "Motherwell v Celtic is Sun., Jan. 17 at 4 p.m. UK on Premier Sports, 11 a.m. ET and 8 a.m. PT, computed by Fresh Calendars."
-  - "The Scottish FA lists no kick-off for the other 11 ties and no U.S. broadcaster is confirmed."
+  - "The other 11 ties kick off Sat., Jan. 16, at 3 p.m. UK (10 a.m. ET); no U.S. broadcaster is confirmed."
 faq:
   - q: "Who won the Scottish Cup last season?"
     a: "Celtic beat Dunfermline Athletic 3-1 in the 2026 final at Barclays Hampden, the Scottish FA reported on May 23, 2026."
   - q: "Is there a U.S. broadcaster for the Scottish Cup?"
     a: "None is confirmed. The Scottish FA names only BBC and Premier Sports for the five televised ties, so this page lists no U.S. channel or stream."
   - q: "What time do the other 11 ties kick off?"
-    a: "The Scottish FA lists only the weekend of Jan. 16 for them. Check the home club's site for times."
+    a: "All 11 are on Sat., Jan. 16, at 3 p.m. UK, which is 10 a.m. ET and 7 a.m. PT. The Scottish FA says dates and times are subject to change."
 sources:
   - title: "Scottish Gas Men's Scottish Cup Fourth Round Draw takes place following action-packed weekend"
     url: "https://www.scottishfa.co.uk/en/news/scottish-gas-mens-scottish-cup-fourth-round-draw-takes-place-following-action-packed-weekend"
@@ -69,6 +68,18 @@ sources:
     url: "https://www.scottishfa.co.uk/en/news/celtic-complete-domestic-double-with-victory-in-scottish-gas-mens-scottish-cup-final"
     publisher: "Scottish Football Association (Scottish FA)"
     date: "2026-05-23"
+  - title: "The Scottish Cup Fixtures"
+    url: "https://www.scottishfa.co.uk/en/matches/competitions/the-scottish-cup/fixtures"
+    publisher: "Scottish Football Association (Scottish FA)"
+    date: "2027-01-02"
+  - title: "Ticket and Hospitality Information | Cumbernauld Colts (H)"
+    url: "https://www.heartsfc.co.uk/blogs/news/ticket-and-hospitality-information-cumbernauld-colts-h"
+    publisher: "Heart of Midlothian Football Club"
+    date: "2026-12-28"
+  - title: "Queen's Park (H) ticket information"
+    url: "https://www.kilmarnockfc.co.uk/news/queens-park-h-ticket-information/"
+    publisher: "Kilmarnock Football Club"
+    date: "2026-12-23"
 internalLinks:
   - href: "/january-calendars.html"
     label: "January 2027 printable calendar"
@@ -101,34 +112,36 @@ The Scottish FA announced the television selections on Dec. 4, 2026. The UK is o
 | Motherwell v Celtic | Sun., Jan. 17 | 4 p.m. | 11 a.m. | 8 a.m. | Fir Park | Premier Sports |
 | Partick Thistle v St Mirren | Mon., Jan. 18 | 7:45 p.m. | 2:45 p.m. | 11:45 a.m. | Firhill | Premier Sports |
 
-The Scottish FA describes Partick Thistle as a "high-flying Championship side" and calls the Celtic tie "holders Celtic's trip to Fir Park." Firhill is the WrightKerr Stadium at Firhill.
+The Scottish FA describes Partick Thistle as a "high-flying Championship side" and calls the Celtic tie "holders Celtic's trip to Fir Park."
 
 ## All 16 Scottish Cup fourth round ties
 
-The Scottish FA's Nov. 29 draw report lists the ties, home team first. The matches are set for the weekend of Saturday, Jan. 16, 2027.
+The Scottish FA's Nov. 29 draw report lists the ties, home team first. Days, times and venues are from its fixtures page, read Jan. 2, 2027, and ET is our conversion.
 
-| Home | Away | Live on TV |
-|---|---|---|
-| Alloa Athletic | Inverness Caledonian Thistle | No |
-| Arbroath | Ayr United | No |
-| Brechin City | Dundee | Fri., Jan. 15, BBC Scotland |
-| Dundee United | Clachnacuddin | No |
-| Dunfermline Athletic | Airdrieonians | No |
-| East Kilbride | Livingston | No |
-| Falkirk | St Johnstone | No |
-| Greenock Morton | Aberdeen | Sat., Jan. 16, BBC One Scotland |
-| Heart of Midlothian | Cumbernauld Colts | No |
-| Johnstone Burgh | Hamilton Academical | No |
-| Kilmarnock | Queen's Park | No |
-| Motherwell | Celtic | Sun., Jan. 17, Premier Sports |
-| Partick Thistle | St Mirren | Mon., Jan. 18, Premier Sports |
-| Peterhead | Hibernian | No |
-| Raith Rovers | Stenhousemuir | No |
-| Ross County | Rangers | Sun., Jan. 17, Premier Sports |
+| Home | Away | Day | UK | ET | Venue | Live on TV |
+|---|---|---|---|---|---|---|
+| Alloa Athletic | Inverness Caledonian Thistle | Sat., Jan. 16 | 3 p.m. | 10 a.m. | Indodrill Stadium | No |
+| Arbroath | Ayr United | Sat., Jan. 16 | 3 p.m. | 10 a.m. | Gayfield Park | No |
+| Brechin City | Dundee | Fri., Jan. 15 | 7:45 p.m. | 2:45 p.m. | Glebe Park | BBC Scotland |
+| Dundee United | Clachnacuddin | Sat., Jan. 16 | 3 p.m. | 10 a.m. | Tannadice Park | No |
+| Dunfermline Athletic | Airdrieonians | Sat., Jan. 16 | 3 p.m. | 10 a.m. | East End Park | No |
+| East Kilbride | Livingston | Sat., Jan. 16 | 3 p.m. | 10 a.m. | K-Park | No |
+| Falkirk | St Johnstone | Sat., Jan. 16 | 3 p.m. | 10 a.m. | The Falkirk Stadium | No |
+| Greenock Morton | Aberdeen | Sat., Jan. 16 | 12:15 p.m. | 7:15 a.m. | Cappielow | BBC One Scotland |
+| Heart of Midlothian | Cumbernauld Colts | Sat., Jan. 16 | 3 p.m. | 10 a.m. | Tynecastle Park | No |
+| Johnstone Burgh | Hamilton Academical | Sat., Jan. 16 | 3 p.m. | 10 a.m. | Keanie Park | No |
+| Kilmarnock | Queen's Park | Sat., Jan. 16 | 3 p.m. | 10 a.m. | Rugby Park | No |
+| Motherwell | Celtic | Sun., Jan. 17 | 4 p.m. | 11 a.m. | Fir Park | Premier Sports |
+| Partick Thistle | St Mirren | Mon., Jan. 18 | 7:45 p.m. | 2:45 p.m. | Firhill | Premier Sports |
+| Peterhead | Hibernian | Sat., Jan. 16 | 3 p.m. | 10 a.m. | Balmoor Stadium | No |
+| Raith Rovers | Stenhousemuir | Sat., Jan. 16 | 3 p.m. | 10 a.m. | Stark's Park | No |
+| Ross County | Rangers | Sun., Jan. 17 | 1 p.m. | 8 a.m. | Global Energy Stadium | Premier Sports |
 
-## When do the other 11 ties kick off?
+## Kick-off time for the other 11 Scottish Cup ties
 
-The Scottish FA lists only the weekend of Jan. 16 for the 11 ties not on TV. Their kick-off times are not yet announced there, so check the home club's website.
+All 11 ties not on TV kick off on Sat., Jan. 16, 2027, at 3 p.m. UK (10 a.m. ET, 7 a.m. PT, our conversion), per the Scottish FA's fixtures page, which says "Dates/Times are subject to change."
+
+Two home clubs have confirmed the time. Heart of Midlothian said on Dec. 28, 2026, it will "welcome the Lowland League West side to Tynecastle on Saturday, 16th January for a 3pm kick-off" against Cumbernauld Colts, with adult tickets at £12. Kilmarnock said on Dec. 23 that its tie with Queen's Park at Rugby Park has "a 3pm kick-off," with adult tickets at £20.
 
 ## Where can you watch Scottish Cup ties in the US and Canada?
 
@@ -143,8 +156,8 @@ The Scottish FA names BBC Scotland, BBC One Scotland and Premier Sports for the 
 | Semi-Finals | Saturday, April 17 and Sunday, April 18, 2027 |
 | Final | Saturday, May 22, 2027, Barclays Hampden |
 
-Those are the dates on the Scottish FA's format page, read Dec. 17, 2026. Celtic won the 2026 final 3-1 against Dunfermline Athletic at Barclays Hampden, the Scottish FA reported on May 23, 2026. Rangers play at Ross County in this round; see the [Old Firm derby on Jan. 3](/news/old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky/) and the [Scottish League Cup final](/news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/) between Hibernian and Rangers. For England's cup, see the [FA Cup third round](/news/fa-cup-third-round-2027-date-draw-fixtures/).
+Those are the dates on the Scottish FA's format page, rechecked Jan. 2, 2027. Celtic won the 2026 final 3-1 against Dunfermline Athletic at Barclays Hampden, the Scottish FA reported on May 23, 2026. Rangers play at Ross County in this round; see the [Old Firm derby on Jan. 3](/news/old-firm-derby-january-3-2027-rangers-celtic-kick-off-time-sky/) and the [Scottish League Cup final](/news/scottish-league-cup-final-2026-hibs-rangers-kick-off-time-tv/) between Hibernian and Rangers. For England's cup, see the [FA Cup third round](/news/fa-cup-third-round-2027-date-draw-fixtures/).
 
 ## Using the Scottish Cup watch guide
 
-The free printable lists the five televised ties with UK kick-off times, four U.S. zones, a pick column and boxes for scores. The other 11 ties are marked as not posted. Mark Jan. 15-18 on the [January 2027 printable calendar](/january-calendars.html) and the fifth round weekend on the [February 2027 printable calendar](/february-calendars.html).
+The free printable lists the five televised ties with UK kick-off times, four U.S. zones, a pick column and boxes for scores. A note gives the 3 p.m. UK (10 a.m. ET) kick-off on Sat., Jan. 16, for the other 11 ties. Mark Jan. 15-18 on the [January 2027 printable calendar](/january-calendars.html) and the fifth round weekend on the [February 2027 printable calendar](/february-calendars.html).
